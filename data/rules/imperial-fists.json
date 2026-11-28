@@ -1,0 +1,42 @@
+{
+ "modifiers": [
+  {
+   "rule": "Spy-skull Data Link",
+   "enhancement": "spy-skull-data-link-ceramite-sentinels-imperial-fists",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  }
+ ],
+ "army": {},
+ "abilities": {
+  "Honour Indefatigable": "GRAVIS model only, once per battle per army. When the bearer is destroyed, roll one D6 at the end of that phase: on a 2+, set it back up as close as possible to where it was destroyed and not within Engagement Range, with 3 wounds remaining.",
+  "Castellum Omnivox": "ADEPTUS ASTARTES model only. When the bearer's unit Advances or Falls Back, it is still eligible to start an action.",
+  "Defensive Mastery": "ADEPTUS ASTARTES model only. After both armies have deployed, you can redeploy up to three friendly ADEPTUS ASTARTES INFANTRY units into Strategic Reserves, regardless of how many units are already there.",
+  "Spy-skull Data Link": "ADEPTUS ASTARTES model only. Ranged weapons equipped by models in the bearer's unit have [IGNORES COVER]."
+ },
+ "detachments": {
+  "imperial-fists.ceramite-sentinels": {
+   "Adaptive Defence": "Friendly ADEPTUS ASTARTES units within a terrain area can re-roll Wound rolls of 1. A friendly ADEPTUS ASTARTES unit is ENTRENCHED while it is within a terrain area, was not set up this turn and has not moved more than 3\" this turn. DARNATH LYSANDER and TOR GARADON units gain the Defensive Mastery ability and are always ENTRENCHED."
+  }
+ },
+ "stratagems": {
+  "unyielding-might-ceramite-sentinels-imperial-fists": "Your Command phase. Target one friendly ADEPTUS ASTARTES unit within range of an objective marker: add 1 to its Objective Control until the end of the turn.",
+  "stand-to-the-end-ceramite-sentinels-imperial-fists": "Your opponent's Shooting or Fight phase, when an enemy unit selects a friendly ADEPTUS ASTARTES unit (excluding MONSTER and VEHICLE units) as a target. Until the end of the phase, subtract 1 from the Wound roll of attacks against it whose Strength is greater than its Toughness; if it is ENTRENCHED, subtract 1 from the Wound roll of all attacks against it instead.",
+  "augmented-targeting-ceramite-sentinels-imperial-fists": "Your Shooting or Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot or fight. Until the end of the phase, its attacks have your choice of [LETHAL HITS] or [SUSTAINED HITS 1]; if it is ENTRENCHED, they have both.",
+  "establish-supremacy-ceramite-sentinels-imperial-fists": "Fight phase, when a friendly ENTRENCHED ADEPTUS ASTARTES INFANTRY unit is selected to consolidate. It can use the objective consolidation option, ignoring that option's usual before-moving requirements.",
+  "priority-strike-ceramite-sentinels-imperial-fists": "Your Shooting or Fight phase, when a friendly ADEPTUS ASTARTES INFANTRY or MOUNTED unit is selected to shoot or fight. Until the end of the phase, its attacks that target MONSTER or VEHICLE units add 1 to the Wound roll.",
+  "evasive-repositioning-ceramite-sentinels-imperial-fists": "Your opponent's Shooting phase, after an enemy unit has shot. Target one friendly ADEPTUS ASTARTES INFANTRY or MOUNTED unit not within Engagement Range that lost one or more wounds from those attacks: it can make a Normal move of up to D6\" (D3+3\" if ENTRENCHED), and cannot embark in a TRANSPORT until the end of the turn."
+ },
+ "units": {
+  "darnath-lysander": {
+   "Rampart": "Once per battle, at the start of any phase, this model has a 2+ invulnerable save until the end of that phase.",
+   "Icon of Obstinacy": "Subtract 1 from the Hit roll of attacks that target this unit."
+  },
+  "tor-garadon": {
+   "Siege Captain": "Add 2 to the Strength, Armour Penetration and Damage of this model's attacks that target FORTIFICATION, MONSTER or VEHICLE units.",
+   "Signum Array": "In your Shooting phase, pick one enemy unit within 18\" of and visible to this unit: until the end of the phase, that unit cannot have the Benefit of Cover."
+  }
+ }
+}

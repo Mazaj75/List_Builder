@@ -1,0 +1,53 @@
+{
+ "modifiers": [
+  {
+   "rule": "The Flesh is Weak",
+   "enhancement": "the-flesh-is-weak-medusas-wrath-iron-hands",
+   "target": "self",
+   "models": {
+    "T": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "The Flesh is Weak",
+   "enhancement": "the-flesh-is-weak-medusas-wrath-iron-hands",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  }
+ ],
+ "army": {},
+ "abilities": {
+  "Target Augury Web": "TECHMARINE model only. In your Movement phase, at the start or end of the bearer's unit's move, pick one friendly ADEPTUS ASTARTES VEHICLE model within 3\": its attacks have [LETHAL HITS] until your next Command phase.",
+  "Adept of the Omnissiah": "TECHMARINE model only, once per battle round per army. When an enemy unit selects a friendly ADEPTUS ASTARTES VEHICLE unit within 6\" of the bearer as a target, that VEHICLE unit has Feel No Pain 5+ until that enemy unit has attacked.",
+  "Master of the Machine War": "ADEPTUS ASTARTES model only. In your Movement phase, pick one friendly ADEPTUS ASTARTES VEHICLE unit within 6\" of and visible to the bearer: the devastator or tactical doctrine (your choice) is active for it until your next Command phase.",
+  "The Flesh is Weak": "ADEPTUS ASTARTES model only. Add 1 to the bearer's Toughness, and the bearer has Feel No Pain 5+."
+ },
+ "detachments": {
+  "iron-hands.medusas-wrath": {
+   "Armoured Wrath": "When a friendly ADEPTUS ASTARTES unit is selected to shoot or fight, pick one: Hit roll, Wound roll or Damage roll. Until the end of the phase, you can re-roll one roll of that type for that unit; if it is within 6\" of a friendly IRON FATHER FEIRROS unit, you can re-roll one of each type instead."
+  }
+ },
+ "stratagems": {
+  "methodical-brutality-medusas-wrath-iron-hands": "When a friendly ADEPTUS ASTARTES unit is selected to shoot or fight. Until the end of the phase, its attacks have [SUSTAINED HITS 1]; if it is a VEHICLE unit, they also add 1 to the Wound roll.",
+  "spirits-of-iron-medusas-wrath-iron-hands": "Any phase, when a friendly ADEPTUS ASTARTES unit suffers a mortal wound. Until the end of the phase, it has Feel No Pain 5+ against mortal wounds.",
+  "vengeful-animus-medusas-wrath-iron-hands": "Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit is destroyed. Before rolling for its Deadly Demise, change those rolls to an unmodified 6.",
+  "ancient-fury-medusas-wrath-iron-hands": "Your Command phase. Target one friendly ADEPTUS ASTARTES DREADNOUGHT unit: until your next Command phase, add 1\" to its Move and add 1 to its Toughness, Leadership, Objective Control and the Hit roll of its attacks.",
+  "unbowed-conviction-medusas-wrath-iron-hands": "Your Command phase. Target one friendly ADEPTUS ASTARTES unit below its Starting Strength: until your next Command phase, its attacks ignore modifiers to BS, WS, the Hit roll and the Wound roll.",
+  "power-of-the-machine-spirit-medusas-wrath-iron-hands": "Your opponent's Shooting phase, after an enemy unit that targeted a friendly ADEPTUS ASTARTES VEHICLE unit (not within Engagement Range) has shot. Your unit can shoot with snap shooting (or normal shooting if it is at Half-strength or below), but only at that enemy unit."
+ },
+ "units": {
+  "caanok-var": {
+   "Cold and Calculating": "When this unit is selected to shoot or fight, pick one until the end of the phase: its attacks against MONSTER or VEHICLE units have [LETHAL HITS], or its attacks against other units have [SUSTAINED HITS 1]. If the tactical doctrine is active for it, both apply.",
+   "Cerebrex Logic Engine": "In the Declare Battle Formations step, pick one friendly ADEPTUS ASTARTES INFANTRY unit: it has the Scouts 6\" ability."
+  },
+  "iron-father-feirros": {
+   "Master of the Forge": "In your Movement phase, at the start or end of this unit's move, pick one friendly ADEPTUS ASTARTES VEHICLE unit within 3\": it regains 3 lost wounds, and until the start of your next Movement phase its attacks ignore modifiers to BS, the Hit roll and the Wound roll.",
+   "Rites of Tempering": "Subtract 1 from the Wound roll of attacks that target this unit whose Strength is greater than its Toughness.",
+   "Iron Father": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, it has Lone Operative."
+  }
+ }
+}

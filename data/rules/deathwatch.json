@@ -1,0 +1,122 @@
+{
+ "modifiers": [
+  {
+   "rule": "Tactical Instinct",
+   "from": [
+    "watch-captain-artemis"
+   ],
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Storm Shield",
+   "from": [
+    "deathwatch-veterans",
+    "decimus-kill-team"
+   ],
+   "gear": "Storm Shield",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Auspex Array",
+   "from": [
+    "corvus-blackstar"
+   ],
+   "gear": "Auspex Array",
+   "target": "self",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Storm Shield",
+   "from": [
+    "deathwatch-terminator-squad"
+   ],
+   "gear": "Storm Shield",
+   "target": "self",
+   "models": {
+    "W": 1
+   },
+   "auto": true
+  }
+ ],
+ "army": {},
+ "abilities": {
+  "The Thief of Secrets": "WATCH MASTER or CAPTAIN model only. The bearer is equipped with an extra melee weapon: A 6, WS 2+, S 6, AP -3, D 2.",
+  "Beacon Angelis": "ADEPTUS ASTARTES model only. If the bearer's unit is a KILL TEAM unit, it has Deep Strike, and targeting it with the Rapid Ingress Stratagem costs 1CP less.",
+  "The Tome of Ectoclades": "WATCH MASTER or CAPTAIN model only, once per battle per army. In your Command phase, the assault, devastator and tactical doctrines are all active for the bearer's unit until your next Command phase.",
+  "Osseus Key (Aura)": "WATCH MASTER or TECHMARINE model only. Aura: while an enemy VEHICLE unit is within 6\" of the bearer, subtract 1 from the Attacks of its weapons."
+ },
+ "detachments": {
+  "deathwatch.black-spear-task-force": {
+   "Mission Tactics": "Each friendly KILL TEAM unit with this ability gains a tactic based on its active doctrine: devastator doctrine - its attacks have [SUSTAINED HITS 1]; tactical doctrine - its attacks have [LETHAL HITS]; assault doctrine - its attacks that target enemy units within 9\" have [PRECISION]."
+  },
+  "deathwatch.deathwatch-support": {
+   "Mission Tactics": "Each friendly KILL TEAM unit with this ability gains a tactic based on its active doctrine: devastator doctrine - its attacks have [SUSTAINED HITS 1]; tactical doctrine - its attacks have [LETHAL HITS]; assault doctrine - its attacks that target enemy units within 9\" have [PRECISION]."
+  }
+ },
+ "stratagems": {
+  "armour-of-contempt-black-spear-task-force-deathwatch": "Your opponent's Shooting or Fight phase, when an enemy unit selects a friendly ADEPTUS ASTARTES unit as a target. Until that enemy unit has attacked, worsen the Armour Penetration of its attacks against your unit by 1.",
+  "kraken-rounds-black-spear-task-force-deathwatch": "When a friendly KILL TEAM unit is selected to shoot. Until the end of the phase, add 6\" to the Range and 1 to the Strength of its ranged attacks.",
+  "hellfire-rounds-black-spear-task-force-deathwatch": "When a friendly KILL TEAM unit is selected to shoot. Until the end of the phase, its ranged attacks (excluding those with [DEVASTATING WOUNDS]) have [ANTI-non-VEHICLE 4+].",
+  "dragonfire-rounds-black-spear-task-force-deathwatch": "When a friendly KILL TEAM unit is selected to shoot. Until the end of the phase, its ranged attacks can re-roll Wound rolls of 1 and have [IGNORES COVER].",
+  "adaptive-tactics-black-spear-task-force-deathwatch": "Your Command phase. Target one friendly ADEPTUS ASTARTES unit: pick one combat doctrine; it is active for that unit until your next Command phase.",
+  "site-to-site-teleportation-black-spear-task-force-deathwatch": "End of your opponent's Fight phase. Target one friendly ADEPTUS ASTARTES INFANTRY unit not within Engagement Range: place it into Strategic Reserves; if it is a KILL TEAM unit, it also has Deep Strike until the end of your next Movement phase.",
+  "kraken-rounds-deathwatch-support-deathwatch": "When a friendly KILL TEAM unit is selected to shoot. Until the end of the phase, add 6\" to the Range and 1 to the Strength of its ranged attacks.",
+  "dragonfire-rounds-deathwatch-support-deathwatch": "When a friendly KILL TEAM unit is selected to shoot. Until the end of the phase, its ranged attacks can re-roll Wound rolls of 1 and have [IGNORES COVER].",
+  "hellfire-rounds-deathwatch-support-deathwatch": "When a friendly KILL TEAM unit is selected to shoot. Until the end of the phase, its ranged attacks (excluding those with [DEVASTATING WOUNDS]) have [ANTI-non-VEHICLE 4+].",
+  "blackstar-extraction-deathwatch-support-deathwatch": "End of your opponent's Fight phase. Target one friendly KILL TEAM unit not within Engagement Range: place it into Strategic Reserves."
+ },
+ "units": {
+  "watch-captain-artemis": {
+   "Tactical Instinct": "Attacks made by this unit have [SUSTAINED HITS 1].",
+   "Unstoppable Champion": "Once per battle, when this model is destroyed, roll one D6 at the end of that phase: on a 2+, set it back up as close as possible to where it was destroyed and not within Engagement Range, with 3 wounds remaining."
+  },
+  "watch-master": {
+   "Strategic Knowledge": "This unit's ranged attacks have [ASSAULT]. Advancing does not stop it from being eligible to declare a charge, and Falling Back does not stop it from shooting or declaring a charge.",
+   "Watch Master": "Attacks made by this unit that target CHARACTER units can re-roll Hit rolls of 1 and Wound rolls of 1.",
+   "Purgatus Quarry": "At the start of the first battle round, pick up to one enemy unit to be your quarry: attacks that target it can re-roll Wound rolls of 1. When your quarry is destroyed, you can pick up to one new enemy unit to be your quarry."
+  },
+  "deathwatch-veterans": {
+   "Death to the Alien": "Attacks made by this unit can re-roll Hit rolls of 1; if the target does not have the IMPERIUM or CHAOS keyword, they can re-roll the Hit roll instead.",
+   "Storm Shield": "The bearer has a 4+ invulnerable save."
+  },
+  "decimus-kill-team": {
+   "Death to the Alien": "Attacks made by this unit can re-roll Hit rolls of 1; if the target does not have the IMPERIUM or CHAOS keyword, they can re-roll the Hit roll instead.",
+   "Storm Shield": "The bearer has a 4+ invulnerable save."
+  },
+  "deathwatch-terminator-squad": {
+   "Teleport Homer": "At the start of the battle, you can set up one Teleport Homer token on the battlefield. When this unit is targeted with the Rapid Ingress Stratagem, you can use the token: that use costs 1CP less, and the unit must be set up within 3\" of the token and more than 8\" horizontally from all enemy units; then remove the token. The token is also removed if an enemy unit ends a move within 1\" of it.",
+   "Terminatus Assault": "This unit can re-roll Charge rolls. When it ends a Charge move, each enemy unit within Engagement Range of it must take a Battle-shock test, subtracting 1 from the result if that unit does not have the IMPERIUM or CHAOS keyword.",
+   "Storm Shield": "Add 1 to the bearer's Wounds characteristic."
+  },
+  "fortis-kill-team": {
+   "Fortis Doctrines": "Attacks made by this unit that target a unit below its Starting Strength add 1 to the Hit roll; if the target is at Half-strength or below, they also add 1 to the Wound roll."
+  },
+  "indomitor-kill-team": {
+   "Indomitor Doctrines": "Ranged attacks made by this unit that target the closest eligible enemy unit add 1 to their Strength. If this unit made a Charge move this turn, its melee attacks also add 1 to their Strength."
+  },
+  "spectrus-kill-team": {
+   "Spectrus Doctrines": "At the end of your opponent's Fight phase, if this unit is not within Engagement Range, you can place it into Strategic Reserves.",
+   "Helix Gauntlet": "In your Command phase, this unit regains up to D3 lost wounds."
+  },
+  "talonstrike-kill-team": {
+   "Talonstrike Doctrines": "In the turn this unit is set up on the battlefield, improve the Armour Penetration of its attacks by 1, and its melee attacks have [LANCE]."
+  },
+  "corvus-blackstar": {
+   "Blackstar Cluster Launcher": "When this model ends a Normal move in your Movement phase, pick one enemy unit it moved over during that move and roll six D6: each 4+ inflicts 1 mortal wound on that unit.",
+   "Auspex Array": "The bearer's ranged weapons have [IGNORES COVER]."
+  }
+ }
+}

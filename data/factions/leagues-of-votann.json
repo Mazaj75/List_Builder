@@ -1,0 +1,5621 @@
+{
+ "id": "xenos.leagues-of-votann",
+ "name": "Leagues of Votann",
+ "source": "40kdc-data (CC BY 4.0)",
+ "detachments": [
+  {
+   "id": "leagues-of-votann.armoured-trailblazers",
+   "name": "Armoured Trailblazers",
+   "points": 1,
+   "dispositions": [
+    "disruption"
+   ],
+   "rules": [
+    "Sagitaur Spearhead"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.brandfast-oathband",
+   "name": "Brandfast Oathband",
+   "points": 2,
+   "dispositions": [
+    "take-and-hold"
+   ],
+   "rules": [
+    "Mobile Sensor Relays"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.delve-assault-shift",
+   "name": "Dêlve Assault Shift",
+   "points": 2,
+   "dispositions": [
+    "purge-the-foe"
+   ],
+   "rules": [
+    "Fury From The Dêlve"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.farseekers",
+   "name": "Farseekers",
+   "points": 1,
+   "dispositions": [
+    "reconnaissance"
+   ],
+   "rules": [
+    "Eye of the Hunt"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.hearthband",
+   "name": "Hearthband",
+   "points": 3,
+   "dispositions": [
+    "reconnaissance",
+    "priority-assets"
+   ],
+   "rules": [
+    "Methodical Annihilation"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.hearthfyre-arsenal",
+   "name": "Hearthfyre Arsenal",
+   "points": 2,
+   "dispositions": [
+    "priority-assets"
+   ],
+   "rules": [
+    "Optimal Application"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.hearthguard-covenant",
+   "name": "Hearthguard Covenant",
+   "points": 1,
+   "dispositions": [
+    "priority-assets"
+   ],
+   "rules": [
+    "Avatars of the Ancestors"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.mercenary-oathband",
+   "name": "Mercenary Oathband",
+   "points": 2,
+   "dispositions": [
+    "take-and-hold"
+   ],
+   "rules": [
+    "Ruthless Reinvestment"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.needgaard-oathband",
+   "name": "Needgaârd Oathband",
+   "points": 2,
+   "dispositions": [
+    "purge-the-foe"
+   ],
+   "rules": [
+    "Martial Leverage"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.persecution-prospect",
+   "name": "Persecution Prospect",
+   "points": 2,
+   "dispositions": [
+    "disruption"
+   ],
+   "rules": [
+    "Assailed From Every Angle"
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "id": "leagues-of-votann.optimised-attack-lines-upgrade-armoured-trailblazers-leagues-of-votann",
+   "name": "Optimised Attack Lines (Upgrade)",
+   "detachment": "leagues-of-votann.armoured-trailblazers",
+   "points": 15,
+   "units": [
+    "leagues-of-votann.sagitaur"
+   ],
+   "nonCharacter": true
+  },
+  {
+   "id": "leagues-of-votann.saturation-rounds-upgrade-armoured-trailblazers-leagues-of-votann",
+   "name": "Saturation Rounds (Upgrade)",
+   "detachment": "leagues-of-votann.armoured-trailblazers",
+   "points": 15,
+   "units": [
+    "leagues-of-votann.sagitaur"
+   ],
+   "nonCharacter": true
+  },
+  {
+   "id": "leagues-of-votann.precursive-judgement-brandfast-oathband-leagues-of-votann",
+   "name": "Precursive Judgement",
+   "detachment": "leagues-of-votann.brandfast-oathband",
+   "points": 15,
+   "keywords": [
+    "KÂHL"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.signature-restoration-brandfast-oathband-leagues-of-votann",
+   "name": "Signature Restoration",
+   "detachment": "leagues-of-votann.brandfast-oathband",
+   "points": 5,
+   "keywords": [
+    "BRÔKHYR"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.tactical-alchemy-brandfast-oathband-leagues-of-votann",
+   "name": "Tactical Alchemy",
+   "detachment": "leagues-of-votann.brandfast-oathband",
+   "points": 10,
+   "keywords": [
+    "KÂHL"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.trivarg-cyber-implant-brandfast-oathband-leagues-of-votann",
+   "name": "Trivärg Cyber Implant",
+   "detachment": "leagues-of-votann.brandfast-oathband",
+   "points": 40,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.delvewerke-navigator-delve-assault-shift-leagues-of-votann",
+   "name": "Dêlvewerke Navigator",
+   "detachment": "leagues-of-votann.delve-assault-shift",
+   "points": 25,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.multiwave-system-jammer-delve-assault-shift-leagues-of-votann",
+   "name": "Multiwave System Jammer",
+   "detachment": "leagues-of-votann.delve-assault-shift",
+   "points": 10,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.piledriver-delve-assault-shift-leagues-of-votann",
+   "name": "Piledriver",
+   "detachment": "leagues-of-votann.delve-assault-shift",
+   "points": 15,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.quake-supervisor-delve-assault-shift-leagues-of-votann",
+   "name": "Quake Supervisor",
+   "detachment": "leagues-of-votann.delve-assault-shift",
+   "points": 20,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.pan-spectral-lockons-upgrade-farseekers-leagues-of-votann",
+   "name": "Pan-spectral Lockons (Upgrade)",
+   "detachment": "leagues-of-votann.farseekers",
+   "points": 10,
+   "keywords": [
+    "PIONEERS"
+   ],
+   "nonCharacter": true
+  },
+  {
+   "id": "leagues-of-votann.shroudwerke-talismans-upgrade-farseekers-leagues-of-votann",
+   "name": "Shroudwërke Talismans (Upgrade)",
+   "detachment": "leagues-of-votann.farseekers",
+   "points": 15,
+   "keywords": [
+    "YAEGIRS"
+   ],
+   "nonCharacter": true
+  },
+  {
+   "id": "leagues-of-votann.bastion-shield-hearthband-leagues-of-votann",
+   "name": "Bastion Shield",
+   "detachment": "leagues-of-votann.hearthband",
+   "points": 25,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.high-kahl-hearthband-leagues-of-votann",
+   "name": "High Kâhl",
+   "detachment": "leagues-of-votann.hearthband",
+   "points": 30,
+   "keywords": [
+    "KÂHL",
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.ironskein-hearthband-leagues-of-votann",
+   "name": "Ironskein",
+   "detachment": "leagues-of-votann.hearthband",
+   "points": 10,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.quake-multigenerator-hearthband-leagues-of-votann",
+   "name": "Quake Multigenerator",
+   "detachment": "leagues-of-votann.hearthband",
+   "points": 15,
+   "keywords": [
+    "KÂHL",
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.calculated-tenacity-hearthfyre-arsenal-leagues-of-votann",
+   "name": "Calculated Tenacity",
+   "detachment": "leagues-of-votann.hearthfyre-arsenal",
+   "points": 15,
+   "keywordGroups": [
+    [
+     "BRÔKHYR"
+    ],
+    [
+     "MEMNYR STRATEGIST"
+    ]
+   ]
+  },
+  {
+   "id": "leagues-of-votann.farstrydr-node-hearthfyre-arsenal-leagues-of-votann",
+   "name": "Fârstrydr Node",
+   "detachment": "leagues-of-votann.hearthfyre-arsenal",
+   "points": 20,
+   "keywordGroups": [
+    [
+     "MEMNYR STRATEGIST"
+    ],
+    [
+     "BRÔKHYR"
+    ]
+   ]
+  },
+  {
+   "id": "leagues-of-votann.graviton-vault-hearthfyre-arsenal-leagues-of-votann",
+   "name": "Graviton Vault",
+   "detachment": "leagues-of-votann.hearthfyre-arsenal",
+   "points": 5,
+   "keywords": [
+    "BRÔKHYR"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.mantle-of-elders-hearthfyre-arsenal-leagues-of-votann",
+   "name": "Mantle of Elders",
+   "detachment": "leagues-of-votann.hearthfyre-arsenal",
+   "points": 10,
+   "keywords": [
+    "MEMNYR STRATEGIST"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.high-kahl-hearthguard-covenant-leagues-of-votann",
+   "name": "High Kâhl",
+   "detachment": "leagues-of-votann.hearthguard-covenant",
+   "points": 30,
+   "keywords": [
+    "KÂHL"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.ironskein-hearthguard-covenant-leagues-of-votann",
+   "name": "Ironskein",
+   "detachment": "leagues-of-votann.hearthguard-covenant",
+   "points": 10,
+   "keywords": [
+    "KÂHL"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.asset-manipulator-mercenary-oathband-leagues-of-votann",
+   "name": "Asset Manipulator",
+   "detachment": "leagues-of-votann.mercenary-oathband",
+   "points": 25,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.etacarn-sb9-targeting-implant-mercenary-oathband-leagues-of-votann",
+   "name": "Etacarn SB9 Targeting Implant",
+   "detachment": "leagues-of-votann.mercenary-oathband",
+   "points": 15,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.mercenary-prospector-mercenary-oathband-leagues-of-votann",
+   "name": "Mercenary Prospector",
+   "detachment": "leagues-of-votann.mercenary-oathband",
+   "points": 20,
+   "keywords": [
+    "KÂHL"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.metaphysical-brokerage-mercenary-oathband-leagues-of-votann",
+   "name": "Metaphysical Brokerage",
+   "detachment": "leagues-of-votann.mercenary-oathband",
+   "points": 20,
+   "keywords": [
+    "MEMNYR STRATEGIST"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.ancestral-crest-needgaard-oathband-leagues-of-votann",
+   "name": "Ancestral Crest",
+   "detachment": "leagues-of-votann.needgaard-oathband",
+   "points": 15,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.dead-reckoning-needgaard-oathband-leagues-of-votann",
+   "name": "Dead Reckoning",
+   "detachment": "leagues-of-votann.needgaard-oathband",
+   "points": 10,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.iron-ambassador-needgaard-oathband-leagues-of-votann",
+   "name": "Iron Ambassador",
+   "detachment": "leagues-of-votann.needgaard-oathband",
+   "points": 5,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.oathbound-speculator-needgaard-oathband-leagues-of-votann",
+   "name": "Oathbound Speculator",
+   "detachment": "leagues-of-votann.needgaard-oathband",
+   "points": 30,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.eye-for-weakness-persecution-prospect-leagues-of-votann",
+   "name": "Eye for Weakness",
+   "detachment": "leagues-of-votann.persecution-prospect",
+   "points": 25,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.nomad-strategist-persecution-prospect-leagues-of-votann",
+   "name": "Nomad Strategist",
+   "detachment": "leagues-of-votann.persecution-prospect",
+   "points": 20,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.surgical-saboteur-persecution-prospect-leagues-of-votann",
+   "name": "Surgical Saboteur",
+   "detachment": "leagues-of-votann.persecution-prospect",
+   "points": 10,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  },
+  {
+   "id": "leagues-of-votann.writ-of-acquisition-persecution-prospect-leagues-of-votann",
+   "name": "Writ of Acquisition",
+   "detachment": "leagues-of-votann.persecution-prospect",
+   "points": 10,
+   "keywords": [
+    "LEAGUES OF VOTANN"
+   ]
+  }
+ ],
+ "dispositions": [
+  {
+   "id": "take-and-hold",
+   "name": "Take and Hold",
+   "icon": "castle"
+  },
+  {
+   "id": "disruption",
+   "name": "Disruption",
+   "icon": "bolt"
+  },
+  {
+   "id": "purge-the-foe",
+   "name": "Purge the Foe",
+   "icon": "flame"
+  },
+  {
+   "id": "priority-assets",
+   "name": "Priority Assets",
+   "icon": "star"
+  },
+  {
+   "id": "reconnaissance",
+   "name": "Reconnaissance",
+   "icon": "crosshair"
+  }
+ ],
+ "categories": [
+  {
+   "id": "epic-hero",
+   "name": "Epic Hero",
+   "units": [
+    {
+     "id": "leagues-of-votann.berehk-stornbrow",
+     "name": "Berehk Stornbröw",
+     "points": 85,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 85
+      }
+     ],
+     "limits": [
+      1
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Berehk Stornbröw",
+        "M": "6\"",
+        "T": "6",
+        "Sv": "5+",
+        "W": "5",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": "5+",
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Kromlôk's Revenge – Graviton strikes",
+        "range": "Melee",
+        "A": "4",
+        "S": "10",
+        "AP": "-2",
+        "D": "4",
+        "kw": [
+         "anti-monster 3+",
+         "anti-vehicle 3+"
+        ],
+        "WS": "2+"
+       },
+       {
+        "name": "Kromlôk's Revenge – Plasma sweeps",
+        "range": "Melee",
+        "A": "8",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [],
+        "WS": "2+"
+       },
+       {
+        "name": "Warforge Gauntlets",
+        "range": "Melee",
+        "A": "2",
+        "S": "6",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Feel No Pain 4+",
+       "Leader"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Break the Foe",
+       "Relentless Avalanche"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Berehk Stornbröw",
+       "This model is equipped with: Kromlôk's Revenge; Warforge Gauntlets."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "EPIC HERO",
+       "CTHONIAN",
+       "BEREHK STORNBRÖW"
+      ],
+      "slots": [
+       {
+        "model": "Berehk Stornbröw",
+        "picks": 1,
+        "choices": [
+         [
+          "Kromlôk's Revenge",
+          "Warforge Gauntlets"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Berehk Stornbröw": [
+        "Kromlôk's Revenge",
+        "Warforge Gauntlets"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Berehk Stornbröw",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "leagues-of-votann.cthonian-beserks"
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.buri-aegnirssen",
+     "name": "Buri Aegnirssen",
+     "points": 85,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 85
+      }
+     ],
+     "limits": [
+      1
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Buri Aegnirssen",
+        "M": "5\"",
+        "T": "6",
+        "Sv": "3+",
+        "W": "5",
+        "Ld": "6+",
+        "OC": "1",
+        "InvSv": "4+",
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Autoch-pattern bolt pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Bane – Sweep",
+        "range": "Melee",
+        "A": "10",
+        "S": "6",
+        "AP": "-2",
+        "D": "1",
+        "kw": [],
+        "WS": "2+"
+       },
+       {
+        "name": "Bane – Strike",
+        "range": "Melee",
+        "A": "5",
+        "S": "12",
+        "AP": "-3",
+        "D": "3",
+        "kw": [
+         "precision"
+        ],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Lone Operative",
+       "Stealth"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Grudge-fuelled Fortitude",
+       "Unhinged Vengeance"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Buri Aegnirssen",
+       "This model is equipped with: Autoch-pattern bolt pistol; Bane."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "EPIC HERO",
+       "BURI AEGNIRSSEN"
+      ],
+      "slots": [
+       {
+        "model": "Buri Aegnirssen",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolt pistol",
+          "Bane"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Buri Aegnirssen": [
+        "Autoch-pattern bolt pistol",
+        "Bane"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Buri Aegnirssen",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.uthar-the-destined",
+     "name": "Ûthar the Destined",
+     "points": 100,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 100
+      }
+     ],
+     "limits": [
+      1
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Ûthar the Destined",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "3+",
+        "W": "5",
+        "Ld": "6+",
+        "OC": "1",
+        "InvSv": "4+",
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Volkanite disintegrator",
+        "range": "24\"",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "devastating wounds"
+        ],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Blade of the Ancestors",
+        "range": "Melee",
+        "A": "5",
+        "S": "6",
+        "AP": "-3",
+        "D": "2",
+        "kw": [
+         "devastating wounds"
+        ],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Leader"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Ancestral Fortune",
+       "Grim Efficiency"
+      ],
+      "wargearAb": [
+       "Rampart Crest"
+      ],
+      "wargear": [],
+      "composition": [
+       "1 Ûthar the Destined",
+       "This model is equipped with: rampart crest; Volkanite disintegrator; Blade of the Ancestors."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "EPIC HERO",
+       "KÂHL",
+       "ÛTHAR THE DESTINED"
+      ],
+      "slots": [
+       {
+        "model": "Ûthar the Destined",
+        "picks": 1,
+        "choices": [
+         [
+          "Blade of the Ancestors",
+          "rampart crest",
+          "Volkanite disintegrator"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Ûthar the Destined": [
+        "Blade of the Ancestors",
+        "Volkanite disintegrator",
+        "rampart crest"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Ûthar the Destined",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "leagues-of-votann.einhyr-hearthguard",
+       "leagues-of-votann.hearthkyn-warriors"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "character",
+   "name": "Character",
+   "units": [
+    {
+     "id": "leagues-of-votann.arkanyst-evaluator",
+     "name": "Arkanyst Evaluator",
+     "points": 70,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 70
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Arkanyst Evaluator",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "3+",
+        "W": "4",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀32mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Transmatter inverter – Half charge",
+        "range": "12\"",
+        "A": "3",
+        "S": "8",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "rapid fire 1"
+        ],
+        "BS": "2+"
+       },
+       {
+        "name": "Transmatter inverter – Full charge",
+        "range": "18\"",
+        "A": "3",
+        "S": "8",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "hazardous",
+         "rapid fire 2"
+        ],
+        "BS": "2+"
+       },
+       {
+        "name": "Transmatter inverter – Overcharge",
+        "range": "24\"",
+        "A": "3",
+        "S": "8",
+        "AP": "-3",
+        "D": "3",
+        "kw": [
+         "hazardous",
+         "overcharge",
+         "rapid fire 3"
+        ],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "1",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 1"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Resource Transmutation",
+       "Science Guild Support"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Arkanyst Evaluator",
+       "This model is equipped with: Transmatter inverter; Close combat weapon."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "ARKANYST EVALUATOR"
+      ],
+      "slots": [
+       {
+        "model": "Arkanyst Evaluator",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Transmatter inverter"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Arkanyst Evaluator": [
+        "Close combat weapon",
+        "Transmatter inverter"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Arkanyst Evaluator",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.brokhyr-iron-master",
+     "name": "Brôkhyr Iron-master",
+     "points": 70,
+     "pointsOptions": [
+      {
+       "models": 5,
+       "cost": 70
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Brôkhyr Iron-master",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "4",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       },
+       {
+        "name": "Ironkin Assistant",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       },
+       {
+        "name": "E-COG",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Autoch-pattern bolt pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "Graviton rifle",
+        "range": "18\"",
+        "A": "3",
+        "S": "5",
+        "AP": "-1",
+        "D": "3",
+        "kw": [
+         "anti-monster 3+",
+         "anti-vehicle 3+"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Las-beam cutter",
+        "range": "6\"",
+        "A": "1",
+        "S": "6",
+        "AP": "-3",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "1",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       },
+       {
+        "name": "Graviton hammer",
+        "range": "Melee",
+        "A": "3",
+        "S": "9",
+        "AP": "-1",
+        "D": "3",
+        "kw": [
+         "anti-monster 3+",
+         "anti-vehicle 3+"
+        ],
+        "WS": "4+"
+       },
+       {
+        "name": "Manipulator arms",
+        "range": "Melee",
+        "A": "3",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       },
+       {
+        "name": "Plasma torch",
+        "range": "Melee",
+        "A": "1",
+        "S": "6",
+        "AP": "-3",
+        "D": "2",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Leader"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Brôkhyr Guild Support",
+       "Forgewrought Expertise",
+       "Multispectral Visor"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Brôkhyr Iron-master",
+       "1 Ironkin Assistant",
+       "1 E-COG with Autoch-pattern Bolt Pistol",
+       "1 E-COG with Plasma Torch",
+       "1 E-COG with Manipulator Arms",
+       "Every Brôkhyr Iron-master is equipped with: Graviton rifle; Graviton hammer.",
+       "Every Ironkin Assistant is equipped with: Las-beam cutter; Close combat weapon.",
+       "Every E-COG with Autoch-pattern Bolt Pistol is equipped with: Close combat weapon; Autoch-pattern bolt pistol.",
+       "Every E-COG with Plasma Torch is equipped with: Plasma torch.",
+       "Every E-COG with Manipulator Arms is equipped with: Manipulator arms."
+      ],
+      "keywords": [
+       "CHARACTER",
+       "INFANTRY",
+       "BRÔKHYR",
+       "IRON-MASTER",
+       "BRÔKHYR IRON-MASTER"
+      ],
+      "slots": [
+       {
+        "model": "Brôkhyr Iron-master",
+        "picks": 1,
+        "choices": [
+         [
+          "Graviton hammer",
+          "Graviton rifle"
+         ]
+        ]
+       },
+       {
+        "model": "E-COG with Autoch-pattern Bolt Pistol",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolt pistol",
+          "Close combat weapon"
+         ]
+        ]
+       },
+       {
+        "model": "E-COG with Manipulator Arms",
+        "picks": 1,
+        "choices": [
+         [
+          "Manipulator arms"
+         ]
+        ]
+       },
+       {
+        "model": "E-COG with Plasma Torch",
+        "picks": 1,
+        "choices": [
+         [
+          "Plasma torch"
+         ]
+        ]
+       },
+       {
+        "model": "Ironkin Assistant",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Las-beam cutter"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Brôkhyr Iron-master": [
+        "Graviton hammer",
+        "Graviton rifle"
+       ],
+       "Ironkin Assistant": [
+        "Close combat weapon",
+        "Las-beam cutter"
+       ],
+       "E-COG with Autoch-pattern Bolt Pistol": [
+        "Autoch-pattern bolt pistol",
+        "Close combat weapon"
+       ],
+       "E-COG with Plasma Torch": [
+        "Plasma torch"
+       ],
+       "E-COG with Manipulator Arms": [
+        "Manipulator arms"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Brôkhyr Iron-master",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Ironkin Assistant",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "E-COG with Autoch-pattern Bolt Pistol",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "E-COG with Plasma Torch",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "E-COG with Manipulator Arms",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "leagues-of-votann.brokhyr-thunderkyn",
+       "leagues-of-votann.hearthkyn-warriors"
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.einhyr-champion",
+     "name": "Einhyr Champion",
+     "points": 65,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 65
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Einhyr Champion",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "2+",
+        "W": "5",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Autoch-pattern combi-bolter",
+        "range": "24\"",
+        "A": "4",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Darkstar axe",
+        "range": "Melee",
+        "A": "6",
+        "S": "6",
+        "AP": "-3",
+        "D": "2",
+        "kw": [],
+        "WS": "2+"
+       },
+       {
+        "name": "Mass hammer",
+        "range": "Melee",
+        "A": "3",
+        "S": "12",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Leader"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Exemplar of the Einhyr",
+       "Mass Driver Accelerators"
+      ],
+      "wargearAb": [
+       "Teleport Crest",
+       "Weavefield Crest"
+      ],
+      "wargear": [
+       "Mass hammer can be replaced with Darkstar axe.",
+       "weavefield crest can be replaced with teleport crest."
+      ],
+      "composition": [
+       "1 Einhyr Champion",
+       "This model is equipped with: weavefield crest; Mass hammer; Autoch-pattern combi-bolter."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "EXOARMOUR",
+       "EINHYR CHAMPION"
+      ],
+      "slots": [
+       {
+        "model": "Einhyr Champion",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern combi-bolter"
+         ]
+        ]
+       },
+       {
+        "model": "Einhyr Champion",
+        "picks": 1,
+        "choices": [
+         [
+          "Darkstar axe"
+         ],
+         [
+          "Mass hammer"
+         ]
+        ]
+       },
+       {
+        "model": "Einhyr Champion",
+        "picks": 1,
+        "choices": [
+         [
+          "teleport crest"
+         ],
+         [
+          "weavefield crest"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Einhyr Champion": [
+        "Autoch-pattern combi-bolter",
+        "Mass hammer",
+        "weavefield crest"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Einhyr Champion",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "leagues-of-votann.einhyr-hearthguard"
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.grimnyr",
+     "name": "Grimnyr",
+     "points": 65,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 65
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Grimnyr",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "4",
+        "Ld": "6+",
+        "OC": "1",
+        "InvSv": "4+",
+        "base": "⌀25mm"
+       },
+       {
+        "name": "CORV",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "1",
+        "Ld": "6+",
+        "OC": "1",
+        "InvSv": "4+",
+        "base": "⌀25mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Ancestral Wrath – Witchfire",
+        "range": "24\"",
+        "A": "3",
+        "S": "6",
+        "AP": "-2",
+        "D": "D3",
+        "kw": [
+         "psychic"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Ancestral Wrath – Focused witchfire",
+        "range": "24\"",
+        "A": "6",
+        "S": "6",
+        "AP": "-2",
+        "D": "D3",
+        "kw": [
+         "hazardous",
+         "psychic"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Autoch-pattern bolter",
+        "range": "24\"",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Ancestral ward stave",
+        "range": "Melee",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "D3",
+        "kw": [
+         "psychic"
+        ],
+        "WS": "3+"
+       },
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "1",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Leader"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Fortify (Psychic)",
+       "Grimnyr's Regard"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Grimnyr",
+       "2 CORV",
+       "Every Grimnyr is equipped with: Ancestral ward stave; Ancestral Wrath.",
+       "Every CORV is equipped with: Autoch-pattern bolter; Close combat weapon."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "PSYKER",
+       "GRIMNYR"
+      ],
+      "slots": [
+       {
+        "model": "CORV",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolter",
+          "Close combat weapon"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Grimnyr",
+        "picks": 1,
+        "choices": [
+         [
+          "Ancestral ward stave",
+          "Ancestral Wrath"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Grimnyr": [
+        "Ancestral Wrath",
+        "Ancestral ward stave"
+       ],
+       "CORV": [
+        "Autoch-pattern bolter",
+        "Close combat weapon"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Grimnyr",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "CORV",
+        "min": 2,
+        "max": 2
+       }
+      ],
+      "leads": [
+       "leagues-of-votann.hearthkyn-warriors"
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.kahl",
+     "name": "Kâhl",
+     "points": 65,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 65
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Kâhl",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "3+",
+        "W": "4",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": "4+",
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Autoch-pattern combi-bolter",
+        "range": "24\"",
+        "A": "4",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "2+"
+       },
+       {
+        "name": "Volkanite disintegrator",
+        "range": "24\"",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "devastating wounds"
+        ],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Forgewrought plasma axe",
+        "range": "Melee",
+        "A": "4",
+        "S": "5",
+        "AP": "-2",
+        "D": "2",
+        "kw": [],
+        "WS": "2+"
+       },
+       {
+        "name": "Mass gauntlet",
+        "range": "Melee",
+        "A": "3",
+        "S": "8",
+        "AP": "-3",
+        "D": "3",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Leader"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Kindred Hero",
+       "Seized Opportunity"
+      ],
+      "wargearAb": [
+       "Rampart Crest",
+       "Teleport Crest"
+      ],
+      "wargear": [
+       "Autoch-pattern combi-bolter can be replaced with Volkanite disintegrator.",
+       "rampart crest can be replaced with teleport crest.",
+       "Forgewrought plasma axe can be replaced with Mass gauntlet."
+      ],
+      "composition": [
+       "1 Kâhl",
+       "This model is equipped with: Forgewrought plasma axe; rampart crest; Autoch-pattern combi-bolter."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "KÂHL"
+      ],
+      "slots": [
+       {
+        "model": "Kâhl",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern combi-bolter"
+         ],
+         [
+          "Volkanite disintegrator"
+         ]
+        ]
+       },
+       {
+        "model": "Kâhl",
+        "picks": 1,
+        "choices": [
+         [
+          "Forgewrought plasma axe"
+         ],
+         [
+          "Mass gauntlet"
+         ]
+        ]
+       },
+       {
+        "model": "Kâhl",
+        "picks": 1,
+        "choices": [
+         [
+          "rampart crest"
+         ],
+         [
+          "teleport crest"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Kâhl": [
+        "Autoch-pattern combi-bolter",
+        "Forgewrought plasma axe",
+        "rampart crest"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Kâhl",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "leagues-of-votann.einhyr-hearthguard",
+       "leagues-of-votann.hearthkyn-warriors"
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.memnyr-strategist",
+     "name": "Memnyr Strategist",
+     "points": 45,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 45
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Memnyr Strategist",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "4",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀32mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Autoch-pattern bolt pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "1",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Leader"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Computational Mastermind",
+       "Predictive Guidance"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Memnyr Strategist",
+       "This model is equipped with: Autoch-pattern bolt pistol; Close combat weapon."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "MEMNYR STRATEGIST"
+      ],
+      "slots": [
+       {
+        "model": "Memnyr Strategist",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolt pistol",
+          "Close combat weapon"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Memnyr Strategist": [
+        "Autoch-pattern bolt pistol",
+        "Close combat weapon"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Memnyr Strategist",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "leagues-of-votann.ironkin-steeljacks-with-heavy-volkanite-disintegrators",
+       "leagues-of-votann.ironkin-steeljacks-with-melee-weapons"
+      ]
+     }
+    }
+   ],
+   "required": 1
+  },
+  {
+   "id": "battleline",
+   "name": "Battleline",
+   "units": [
+    {
+     "id": "leagues-of-votann.hearthkyn-warriors",
+     "name": "Hearthkyn Warriors",
+     "points": 90,
+     "pointsOptions": [
+      {
+       "models": 10,
+       "cost": 90
+      }
+     ],
+     "limits": [
+      4
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Hearthkyn Warrior",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Autoch-pattern bolt pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Autoch-pattern bolter",
+        "range": "24\"",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "EtaCarn plasma beamer",
+        "range": "18\"",
+        "A": "1",
+        "S": "8",
+        "AP": "-3",
+        "D": "2",
+        "kw": [
+         "sustained hits D3"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "HYLas auto rifle",
+        "range": "24\"",
+        "A": "3",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "assault",
+         "rapid fire 3"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "HYLas rotary cannon",
+        "range": "24\"",
+        "A": "6",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "heavy",
+         "sustained hits 1"
+        ],
+        "BS": "5+"
+       },
+       {
+        "name": "Ion blaster",
+        "range": "18\"",
+        "A": "1",
+        "S": "5",
+        "AP": "-2",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "L7 missile launcher – Focused",
+        "range": "24\"",
+        "A": "1",
+        "S": "9",
+        "AP": "-2",
+        "D": "D6",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "L7 missile launcher – Blast",
+        "range": "24\"",
+        "A": "D6",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Magna-rail rifle",
+        "range": "18\"",
+        "A": "1",
+        "S": "12",
+        "AP": "-3",
+        "D": "D3+3",
+        "kw": [
+         "devastating wounds",
+         "heavy"
+        ],
+        "BS": "5+"
+       },
+       {
+        "name": "Theyn's pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "8",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       },
+       {
+        "name": "Plasma knife",
+        "range": "Melee",
+        "A": "2",
+        "S": "4",
+        "AP": "-2",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       },
+       {
+        "name": "Theyn's melee weapon",
+        "range": "Melee",
+        "A": "2",
+        "S": "5",
+        "AP": "-2",
+        "D": "2",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Feel No Pain 6+"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Luck Has. Need Keeps. Toil Earns.",
+       "Panspectral Scanning"
+      ],
+      "wargearAb": [
+       "Weavefield crest"
+      ],
+      "wargear": [
+       "Can be equipped with Theyn's melee weapon.",
+       "Autoch-pattern bolter can be replaced with Ion blaster or Theyn's pistol.",
+       "Autoch-pattern bolter can be replaced with Plasma knife.",
+       "Autoch-pattern bolter can be replaced with Ion blaster or Magna-rail rifle or L7 missile launcher or HYLas auto rifle or HYLas rotary cannon or EtaCarn plasma beamer."
+      ],
+      "composition": [
+       "1 Theyn",
+       "9 Hearthkyn Warrior",
+       "Every Theyn is equipped with: weavefield crest; Autoch-pattern bolter; Autoch-pattern bolt pistol; Close combat weapon.",
+       "Every Hearthkyn Warrior is equipped with: Autoch-pattern bolt pistol; Close combat weapon; Autoch-pattern bolter."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "BATTLELINE",
+       "GRENADES",
+       "HEARTHKYN WARRIORS"
+      ],
+      "limits": [
+       {
+        "model": "Hearthkyn Warrior",
+        "items": [
+         "EtaCarn plasma beamer"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 2,
+          "per_choice": 1
+         }
+        ]
+       },
+       {
+        "model": "Hearthkyn Warrior",
+        "items": [
+         "HYLas auto rifle"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 2,
+          "per_choice": 1
+         }
+        ]
+       },
+       {
+        "model": "Hearthkyn Warrior",
+        "items": [
+         "HYLas rotary cannon"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 2,
+          "per_choice": 1
+         }
+        ]
+       },
+       {
+        "model": "Hearthkyn Warrior",
+        "items": [
+         "L7 missile launcher"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 2,
+          "per_choice": 1
+         }
+        ]
+       },
+       {
+        "model": "Hearthkyn Warrior",
+        "items": [
+         "Magna-rail rifle"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 2,
+          "per_choice": 1
+         }
+        ]
+       },
+       {
+        "model": "Hearthkyn Warrior",
+        "items": [
+         "Plasma knife"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 2
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Hearthkyn Warrior",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolt pistol",
+          "Close combat weapon"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Hearthkyn Warrior",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolter"
+         ],
+         [
+          "EtaCarn plasma beamer"
+         ],
+         [
+          "HYLas auto rifle"
+         ],
+         [
+          "HYLas rotary cannon"
+         ],
+         [
+          "Ion blaster"
+         ],
+         [
+          "L7 missile launcher"
+         ],
+         [
+          "Magna-rail rifle"
+         ],
+         [
+          "Plasma knife"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Theyn",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "Theyn's melee weapon"
+         ]
+        ]
+       },
+       {
+        "model": "Theyn",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolt pistol",
+          "Close combat weapon",
+          "weavefield crest"
+         ]
+        ]
+       },
+       {
+        "model": "Theyn",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolter"
+         ],
+         [
+          "Ion blaster"
+         ],
+         [
+          "Theyn's pistol"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Theyn": [
+        "Autoch-pattern bolt pistol",
+        "Autoch-pattern bolter",
+        "Close combat weapon",
+        "weavefield crest"
+       ],
+       "Hearthkyn Warrior": [
+        "Autoch-pattern bolt pistol",
+        "Autoch-pattern bolter",
+        "Close combat weapon"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Theyn",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Hearthkyn Warrior",
+        "min": 9,
+        "max": 9
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "infantry",
+   "name": "Infantry",
+   "units": [
+    {
+     "id": "leagues-of-votann.brokhyr-thunderkyn",
+     "name": "Brôkhyr Thunderkyn",
+     "points": 80,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 80,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 170,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 90,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 180,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Brôkhyr Thunderkyn",
+        "M": "5\"",
+        "T": "6",
+        "Sv": "3+",
+        "W": "2",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Bolt cannon",
+        "range": "36\"",
+        "A": "3",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "sustained hits 2"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Graviton blast cannon",
+        "range": "24\"",
+        "A": "3",
+        "S": "5",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "anti-monster 3+",
+         "anti-vehicle 3+"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "SP conversion beamer",
+        "range": "24\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "conversion",
+         "lethal hits"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Breaching Fire"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Bolt cannon can be replaced with SP conversion beamer or Graviton blast cannon."
+      ],
+      "composition": [
+       "3-6 Brôkhyr Thunderkyn",
+       "Every model is equipped with: Close combat weapon; Bolt cannon."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "EXOFRAME",
+       "BRÔKHYR",
+       "THUNDERKYN",
+       "BRÔKHYR THUNDERKYN"
+      ],
+      "slots": [
+       {
+        "model": "Brôkhyr Thunderkyn",
+        "picks": 1,
+        "choices": [
+         [
+          "Bolt cannon"
+         ],
+         [
+          "Graviton blast cannon"
+         ],
+         [
+          "SP conversion beamer"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Brôkhyr Thunderkyn",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Brôkhyr Thunderkyn": [
+        "Bolt cannon",
+        "Close combat weapon"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Brôkhyr Thunderkyn",
+        "min": 3,
+        "max": 6
+       }
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.cthonian-beserks",
+     "name": "Cthonian Beserks",
+     "points": 90,
+     "pointsOptions": [
+      {
+       "models": 5,
+       "cost": 90
+      },
+      {
+       "models": 6,
+       "models_max": 10,
+       "cost": 180
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Cthonian Beserks",
+        "M": "6\"",
+        "T": "6",
+        "Sv": "5+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Mole grenade launcher",
+        "range": "18\"",
+        "A": "D6",
+        "S": "5",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "blast",
+         "indirect fire"
+        ],
+        "BS": "5+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Concussion maul",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "anti-monster 3+",
+         "anti-vehicle 3+"
+        ],
+        "WS": "4+"
+       },
+       {
+        "name": "Heavy plasma axe",
+        "range": "Melee",
+        "A": "3",
+        "S": "7",
+        "AP": "-2",
+        "D": "3",
+        "kw": [],
+        "WS": "4+"
+       },
+       {
+        "name": "Twin concussion gauntlet",
+        "range": "Melee",
+        "A": "4",
+        "S": "9",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "twin-linked"
+        ],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Feel No Pain 4+"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Cyberstimms",
+       "Subterranean Explosives"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Heavy plasma axe can be replaced with Concussion maul.",
+       "Heavy plasma axe can be replaced with Heavy plasma axe and Mole grenade launcher or Concussion maul and Mole grenade launcher.",
+       "Heavy plasma axe can be replaced with Twin concussion gauntlet."
+      ],
+      "composition": [
+       "5-10 Cthonian Beserk",
+       "Every model is equipped with: Heavy plasma axe."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CTHONIAN",
+       "BESERKS",
+       "CTHONIAN BESERKS"
+      ],
+      "limits": [
+       {
+        "model": "Cthonian Beserk",
+        "items": [
+         "Mole grenade launcher"
+        ],
+        "breakpoints": [
+         {
+          "models": 5,
+          "choices": 1
+         },
+         {
+          "models": 10,
+          "choices": 2
+         }
+        ]
+       },
+       {
+        "model": "Cthonian Beserk",
+        "items": [
+         "Twin concussion gauntlet"
+        ],
+        "breakpoints": [
+         {
+          "models": 5,
+          "choices": 1
+         },
+         {
+          "models": 10,
+          "choices": 2
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Cthonian Beserk",
+        "picks": 1,
+        "choices": [
+         [
+          "Concussion maul",
+          "Mole grenade launcher"
+         ],
+         [
+          "Concussion maul"
+         ],
+         [
+          "Heavy plasma axe",
+          "Mole grenade launcher"
+         ],
+         [
+          "Heavy plasma axe"
+         ],
+         [
+          "Twin concussion gauntlet"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Cthonian Beserk": [
+        "Heavy plasma axe"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Cthonian Beserk",
+        "min": 5,
+        "max": 10
+       }
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.cthonian-earthshakers",
+     "name": "Cthonian Earthshakers",
+     "points": 100,
+     "pointsOptions": [
+      {
+       "models": 2,
+       "cost": 100
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Cthonian Earthshakers",
+        "M": "4\"",
+        "T": "6",
+        "Sv": "4+",
+        "W": "6",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀80mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Autoch-pattern bolt pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Breacher ordnance",
+        "range": "24\"",
+        "A": "D6+1",
+        "S": "10",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "blast",
+         "heavy",
+         "indirect fire"
+        ],
+        "BS": "5+"
+       },
+       {
+        "name": "Tremor shells",
+        "range": "36\"",
+        "A": "D6+4",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "blast",
+         "heavy",
+         "indirect fire"
+        ],
+        "BS": "5+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Plasma picks",
+        "range": "Melee",
+        "A": "4",
+        "S": "5",
+        "AP": "-2",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Destabilising Quakes",
+       "Geomantic Hunters"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Breacher ordnance can be replaced with Tremor shells."
+      ],
+      "composition": [
+       "2 Cthonian Earthshakers",
+       "Every model is equipped with: 2 Autoch-pattern bolt pistol; Breacher ordnance; Plasma picks."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "ARTILLERY",
+       "CTHONIAN",
+       "EARTHSHAKERS",
+       "CTHONIAN EARTHSHAKERS"
+      ],
+      "slots": [
+       {
+        "model": "Cthonian Earthshakers",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolt pistol",
+          "Plasma picks"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Cthonian Earthshakers",
+        "picks": 1,
+        "choices": [
+         [
+          "Breacher ordnance"
+         ],
+         [
+          "Tremor shells"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Cthonian Earthshakers": [
+        "Autoch-pattern bolt pistol",
+        "Breacher ordnance",
+        "Plasma picks"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Cthonian Earthshakers",
+        "min": 2,
+        "max": 2
+       }
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.einhyr-hearthguard",
+     "name": "Einhyr Hearthguard",
+     "points": 130,
+     "pointsOptions": [
+      {
+       "models": 5,
+       "cost": 130,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 6,
+       "models_max": 10,
+       "cost": 270,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 5,
+       "cost": 140,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 6,
+       "models_max": 10,
+       "cost": 280,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Einhyr Hearthguard",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "2+",
+        "W": "2",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀32mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "EtaCarn plasma gun",
+        "range": "24\"",
+        "A": "1",
+        "S": "7",
+        "AP": "-3",
+        "D": "2",
+        "kw": [
+         "rapid fire 1"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Exoarmour grenade launcher",
+        "range": "24\"",
+        "A": "D3",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "blast"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Volkanite disintegrator",
+        "range": "24\"",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "devastating wounds"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Concussion gauntlet",
+        "range": "Melee",
+        "A": "2",
+        "S": "8",
+        "AP": "-2",
+        "D": "2",
+        "kw": [],
+        "WS": "3+"
+       },
+       {
+        "name": "Graviton hammer",
+        "range": "Melee",
+        "A": "3",
+        "S": "9",
+        "AP": "-1",
+        "D": "3",
+        "kw": [
+         "anti-monster 3+",
+         "anti-vehicle 3+"
+        ],
+        "WS": "4+"
+       },
+       {
+        "name": "Plasma blade gauntlet",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "-2",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Decisive Destruction"
+      ],
+      "wargearAb": [
+       "Teleport Crest",
+       "Weavefield crest"
+      ],
+      "wargear": [
+       "EtaCarn plasma gun can be replaced with Volkanite disintegrator.",
+       "Concussion gauntlet can be replaced with Plasma blade gauntlet.",
+       "weavefield crest can be replaced with teleport crest.",
+       "EtaCarn plasma gun can be replaced with Volkanite disintegrator.",
+       "Concussion gauntlet can be replaced with Plasma blade gauntlet or Graviton hammer."
+      ],
+      "composition": [
+       "1 Hesyr",
+       "4-9 Einhyr Hearthguard",
+       "Every Hesyr is equipped with: weavefield crest; Exoarmour grenade launcher; EtaCarn plasma gun; Concussion gauntlet.",
+       "Every Einhyr Hearthguard is equipped with: EtaCarn plasma gun; Concussion gauntlet; Exoarmour grenade launcher."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "EXOARMOUR",
+       "EINHYR HEARTHGUARD"
+      ],
+      "slots": [
+       {
+        "model": "Einhyr Hearthguard",
+        "picks": 1,
+        "choices": [
+         [
+          "Concussion gauntlet"
+         ],
+         [
+          "Plasma blade gauntlet"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Einhyr Hearthguard",
+        "picks": 1,
+        "choices": [
+         [
+          "EtaCarn plasma gun"
+         ],
+         [
+          "Volkanite disintegrator"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Einhyr Hearthguard",
+        "picks": 1,
+        "choices": [
+         [
+          "Exoarmour grenade launcher"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Hesyr",
+        "picks": 1,
+        "choices": [
+         [
+          "Concussion gauntlet"
+         ],
+         [
+          "Graviton hammer"
+         ],
+         [
+          "Plasma blade gauntlet"
+         ]
+        ]
+       },
+       {
+        "model": "Hesyr",
+        "picks": 1,
+        "choices": [
+         [
+          "EtaCarn plasma gun"
+         ],
+         [
+          "Volkanite disintegrator"
+         ]
+        ]
+       },
+       {
+        "model": "Hesyr",
+        "picks": 1,
+        "choices": [
+         [
+          "Exoarmour grenade launcher"
+         ]
+        ]
+       },
+       {
+        "model": "Hesyr",
+        "picks": 1,
+        "choices": [
+         [
+          "teleport crest"
+         ],
+         [
+          "weavefield crest"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Hesyr": [
+        "Concussion gauntlet",
+        "EtaCarn plasma gun",
+        "Exoarmour grenade launcher",
+        "weavefield crest"
+       ],
+       "Einhyr Hearthguard": [
+        "Concussion gauntlet",
+        "EtaCarn plasma gun",
+        "Exoarmour grenade launcher"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Hesyr",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Einhyr Hearthguard",
+        "min": 4,
+        "max": 9
+       }
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.hernkyn-yaegirs",
+     "name": "Hernkyn Yaegirs",
+     "points": 90,
+     "pointsOptions": [
+      {
+       "models": 10,
+       "cost": 90
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Hernkyn Yaegir",
+        "M": "6\"",
+        "T": "5",
+        "Sv": "5+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "APM launcher",
+        "range": "24\"",
+        "A": "1",
+        "S": "6",
+        "AP": "-2",
+        "D": "D6",
+        "kw": [
+         "anti-monster 3+",
+         "anti-vehicle 3+"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Bolt revolver",
+        "range": "12\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Bolt shotgun",
+        "range": "18\"",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Magna-coil rifle",
+        "range": "24\"",
+        "A": "1",
+        "S": "5",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "ignores cover",
+         "precision"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       },
+       {
+        "name": "Plasma knife",
+        "range": "Melee",
+        "A": "2",
+        "S": "4",
+        "AP": "-2",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Infiltrators"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Pragmatic Hunters"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Bolt shotgun can be replaced with Magna-coil rifle or APM launcher or Bolt revolver and Plasma knife.",
+       "Bolt shotgun can be replaced with Bolt revolver or Plasma knife."
+      ],
+      "composition": [
+       "1 Yaegir Theyn",
+       "9 Hernkyn Yaegir",
+       "Every Yaegir Theyn is equipped with: Bolt shotgun; Close combat weapon.",
+       "Every Hernkyn Yaegir is equipped with: Close combat weapon; Bolt shotgun."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GRENADES",
+       "HERNKYN",
+       "YAEGIRS",
+       "HERNKYN YAEGIRS"
+      ],
+      "slots": [
+       {
+        "model": "Hernkyn Yaegir",
+        "picks": 1,
+        "choices": [
+         [
+          "APM launcher"
+         ],
+         [
+          "Bolt revolver",
+          "Plasma knife"
+         ],
+         [
+          "Bolt shotgun"
+         ],
+         [
+          "Magna-coil rifle"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Hernkyn Yaegir",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Yaegir Theyn",
+        "picks": 1,
+        "choices": [
+         [
+          "Bolt revolver",
+          "Plasma knife"
+         ],
+         [
+          "Bolt shotgun"
+         ]
+        ]
+       },
+       {
+        "model": "Yaegir Theyn",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Yaegir Theyn": [
+        "Bolt shotgun",
+        "Close combat weapon"
+       ],
+       "Hernkyn Yaegir": [
+        "Bolt shotgun",
+        "Close combat weapon"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Yaegir Theyn",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Hernkyn Yaegir",
+        "min": 9,
+        "max": 9
+       }
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.ironkin-steeljacks-with-heavy-volkanite-disintegrators",
+     "name": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
+     "points": 80,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 80,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 170,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 90,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 180,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Ironkin Steeljack",
+        "M": "5\"",
+        "T": "6",
+        "Sv": "2+",
+        "W": "3",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Autoch-pattern bolter",
+        "range": "24\"",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Heavy volkanite disintegrator",
+        "range": "24\"",
+        "A": "6",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "devastating wounds"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Plasma knife",
+        "range": "Melee",
+        "A": "2",
+        "S": "6",
+        "AP": "-2",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       },
+       {
+        "name": "Plasma sword",
+        "range": "Melee",
+        "A": "6",
+        "S": "6",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "sustained hits 1"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Purge Response"
+      ],
+      "wargearAb": [
+       "Preymark Crest"
+      ],
+      "wargear": [
+       "Heavy volkanite disintegrator and Plasma knife can be replaced with Autoch-pattern bolter or Plasma sword."
+      ],
+      "composition": [
+       "1 Steeljack Theyn",
+       "2-5 Ironkin Steeljack",
+       "Every Steeljack Theyn is equipped with: Heavy volkanite disintegrator; Plasma knife; Preymark Crest.",
+       "Every Ironkin Steeljack is equipped with: Heavy volkanite disintegrator; Plasma knife."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "IRONKIN STEELJACKS",
+       "IRONKIN STEELJACKS WITH HEAVY VOLKANITE DISINTEGRATORS"
+      ],
+      "slots": [
+       {
+        "model": "Ironkin Steeljack",
+        "picks": 1,
+        "choices": [
+         [
+          "Heavy volkanite disintegrator",
+          "Plasma knife"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Steeljack Theyn",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolter",
+          "Plasma sword",
+          "Preymark Crest"
+         ],
+         [
+          "Heavy volkanite disintegrator",
+          "Plasma knife",
+          "Preymark Crest"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Steeljack Theyn": [
+        "Heavy volkanite disintegrator",
+        "Plasma knife",
+        "Preymark Crest"
+       ],
+       "Ironkin Steeljack": [
+        "Heavy volkanite disintegrator",
+        "Plasma knife"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Steeljack Theyn",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Ironkin Steeljack",
+        "min": 2,
+        "max": 5
+       }
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.ironkin-steeljacks-with-melee-weapons",
+     "name": "Ironkin Steeljacks with Melee Weapons",
+     "points": 75,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 75,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 150,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 85,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 160,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Ironkin Steeljack",
+        "M": "5\"",
+        "T": "6",
+        "Sv": "2+",
+        "W": "3",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Autoch-pattern bolter",
+        "range": "24\"",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Concussion gauntlet",
+        "range": "Melee",
+        "A": "3",
+        "S": "10",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "lethal hits"
+        ],
+        "WS": "4+"
+       },
+       {
+        "name": "Plasma sword",
+        "range": "Melee",
+        "A": "6",
+        "S": "6",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "sustained hits 1"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Merciless Eradication"
+      ],
+      "wargearAb": [
+       "Preymark Crest"
+      ],
+      "wargear": [
+       "Plasma sword can be replaced with Concussion gauntlet.",
+       "Plasma sword can be replaced with Concussion gauntlet."
+      ],
+      "composition": [
+       "1 Steeljack Theyn",
+       "2-5 Ironkin Steeljack",
+       "Every Steeljack Theyn is equipped with: Autoch-pattern bolter; Plasma sword; Preymark Crest.",
+       "Every Ironkin Steeljack is equipped with: Autoch-pattern bolter; Plasma sword."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "IRONKIN STEELJACKS",
+       "IRONKIN STEELJACKS WITH MELEE WEAPONS"
+      ],
+      "slots": [
+       {
+        "model": "Ironkin Steeljack",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolter",
+          "Concussion gauntlet"
+         ],
+         [
+          "Autoch-pattern bolter",
+          "Plasma sword"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Steeljack Theyn",
+        "picks": 1,
+        "choices": [
+         [
+          "Autoch-pattern bolter",
+          "Concussion gauntlet",
+          "Preymark Crest"
+         ],
+         [
+          "Autoch-pattern bolter",
+          "Plasma sword",
+          "Preymark Crest"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Steeljack Theyn": [
+        "Autoch-pattern bolter",
+        "Plasma sword",
+        "Preymark Crest"
+       ],
+       "Ironkin Steeljack": [
+        "Autoch-pattern bolter",
+        "Plasma sword"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Steeljack Theyn",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Ironkin Steeljack",
+        "min": 2,
+        "max": 5
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "mounted",
+   "name": "Mounted",
+   "units": [
+    {
+     "id": "leagues-of-votann.hernkyn-pioneers",
+     "name": "Hernkyn Pioneers",
+     "points": 85,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 85,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 170,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 95,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 180,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Hernkyn Pioneers",
+        "M": "12\"",
+        "T": "6",
+        "Sv": "4+",
+        "W": "3",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "52.5x90mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Bolt revolver",
+        "range": "12\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Bolt shotgun",
+        "range": "18\"",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "HYLas rotary cannon",
+        "range": "24\"",
+        "A": "6",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "sustained hits 1"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Ion beamer",
+        "range": "18\"",
+        "A": "D3+1",
+        "S": "8",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Magna-coil autocannon",
+        "range": "24\"",
+        "A": "3",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Plasma knife",
+        "range": "Melee",
+        "A": "2",
+        "S": "4",
+        "AP": "-2",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Scouts 9\""
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Outflanking Mag-Riders"
+      ],
+      "wargearAb": [
+       "Multiwave Comms Array",
+       "Panspectral Scanner",
+       "Rollbar Searchlight"
+      ],
+      "wargear": [
+       "Can be equipped with Rollbar Searchlight.",
+       "Can be equipped with Panspectral Scanner.",
+       "Can be equipped with HYLas rotary cannon or Ion beamer.",
+       "Can be equipped with Multiwave Comms Array."
+      ],
+      "composition": [
+       "3-6 Hernkyn Pioneer",
+       "Every model is equipped with: Bolt revolver; Bolt shotgun; Magna-coil autocannon; Plasma knife."
+      ],
+      "keywords": [
+       "MOUNTED",
+       "GRENADES",
+       "FLY",
+       "HERNKYN",
+       "PIONEERS",
+       "HERNKYN PIONEERS"
+      ],
+      "limits": [
+       {
+        "model": "Hernkyn Pioneer",
+        "items": [
+         "Multiwave Comms Array"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Hernkyn Pioneer",
+        "items": [
+         "Panspectral Scanner"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Hernkyn Pioneer",
+        "items": [
+         "Rollbar Searchlight"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Hernkyn Pioneer",
+        "items": [
+         "HYLas rotary cannon"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 1
+         },
+         {
+          "models": 6,
+          "choices": 2
+         }
+        ]
+       },
+       {
+        "model": "Hernkyn Pioneer",
+        "items": [
+         "Ion beamer"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 1
+         },
+         {
+          "models": 6,
+          "choices": 2
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Hernkyn Pioneer",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "HYLas rotary cannon"
+         ],
+         [
+          "Ion beamer"
+         ],
+         [
+          "Multiwave Comms Array"
+         ],
+         [
+          "Panspectral Scanner"
+         ],
+         [
+          "Rollbar Searchlight"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Hernkyn Pioneer",
+        "picks": 1,
+        "choices": [
+         [
+          "Bolt revolver",
+          "Bolt shotgun",
+          "Magna-coil autocannon",
+          "Plasma knife"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Hernkyn Pioneer": [
+        "Bolt revolver",
+        "Bolt shotgun",
+        "Magna-coil autocannon",
+        "Plasma knife"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Hernkyn Pioneer",
+        "min": 3,
+        "max": 6
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "vehicle",
+   "name": "Vehicle",
+   "units": [
+    {
+     "id": "leagues-of-votann.hekaton-land-fortress",
+     "name": "Hekaton Land Fortress",
+     "points": 250,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 250,
+       "unit_count_min": 1,
+       "unit_count_max": 1
+      },
+      {
+       "models": 1,
+       "cost": 270,
+       "unit_count_min": 2,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Hekaton Land Fortress",
+        "M": "10\"",
+        "T": "12",
+        "Sv": "2+",
+        "W": "16",
+        "Ld": "7+",
+        "OC": "5",
+        "InvSv": null,
+        "base": "hull"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Cyclic ion cannon",
+        "range": "24\"",
+        "A": "D6+2",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Heavy magna-rail cannon",
+        "range": "30\"",
+        "A": "2",
+        "S": "18",
+        "AP": "-4",
+        "D": "D6+4",
+        "kw": [
+         "devastating wounds",
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Hekaton warhead",
+        "range": "36\"",
+        "A": "D6+3",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "blast",
+         "one shot"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "MATR autocannon",
+        "range": "24\"",
+        "A": "6",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "assault",
+         "sustained hits 1"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "SP heavy conversion beamer",
+        "range": "24\"",
+        "A": "4",
+        "S": "10",
+        "AP": "-2",
+        "D": "4",
+        "kw": [
+         "conversion",
+         "lethal hits"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin bolt cannon",
+        "range": "36\"",
+        "A": "3",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "sustained hits 2",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin ion beamer",
+        "range": "18\"",
+        "A": "D3+1",
+        "S": "8",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "blast",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured wheels",
+        "range": "Melee",
+        "A": "6",
+        "S": "8",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D6"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "MultiCOG Targeting",
+       "Damaged: 1-5 Wounds Remaining"
+      ],
+      "wargearAb": [
+       "Panspectral Scanner"
+      ],
+      "wargear": [
+       "Twin bolt cannon can be replaced with Twin ion beamer.",
+       "Twin bolt cannon can be replaced with Twin ion beamer.",
+       "Panspectral Scanner can be replaced with Hekaton warhead.",
+       "Cyclic ion cannon can be replaced with Heavy magna-rail cannon or SP heavy conversion beamer."
+      ],
+      "composition": [
+       "1 Hekaton Land Fortress",
+       "This model is equipped with: Cyclic ion cannon; MATR autocannon; 2 Twin bolt cannon; Armoured wheels; Panspectral Scanner."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "TRANSPORT",
+       "HEKATON LAND FORTRESS",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Hekaton Land Fortress",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured wheels",
+          "MATR autocannon"
+         ]
+        ]
+       },
+       {
+        "model": "Hekaton Land Fortress",
+        "picks": 1,
+        "choices": [
+         [
+          "Cyclic ion cannon"
+         ],
+         [
+          "Heavy magna-rail cannon"
+         ],
+         [
+          "SP heavy conversion beamer"
+         ]
+        ]
+       },
+       {
+        "model": "Hekaton Land Fortress",
+        "picks": 1,
+        "choices": [
+         [
+          "Hekaton warhead"
+         ],
+         [
+          "Panspectral Scanner"
+         ]
+        ]
+       },
+       {
+        "model": "Hekaton Land Fortress",
+        "picks": 1,
+        "choices": [
+         [
+          "Twin bolt cannon",
+          "Twin ion beamer"
+         ],
+         [
+          "Twin bolt cannon"
+         ],
+         [
+          "Twin ion beamer"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Hekaton Land Fortress": [
+        "Armoured wheels",
+        "Cyclic ion cannon",
+        "MATR autocannon",
+        "Panspectral Scanner",
+        "Twin bolt cannon"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Hekaton Land Fortress",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.kapricus-defenders",
+     "name": "Kapricus Defenders",
+     "points": 75,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 75,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 2,
+       "cost": 150,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 95,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 2,
+       "cost": 170,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Kapricus Defenders",
+        "M": "12\"",
+        "T": "7",
+        "Sv": "4+",
+        "W": "7",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "70x105mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "HYLas rotary cannon",
+        "range": "24\"",
+        "A": "6",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "sustained hits 1"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Magna-rail cannon",
+        "range": "24\"",
+        "A": "1",
+        "S": "14",
+        "AP": "-4",
+        "D": "D3+3",
+        "kw": [
+         "devastating wounds",
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin magna-coil autocannon",
+        "range": "24\"",
+        "A": "3",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured hull",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 1",
+       "Scouts 9\""
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Opportunistic Manoeuvre"
+      ],
+      "wargearAb": [
+       "Smoke Launcher"
+      ],
+      "wargear": [
+       "Magna-rail cannon can be replaced with HYLas rotary cannon.",
+       "Can be equipped with smoke launcher."
+      ],
+      "composition": [
+       "1-2 Kapricus Defender",
+       "Every model is equipped with: Magna-rail cannon; Twin magna-coil autocannon; Armoured hull."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "FLY",
+       "HERNKYN",
+       "KAPRICUS",
+       "DEFENDERS",
+       "KAPRICUS DEFENDERS"
+      ],
+      "slots": [
+       {
+        "model": "Kapricus Defender",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "smoke launcher"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Kapricus Defender",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured hull",
+          "Twin magna-coil autocannon"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Kapricus Defender",
+        "picks": 1,
+        "choices": [
+         [
+          "HYLas rotary cannon"
+         ],
+         [
+          "Magna-rail cannon"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Kapricus Defender": [
+        "Armoured hull",
+        "Magna-rail cannon",
+        "Twin magna-coil autocannon"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Kapricus Defender",
+        "min": 1,
+        "max": 2
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dedicated-transport",
+   "name": "Dedicated Transport",
+   "units": [
+    {
+     "id": "leagues-of-votann.kapricus-carrier",
+     "name": "Kapricus Carrier",
+     "points": 70,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 70,
+       "unit_count_min": 1,
+       "unit_count_max": 3
+      },
+      {
+       "models": 1,
+       "cost": 80,
+       "unit_count_min": 4,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      4
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Kapricus Carrier",
+        "M": "12\"",
+        "T": "7",
+        "Sv": "4+",
+        "W": "7",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "70x105mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Magna-coil autocannon",
+        "range": "24\"",
+        "A": "3",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin magna-coil autocannon",
+        "range": "24\"",
+        "A": "3",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured hull",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 1",
+       "Firing Deck 5",
+       "Scouts 9\""
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Scanner Uplinks"
+      ],
+      "wargearAb": [
+       "Smoke Launcher"
+      ],
+      "wargear": [
+       "Can be equipped with smoke launcher."
+      ],
+      "composition": [
+       "1 Kapricus Carrier",
+       "This model is equipped with: Magna-coil autocannon; Twin magna-coil autocannon; Armoured hull."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "FLY",
+       "TRANSPORT",
+       "DEDICATED TRANSPORT",
+       "HERNKYN",
+       "KAPRICUS",
+       "CARRIER",
+       "KAPRICUS CARRIER"
+      ],
+      "slots": [
+       {
+        "model": "Kapricus Carrier",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured hull",
+          "Magna-coil autocannon",
+          "smoke launcher",
+          "Twin magna-coil autocannon"
+         ],
+         [
+          "Armoured hull",
+          "Magna-coil autocannon",
+          "Twin magna-coil autocannon"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Kapricus Carrier": [
+        "Armoured hull",
+        "Magna-coil autocannon",
+        "Twin magna-coil autocannon"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Kapricus Carrier",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "leagues-of-votann.sagitaur",
+     "name": "Sagitaur",
+     "points": 85,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 85,
+       "unit_count_min": 1,
+       "unit_count_max": 3
+      },
+      {
+       "models": 1,
+       "cost": 95,
+       "unit_count_min": 4,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      4
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Sagitaur",
+        "M": "12\"",
+        "T": "9",
+        "Sv": "3+",
+        "W": "9",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "hull"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "HYLas beam cannon",
+        "range": "24\"",
+        "A": "2",
+        "S": "12",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "L7 missile launcher – Focused",
+        "range": "36\"",
+        "A": "1",
+        "S": "9",
+        "AP": "-2",
+        "D": "D6",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "L7 missile launcher – Blast",
+        "range": "36\"",
+        "A": "D6",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "MATR autocannon",
+        "range": "24\"",
+        "A": "6",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "assault",
+         "sustained hits 1"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Sagitaur missile launcher",
+        "range": "36\"",
+        "A": "2",
+        "S": "10",
+        "AP": "-3",
+        "D": "3",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin bolt cannon",
+        "range": "36\"",
+        "A": "3",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "sustained hits 2",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured wheels",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 1"
+      ],
+      "faction": [
+       "Prioritised Efficiency"
+      ],
+      "datasheet": [
+       "Blistering Advance"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "HYLas beam cannon can be replaced with MATR autocannon or L7 missile launcher and Sagitaur missile launcher."
+      ],
+      "composition": [
+       "1 Sagitaur",
+       "This model is equipped with: Twin bolt cannon; HYLas beam cannon; Armoured wheels."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "TRANSPORT",
+       "DEDICATED TRANSPORT",
+       "SAGITAUR",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Sagitaur",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured wheels",
+          "Twin bolt cannon"
+         ]
+        ]
+       },
+       {
+        "model": "Sagitaur",
+        "picks": 1,
+        "choices": [
+         [
+          "HYLas beam cannon"
+         ],
+         [
+          "L7 missile launcher",
+          "Sagitaur missile launcher"
+         ],
+         [
+          "MATR autocannon"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Sagitaur": [
+        "Armoured wheels",
+        "HYLas beam cannon",
+        "Twin bolt cannon"
+       ]
+      },
+      "factionKeywords": [
+       "LEAGUES OF VOTANN"
+      ],
+      "counts": [
+       {
+        "name": "Sagitaur",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "stratagems": [
+  {
+   "id": "leagues-of-votann.adaptable-avarice-persecution-prospect-leagues-of-votann",
+   "name": "ADAPTABLE AVARICE",
+   "cp": 1,
+   "phases": [
+    "command",
+    "movement",
+    "shooting",
+    "charge",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "leagues-of-votann.persecution-prospect",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "CHARACTER",
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.ancestral-sentence-needgaard-oathband-leagues-of-votann",
+   "name": "ANCESTRAL SENTENCE",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.needgaard-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.augmented-assault-delve-assault-shift-leagues-of-votann",
+   "name": "AUGMENTED ASSAULT",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.delve-assault-shift",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "BESERKS",
+      "CTHONIAN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.auxiliary-contract-mercenary-oathband-leagues-of-votann",
+   "name": "AUXILIARY CONTRACT",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "leagues-of-votann.mercenary-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ],
+     "any": [
+      [
+       "INFANTRY",
+       "MOUNTED"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.bastion-running-brandfast-oathband-leagues-of-votann",
+   "name": "BASTION RUNNING",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.brandfast-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "HEKATON LAND FORTRESS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.brekkeknots-hearthband-leagues-of-votann",
+   "name": "BRËKKEKNOTS",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "leagues-of-votann.hearthband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "EINHYR HEARTHGUARD",
+       "KÂHL",
+       "ÛTHAR THE DESTINED"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.brekkeknots-hearthguard-covenant-leagues-of-votann",
+   "name": "Brëkkeknots",
+   "cp": 1,
+   "phases": [
+    "shooting",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "leagues-of-votann.hearthguard-covenant",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "EINHYR HEARTHGUARD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.built-to-last-armoured-trailblazers-leagues-of-votann",
+   "name": "Built to Last",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.armoured-trailblazers",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "SAGITAUR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.claimstaker-reflex-persecution-prospect-leagues-of-votann",
+   "name": "CLAIMSTAKER REFLEX",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.persecution-prospect",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ],
+     "none": [
+      "ARTILLERY",
+      "VEHICLE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.cogitated-need-hearthfyre-arsenal-leagues-of-votann",
+   "name": "COGITATED NEED",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.hearthfyre-arsenal",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "IRONKIN STEELJACKS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.coordinated-crossfire-armoured-trailblazers-leagues-of-votann",
+   "name": "Coordinated Crossfire",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.armoured-trailblazers",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "SAGITAUR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.cyberstimm-infusion-delve-assault-shift-leagues-of-votann",
+   "name": "CYBERSTIMM INFUSION",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "leagues-of-votann.delve-assault-shift",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "BESERKS",
+      "CTHONIAN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.delayed-fire-rounds-hearthfyre-arsenal-leagues-of-votann",
+   "name": "DELAYED-FIRE ROUNDS",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.hearthfyre-arsenal",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "leagues-of-votann.dispersed-formation-persecution-prospect-leagues-of-votann",
+   "name": "DISPERSED FORMATION",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.persecution-prospect",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ],
+     "any": [
+      [
+       "INFANTRY",
+       "MOUNTED"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.economy-of-motion-farseekers-leagues-of-votann",
+   "name": "Economy of Motion",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.farseekers",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "PIONEERS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.exposed-flaws-persecution-prospect-leagues-of-votann",
+   "name": "EXPOSED FLAWS",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.persecution-prospect",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "HERNKYN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.first-concern-hearthfyre-arsenal-leagues-of-votann",
+   "name": "FIRST CONCERN",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.hearthfyre-arsenal",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "ARKANYST EVALUATOR",
+       "BRÔKHYR",
+       "IRONKIN STEELJACKS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.frontier-momentum-persecution-prospect-leagues-of-votann",
+   "name": "FRONTIER MOMENTUM",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.persecution-prospect",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "HERNKYN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.fury-of-the-hearth-hearthband-leagues-of-votann",
+   "name": "FURY OF THE HEARTH",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.hearthband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "EINHYR HEARTHGUARD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.fury-of-the-hearth-hearthguard-covenant-leagues-of-votann",
+   "name": "Fury of the Hearth",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.hearthguard-covenant",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "leagues-of-votann.grand-artifice-mercenary-oathband-leagues-of-votann",
+   "name": "GRAND ARTIFICE",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.mercenary-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.hidden-accessways-delve-assault-shift-leagues-of-votann",
+   "name": "HIDDEN ACCESSWAYS",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.delve-assault-shift",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "or": [
+      [
+       {
+        "all": [
+         "BESERKS",
+         "CTHONIAN"
+        ]
+       },
+       {
+        "all": [
+         "HEARTHKYN WARRIORS"
+        ]
+       },
+       {
+        "all": [
+         "HERNKYN",
+         "YAEGIRS"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.honour-of-the-hold-needgaard-oathband-leagues-of-votann",
+   "name": "HONOUR OF THE HOLD",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "leagues-of-votann.needgaard-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.huntrs-mark-needgaard-oathband-leagues-of-votann",
+   "name": "HUNTR'S MARK",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.needgaard-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.illuminated-priority-brandfast-oathband-leagues-of-votann",
+   "name": "ILLUMINATED PRIORITY",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.brandfast-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN",
+      "VEHICLE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.inexorable-efficiency-brandfast-oathband-leagues-of-votann",
+   "name": "INEXORABLE EFFICIENCY",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.brandfast-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.materialisation-matrices-hearthband-leagues-of-votann",
+   "name": "MATERIALISATION MATRICES",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.hearthband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.materialisation-matrices-hearthguard-covenant-leagues-of-votann",
+   "name": "Materialisation Matrices",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.hearthguard-covenant",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "EINHYR HEARTHGUARD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.mobile-exploitation-mercenary-oathband-leagues-of-votann",
+   "name": "MOBILE EXPLOITATION",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.mercenary-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "HERNKYN"
+     ]
+    },
+    {
+     "all": [
+      "HERNKYN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.new-horizons-mercenary-oathband-leagues-of-votann",
+   "name": "NEW HORIZONS",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.mercenary-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "INFANTRY",
+      "LEAGUES OF VOTANN"
+     ]
+    },
+    {
+     "all": [
+      "TRANSPORT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.no-shot-wasted-farseekers-leagues-of-votann",
+   "name": "No Shot Wasted",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.farseekers",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "HERNKYN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.opportunistic-escalation-brandfast-oathband-leagues-of-votann",
+   "name": "OPPORTUNISTIC ESCALATION",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.brandfast-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN",
+      "VEHICLE"
+     ],
+     "none": [
+      "HEKATON LAND FORTRESS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.optimal-expenditure-mercenary-oathband-leagues-of-votann",
+   "name": "OPTIMAL EXPENDITURE",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "leagues-of-votann.mercenary-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "INFANTRY",
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.ordered-retreat-needgaard-oathband-leagues-of-votann",
+   "name": "ORDERED RETREAT",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.needgaard-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.outflanking-armour-armoured-trailblazers-leagues-of-votann",
+   "name": "Outflanking Armour",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.armoured-trailblazers",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "SAGITAUR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.preventative-purge-hearthfyre-arsenal-leagues-of-votann",
+   "name": "PREVENTATIVE PURGE",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.hearthfyre-arsenal",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "or": [
+      [
+       {
+        "all": [
+         "BRÔKHYR",
+         "THUNDERKYN"
+        ]
+       },
+       {
+        "all": [
+         "IRONKIN STEELJACKS"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.privateer-arsenal-mercenary-oathband-leagues-of-votann",
+   "name": "PRIVATEER ARSENAL",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.mercenary-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "INFANTRY",
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.ranger-tactics-persecution-prospect-leagues-of-votann",
+   "name": "RANGER TACTICS",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.persecution-prospect",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.reactive-reprisal-needgaard-oathband-leagues-of-votann",
+   "name": "REACTIVE REPRISAL",
+   "cp": 2,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.needgaard-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.scornful-analysis-farseekers-leagues-of-votann",
+   "name": "Scornful Analysis",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.farseekers",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "HERNKYN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.secure-positions-brandfast-oathband-leagues-of-votann",
+   "name": "SECURE POSITIONS",
+   "cp": 1,
+   "phases": [
+    "charge",
+    "command",
+    "fight",
+    "movement",
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.brandfast-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN",
+      "TRANSPORT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.superior-craftsmanship-hearthband-leagues-of-votann",
+   "name": "SUPERIOR CRAFTSMANSHIP",
+   "cp": 2,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "leagues-of-votann.hearthband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.sure-of-purpose-hearthband-leagues-of-votann",
+   "name": "SURE OF PURPOSE",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "leagues-of-votann.hearthband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.tectonic-fracture-delve-assault-shift-leagues-of-votann",
+   "name": "TECTONIC FRACTURE",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.delve-assault-shift",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "CTHONIAN",
+      "EARTHSHAKERS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.unstoppable-force-delve-assault-shift-leagues-of-votann",
+   "name": "UNSTOPPABLE FORCE",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "leagues-of-votann.delve-assault-shift",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.unwavering-accuracy-hearthfyre-arsenal-leagues-of-votann",
+   "name": "UNWAVERING ACCURACY",
+   "cp": 2,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.hearthfyre-arsenal",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "BRÔKHYR",
+      "THUNDERKYN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.unyielding-aggression-hearthband-leagues-of-votann",
+   "name": "UNYIELDING AGGRESSION",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.hearthband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "INFANTRY",
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.vengeance-flare-brandfast-oathband-leagues-of-votann",
+   "name": "VENGEANCE FLARE",
+   "cp": 2,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.brandfast-oathband",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "leagues-of-votann.void-hardened-needgaard-oathband-leagues-of-votann",
+   "name": "VOID HARDENED",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "leagues-of-votann.needgaard-oathband",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.wall-of-steel-hearthfyre-arsenal-leagues-of-votann",
+   "name": "WALL OF STEEL",
+   "cp": 1,
+   "phases": [
+    "charge"
+   ],
+   "turn": "your-turn",
+   "detachment": "leagues-of-votann.hearthfyre-arsenal",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "IRONKIN STEELJACKS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leagues-of-votann.weavewerke-buttress-delve-assault-shift-leagues-of-votann",
+   "name": "WEAVEWËRKE BUTTRESS",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "leagues-of-votann.delve-assault-shift",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "INFANTRY",
+      "LEAGUES OF VOTANN"
+     ]
+    }
+   ]
+  }
+ ]
+}

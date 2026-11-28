@@ -1,0 +1,453 @@
+{
+ "modifiers": [
+  {
+   "rule": "Tactical Instinct",
+   "from": [
+    "watch-captain-artemis"
+   ],
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Psyoculum",
+   "from": [
+    "inquisitor-greyfax"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "anti-psyker 4+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Rites of Teleportation",
+   "from": [
+    "grey-knights-terminator-squad"
+   ],
+   "when": "leading",
+   "target": "self",
+   "addRule": [
+    "Deep Strike"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Abomination",
+   "from": [
+    "culexus-assassin"
+   ],
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 2+ (Psychic attacks)"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Malefic Wardings (Psychic)",
+   "from": [
+    "inquisitor-coteaz"
+   ],
+   "when": "leading",
+   "set": {
+    "InvSv": "6+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Holy Hatred",
+   "from": [
+    "ministorum-priest"
+   ],
+   "when": "leading",
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Backroom Deals",
+   "from": [
+    "rogue-trader-entourage"
+   ],
+   "when": "leading",
+   "addRule": [
+    "Infiltrators"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Ancient's Banner",
+   "from": [
+    "grey-knights-terminator-squad"
+   ],
+   "gear": "Ancient's Banner",
+   "target": "self",
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Storm Shield",
+   "from": [
+    "aquila-kill-team",
+    "deathwatch-kill-team"
+   ],
+   "gear": "Storm Shield",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Soulguilt Scanner",
+   "from": [
+    "exaction-squad"
+   ],
+   "gear": "Soulguilt Scanner",
+   "target": "self",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Endurant Shield",
+   "from": [
+    "imperial-navy-breachers"
+   ],
+   "gear": "Endurant Shield",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Auspex Array",
+   "from": [
+    "corvus-blackstar"
+   ],
+   "gear": "Auspex Array",
+   "target": "self",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Root out Heresy",
+   "detachment": "ordo-hereticus-purgation-force",
+   "anyKeywords": [
+    [
+     "ADEPTUS ARBITES"
+    ],
+    [
+     "INQUISITOR"
+    ],
+    [
+     "INQUISITORIAL AGENTS"
+    ],
+    [
+     "ORDO HERETICUS"
+    ]
+   ],
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Universal Anathema",
+   "enhancement": "universal-anathema-ordo-xenos-alien-hunters-agents-of-the-imperium",
+   "target": "self",
+   "meleeKeywords": [
+    "anti-infantry 2+",
+    "anti-monster 4+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Blackweave Shroud",
+   "enhancement": "blackweave-shroud-ordo-xenos-alien-hunters-agents-of-the-imperium",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 4+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Ignis Judicium",
+   "enhancement": "ignis-judicium-ordo-hereticus-purgation-force-agents-of-the-imperium",
+   "target": "self",
+   "rangedKeywords": [
+    "devastating wounds",
+    "melta 1",
+    "precision"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Daemon Slayer",
+   "enhancement": "daemon-slayer-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+   "target": "self",
+   "melee": {
+    "A": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Daemon Slayer",
+   "enhancement": "daemon-slayer-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+   "target": "self",
+   "meleeKeywords": [
+    "anti-daemon 3+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Micromelta Rounds",
+   "enhancement": "micromelta-rounds-veiled-blade-elimination-force-agents-of-the-imperium",
+   "target": "self",
+   "rangedKeywords": [
+    "anti-monster 4+",
+    "anti-vehicle 4+"
+   ],
+   "weaponName": "exitus rifle",
+   "auto": true
+  }
+ ],
+ "army": {
+  "Assigned Agents": "If your Army Faction is AGENTS OF THE IMPERIUM, you can pick any detachment from this book. Otherwise, if every model in your army is IMPERIUM, you can include AGENTS OF THE IMPERIUM units up to: Incursion 1 RETINUE, 1 CHARACTER, 1 REQUISITIONED; Strike Force 2 RETINUE, 2 CHARACTER, 1 REQUISITIONED; Onslaught 3 RETINUE, 3 CHARACTER, 2 REQUISITIONED. DEDICATED TRANSPORTS must start the battle with a unit embarked, or they count as destroyed in the first battle round.",
+  "Kill Team": "When attacking a unit with mixed Toughness, use the Toughness of the majority of its models (the highest if tied). Terminator, Outrider, Biker and jump pack models count as 2 models for transport capacity, and all models in these units count as INFANTRY for terrain."
+ },
+ "abilities": {
+  "Amulet of Auto-chastisement": "WATCH MASTER model only. At the start of your opponent's Shooting phase, one visible enemy VEHICLE (excluding TITANIC) within 12\" takes a Leadership test: if passed, subtract 1 from its Hit rolls this phase; if failed, it cannot shoot this phase.",
+  "Beacon Angelis": "WATCH MASTER model only. Models in the bearer's unit have Deep Strike, and you can target it with Rapid Ingress for 0CP.",
+  "Blackweave Shroud": "AGENTS OF THE IMPERIUM model only. The bearer has Feel No Pain 4+.",
+  "Universal Anathema": "AGENTS OF THE IMPERIUM model only. The bearer's melee weapons have [ANTI-INFANTRY 2+] and [ANTI-MONSTER 4+].",
+  "Ignis Judicium": "INQUISITOR or MINISTORUM PRIEST model only. The bearer's ranged weapons have [DEVASTATING WOUNDS], [MELTA 1] and [PRECISION].",
+  "Liber Heresius": "INQUISITOR or MINISTORUM PRIEST model only. After both armies have deployed, redeploy up to three AGENTS OF THE IMPERIUM units; they can be placed into Strategic Reserves regardless of the usual limits.",
+  "No Escape (Aura)": "INQUISITOR model only. Enemy units within 6\" of the bearer must take a Leadership test when selected to Fall Back; if failed, they must Remain Stationary instead.",
+  "Witch Hunter": "INQUISITOR or MINISTORUM PRIEST model only. While the bearer is leading a unit, that unit can re-roll Hit rolls against PSYKER units.",
+  "Daemon Slayer": "INQUISITOR model only. Add 1 to the Attacks of the bearer's melee weapons and they have [ANTI-DAEMON 3+].",
+  "Formidable Resolve": "INQUISITOR model only. Add 1 to the bearer's Leadership and Wounds; once per battle, at the start of any phase, one Battle-shocked friendly unit within 12\" is no longer Battle-shocked.",
+  "Gift of the Prescient": "INQUISITOR model only. Once per battle, while the bearer is on the battlefield, use Rapid Ingress on a GREY KNIGHTS TERMINATOR SQUAD for 0CP; it can be set up more than 6\" from all enemy models.",
+  "Grimoire of True Names (Aura)": "INQUISITOR model only. Worsen the Leadership of enemy units within 9\" by 1; enemy DAEMON units within 9\" also subtract 1 from their Hit and Wound rolls.",
+  "Clandestine Operation": "AGENTS OF THE IMPERIUM model only. When battle formations are declared, up to three AGENTS OF THE IMPERIUM INFANTRY units (excluding GREY KNIGHTS TERMINATOR SQUAD) gain Infiltrators.",
+  "Combat Landers": "VOIDFARERS model only. When battle formations are declared, up to three VOIDFARERS units gain Deep Strike.",
+  "Digital Weapons": "AGENTS OF THE IMPERIUM model only. When the bearer is selected to fight, roll three D6: each 4+ inflicts 1 mortal wound on one enemy unit within Engagement Range (allocated as if with [PRECISION]).",
+  "Fleetmaster": "VOIDFARERS model only. Once per battle round, you can target the bearer's unit with Violent Acquisition, Masters of the Void or Close-Quarters Barrage for 0CP.",
+  "Decoy Targets": "CALLIDUS ASSASSIN model only. Twice per battle (once per battle round), in your Movement phase, pick another friendly INFANTRY model not within Engagement Range: it is removed and set back up as close as possible to where it was.",
+  "Esoteric Explosives": "CULEXUS ASSASSIN model only. When this model is targeted with the Explosives Stratagem, it inflicts a mortal wound on each 3+ instead of 4+.",
+  "Intraneural Biotech": "EVERSOR ASSASSIN model only. You can target this unit with Heroic Intervention for 1CP less, even if it was already used on another unit this phase.",
+  "Micromelta Rounds": "VINDICARE ASSASSIN model only. The bearer's exitus rifle has [ANTI-MONSTER 4+] and [ANTI-VEHICLE 4+]."
+ },
+ "detachments": {
+  "agents-of-the-imperium.ordo-xenos-alien-hunters": {
+   "Deathwatch Mission Tactics": "At the start of your Command phase, pick Furor ([SUSTAINED HITS 1]), Malleus ([LETHAL HITS]) or Purgatus (Critical Wounds have [PRECISION]) for DEATHWATCH units until your next Command phase; each tactic once per battle."
+  },
+  "agents-of-the-imperium.ordo-hereticus-purgation-force": {
+   "Root out Heresy": "Ranged weapons of ADEPTUS ARBITES, INQUISITOR, INQUISITORIAL AGENTS and ORDO HERETICUS models have [IGNORES COVER], and their attacks against CHAOS units of 5 or more models have [SUSTAINED HITS 1]."
+  },
+  "agents-of-the-imperium.ordo-malleus-daemon-hunters": {
+   "Destroy the Daemonic": "INQUISITOR, INQUISITORIAL AGENTS and ORDO MALLEUS models re-roll Hit rolls of 1, and also Wound rolls of 1 against DAEMON units."
+  },
+  "agents-of-the-imperium.imperialis-fleet": {
+   "At All Costs": "At the start of your Command phase, pick one until your next Command phase: Eliminate At All Costs (one enemy unit; AGENTS OF THE IMPERIUM attacks against it add 1 to the Hit roll) or Acquire At All Costs (one objective marker; AGENTS OF THE IMPERIUM units within its range add 1 to Leadership and Objective Control and have a 5+ invulnerable save)."
+  },
+  "agents-of-the-imperium.veiled-blade-elimination-force": {
+   "Extremis Sanction": "OFFICIO ASSASSINORUM units can use their Overkill, Soulless Horror and Shieldbreaker abilities twice per battle (once per battle round). Each OFFICIO ASSASSINORUM unit gains one Extremis ability when mustered, increasing its points cost."
+  }
+ },
+ "stratagems": {
+  "armour-of-contempt-ordo-xenos-alien-hunters-agents-of-the-imperium": "Your opponent's Shooting or Fight phase, after an enemy unit selects a DEATHWATCH unit as a target. Worsen the Armour Penetration of its attacks by 1 until it has attacked.",
+  "adaptive-tactics-ordo-xenos-alien-hunters-agents-of-the-imperium": "Your Command phase. Target one DEATHWATCH unit: pick Furor, Malleus or Purgatus for it until your next Command phase, even if already used this battle.",
+  "hellfire-rounds-ordo-xenos-alien-hunters-agents-of-the-imperium": "Your Shooting phase. Target one DEATHWATCH INFANTRY unit that has not shot: its ranged weapons (excluding [DEVASTATING WOUNDS] weapons) have [ANTI-INFANTRY 2+] and [ANTI-MONSTER 5+]. Cannot combine with other special rounds.",
+  "dragonfire-rounds-ordo-xenos-alien-hunters-agents-of-the-imperium": "Your Shooting phase. Target one DEATHWATCH INFANTRY unit that has not shot: its ranged weapons have [ASSAULT] and [IGNORES COVER]. Cannot combine with other special rounds.",
+  "kraken-rounds-ordo-xenos-alien-hunters-agents-of-the-imperium": "Your Shooting phase. Target one DEATHWATCH INFANTRY unit that has not shot: improve its ranged weapons' Armour Penetration by 1 and add 6\" to their Range. Cannot combine with other special rounds.",
+  "rapid-tactical-relocation-ordo-xenos-alien-hunters-agents-of-the-imperium": "End of your opponent's Fight phase. Target one INQUISITOR or DEATHWATCH INFANTRY unit not within Engagement Range: remove it and set it up in your next Reinforcements step more than 8\" from all enemy models.",
+  "stun-grenades-ordo-hereticus-purgation-force-agents-of-the-imperium": "Start of any phase except the Command phase. Target one ADEPTUS ARBITES, INQUISITORIAL AGENTS or ORDO HERETICUS GRENADES unit not within Engagement Range: one visible enemy unit (excluding MONSTERS and VEHICLES) within 8\" takes a Battle-shock test and subtracts 1 from its Hit rolls this phase.",
+  "dispense-justice-ordo-hereticus-purgation-force-agents-of-the-imperium": "Your Shooting or Fight phase. Target one ADEPTUS ARBITES, INQUISITORIAL AGENTS or ORDO HERETICUS unit that has not shot or fought: its weapons have [LETHAL HITS].",
+  "inviolate-jurisdiction-ordo-hereticus-purgation-force-agents-of-the-imperium": "Your opponent's Shooting or Fight phase, after an enemy unit selects one of those INFANTRY units within range of an objective marker as a target. Its models have Feel No Pain 5+ until the end of the phase.",
+  "execution-order-ordo-hereticus-purgation-force-agents-of-the-imperium": "2CP. Your Command phase. Target one ADEPTUS ARBITES, INQUISITORIAL AGENTS or ORDO HERETICUS INFANTRY unit: pick one enemy CHARACTER unit; its attacks against it have [PRECISION] until your next Command phase.",
+  "line-of-fire-ordo-hereticus-purgation-force-agents-of-the-imperium": "Your Shooting phase. Target one ADEPTUS ARBITES, INQUISITORIAL AGENTS or ORDO HERETICUS unit that has not shot: it can shoot non-[BLAST] weapons at enemy units within 12\" that are within Engagement Range of friendly units.",
+  "exact-punishment-ordo-hereticus-purgation-force-agents-of-the-imperium": "Your opponent's Shooting phase, just after an AGENTS OF THE IMPERIUM unit is destroyed. One ADEPTUS ARBITES, INQUISITORIAL AGENTS or ORDO HERETICUS unit within 6\" can shoot that enemy unit as if it were your Shooting phase.",
+  "ritual-of-warding-ordo-malleus-daemon-hunters-agents-of-the-imperium": "Start of any Command phase. Target one INQUISITOR, INQUISITORIAL AGENTS or ORDO MALLEUS unit within range of an objective marker you control: it is Warded and stays yours until your opponent controls it at the start or end of a turn; enemy DAEMON units cannot be set up within 6\" of it.",
+  "rites-of-exorcism-ordo-malleus-daemon-hunters-agents-of-the-imperium": "Your Shooting or Fight phase. Target one INQUISITOR, INQUISITORIAL AGENTS or ORDO MALLEUS unit: one visible enemy DAEMON unit within 12\" takes a Battle-shock test; if failed, AGENTS OF THE IMPERIUM attacks against it have [DEVASTATING WOUNDS] this phase.",
+  "steel-heart-ordo-malleus-daemon-hunters-agents-of-the-imperium": "Your Movement phase, just after a GREY KNIGHTS TERMINATOR SQUAD Falls Back. It can still shoot and declare a charge this turn.",
+  "truesilver-armour-ordo-malleus-daemon-hunters-agents-of-the-imperium": "Your opponent's Shooting or Fight phase, after an enemy unit selects a GREY KNIGHTS TERMINATOR SQUAD as a target. Worsen the Armour Penetration of its attacks by 1 until it has attacked.",
+  "hexagrammic-wards-ordo-malleus-daemon-hunters-agents-of-the-imperium": "Your opponent's Shooting or Fight phase, after an enemy unit selects an ORDO MALLEUS unit as a target. The attacking unit's [PSYCHIC] weapons have [HAZARDOUS] until the end of the phase.",
+  "psybolt-ammunition-ordo-malleus-daemon-hunters-agents-of-the-imperium": "Your Shooting phase. Target one GREY KNIGHTS TERMINATOR SQUAD that has not shot: its ranged weapons have [LETHAL HITS] and [PSYCHIC].",
+  "violent-acquisition-imperialis-fleet-agents-of-the-imperium": "2CP. Your Shooting or Fight phase. Target one AGENTS OF THE IMPERIUM unit: its attacks against enemy units within range of an objective marker have [SUSTAINED HITS 1], [LANCE] and [IGNORES COVER].",
+  "masters-of-the-void-imperialis-fleet-agents-of-the-imperium": "Your Movement phase. Target one VOIDFARERS CHARACTER unit: AGENTS OF THE IMPERIUM units arriving from Strategic Reserves this turn can be set up in your opponent's deployment zone.",
+  "close-quarters-barrage-imperialis-fleet-agents-of-the-imperium": "Your Shooting phase. Target one VOIDFARERS unit: add 1 to the Strength and Armour Penetration of its ranged attacks against units within 12\".",
+  "emperors-will-imperialis-fleet-agents-of-the-imperium": "Your Movement phase. Target one AGENTS OF THE IMPERIUM unit: it can shoot in a turn in which it Advanced or Fell Back.",
+  "displacer-field-imperialis-fleet-agents-of-the-imperium": "Your opponent's Shooting phase, after an enemy unit selects an AGENTS OF THE IMPERIUM CHARACTER unit (excluding OFFICIO ASSASSINORUM) as a target. It has a 4+ invulnerable save this phase; afterwards, if not within Engagement Range, it can make a Normal move of up to 6\" as if it could FLY.",
+  "selfless-bodyguard-imperialis-fleet-agents-of-the-imperium": "Your opponent's Shooting or Fight phase, after an enemy unit selects an AGENTS OF THE IMPERIUM Attached unit as a target. When a [PRECISION] attack is allocated to a CHARACTER, roll one D6: on a 2+ allocate it to a Bodyguard model instead.",
+  "prime-target-veiled-blade-elimination-force-agents-of-the-imperium": "Your Shooting or Fight phase. Target one AGENTS OF THE IMPERIUM unit that has not shot or fought: it re-rolls Wound rolls of 1 against CHARACTER units (OFFICIO ASSASSINORUM models re-roll the Wound roll against the enemy Warlord).",
+  "hyperstimms-veiled-blade-elimination-force-agents-of-the-imperium": "2CP. Your opponent's Shooting or Fight phase, after an enemy unit selects an AGENTS OF THE IMPERIUM CHARACTER unit as a target. Add 1 to its models' Toughness (an EVERSOR ASSASSIN also has Feel No Pain 4+) until the end of the phase.",
+  "will-sapping-salvo-veiled-blade-elimination-force-agents-of-the-imperium": "Your Shooting phase. Target one AGENTS OF THE IMPERIUM INFANTRY unit that has not shot: its ranged weapons have [SUSTAINED HITS 1] (and Damage 3 for a CULEXUS ASSASSIN).",
+  "orbital-oversight-veiled-blade-elimination-force-agents-of-the-imperium": "Your opponent's Shooting phase, after an enemy unit selects an AGENTS OF THE IMPERIUM INFANTRY unit as a target. It can only be targeted by attackers within 18\" (6\" if it has Lone Operative) this phase.",
+  "blind-grenades-veiled-blade-elimination-force-agents-of-the-imperium": "Your opponent's Charge phase, after an enemy unit declares a charge against an AGENTS OF THE IMPERIUM GRENADES or VINDICARE ASSASSIN unit. Subtract 1 (2 against a VINDICARE ASSASSIN) from that charge roll.",
+  "ensnaring-trap-veiled-blade-elimination-force-agents-of-the-imperium": "End of your opponent's Charge phase. Target one AGENTS OF THE IMPERIUM INFANTRY unit within 6\" of enemy units: it can declare a charge against them; a CALLIDUS ASSASSIN that charges adds 1 to its melee Wound rolls this turn."
+ },
+ "units": {
+  "callidus-assassin": {
+   "Acrobatic Escape": "At the end of the Fight phase, if this model is within Engagement Range, it can Fall Back up to D6\". At the end of your opponent's turn, if it is more than 3\" from all enemy units, you can place it into Strategic Reserves; it must arrive in your next Movement phase.",
+   "Reign of Confusion": "Once per turn, when your opponent targets a unit within 12\" of this model with a Stratagem, you can increase the cost of that use by 1CP.",
+   "Shadow Assignment": "When battle formations are declared, you can replace this model with a different OFFICIO ASSASSINORUM model of equal or lower points (no duplicates)."
+  },
+  "culexus-assassin": {
+   "Etheric Emergence": "When this model arrives by Deep Strike, it can be set up more than 6\" from all enemy models, but cannot declare a charge that turn.",
+   "Abomination": "This model has Feel No Pain 2+ against Psychic Attacks.",
+   "Soulless Horror": "Once per battle, at the start of any Command phase, each enemy unit within 9\" takes a Battle-shock test, subtracting 1 (2 for PSYKERS).",
+   "Shadow Assignment": "When battle formations are declared, you can replace this model with a different OFFICIO ASSASSINORUM model of equal or lower points (no duplicates)."
+  },
+  "eversor-assassin": {
+   "Frenzon": "This model can shoot and declare a charge in a turn in which it Advanced.",
+   "Overkill": "Once per battle, in your Movement phase before it makes a Normal move, add 6\" to this model's Move and 3 to the Attacks of its melee weapons until the end of the turn.",
+   "Shadow Assignment": "When battle formations are declared, you can replace this model with a different OFFICIO ASSASSINORUM model of equal or lower points (no duplicates)."
+  },
+  "vindicare-assassin": {
+   "Deadshot": "When this model is selected to shoot, enemy units lose Lone Operative and hidden enemy units have +15\" detection range until it has shot.",
+   "Shieldbreaker": "Once per battle, when this model selects targets for its exitus rifle, add 1 to the Wound roll and every successful wound is a Critical Wound until the end of the phase.",
+   "Shadow Assignment": "When battle formations are declared, you can replace this model with a different OFFICIO ASSASSINORUM model of equal or lower points (no duplicates).",
+   "Dead‐shot": "When this model is selected to shoot, enemy units lose Lone Operative and hidden enemy units have +15\" detection range until it has shot."
+  },
+  "inquisitor-coteaz": {
+   "Authority of the Inquisition": "While this model is leading a unit, it can embark in any TRANSPORT its Bodyguard unit can.",
+   "Malefic Wardings": "While this model is leading a unit, models in that unit have a 6+ invulnerable save (4+ against Psychic Attacks and attacks by DAEMONS).",
+   "Spy Network": "Each time your opponent gains CP from an ability, roll one D6: on a 2+ you also gain 1CP.",
+   "Glovodan Psyber-eagle": "In your Command phase, one enemy unit within 18\" cannot have the Benefit of Cover until the start of your next Command phase.",
+   "Malefic Wardings (Psychic)": "While this model is leading a unit, models in that unit have a 6+ invulnerable save (4+ against Psychic Attacks and attacks by DAEMONS).",
+   "Glovodan Psyber‐eagle": "In your Command phase, one enemy unit within 18\" cannot have the Benefit of Cover until the start of your next Command phase."
+  },
+  "inquisitor-draxus": {
+   "Authority of the Inquisition": "While this model is leading a unit, it can embark in any TRANSPORT its Bodyguard unit can.",
+   "Xenos Hunter": "While this model is leading a unit, add 1 to that unit's Hit rolls against units without the IMPERIUM or CHAOS keyword.",
+   "Psychic Veil": "In your Command phase, roll one D6: on a 1 this model's unit suffers D3 mortal wounds; on a 2+ it can only be targeted by ranged attacks from within 18\" until your next Command phase.",
+   "Psychic Veil (Psychic)": "In your Command phase, roll one D6: on a 1 this model's unit suffers D3 mortal wounds; on a 2+ it can only be targeted by ranged attacks from within 18\" until your next Command phase."
+  },
+  "inquisitor-greyfax": {
+   "Authority of the Inquisition": "While this model is leading a unit, it can embark in any TRANSPORT its Bodyguard unit can.",
+   "Psyoculum": "While this model is leading a unit, ranged weapons in that unit have [ANTI-PSYKER 4+].",
+   "No Mercy": "While this model is leading a unit, add 1 to that unit's Hit rolls against units Below Half-strength."
+  },
+  "watch-captain-artemis": {
+   "Tactical Instinct": "Attacks by this model's unit have [SUSTAINED HITS 1].",
+   "Unstoppable Champion": "Once per battle, when this model is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up with 3 wounds as close as possible to where it was destroyed, not within Engagement Range."
+  },
+  "inquisitor-kroyle": {
+   "On My Signal, Fire!": "After this model shoots, pick one enemy unit it hit: friendly AGENTS OF THE IMPERIUM or IMPERIUM INFANTRY BATTLELINE units can re-roll Hit rolls against it until the end of the phase.",
+   "Tox-cycler": "After this model shoots, if its Jindarii tox-cycler hit, add 2 to that weapon's Strength and Damage for the rest of the battle (Damage max 6)."
+  },
+  "inquisitor": {
+   "Authority of the Inquisition": "While this model is leading a unit, it can embark in any TRANSPORT its Bodyguard unit can.",
+   "Power of the Rosette": "Each time you target this model's unit with a Stratagem, roll one D6: on a 3+ gain 1CP.",
+   "Blessed Wardings": "While the bearer is leading a unit, models in that unit have a 6+ invulnerable save.",
+   "Psychic Gifts": "The bearer has the PSYKER keyword."
+  },
+  "watch-master": {
+   "Watch Master": "This model's attacks against CHARACTER units re-roll Hit and Wound rolls of 1.",
+   "Strategic Acumen": "In your Command phase, pick one combat doctrine to be active for this model's unit until your next Command phase.",
+   "Purgatus Quarry": "At the start of the first battle round, pick one enemy unit as quarry: attacks against it re-roll Wound rolls of 1. When it is destroyed, pick a new one."
+  },
+  "navigator": {
+   "Gaze into the Empyrean (Psychic)": "Enemy Reinforcements cannot be set up within 12\" of this model.",
+   "Third Eye (Psychic)": "At the start of your Shooting phase, one visible enemy unit within 12\" takes a Battle-shock test (subtracting 2 if INFANTRY); if failed, it suffers 3 mortal wounds.",
+   "Gaze into the Empyrean  (Psychic)": "Enemy Reinforcements cannot be set up within 12\" of this model."
+  },
+  "rogue-trader-entourage": {
+   "Backroom Deals": "When battle formations are declared, while this unit is leading a unit, models in that unit have Infiltrators.",
+   "Warrant of Trade": "After deployment, up to D3 IMPERIUM BATTLELINE units can be placed into Strategic Reserves regardless of the usual limits.",
+   "Healing Serum": "At the start of your Command phase, if the bearer's unit is below Starting Strength, return up to D3 destroyed non-CHARACTER models to it.",
+   "Healing serum": "At the start of your Command phase, if the bearer's unit is below Starting Strength, return up to D3 destroyed non-CHARACTER models to it."
+  },
+  "ministorum-priest": {
+   "Holy Hatred": "While this model is leading a unit, melee weapons in that unit have [SUSTAINED HITS 1].",
+   "Zealot": "Once per battle, in the Fight phase, add 3 to the Strength and Attacks of this model's melee weapons until the end of the phase."
+  },
+  "aquila-kill-team": {
+   "Death to the Alien": "This unit re-rolls Hit rolls of 1; against targets without the IMPERIUM or CHAOS keyword it can re-roll the Hit roll.",
+   "Astartes Shield": "The bearer has a 4+ invulnerable save.",
+   "Attached Unit": "A CHARACTER that could join a Deathwatch Kill Team can join this unit instead.",
+   "Storm Shield": "The bearer has a Wounds characteristic of 4."
+  },
+  "deathwatch-kill-team": {
+   "Death to the Alien": "This unit re-rolls Hit rolls of 1; against targets without the IMPERIUM or CHAOS keyword it can re-roll the Hit roll.",
+   "Astartes Shield": "The bearer has a 4+ invulnerable save.",
+   "Storm Shield": "The bearer has a Wounds characteristic of 4."
+  },
+  "exaction-squad": {
+   "Imperial Law": "At the start of the battle, pick one enemy unit: this unit's attacks against it have [LETHAL HITS] and [PRECISION].",
+   "Arbites Medi-kit": "At the start of your Command phase, if the bearer's unit is below Starting Strength, return up to D3 destroyed Exaction Vigilants to it.",
+   "Nuncio Aquila": "Once per battle, at the start of any Command phase, pick one objective marker within 6\" of the bearer: each enemy unit (excluding MONSTERS and VEHICLES) within range of it takes a Battle-shock test.",
+   "Soulguilt Scanner": "Ranged weapons in the bearer's unit have [IGNORES COVER].",
+   "Nuncio-acquila": "Once per battle, at the start of any Command phase, pick one objective marker within 6\" of the bearer: each enemy unit (excluding MONSTERS and VEHICLES) within range of it takes a Battle-shock test."
+  },
+  "grey-knights-terminator-squad": {
+   "Hammerhand (Psychic)": "When this unit makes a Charge move, its melee weapons have [LETHAL HITS] until the end of the turn.",
+   "Ancient's Banner": "Add 1 to the Objective Control of models in the bearer's unit.",
+   "Narthecium": "In your Command phase, return 1 destroyed non-CHARACTER model to the bearer's unit.",
+   "Rites of Teleportation": "INQUISITOR models attached to this unit when battle formations are declared gain Deep Strike."
+  },
+  "imperial-navy-breachers": {
+   "Breaching Team": "This unit re-rolls Wound rolls of 1; against targets within range of an objective marker it can re-roll the Wound roll instead.",
+   "Gheistskull": "Once per battle, when this unit is targeted with Explosives, it can pick a visible enemy unit within 18\" (not within Engagement Range of your units) instead of 8\".",
+   "CAT Unit": "Once per battle, when this unit is selected to shoot, its ranged weapons have [IGNORES COVER] until the end of the phase.",
+   "Endurant Shield": "The bearer has a 4+ invulnerable save."
+  },
+  "inquisitorial-agents": {
+   "Loyal Henchmen": "While an INQUISITOR is leading this unit, subtract 1 from the Wound roll of attacks against it.",
+   "Tome-skull": "Once per battle per Tome-skull, at the start of any phase, either one Battle-shocked friendly AGENTS OF THE IMPERIUM unit within 6\" is no longer Battle-shocked, or one enemy unit within 6\" takes a Battle-shock test.",
+   "Tome‐skull": "Once per battle per Tome-skull, at the start of any phase, either one Battle-shocked friendly AGENTS OF THE IMPERIUM unit within 6\" is no longer Battle-shocked, or one enemy unit within 6\" takes a Battle-shock test.",
+   "Inquisitorial Henchmen": "An INQUISITOR can be attached to this unit as its Leader."
+  },
+  "vigilant-squad": {
+   "Merciless Judgement": "Add 1 to the Wound roll of this unit's ranged attacks against units Below Half-strength.",
+   "Nuncio Aquila (Aura)": "Once per battle, at the start of any Command phase, pick one objective marker within 6\" of the bearer: each enemy unit (excluding MONSTERS and VEHICLES) within range of it takes a Battle-shock test.",
+   "Nuncio-acquila": "Once per battle, at the start of any Command phase, pick one objective marker within 6\" of the bearer: each enemy unit (excluding MONSTERS and VEHICLES) within range of it takes a Battle-shock test."
+  },
+  "imperial-rhino": {
+   "Self Repair": "At the start of your Command phase, this model regains 1 lost wound."
+  },
+  "inquisitorial-chimera": {
+   "Rapid Deployment": "Units can disembark from this model after it Advances, making a shock disembark move."
+  },
+  "sisters-of-battle-immolator": {
+   "Purge and Cleanse": "After this model shoots, pick one enemy unit it hit: it cannot have the Benefit of Cover until the end of the phase."
+  },
+  "sanctifiers": {
+   "Ministorum Sermon": "While a Ministorum Priest is in this unit, add 1 to the Wound roll of its melee attacks.",
+   "Cherub": "Once per battle, you can target this unit with Command Re-roll for 0CP, even if it was already used this phase.",
+   "Salvationist Medikit": "In your Command phase, if the bearer is on the battlefield, return up to D3 destroyed non-CHARACTER models to its unit.",
+   "Simulacrum Imperialis": "Add 1 to the Leadership of models in the bearer's unit.",
+   "Atttached Unit": "A MINISTORUM PRIEST Leader can be attached to this unit, as it could to other units it is able to lead."
+  },
+  "sisters-of-battle-squad": {
+   "Defenders of the Faith": "At the end of your Command phase, if this unit is within range of an objective marker you control, it stays yours until your opponent's Level of Control is greater at the end of a phase.",
+   "Incensor Cherub": "Once per battle, you can target this unit with Command Re-roll for 0CP, even if it was already used this phase.",
+   "Simulacrum Imperialis": "Add 1 to the Leadership of models in the bearer's unit."
+  },
+  "subductor-squad": {
+   "Dedication to Duty": "Each model destroyed by a melee attack before it has fought rolls one D6: on a 4+ it fights after the attacking unit, then is removed.",
+   "Nuncio Aquila": "Once per battle, at the start of any Command phase, pick one objective marker within 6\" of the bearer: each enemy unit (excluding MONSTERS and VEHICLES) within range of it takes a Battle-shock test.",
+   "Nuncio-acquila": "Once per battle, at the start of any Command phase, pick one objective marker within 6\" of the bearer: each enemy unit (excluding MONSTERS and VEHICLES) within range of it takes a Battle-shock test."
+  },
+  "voidsmen-at-arms": {
+   "Masters of Close Confines": "This unit's ranged attacks against the closest eligible target have [LETHAL HITS].",
+   "Navy Bodyguard": "If your Army Faction is not AGENTS OF THE IMPERIUM, each VOIDFARERS CHARACTER unit lets you include one Voidsmen-at-Arms unit that does not count towards your RETINUE limit."
+  },
+  "corvus-blackstar": {
+   "Blackstar Cluster Launcher": "After this model ends a Normal move, pick one enemy unit it moved over and roll six D6: each 4+ inflicts 1 mortal wound.",
+   "Auspex Array": "This model's ranged attacks have [IGNORES COVER]."
+  }
+ }
+}

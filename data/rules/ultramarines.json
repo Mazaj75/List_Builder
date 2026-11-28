@@ -1,0 +1,93 @@
+{
+ "modifiers": [
+  {
+   "rule": "Armour of Antoninus",
+   "enhancement": "armour-of-antoninus-blade-of-ultramar-ultramarines",
+   "target": "self",
+   "set": {
+    "Sv": "2+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Armour of Antoninus",
+   "enhancement": "armour-of-antoninus-blade-of-ultramar-ultramarines",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Veteran of Behemoth",
+   "enhancement": "veteran-of-behemoth-blade-of-ultramar-ultramarines",
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  }
+ ],
+ "army": {},
+ "abilities": {
+  "Student of the Codex": "CAPTAIN model only. The tactical doctrine is active for the bearer's unit in addition to any other active combat doctrine.",
+  "Armour of Antoninus": "ADEPTUS ASTARTES model only. The bearer has a Save characteristic of 2+ and Feel No Pain 5+.",
+  "Oath of Macragge": "ADEPTUS ASTARTES model only. Add 1 to the Strength and improve the Armour Penetration by 1 of the bearer's melee attacks; while the assault doctrine is active for its unit, add 2 and improve by 2 instead.",
+  "Veteran of Behemoth": "ADEPTUS ASTARTES model only. Ranged attacks made by the bearer's unit have [SUSTAINED HITS 1]."
+ },
+ "detachments": {
+  "ultramarines.blade-of-ultramar": {
+   "Mastered Doctrines": "If your army includes MARNEUS CALGAR, you can select each of the assault, devastator and tactical doctrines one additional time per battle."
+  }
+ },
+ "stratagems": {
+  "armour-of-contempt-blade-of-ultramar-ultramarines": "Your opponent's Shooting or Fight phase, when an enemy unit selects a friendly ADEPTUS ASTARTES unit as a target. Until that enemy unit has attacked, worsen the Armour Penetration of its attacks against your unit by 1.",
+  "exemplary-vigilance-blade-of-ultramar-ultramarines": "Your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot. Until the end of the phase, its ranged attacks have [IGNORES COVER].",
+  "ultramarian-adaptivity-blade-of-ultramar-ultramarines": "Your Command phase. Target one friendly ADEPTUS ASTARTES unit: pick one combat doctrine; it is active for that unit until the start of your next Command phase.",
+  "courage-and-honour-blade-of-ultramar-ultramarines": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight. Until the end of the phase, its melee attacks have [LANCE].",
+  "practical-tactics-blade-of-ultramar-ultramarines": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a friendly ADEPTUS ASTARTES INFANTRY or MOUNTED unit not within Engagement Range. Your unit can make a Normal move of up to D3+3\"",
+  "tactical-foresight-blade-of-ultramar-ultramarines": "Your opponent's Shooting or Fight phase, when an enemy unit selects a friendly ADEPTUS ASTARTES unit as a target. Until the end of the phase, subtract 1 from the Wound roll of attacks against it whose Strength is greater than its Toughness."
+ },
+ "units": {
+  "captain-titus": {
+   "Press the Attack": "Melee attacks made by this unit that target non-MONSTER, non-VEHICLE units score one extra hit on a Critical Hit; while the assault doctrine is active for it, this applies against all targets.",
+   "Righteous Fury (Once per battle, per army)": "Once per battle, in the Fight phase, when this unit is selected to fight, add 1 to the Strength of its melee attacks until the end of the phase. After it has fought, this model regains D3 lost wounds (2D3 if it destroyed an enemy model this phase)",
+   "Honour of Ultramar": "In the Fight phase, when this model is destroyed, if its unit has not been selected to fight this phase, roll one D6: on a 2+ it is not removed until its unit has fought or the phase ends."
+  },
+  "cato-sicarius": {
+   "Captain of the Honour Guard": "If your army includes MARNEUS CALGAR, this model has the Support ability instead of Leader, and can still be attached to the same units.",
+   "Knight Champion of Macragge": "Once per phase, in your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and it is not within Engagement Range, it can make a Normal move of up to 6\"",
+   "Honour or Death": "Targeting this unit with the Heroic Intervention Stratagem costs 1CP less."
+  },
+  "chief-librarian-tigurius": {
+   "Chief Librarian (psyker level 3)": "This model is a psyker (psyker level 3) and has the psychic abilities listed on its datasheet.",
+   "Hood of Hellfire": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.",
+   "Prescience": "Psychic level 2. In your Movement phase, if this unit is not Battle-shocked, make a psychic roll (one D6): on a 1 it becomes Battle-shocked. Either way, improve this unit's Save by 1 until the start of your next turn.",
+   "Telepathic Assault": "Psychic level 1. In your Shooting phase, if this unit is not Battle-shocked, make a psychic roll (one D6): on a 1 it becomes Battle-shocked; otherwise pick one enemy unit within 24\" of and visible to it: that unit suffers 2D3 mortal wounds."
+  },
+  "kaius-konorius": {
+   "Veteran Bodyguard": "While this model is attached to a unit, other CHARACTER models in that unit have Feel No Pain 4+.",
+   "Calgar's Champion": "Attacks made by this unit that target CHARACTER units can re-roll Hit rolls of 1 and Wound rolls of 1."
+  },
+  "marneus-calgar": {
+   "Codex Adept": "The assault, devastator and tactical doctrines are all active for this unit.",
+   "Master Tactician": "In your Movement phase, pick one friendly ADEPTUS ASTARTES unit within 9\" of and visible to this model and one combat doctrine: that doctrine is active for that unit until the start of your next Command phase.",
+   "Thunderhawk Insertion": "In the Declare Battle Formations step, pick one friendly GRAVIS, PHOBOS or TACTICUS unit: it has the Deep Strike ability."
+  },
+  "roboute-guilliman": {
+   "Author of the Codex": "In your Movement phase, pick one friendly ADEPTUS ASTARTES unit within 12\" of and visible to this model and one combat doctrine: that doctrine is active for it, in addition to any others, until your next Command phase.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord.",
+   "Codex Adept": "The assault, devastator and tactical doctrines are all active for this unit.",
+   "Leader of Astartes": "While this model is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, it has Lone Operative.",
+   "Primarch of the XIII (Aura)": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this model, its attacks can re-roll Hit rolls of 1 and Wound rolls of 1."
+  },
+  "victrix-honour-guard": {
+   "Glory of Ultramar": "In your opponent's Shooting phase, after an enemy unit has shot, if those attacks destroyed one or more models in this unit, it can make a surge move of up to D6\"",
+   "Honour Guard of Macragge": "Subtract 1 from the Wound roll of attacks that target this unit.",
+   "Banner of Macragge": "At the end of your Movement phase, an objective marker this unit controls becomes secured for you. Once per battle, when this unit is selected to fight, add 1 to the Attacks and Strength of its melee attacks until the end of the phase."
+  },
+  "wardens-of-ultramar": {
+   "Strategium Command": "After both armies have deployed, you can redeploy up to three friendly ADEPTUS ASTARTES units into Strategic Reserves, regardless of how many units are already there.",
+   "Raise the Banner": "At the end of your Movement phase, an objective marker this unit controls becomes secured for you."
+  }
+ }
+}

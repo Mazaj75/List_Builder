@@ -1,0 +1,377 @@
+{
+ "modifiers": [
+  {
+   "rule": "Seeker's Instincts",
+   "from": [
+    "knight-centura"
+   ],
+   "models": {
+    "M": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Heralds of the Throne",
+   "detachment": "emissaries-imperatus",
+   "keywords": [
+    "ADEPTUS CUSTODES"
+   ],
+   "addRule": [
+    "Fights First"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Genalchemic Warding",
+   "enhancement": "genalchemic-warding-shadowkeepers-adeptus-custodes",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "From the Hall of Armouries",
+   "enhancement": "from-the-hall-of-armouries-emperors-chosen-adeptus-custodes",
+   "target": "self",
+   "meleeKeywords": [
+    "devastating wounds"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Flawless Bladework",
+   "enhancement": "flawless-bladework-dread-host-adeptus-custodes",
+   "target": "self",
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Auric Eagle (Upgrade)",
+   "enhancement": "auric-eagle-upgrade-solar-watch-adeptus-custodes",
+   "addRule": [
+    "+1 to Advance rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Auric Eagle (Upgrade)",
+   "enhancement": "auric-eagle-upgrade-solar-watch-adeptus-custodes",
+   "addRule": [
+    "+1 to Charge rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Auric Exemplar",
+   "enhancement": "auric-exemplar-dread-host-adeptus-custodes",
+   "target": "self",
+   "meleeKeywords": [
+    "cleave 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Not a Shell Wasted",
+   "enhancement": "not-a-shell-wasted-aquilan-shield-adeptus-custodes",
+   "ranged": {
+    "A": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Memento Moritoi (one per army) (Upgrade)",
+   "enhancement": "memento-moritoi-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes",
+   "target": "self",
+   "melee": {
+    "A": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Memento Moritoi (one per army) (Upgrade)",
+   "enhancement": "memento-moritoi-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes",
+   "target": "self",
+   "melee": {
+    "S": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Memento Moritoi (one per army) (Upgrade)",
+   "enhancement": "memento-moritoi-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes",
+   "target": "self",
+   "melee": {
+    "D": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Shroud of the Hidden Blade",
+   "enhancement": "shroud-of-the-hidden-blade-auric-champions-adeptus-custodes",
+   "target": "self",
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shroud of the Hidden Blade",
+   "enhancement": "shroud-of-the-hidden-blade-auric-champions-adeptus-custodes",
+   "target": "self",
+   "addRule": [
+    "Lone Operative"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Augury Uplink (one per army) (Upgrade)",
+   "enhancement": "augury-uplink-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  }
+ ],
+ "army": {
+  "Martial Ka'tah": "At the start of your Command phase, friendly ADEPTUS CUSTODES units with this ability become readied; a readied unit can use one ka'tah ability, after which it is no longer readied. Conservai: until the end of the turn, being within Engagement Range or Battle-shocked does not stop the unit starting an action, and it can shoot after starting one. Calistus: when it makes a Normal, Advance or Fall Back move, it can move through all models. Salvus: when it shoots, its attacks ignore modifiers to BS, the Hit roll and the Wound roll. Dacatarai: at the start of the Fight phase, its melee attacks against units other than MONSTERS and VEHICLES can re-roll Hit rolls of 1. Kaptaris: at the start of the Fight phase, melee attacks against it subtract 1 from the Hit roll. Rendax: when it is selected to fight, its melee attacks have [LETHAL HITS] against MONSTER and VEHICLE units. Each detachment's Favoured Ka'tah adds an extra effect when that ka'tah is used.",
+  "Aegis of the Emperor": "Friendly ADEPTUS CUSTODES units with this ability have Feel No Pain 5+ against mortal wounds.",
+  "Aquila Commander": "At the start of each battle round, if a model with this ability is your Warlord, you gain 1CP.",
+  "Daughters of the Abyss": "Friendly ANATHEMA PSYKANA units with this ability have Feel No Pain 3+ against psychic attacks, and friendly ADEPTUS CUSTODES units within 6\" of them have Feel No Pain 5+ against psychic attacks.",
+  "Anathema Psykana": "ANATHEMA PSYKANA units can be included in an army without the ADEPTUS CUSTODES keyword, but cannot be your Army Faction and cannot be your Warlord unless a rule says otherwise."
+ },
+ "abilities": {
+  "Bane of Abominations": "ADEPTUS CUSTODES model only. The bearer's attacks against CHARACTER, MONSTER or VEHICLE units add 1 to the Wound roll.",
+  "Emperor's Light": "ADEPTUS CUSTODES model only. The bearer gains an extra melee weapon: A 3, WS 2+, S 5, AP -2, D 2.",
+  "Castellan's Mark": "ADEPTUS CUSTODES model only. After both armies have deployed, redeploy up to three friendly ADEPTUS CUSTODES units, placing them into Strategic Reserves if you wish regardless of limits.",
+  "Eagle's Eye": "ADEPTUS CUSTODES model only. Add 1 to the bearer's Wounds. Once per battle, when an attack is allocated to the bearer, it has a 3+ invulnerable save against it.",
+  "Not a Shell Wasted": "ADEPTUS CUSTODES INFANTRY model only. Add 1 to the Attacks of ranged weapons in the bearer's unit.",
+  "Pareldor's Caducatrix": "ADEPTUS CUSTODES model only. Once per battle, at the start of any phase, the bearer regains up to D3+3 lost wounds.",
+  "Flawless Bladework": "ADEPTUS CUSTODES model only. The bearer's melee attacks have [SUSTAINED HITS 1].",
+  "Auric Exemplar": "ADEPTUS CUSTODES model only. The bearer's melee attacks have [CLEAVE 1].",
+  "From the Hall of Armouries": "ADEPTUS CUSTODES model only. The bearer's melee attacks have [DEVASTATING WOUNDS].",
+  "Radiant Mantle": "ADEPTUS CUSTODES INFANTRY model only. Subtract 1 from the Hit roll of attacks that target the bearer's unit.",
+  "Edge of the Blade": "ADEPTUS CUSTODES model only. If the bearer's unit made a Charge move this turn, the bearer's attacks can re-roll Hit rolls of 1 and Wound rolls of 1.",
+  "Auriferous Orb": "ADEPTUS CUSTODES model only. The bearer gains a ranged weapon: Range 12\", A 3, BS 2+, S 1, AP 0, D 1, [ANTI-non-MONSTER/VEHICLE 2+], [DEVASTATING WOUNDS]. After its unit has shot, one enemy unit hit by it subtracts 1 from its Hit rolls until the start of your next turn.",
+  "Unstoppable Destroyer": "ADEPTUS CUSTODES INFANTRY model only. When the bearer's unit piles in or consolidates, it can move up to 4\" and can use any consolidation option regardless of its before-moving requirements.",
+  "Genalchemic Warding": "ADEPTUS CUSTODES model only. The bearer has Feel No Pain 5+.",
+  "Sally Forth": "ADEPTUS CUSTODES SHIELD-CAPTAIN model only. At the start of your Charge phase, pick one friendly ADEPTUS CUSTODES INFANTRY unit within 6\": if it Advanced this turn, it can still declare a charge.",
+  "Auric Eagle (Upgrade)": "ADEPTUS CUSTODES INFANTRY or MOUNTED model only (excluding TERMINATOR). Add 1 to the Advance and Charge rolls of the bearer's unit.",
+  "Arae-Shrike": "ADEPTUS CUSTODES INFANTRY model only. Enemy units making an ingress move cannot be set up within 12\" of the bearer's unit.",
+  "Celeritous Sentries (Upgrade)": "TRUSTED SENTINEL unit only. Once per phase, this unit can be targeted with Heroic Intervention even if another unit was already targeted with it this phase; that use costs 1CP less.",
+  "Shroud of the Hidden Blade": "ADEPTUS CUSTODES model only. The bearer has Stealth and Lone Operative.",
+  "Superior Creation": "ADEPTUS CUSTODES INFANTRY model only. Once per battle, when the bearer is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up as close as possible to where it was destroyed, not within Engagement Range, with 3 wounds remaining.",
+  "Inspirational Exemplar": "ADEPTUS CUSTODES INFANTRY model only. Once per battle round, at the start of any phase, one friendly ADEPTUS CUSTODES unit within 9\" of the bearer is no longer Battle-shocked.",
+  "Lightning Descent": "SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR model only. In your first Movement phase, the bearer's unit can make an ingress move.",
+  "Leonine Ferocity": "SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR model only. Once per phase, the bearer's unit can be targeted with Rapid Ingress even if another unit was already targeted with it this phase; that use costs 1CP less.",
+  "Memento Moritoi (one per army) (Upgrade)": "ADEPTUS CUSTODES DREADNOUGHT model only. Add 1 to the Attacks, Strength and Damage of the bearer's melee weapons.",
+  "Augury Uplink (one per army) (Upgrade)": "ADEPTUS CUSTODES DREADNOUGHT model only. The bearer has Feel No Pain 5+.",
+  "Anti-gravitic Mobility (Upgrade)": "GRAV-ASSAULT unit only. This unit can shoot in a turn in which it Fell Back.",
+  "Combat Deployment (Upgrade)": "GRAV-ASSAULT TRANSPORT model only. When an ADEPTUS CUSTODES unit disembarks from this model, until the end of the turn it can re-roll Charge rolls and cannot be targeted by snap shooting.",
+  "Oblivion Knight": "ANATHEMA PSYKANA model only. Attacks made by the bearer's unit add 1 to the Hit roll; against PSYKER or Battle-shocked units they also add 1 to the Wound roll.",
+  "Huntress' Eye": "ANATHEMA PSYKANA model only. In your Movement phase, pick one enemy unit within 12\" of and visible to the bearer: it must take a Battle-shock test, subtracting 1."
+ },
+ "detachments": {
+  "adeptus-custodes.guardians-of-the-throne": {
+   "Martial Mastery": "When a friendly ADEPTUS CUSTODES unit is selected to fight, its melee attacks gain your choice of [SUSTAINED HITS 1] or [LETHAL HITS] until the end of the phase."
+  },
+  "adeptus-custodes.aquilan-shield": {
+   "Gilded Guardians": "While an ADEPTUS CUSTODES unit (excluding MONSTERS and VEHICLES) is within range of an objective marker, subtract 1 from the Wound roll of ranged attacks against it whose Strength is greater than its Toughness. Favoured Ka'tah (Salvus): add 6\" to the Range of that unit's ranged attacks."
+  },
+  "adeptus-custodes.dread-host": {
+   "Instruments of the Emperor's Wrath": "Friendly ADEPTUS CUSTODES units can re-roll Charge rolls. Favoured Ka'tah (Dacatarai): enemy units within Engagement Range of your unit subtract 2\" from their pile-in and consolidation moves."
+  },
+  "adeptus-custodes.emperors-chosen": {
+   "Magna Imperator": "When an ADEPTUS CUSTODES unit is selected to attack, its attacks can re-roll one Hit roll and one Wound roll. Favoured Ka'tah (Rendax): pick one enemy MONSTER or VEHICLE unit within Engagement Range and roll one D6: on a 1-2 it suffers 1 mortal wound, on a 3-5 D3 mortal wounds, on a 6 3 mortal wounds."
+  },
+  "adeptus-custodes.emissaries-imperatus": {
+   "Heralds of the Throne": "Friendly ADEPTUS CUSTODES units have Fights First. Favoured Ka'tah (Conservai): until the end of the turn, Advancing or Falling Back does not stop the unit starting an action."
+  },
+  "adeptus-custodes.shadowkeepers": {
+   "Wardens of the Dark Cells": "While an ADEPTUS CUSTODES unit (excluding MONSTERS and VEHICLES) is within range of an objective marker, subtract 1 from the Wound roll of melee attacks against it whose Strength is greater than its Toughness. Favoured Ka'tah (Kaptaris): one enemy unit within Engagement Range must take a Battle-shock test, subtracting 1 (each enemy unit once per phase)."
+  },
+  "adeptus-custodes.solar-watch": {
+   "Talon Sortie": "ADEPTUS CUSTODES units can declare a charge in a turn in which they Fell Back. Favoured Ka'tah (Calistus): add 2\" to that unit's Move."
+  },
+  "adeptus-custodes.honoured-companions": {
+   "Companion's Watch": "While a TRUSTED SENTINEL unit is within range of an objective marker, its attacks can re-roll Wound rolls of 1."
+  },
+  "adeptus-custodes.auric-champions": {
+   "Assemblage of Might": "In your Command phase, pick one enemy unit as your dreadful foe until your next Command phase: attacks by friendly ADEPTUS CUSTODES CHARACTER models against it add 1 to the Wound roll."
+  },
+  "adeptus-custodes.lions-of-the-emperor": {
+   "On Gilded Wings": "At the end of your opponent's Fight phase, you can place an ADEPTUS CUSTODES TERMINATOR unit that is not within Engagement Range into Strategic Reserves."
+  },
+  "adeptus-custodes.might-of-the-moritoi": {
+   "Moritoi Ancients": "While an ADEPTUS CUSTODES DREADNOUGHT unit is at its Starting Strength, add 2 to its Objective Control; while below Starting Strength, its attacks can re-roll Hit rolls of 1; while Below Half-strength, they can re-roll Hit rolls of 1 and Wound rolls of 1."
+  },
+  "adeptus-custodes.grav-assault-force": {
+   "Flare Shields": "Friendly GRAV-ASSAULT units have a 4+ invulnerable save against ranged attacks."
+  },
+  "adeptus-custodes.null-maiden-vigil": {
+   "Silent Sisterhood": "An ANATHEMA PSYKANA CHARACTER can be your Warlord, and PROSECUTOR SQUAD units have BATTLELINE. Creeping Dread: in your opponent's Battle-shock step, each enemy unit within 12\" of a friendly ANATHEMA PSYKANA unit that is a PSYKER or below its Starting Strength must take a Battle-shock test, subtracting 1."
+  }
+ },
+ "stratagems": {
+  "shield-of-honour-guardians-of-the-throne-adeptus-custodes": "Start of the Fight phase. Target one ADEPTUS CUSTODES INFANTRY or MOUNTED unit: enemy units within Engagement Range of it that do not target only it subtract 1 from the Hit roll and the Wound roll.",
+  "superhuman-focus-guardians-of-the-throne-adeptus-custodes": "End of any phase. Target one ADEPTUS CUSTODES unit that is not readied: it becomes readied (each unit once per battle round).",
+  "in-auramite-clad-guardians-of-the-throne-adeptus-custodes": "Your opponent's Shooting or Fight phase, after an enemy unit selects an ADEPTUS CUSTODES unit (excluding CUSTODIAN WARDENS) as a target. Until that enemy unit has attacked, worsen the Armour Penetration of its attacks by 1.",
+  "prime-target-guardians-of-the-throne-adeptus-custodes": "Your Shooting phase, when an ADEPTUS CUSTODES unit is selected to shoot. Its ranged attacks can re-roll one Hit roll, one Wound roll and one Damage roll.",
+  "unlimited-endurance-guardians-of-the-throne-adeptus-custodes": "Your Movement phase, after an ADEPTUS CUSTODES unit ends an Advance move. Its ranged attacks have [ASSAULT] until the end of the turn, and it can still declare a charge.",
+  "swift-as-the-eagle-guardians-of-the-throne-adeptus-custodes": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a TRUSTED SENTINEL unit not within Engagement Range. Your unit can make a Normal move of up to D3+3\".",
+  "manoeuvre-and-fire-aquilan-shield-adeptus-custodes": "Your Movement phase, when an ADEPTUS CUSTODES unit is selected to Fall Back. It can still shoot and declare a charge this turn.",
+  "tip-of-the-talon-aquilan-shield-adeptus-custodes": "Your Shooting phase, when an ADEPTUS CUSTODES unit is selected to shoot. Its ranged attacks against enemy units within 9\" add 1 to their Strength.",
+  "rapid-reactions-aquilan-shield-adeptus-custodes": "Your opponent's Movement phase, after an enemy unit ends a Fall Back move. One ADEPTUS CUSTODES INFANTRY unit that was within Engagement Range of it at the start of the phase can shoot, but only at that enemy unit.",
+  "lightning-wrath-dread-host-adeptus-custodes": "Fight phase, when an ADEPTUS CUSTODES unit is selected to pile in. It can move up to D3+3\" for that pile-in move.",
+  "golden-light-of-the-moiraides-dread-host-adeptus-custodes": "2CP. Your Movement phase, when an ADEPTUS CUSTODES unit is selected to make an ingress move. Until the start of your next turn, attacks against it subtract 1 from the Hit roll, and enemy units cannot target it with snap shooting.",
+  "preternatural-rapidity-dread-host-adeptus-custodes": "Your Movement phase, after an ADEPTUS CUSTODES unit ends an Advance move. It can still declare a charge this turn.",
+  "in-auramite-clad-emperors-chosen-adeptus-custodes": "Your opponent's Shooting or Fight phase, after an enemy unit selects an ADEPTUS CUSTODES unit (excluding CUSTODIAN WARDENS) as a target. Until that enemy unit has attacked, worsen the Armour Penetration of its attacks by 1.",
+  "superhuman-focus-emperors-chosen-adeptus-custodes": "End of any phase. Target one ADEPTUS CUSTODES unit that is not readied: it becomes readied (each unit once per battle round).",
+  "impenetrable-bastion-emperors-chosen-adeptus-custodes": "End of your Movement phase. Target one ADEPTUS CUSTODES unit (excluding MONSTERS and VEHICLES) that controls an objective marker: that objective marker becomes secured for you.",
+  "bearers-of-his-light-emissaries-imperatus-adeptus-custodes": "Fight phase, when an ADEPTUS CUSTODES unit is selected to fight. Its melee attacks ignore modifiers to the Hit roll and the Wound roll.",
+  "slayers-of-nightmares-emissaries-imperatus-adeptus-custodes": "Fight phase, when an ADEPTUS CUSTODES unit is selected to fight. Its melee attacks against units with a higher Toughness than their Strength add 1 to the Wound roll.",
+  "selfless-service-emissaries-imperatus-adeptus-custodes": "End of your opponent's Charge phase. Target one ADEPTUS CUSTODES unit not within Engagement Range and within 6\" of an enemy unit (VEHICLES only if CHARACTER or WALKER): it can declare a charge against any enemy units within 6\"; a Charge roll above 6 counts as 6.",
+  "grim-responsibility-shadowkeepers-adeptus-custodes": "Fight phase, when an ADEPTUS CUSTODES INFANTRY unit is selected to fight. Its melee attacks have [LETHAL HITS] against CHARACTER and MONSTER units.",
+  "no-escape-shadowkeepers-adeptus-custodes": "2CP. Your opponent's Movement phase, after an enemy unit ends a Fall Back move. One ADEPTUS CUSTODES INFANTRY unit within 6\" of it and not within Engagement Range can declare a charge, targeting only enemy units that Fell Back this phase.",
+  "indomitable-guardians-shadowkeepers-adeptus-custodes": "Your opponent's Fight phase, after an enemy unit has fought. One ADEPTUS CUSTODES unit within range of an objective marker that is eligible to fight gains Fights First and must be the next unit you select to fight.",
+  "inexorable-solar-watch-adeptus-custodes": "Your Movement phase, when an ADEPTUS CUSTODES unit is selected to move. Until the end of the turn, its Move characteristic, Advance rolls and Charge rolls ignore modifiers.",
+  "at-spears-length-solar-watch-adeptus-custodes": "Your Movement phase, when an ADEPTUS CUSTODES unit is selected to Fall Back. It can still shoot this turn.",
+  "gravimetric-grenade-solar-watch-adeptus-custodes": "Start of your opponent's Charge phase. Target one ADEPTUS CUSTODES unit not within Engagement Range: pick one enemy unit within 12\" of and visible to it; it subtracts 1 from its Charge rolls this phase.",
+  "emperors-domain-honoured-companions-adeptus-custodes": "Fight phase, when a TRUSTED SENTINEL unit is selected to consolidate. It can use the objective consolidation option regardless of its before-moving requirements.",
+  "avenge-the-fallen-honoured-companions-adeptus-custodes": "Fight phase, when a TRUSTED SENTINEL unit below its Starting Strength is selected to fight. Add 2 to the Attacks of melee weapons of its non-CHARACTER models.",
+  "swift-as-the-eagle-honoured-companions-adeptus-custodes": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a TRUSTED SENTINEL unit not within Engagement Range. Your unit can make a Normal move of up to D3+3\".",
+  "gilded-champion-auric-champions-adeptus-custodes": "Any phase, after an ADEPTUS CUSTODES CHARACTER model uses a once-per-battle datasheet ability. It can use that ability one more time (not in the same phase); once per model per battle.",
+  "duty-unto-death-auric-champions-adeptus-custodes": "Fight phase, after an enemy unit selects an ADEPTUS CUSTODES unit as a target. Each time a model in your unit that has not fought is destroyed, roll one D6 (add 1 for CHARACTERS): on a 3+ it is not removed until your unit has fought or the phase ends.",
+  "vigil-unending-lions-of-the-emperor-adeptus-custodes": "2CP. Your opponent's Shooting or Fight phase, after an enemy unit selects an ADEPTUS CUSTODES TERMINATOR unit as a target. Until that enemy unit has attacked, subtract 1 from the Damage of its attacks.",
+  "unleash-the-lions-lions-of-the-emperor-adeptus-custodes": "Your Command phase. Target one ADEPTUS CUSTODES TERMINATOR unit of 2 or more models: split it into single-model units, each with a Starting Strength of 1.",
+  "fury-of-the-emperor-lions-of-the-emperor-adeptus-custodes": "Your Charge phase, when an ADEPTUS CUSTODES TERMINATOR unit that made an ingress move this turn declares a charge. Add 2 to its Charge roll.",
+  "honoured-interred-might-of-the-moritoi-adeptus-custodes": "Your Shooting or Fight phase. Target one ADEPTUS CUSTODES DREADNOUGHT unit: friendly ADEPTUS CUSTODES units within 6\" of it can re-roll Hit rolls of 1 until the end of the phase.",
+  "unceasing-onslaught-might-of-the-moritoi-adeptus-custodes": "Your Movement phase, after an ADEPTUS CUSTODES DREADNOUGHT unit ends an Advance move. Its ranged attacks have [ASSAULT] until the end of the turn, and it can still declare a charge.",
+  "unstoppable-momentum-might-of-the-moritoi-adeptus-custodes": "Your Movement or Charge phase, when an ADEPTUS CUSTODES DREADNOUGHT unit is selected to move or declare a charge. It has MOBILE until the end of the phase.",
+  "victory-before-death-grav-assault-force-adeptus-custodes": "Any phase, when a GRAV-ASSAULT unit within range of an objective marker is destroyed. One objective marker it controlled with no enemy units (excluding AIRCRAFT) in range becomes secured for you.",
+  "advanced-stabilisers-grav-assault-force-adeptus-custodes": "Your Shooting phase, when a GRAV-ASSAULT unit is selected to shoot. Its ranged attacks have [ASSAULT].",
+  "inevitable-annihilation-grav-assault-force-adeptus-custodes": "Your Shooting phase, when a GRAV-ASSAULT unit is selected to shoot. Its attacks ignore modifiers to BS and the Hit roll.",
+  "anathema-blademastery-null-maiden-vigil-adeptus-custodes": "Fight phase, when a VIGILATOR SQUAD is selected to fight. Its attacks gain your choice of [SUSTAINED HITS 1] or [LETHAL HITS].",
+  "psy-chaff-volley-null-maiden-vigil-adeptus-custodes": "Your Shooting phase, after a PROSECUTOR SQUAD has shot. One enemy unit hit is prosecuted until the end of the turn: attacks against it improve their Armour Penetration by 1.",
+  "purgation-sweep-null-maiden-vigil-adeptus-custodes": "Your Shooting phase, when a WITCHSEEKER SQUAD is selected to shoot. Add 1 to the Attacks of its [TORRENT] weapons, or 2 against PSYKER or Battle-shocked units."
+ },
+ "units": {
+  "trajann-valoris": {
+   "Captain-General": "Friendly ADEPTUS CUSTODES units (excluding MONSTER and VEHICLE units) within 6\" of this model can re-roll Hit rolls of 1 and Wound rolls of 1.",
+   "Moment Shackle": "Once per battle, at the start of any phase, pick one until the end of the phase: add 3 to the Attacks of the Watcher's Axe, or this model has a 3+ invulnerable save.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord."
+  },
+  "blade-champion": {
+   "Swift Onslaught": "This unit can re-roll Advance and Charge rolls.",
+   "Sword of the Throne": "At the start of the first battle round, pick one enemy unit as this model's mark: its attacks against that unit add 1 to the Wound roll. When the mark is destroyed, pick a new one."
+  },
+  "knight-centura": {
+   "Seeker's Instincts": "Add 2\" to this unit's Move, and it can re-roll Advance and Charge rolls.",
+   "Corner the Quarry": "When an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of this unit Falls Back, it must make a desperate escape, subtracting 1 from those rolls if it is Battle-shocked."
+  },
+  "shield-captain": {
+   "Master of Ka'tahs": "Once per battle round, if this unit is not readied, it becomes readied.",
+   "Vengeful Surge": "Once per battle, in your opponent's Shooting phase, after an enemy unit has shot, if a model in this unit lost a wound, this unit can make a surge move of up to D6+2\".",
+   "Praesidium Shield": "Subtract 1 from the Damage of attacks allocated to the bearer.",
+   "Master of Ka'tahs (Once per battle round, per unit)": "Once per battle round, if this unit is not readied, it becomes readied.",
+   "Vengeful Surge (Once per battle, per unit)": "Once per battle, in your opponent's Shooting phase, after an enemy unit has shot, if a model in this unit lost a wound, this unit can make a surge move of up to D6+2\"."
+  },
+  "shield-captain-in-allarus-terminator-armour": {
+   "Master of Ka'tahs": "Once per battle round, if this unit is not readied, it becomes readied.",
+   "Archeotech Teleport-shunter": "Once per battle, in your Movement phase, if this unit is not within Engagement Range and has not been selected to move, it can be placed into Strategic Reserves and must make an ingress move this phase.",
+   "Archeotech Teleport-shunter (Once per battle, per unit)": "Once per battle, in your Movement phase, if this unit is not within Engagement Range and has not been selected to move, it can be placed into Strategic Reserves and must make an ingress move this phase.",
+   "Master of Ka'tahs (Once per battle round, per unit)": "Once per battle round, if this unit is not readied, it becomes readied."
+  },
+  "shield-captain-on-dawneagle-jetbike": {
+   "Master of Ka'tahs": "Once per battle round, if this unit is not readied, it becomes readied.",
+   "Sweeping Advance": "Once per battle, at the end of the Fight phase, if this unit was eligible to fight, it can make a Normal move if not within Engagement Range, or a Fall Back move if it is.",
+   "Master of Ka'tahs (Once per battle round, per unit)": "Once per battle round, if this unit is not readied, it becomes readied."
+  },
+  "custodian-guard-sodality": {
+   "Impenetrable Defence": "This unit's attacks against units other than MONSTERS and VEHICLES have [SUSTAINED HITS 1] while this unit or its target is within range of an objective marker.",
+   "Vexilla": "Add 1 to the Objective Control of models in the bearer's unit, and that unit ignores modifiers to its Leadership."
+  },
+  "sentinel-guard-sodality": {
+   "Stand Vigil": "This unit's attacks against units other than MONSTERS and VEHICLES have [LETHAL HITS] while this unit or its target is within range of an objective marker.",
+   "Praesidium Shield": "Subtract 1 from the Wound roll of attacks against the bearer's unit whose Strength is greater than its Toughness.",
+   "Vexilla": "Add 1 to the Objective Control of models in the bearer's unit, and that unit ignores modifiers to its Leadership."
+  },
+  "anathema-psykana-rhino": {
+   "Assault Vehicle": "In your Movement phase, when this model ends an Advance move, units embarked in it can make a shock disembark move."
+  },
+  "ares-gunship": {
+   "Infernus Firebombs": "At the end of your opponent's Fight phase, pick one enemy unit (excluding AIRCRAFT and units with Lone Operative) within 24\" of and visible to this model: until the end of your next turn, ranged attacks against it have [IGNORES COVER]; also roll one D6 per model in it, and each 6 inflicts 1 mortal wound (max 6)."
+  },
+  "allarus-custodians": {
+   "Slayer of Tyrants": "This unit's melee attacks against units with a higher Toughness than it add 1 to the Wound roll.",
+   "Vexilla": "Add 1 to the Objective Control of models in the bearer's unit, and that unit ignores modifiers to its Leadership."
+  },
+  "aquilon-terminators-with-solarite-power-gauntlets": {
+   "Dread Foe": "This unit's melee attacks against units other than MONSTERS and VEHICLES improve their Armour Penetration by 1."
+  },
+  "aquilon-terminators-with-solarite-power-talons": {
+   "Reap a Terrible Tally": "This unit's attacks against INFANTRY units can re-roll Hit rolls of 1 and Wound rolls of 1."
+  },
+  "custodian-wardens": {
+   "Living Fortress": "Worsen the Armour Penetration of attacks that target this unit by 1.",
+   "Vexilla": "Add 1 to the Objective Control of models in the bearer's unit, and that unit ignores modifiers to its Leadership."
+  },
+  "prosecutor-squad": {
+   "Purity of Execution": "In your Shooting phase, pick one enemy unit within 18\" of and visible to this unit: it is detected, adding 3\" to its detection range while detected."
+  },
+  "venatari-with-kinetic-destroyers": {
+   "Take Wing": "At the end of your opponent's Fight phase, if this unit is not within Engagement Range, you can place it into Strategic Reserves.",
+   "Neutronium Cascade Mine": "Once per battle, at the start of any phase, pick one enemy unit within 3\" and roll one D6: on a 2+ it suffers D3 mortal wounds (2D3 if it is a MONSTER or VEHICLE).",
+   "Strike from the Skies": "In your Shooting phase, if this unit made an ingress move this turn, its ranged attacks can re-roll the Hit roll.",
+   "Neutronium Cascade Mine (Once per battle, per unit)": "Once per battle, at the start of any phase, pick one enemy unit within 3\" and roll one D6: on a 2+ it suffers D3 mortal wounds (2D3 if it is a MONSTER or VEHICLE)."
+  },
+  "venatari-with-verutum-lances": {
+   "Take Wing": "At the end of your opponent's Fight phase, if this unit is not within Engagement Range, you can place it into Strategic Reserves.",
+   "Neutronium Cascade Mine": "Once per battle, at the start of any phase, pick one enemy unit within 3\" and roll one D6: on a 2+ it suffers D3 mortal wounds (2D3 if it is a MONSTER or VEHICLE).",
+   "Swift Ruin": "Once per phase, this unit can be targeted with Rapid Ingress even if another unit was already targeted with it this phase; that use costs 1CP less.",
+   "Neutronium Cascade Mine (Once per battle, per unit)": "Once per battle, at the start of any phase, pick one enemy unit within 3\" and roll one D6: on a 2+ it suffers D3 mortal wounds (2D3 if it is a MONSTER or VEHICLE).",
+   "Swift Ruin (Once per phase, per army)": "Once per phase, this unit can be targeted with Rapid Ingress even if another unit was already targeted with it this phase; that use costs 1CP less."
+  },
+  "vigilator-squad": {
+   "Deft Parry": "Subtract 1 from the Hit roll of melee attacks that target this unit."
+  },
+  "witchseeker-squad": {
+   "Sanctified Flames": "In your Shooting phase, after this unit has shot, pick one enemy unit hit: it must take a Battle-shock test, subtracting 1 if it is a PSYKER unit."
+  },
+  "gyrfalcon-jetbike-sodality": {
+   "Death Blow": "If this unit made a Charge move this turn, its melee attacks improve their Armour Penetration by 1."
+  },
+  "vertus-praetors": {
+   "Quicksilver Execution": "If this unit made a Charge move this turn, its melee attacks have [SUSTAINED HITS 1]."
+  },
+  "coronus-grav-carrier": {
+   "Repulsor Suspensor Technology": "Once per phase, in your opponent's Shooting phase, after an enemy unit has shot, if this unit is not within Engagement Range and lost a wound, it can make a Normal move of up to D6\".",
+   "Assault Vehicle": "In your Movement phase, when this model ends an Advance move, units embarked in it can make a shock disembark move.",
+   "Repulsor Suspensor Technology (Once per phase, per unit)": "Once per phase, in your opponent's Shooting phase, after an enemy unit has shot, if this unit is not within Engagement Range and lost a wound, it can make a Normal move of up to D6\"."
+  },
+  "orion-assault-dropship": {
+   "Assault Dropship": "In your Movement phase, an ADEPTUS CUSTODES unit that disembarks from this model and then Advances can still declare a charge."
+  },
+  "caladius-annihilator-grav-tank": {
+   "Advanced Firepower": "This model's ranged attacks against MONSTER or VEHICLE units can re-roll one Hit roll, one Wound roll and one Damage roll."
+  },
+  "caladius-grav-tank": {
+   "Destructor Optics": "This model's ranged attacks against units other than MONSTERS and VEHICLES improve their Armour Penetration by 1."
+  },
+  "pallas-grav-attack": {
+   "Mobile Hunter": "In your Shooting phase, after this model has shot, it can make a Normal move of up to D6\"; if it does, it cannot declare a charge this turn."
+  },
+  "contemptor-achillus-dreadnought": {
+   "Unyielding Ancient": "Subtract 1 from the Wound roll of attacks against this unit whose Strength is greater than its Toughness."
+  },
+  "contemptor-galatus-dreadnought": {
+   "Unyielding Ancient": "Subtract 1 from the Wound roll of attacks against this unit whose Strength is greater than its Toughness."
+  },
+  "telemon-heavy-dreadnought": {
+   "Guardian Eternal": "Subtract 1 from the Damage of ranged attacks that target this unit."
+  }
+ }
+}

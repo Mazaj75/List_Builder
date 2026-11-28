@@ -1,0 +1,428 @@
+{
+ "modifiers": [
+  {
+   "rule": "Bestial Prophet",
+   "from": [
+    "tzaangor-shaman"
+   ],
+   "when": "leading",
+   "ranged": {
+    "BS": 1
+   },
+   "melee": {
+    "WS": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Empyric Guidance (Psychic)",
+   "from": [
+    "sorcerer",
+    "sorcerer-in-terminator-armour"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "lethal hits"
+   ],
+   "meleeKeywords": [
+    "lethal hits"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Malefic Maelstrom (Psychic)",
+   "from": [
+    "infernal-master"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Arcane Shield (Psychic)",
+   "from": [
+    "exalted-sorcerer"
+   ],
+   "when": "leading",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Icon of Flame",
+   "from": [
+    "rubric-marines"
+   ],
+   "gear": "Icon of Flame",
+   "target": "self",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Ensorcelled Animus",
+   "detachment": "sekhetar-cohort",
+   "keywords": [
+    "SEKHETAR ROBOTS"
+   ],
+   "rangedKeywords": [
+    "psychic"
+   ],
+   "meleeKeywords": [
+    "psychic"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Eldritch Vortex of E'Taph",
+   "enhancement": "eldritch-vortex-of-etaph-grand-coven-thousand-sons",
+   "target": "self",
+   "ranged": {
+    "S": 1
+   },
+   "melee": {
+    "S": 1
+   },
+   "weaponKw": "psychic",
+   "auto": true
+  },
+  {
+   "rule": "Eldritch Vortex of E'Taph",
+   "enhancement": "eldritch-vortex-of-etaph-grand-coven-thousand-sons",
+   "target": "self",
+   "ranged": {
+    "D": 1
+   },
+   "melee": {
+    "D": 1
+   },
+   "weaponKw": "psychic",
+   "auto": true
+  },
+  {
+   "rule": "Bray Lord",
+   "enhancement": "bray-lord-warpmeld-pact-thousand-sons",
+   "target": "self",
+   "addRule": [
+    "Scouts 6\""
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Flowing Flesh",
+   "enhancement": "flowing-flesh-warpmeld-pact-thousand-sons",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 4+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Flowing Flesh",
+   "enhancement": "flowing-flesh-warpmeld-pact-thousand-sons",
+   "target": "self",
+   "set": {
+    "W": "5"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Lord of the Rubricae",
+   "enhancement": "lord-of-the-rubricae-rubricae-phalanx-thousand-sons",
+   "when": "leading",
+   "keywords": [
+    "RUBRICAE"
+   ],
+   "ranged": {
+    "BS": 1
+   },
+   "melee": {
+    "WS": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Stave Abominus",
+   "enhancement": "stave-abominus-rubricae-phalanx-thousand-sons",
+   "target": "self",
+   "meleeKeywords": [
+    "sustained hits D3",
+    "devastating wounds"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Thicket of Bladed Bone (Upgrade)",
+   "enhancement": "thicket-of-bladed-bone-upgrade-servants-of-change-thousand-sons",
+   "melee": {
+    "AP": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Thicket of Bladed Bone (Upgrade)",
+   "enhancement": "thicket-of-bladed-bone-upgrade-servants-of-change-thousand-sons",
+   "meleeKeywords": [
+    "cleave 1"
+   ],
+   "auto": true
+  }
+ ],
+ "army": {
+  "Cabal of Sorcerers": "At the start of your Shooting phase, models with this ability can attempt Rituals. Pick one such model that has not attempted a Ritual this turn and a Ritual no model in your army has attempted this turn, then roll 2D6 for a Psychic test. You can Channel the Warp by rolling an extra D6; if any doubles or triples are rolled, that model's unit suffers D3 mortal wounds. If the model survives, the dice total is the result; if it equals or beats the Ritual's Warp Charge, the Ritual is manifested.",
+  "Pact of Sorcery": "Unless a rule says otherwise, you cannot select SCINTILLATING LEGIONS as your Army Faction."
+ },
+ "abilities": {
+  "Lord of Forbidden Lore": "THOUSAND SONS model only. When the bearer manifests a Ritual, add 6\" to that Ritual's range.",
+  "Incandaeum": "EXALTED SORCERER model only. Once per battle, the bearer can attempt Doombolt even if another model in your army already attempted it this phase.",
+  "Umbralefic Crystal": "THOUSAND SONS model only. Once per battle, in your Command phase, if the bearer's unit is not within Engagement Range, place it into Strategic Reserves; it has Deep Strike until the start of your next Shooting phase and must make an ingress move in your next Movement phase (even in your first turn).",
+  "Eldritch Vortex of E'Taph": "THOUSAND SONS model only. Add 1 to the Strength and Damage of the bearer's [PSYCHIC] weapons.",
+  "Nethershriek Mind-Eater": "THOUSAND SONS or LORD OF CHANGE model only. At the start of your Shooting phase, pick one enemy unit within 12\" of and visible to the bearer: it must take a Battle-shock test, and if it fails it suffers 3 mortal wounds.",
+  "Diabolic Savant": "THOUSAND SONS INFANTRY model only. While the bearer is within 6\" of a friendly SCINTILLATING LEGIONS unit, add 1 to its Psychic test result when it Channels the Warp.",
+  "Duplicitous Malediction": "THOUSAND SONS or LORD OF CHANGE model only. After both armies have deployed, redeploy up to three THOUSAND SONS units, placing them into Strategic Reserves if you wish regardless of limits.",
+  "Tome of True Names": "THOUSAND SONS INFANTRY model only. Once per battle, at the start of any phase, the bearer has a 2+ invulnerable save until the end of that phase.",
+  "Warpmeld Dagger": "TZAANGOR SHAMAN model only. Before working out a Psychic test result, the bearer can suffer D3 mortal wounds; if it survives, add 1 to the result for each mortal wound suffered.",
+  "Diamond of Distortion": "TZAANGOR SHAMAN model only. While the bearer is leading a unit, subtract 1 from the Hit roll of attacks that target that unit.",
+  "Bray Lord": "SORCERER or INFERNAL MASTER model only (TZAANGORS Leader). The bearer has Scouts 6\".",
+  "Flowing Flesh": "TZAANGOR SHAMAN model only. The bearer has Feel No Pain 4+ and a Wounds characteristic of 5.",
+  "Risen Rubricae": "THOUSAND SONS model only. At the start of the Declare Battle Formations step, pick two RUBRICAE BATTLELINE units or one other RUBRICAE unit: their models have Infiltrators.",
+  "Arcane Thralls (Aura)": "THOUSAND SONS model only. Friendly RUBRICAE units within 9\" of the bearer can re-roll Battle-shock tests.",
+  "Lord of the Rubricae": "THOUSAND SONS model only. While the bearer is leading a unit, RUBRICAE models in it add 1 to the Hit roll.",
+  "Stave Abominus": "THOUSAND SONS INFANTRY model only. The bearer's melee weapons have [SUSTAINED HITS D3] and [DEVASTATING WOUNDS].",
+  "Warp Syphon": "THOUSAND SONS model only. While the bearer is within 6\" of a friendly THOUSAND SONS VEHICLE unit, when it Channels the Warp it can have one such VEHICLE suffer 1 mortal wound to re-roll the extra D6.",
+  "Perplexing Cloak": "THOUSAND SONS INFANTRY model only. While the bearer is within 3\" of a friendly THOUSAND SONS VEHICLE unit, it has Lone Operative.",
+  "Biomechanical Mutation": "THOUSAND SONS model only. In your Command phase, one friendly THOUSAND SONS VEHICLE model within 6\" of the bearer regains up to D3 lost wounds.",
+  "Warp-Cursed Runemaster": "THOUSAND SONS model only. While the bearer is within 6\" of a friendly THOUSAND SONS VEHICLE unit, add 6\" to the range of each Ritual it manifests.",
+  "Eruption of Vitality": "THOUSAND SONS PSYKER INFANTRY or MOUNTED model only. Once per battle, when the bearer is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up near where it was destroyed, not within Engagement Range, as its own unit with 3 wounds remaining.",
+  "Curse of Life": "THOUSAND SONS PSYKER INFANTRY or MOUNTED model only. When the bearer regains wounds from Sorcerous Invigoration, add 3 to the number regained.",
+  "Walking Rampart": "SORCERER or EXALTED SORCERER model only. In your Movement phase, at the start or end of the bearer's unit's move, one friendly SEKHETAR ROBOTS unit within 3\" regains up to D3+1 lost wounds. While within 3\" of a friendly SEKHETAR ROBOTS unit, the bearer has Lone Operative.",
+  "Occulus Infernum": "SORCERER or EXALTED SORCERER model only. In your Movement phase, at the start or end of the bearer's unit's move, pick one friendly SEKHETAR ROBOTS unit within 6\": improve the BS of its ranged attacks by 1 until the start of your next turn.",
+  "Unravelled Fates": "TZAANGOR SHAMAN model only. In your Movement phase, at the start or end of the bearer's unit's move, one Battle-shocked friendly MUTANT unit within 6\" is no longer Battle-shocked.",
+  "Thicket of Bladed Bone (Upgrade)": "SPAWN unit only. This unit's melee attacks improve their Armour Penetration by 1 and have [CLEAVE 1].",
+  "Arcane Might": "THOUSAND SONS model only. Add 1 to the Strength of [PSYCHIC] weapons in the bearer's unit (2 while it is wholly within your Flow of Magic).",
+  "Empowered Manifestation": "THOUSAND SONS model only. While the bearer's unit is wholly within your Flow of Magic, add 6\" to the range of the bearer's psychic abilities (including Rituals), and re-roll Hazardous tests for [PSYCHIC] weapons in the unit.",
+  "Empyric Onslaught": "THOUSAND SONS model only. While the bearer's unit is wholly within your Flow of Magic, add 3 to the Attacks of the bearer's ranged [PSYCHIC] weapons.",
+  "Noctilith Mantle": "THOUSAND SONS model only. The bearer's unit is always wholly within your Flow of Magic, but models in it cannot use Rituals."
+ },
+ "detachments": {
+  "thousand-sons.grand-coven": {
+   "Kindred Sorcery": "In your Command phase, pick one effect (each once per battle) until the start of your next Command phase: Imbued Manifestation (add 6\" to the Range of [PSYCHIC] ranged weapons of THOUSAND SONS models), Psychic Maelstrom (add 1 to the Wound roll of THOUSAND SONS [PSYCHIC] attacks) or Wrath of the Immaterium (those [PSYCHIC] weapons have [DEVASTATING WOUNDS])."
+  },
+  "thousand-sons.changehost-of-deceit": {
+   "Infernal Pacts": "SCINTILLATING LEGIONS units have Daemonic Illusions: while a friendly THOUSAND SONS PSYKER unit is within 6\" and visible, they have a 4+ invulnerable save against ranged attacks. THOUSAND SONS units have Mortal Sorcery: while a friendly SCINTILLATING LEGIONS PSYKER unit is within 6\" and visible, they have Cabal of Sorcerers. You can include SCINTILLATING LEGIONS units up to 500 (Incursion), 1000 (Strike Force) or 1500 (Onslaught) points; none of them can be your Warlord."
+  },
+  "thousand-sons.warpmeld-pact": {
+   "Warpmeld Sacrifice": "When an enemy unit targets a TZEENTCH MUTANT INFANTRY or MOUNTED unit, that unit can make a Warpmeld Sacrifice: until the end of the phase, attacks against it subtract 1 from the Wound roll, and at the end of the phase it suffers D3 mortal wounds. When such a unit is selected to shoot or fight, it can make a Warpmeld Sacrifice: until the end of the phase its attacks add 1 to the Wound roll, and at the end of the phase it suffers D3 mortal wounds. TZAANGORS units have BATTLELINE, and while not Battle-shocked add 1 to the Objective Control of their TZAANGOR models."
+  },
+  "thousand-sons.rubricae-phalanx": {
+   "All is Dust": "When an attack with an unmodified Damage of 1 is allocated to a RUBRICAE model from your army, add 1 to the armour saving throw against it."
+  },
+  "thousand-sons.warpforged-cabal": {
+   "Warpfire Infusion": "When a THOUSAND SONS VEHICLE unit is selected to shoot or fight, if it is within 6\" of a friendly THOUSAND SONS PSYKER model, you can re-roll one Hit roll, one Wound roll and one Damage roll; otherwise one Hit roll, one Wound roll or one Damage roll. A THOUSAND SONS VEHICLE with Deadly Demise destroyed within 6\" of a friendly THOUSAND SONS PSYKER inflicts its mortal wounds on a 5+ instead of a 6."
+  },
+  "thousand-sons.ritual-of-regeneration": {
+   "Sorcerous Invigoration": "Once per turn, when a friendly THOUSAND SONS PSYKER unit (excluding MONSTERS) manifests a Ritual, it regains up to D3 lost wounds."
+  },
+  "thousand-sons.sekhetar-cohort": {
+   "Ensorcelled Animus": "Attacks made by friendly SEKHETAR ROBOTS units have [PSYCHIC]. While a friendly SEKHETAR ROBOTS unit is within 12\" of a friendly THOUSAND SONS PSYKER unit, that PSYKER unit's melee attacks improve their WS by 1."
+  },
+  "thousand-sons.servants-of-change": {
+   "All-Seeing Mutant Hordes": "Friendly TZAANGORS units have BATTLELINE. In your Shooting phase, while a friendly MUTANT unit is shooting, add 6\" to the detection range of enemy units."
+  },
+  "thousand-sons.hexwarp-thrallband": {
+   "Flow of Magic": "Your deployment zone is always within your army's Flow of Magic; at the start of any phase, No Man's Land and your opponent's deployment zone are too, until the end of the phase, if you control at least half the objective markers in them. When a THOUSAND SONS model makes a psychic attack, re-roll a Wound roll of 1; if it is wholly within your Flow of Magic, add 1 to the Wound roll instead."
+  }
+ },
+ "stratagems": {
+  "psychic-dominion-grand-coven-thousand-sons": "Any phase, after an enemy unit selects a THOUSAND SONS unit as a target. Until the end of the phase, [PSYCHIC] attacks against it have [HAZARDOUS], and its models have Feel No Pain 4+ against psychic attacks.",
+  "destined-by-fate-grand-coven-thousand-sons": "Any phase, just after a saving throw is failed for a THOUSAND SONS PSYKER model. Change that attack's Damage to 0.",
+  "egotistical-power-grand-coven-thousand-sons": "Your Command phase. Target one THOUSAND SONS PSYKER unit: pick Imbued Manifestation, Psychic Maelstrom or Wrath of the Immaterium; until your next Command phase it applies to that unit instead, even if already used this battle.",
+  "desecration-of-worlds-grand-coven-thousand-sons": "Your Command phase. Target one THOUSAND SONS PSYKER unit within range of an objective marker you control: it remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+  "arcane-focus-grand-coven-thousand-sons": "Your Shooting phase, just after a THOUSAND SONS model that Channelled the Warp takes a Psychic test. Re-roll all the dice for that test, including the Channel the Warp die.",
+  "devastating-sorcery-grand-coven-thousand-sons": "2CP. Your Shooting phase. Target one THOUSAND SONS PSYKER unit that has not shot: until the end of the phase, add 9\" to the Range of its [PSYCHIC] weapons, and those attacks can re-roll the Hit roll and the Wound roll.",
+  "sulphurous-veil-changehost-of-deceit-thousand-sons": "Your opponent's Shooting or Fight phase, after an enemy unit selects a THOUSAND SONS or SCINTILLATING LEGIONS unit as a target. Subtract 1 from the Hit roll of attacks against it until the end of the phase.",
+  "deceptive-glamour-changehost-of-deceit-thousand-sons": "2CP. Start of the Fight phase. Target one THOUSAND SONS unit: until the end of the phase, enemy models within Engagement Range can only target it if no SCINTILLATING LEGIONS unit is an eligible target.",
+  "ethereal-phantasm-changehost-of-deceit-thousand-sons": "Your opponent's Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move. Target one SCINTILLATING LEGIONS unit within 8\" of it and not within Engagement Range: it can make a Normal move of up to D6\" (6\" if wholly within 6\" of a friendly THOUSAND SONS unit).",
+  "fractal-disjunction-changehost-of-deceit-thousand-sons": "Your opponent's Shooting phase, after an enemy unit selects a SCINTILLATING LEGIONS unit (excluding MONSTERS) as a target. Until the end of the phase, it can only be targeted by ranged attacks from within 18\".",
+  "chronosorcerous-bleed-changehost-of-deceit-thousand-sons": "Start of your opponent's Charge phase. Target one THOUSAND SONS PSYKER or SCINTILLATING LEGIONS unit not within Engagement Range: pick one enemy unit within 12\" of and visible to it; it subtracts 1 from its Charge rolls.",
+  "glimmershift-portal-changehost-of-deceit-thousand-sons": "End of your opponent's Fight phase. Target up to two SCINTILLATING LEGIONS units (excluding MONSTERS) or one SCINTILLATING LEGIONS MONSTER, more than 6\" horizontally from enemy units: place them into Strategic Reserves.",
+  "gift-of-change-warpmeld-pact-thousand-sons": "Any phase, just after a THOUSAND SONS CHARACTER model (excluding MONSTERS) is destroyed. At the end of the phase, add a TZEENTCH CHAOS SPAWN unit of one model to your army near where it was destroyed, not within Engagement Range. Once per battle round.",
+  "warped-vicissitude-warpmeld-pact-thousand-sons": "Your opponent's Shooting or Fight phase, after an enemy unit selects a TZAANGORS unit as a target. Its models have a 4+ invulnerable save until the end of the phase.",
+  "deranged-ferocity-warpmeld-pact-thousand-sons": "Fight phase, when a TZEENTCH MUTANT unit is selected to fight. Until the end of the phase, it can pile in and consolidate up to 6\", and models within 3\" of enemy units can fight, targeting enemy units within 3\" that are within Engagement Range of the unit.",
+  "blessed-transmutations-warpmeld-pact-thousand-sons": "Your Command phase. Target one THOUSAND SONS PSYKER model and one friendly TZAANGORS unit below Starting Strength within 12\" of it: return up to D3+1 destroyed non-CHARACTER models to that unit.",
+  "touched-by-tzeentch-warpmeld-pact-thousand-sons": "Start of your Movement phase. Target one TZEENTCH MUTANT unit: until the end of the turn, it can shoot or declare a charge in a turn in which it Advanced.",
+  "twisted-mirage-warpmeld-pact-thousand-sons": "Reinforcements step of your Movement phase. Target one TZEENTCH MUTANT unit arriving from Strategic Reserves: set it up more than 6\" (8\" for MONSTERS) horizontally from all enemy units; it cannot declare a charge this turn.",
+  "ardent-automata-rubricae-phalanx-thousand-sons": "Your Movement phase, after a RUBRICAE unit Falls Back. It can still shoot and declare a charge this turn.",
+  "inexorable-advance-rubricae-phalanx-thousand-sons": "Your Movement phase. Target one RUBRICAE unit: until the end of the turn, it ignores modifiers to its Move and Advance rolls, and its ranged weapons have [ASSAULT].",
+  "infernal-fusillade-rubricae-phalanx-thousand-sons": "Your Shooting phase. Target one THOUSAND SONS PSYKER unit that has not shot: its inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons have [PSYCHIC] until the end of the phase.",
+  "revenge-of-the-rubricae-rubricae-phalanx-thousand-sons": "Your opponent's Shooting phase, just after a THOUSAND SONS PSYKER model is destroyed. Target one RUBRICAE unit that was within 6\" of it: after the attacking unit has shot, your unit can shoot as if it were your Shooting phase, but only at that enemy unit.",
+  "implacable-guardians-rubricae-phalanx-thousand-sons": "2CP. Your opponent's Shooting phase, after an enemy unit selects a RUBRIC MARINES PSYKER unit as a target. Subtract 1 from the Damage of attacks allocated to non-PSYKER models in it until the end of the phase.",
+  "unwavering-phalanx-rubricae-phalanx-thousand-sons": "Your opponent's Charge phase, after an enemy unit ends a Charge move. Target one RUBRIC MARINES unit within Engagement Range of it: until the end of the turn, subtract 1 from the Wound roll of attacks against it whose Strength is greater than its Toughness.",
+  "hex-marked-armour-warpforged-cabal-thousand-sons": "Your opponent's Shooting or Fight phase, after an enemy unit selects a THOUSAND SONS VEHICLE unit as a target. Until that enemy unit has attacked, worsen the Armour Penetration of its attacks by 1.",
+  "mutate-landscape-warpforged-cabal-thousand-sons": "Your Command phase. Target one THOUSAND SONS PSYKER unit within range of an objective marker you control: it is mutated and remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase; while it is, enemy units that end a move within range of it roll one D6, suffering D3 mortal wounds on a 4+.",
+  "cyberspirit-machinations-warpforged-cabal-thousand-sons": "Your Movement phase, after a THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit Falls Back. It can still shoot and declare a charge this turn.",
+  "malevolent-animus-warpforged-cabal-thousand-sons": "Your Command phase. Target one THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit: until your next Command phase, it can ignore modifiers to its characteristics, its weapons' WS and BS, and any roll or test made for it (except saving throws).",
+  "ensorcelled-infusion-warpforged-cabal-thousand-sons": "2CP. Your Shooting phase. Target one THOUSAND SONS VEHICLE unit within 6\" of a friendly THOUSAND SONS PSYKER unit that has not shot: its ranged weapons have [PSYCHIC] and add 1 to the Wound roll until the end of the phase.",
+  "warpflame-gargoyles-warpforged-cabal-thousand-sons": "Your opponent's Charge phase, after an enemy unit ends a Charge move. Target one THOUSAND SONS VEHICLE unit within Engagement Range of it: roll six D6; each 5+ inflicts 1 mortal wound, then that unit must take a Battle-shock test.",
+  "relentless-rebirth-ritual-of-regeneration-thousand-sons": "Any phase, when a THOUSAND SONS PSYKER INFANTRY or MOUNTED unit suffers a mortal wound. It has Feel No Pain 5+ against mortal wounds until the end of the phase.",
+  "mutagenic-magicks-ritual-of-regeneration-thousand-sons": "Start of the Fight phase. Target one THOUSAND SONS PSYKER unit within Engagement Range: pick one enemy unit within Engagement Range of it and roll six D6; each 4+ inflicts 1 mortal wound.",
+  "multitudinous-limbs-ritual-of-regeneration-thousand-sons": "Your Movement phase, when a THOUSAND SONS PSYKER INFANTRY or MOUNTED unit Advances or Falls Back. It can still start an action this turn.",
+  "arcane-venting-sekhetar-cohort-thousand-sons": "End of your Movement phase. Target one SEKHETAR ROBOTS unit: pick one objective marker it controls; it becomes secured for you.",
+  "ectoplasmic-extrusion-sekhetar-cohort-thousand-sons": "Your Shooting phase, when a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit starts an action. That action does not stop it from shooting.",
+  "warp-fields-sekhetar-cohort-thousand-sons": "Your opponent's Shooting phase, after an enemy unit selects a SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit as a target. Subtract 1 from the Wound roll of ranged attacks against it whose Strength is greater than its Toughness.",
+  "prismatic-displacement-servants-of-change-thousand-sons": "Your Movement phase, when a MUTANT INFANTRY or MOUNTED unit Advances or Falls Back. Its ranged attacks have [ASSAULT] until the end of the turn, and it can still shoot and declare a charge.",
+  "temporal-instability-servants-of-change-thousand-sons": "Your Movement phase, when a MUTANT INFANTRY or MOUNTED unit Advances or Falls Back. It can still start an action this turn.",
+  "the-land-writhes-servants-of-change-thousand-sons": "Your Movement phase, when a MUTANT MONSTER unit is selected to move. It has MOBILE until the end of the phase.",
+  "warding-hex-hexwarp-thrallband-thousand-sons": "Command phase. Target one THOUSAND SONS PSYKER unit within range of an objective marker you control that is wholly within your Flow of Magic: it remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+  "wrath-of-the-doomed-hexwarp-thrallband-thousand-sons": "Fight phase, after an enemy unit selects a THOUSAND SONS unit as a target. Each time a model in it that has not fought is destroyed, roll one D6 (add 1 if your unit is wholly within your Flow of Magic): on a 4+ it is not removed until it has fought.",
+  "strands-of-time-hexwarp-thrallband-thousand-sons": "Your Movement phase, after a THOUSAND SONS PSYKER unit Falls Back. It can still shoot or declare a charge this turn (both if it is wholly within your Flow of Magic).",
+  "through-the-veil-hexwarp-thrallband-thousand-sons": "Start of the Reinforcements step of your Movement phase. Target one RUBRIC MARINES or SCARAB OCCULT TERMINATORS unit in Strategic Reserves: RUBRIC MARINES gain Deep Strike until the end of the phase; SCARAB OCCULT TERMINATORS can be set up using Deep Strike wholly within your Flow of Magic more than 6\" from enemy models, but cannot declare a charge this turn.",
+  "scouring-warpflame-hexwarp-thrallband-thousand-sons": "Your Shooting phase. Target one THOUSAND SONS PSYKER unit wholly within your Flow of Magic that has not shot: its ranged weapons have [IGNORES COVER]; after it shoots, one enemy unit hit cannot have the Benefit of Cover until the end of the phase.",
+  "kaleidoscopic-tempest-hexwarp-thrallband-thousand-sons": "Your opponent's Shooting phase, after an enemy unit selects a THOUSAND SONS PSYKER unit as a target. Your unit has Stealth, and if it is wholly within your Flow of Magic, subtract 3\" from its detection range."
+ },
+ "units": {
+  "kairos-fateweaver": {
+   "One Head Looks Forward": "In your Command phase, if this model is on the battlefield, take a Leadership test: if passed, you gain 1CP.",
+   "One Head Looks Back (Aura)": "Once per turn, when your opponent targets a unit within 12\" of this model with a Stratagem, increase that use's CP cost by 1CP.",
+   "One Head Looks Back": "Once per turn, when your opponent targets a unit within 12\" of this model with a Stratagem, increase that use's CP cost by 1CP."
+  },
+  "magnus-the-red": {
+   "Impossible Form (Psychic)": "Subtract 1 from the Damage of attacks (excluding psychic attacks) allocated to this model.",
+   "Treason of Tzeentch (Psychic)": "At the start of your opponent's Shooting phase, pick one enemy unit within 24\": its ranged weapons have [HAZARDOUS] until the end of the phase.",
+   "Time Flux (Aura, Psychic)": "Add 2\" to the Move of friendly THOUSAND SONS units within 6\" of this model.",
+   "Unearthly Power": "At the start of each battle round, pick one Crimson King ability; this model has it until the next battle round.",
+   "Lord of the Planet of the Sorcerers (Psychic)": "This model can attempt two Rituals per turn instead of one, and adds 2 to each Ritual's Psychic test.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord."
+  },
+  "ahriman": {
+   "Scryer of Fates (Psychic)": "After both armies have deployed, redeploy up to three THOUSAND SONS units, placing them into Strategic Reserves if you wish regardless of limits.",
+   "Arch-Sorcerer of Tzeentch (Psychic)": "Add 1 to this model's Psychic tests for Rituals."
+  },
+  "exalted-sorcerer": {
+   "Arcane Shield (Psychic)": "While this model is leading a unit, models in that unit have a 4+ invulnerable save.",
+   "Rebind Rubricae (Psychic)": "While this model is leading a unit, in your Command phase roll one D6: on a 1 the unit suffers D3 mortal wounds; on a 2-5 return 1 destroyed Bodyguard model; on a 6 return up to 2."
+  },
+  "infernal-master": {
+   "Malefic Maelstrom (Psychic)": "While this model is leading a unit, that unit's weapons have [SUSTAINED HITS 1].",
+   "Glimpse of Eternity (Psychic)": "Once per turn, you can change one Hit roll, Wound roll or saving throw made for this model to an unmodified 6."
+  },
+  "sorcerer": {
+   "Empyric Guidance (Psychic)": "While this model is leading a unit, that unit's weapons have [LETHAL HITS].",
+   "Twisted Sorceries (Psychic)": "Once per battle, in your Shooting or Fight phase, add 3 to the Strength and Attacks of this model's [PSYCHIC] weapons until the end of the phase."
+  },
+  "sorcerer-in-terminator-armour": {
+   "Empyric Guidance (Psychic)": "While this model is leading a unit, that unit's weapons have [LETHAL HITS].",
+   "Marked by Fate (Psychic)": "At the start of your Shooting phase, pick one visible enemy unit: until the end of the phase, attacks against it add 1 to the Hit roll."
+  },
+  "exalted-sorcerer-on-disc-of-tzeentch": {
+   "Illusions of Tzeentch (Psychic)": "While this model is leading a unit, that unit can only be targeted by ranged attacks from within 18\".",
+   "Binding Tendrils (Psychic)": "After this model shoots in your Shooting phase, one enemy INFANTRY unit hit by its Arcane Fire is ensnared until your next turn, subtracting 2\" from its Move and 2 from its Charge rolls."
+  },
+  "tzaangor-shaman": {
+   "Bestial Prophet": "While this model is leading a unit, that unit's attacks add 1 to the Hit roll.",
+   "Sacrificial Blessing": "When this model's unit is selected to shoot or fight, you can destroy one Bodyguard model to add D3 to the Attacks and Strength of this model's [PSYCHIC] weapons until the end of the phase."
+  },
+  "daemon-prince-of-tzeentch": {
+   "Servile Pawns": "While this model is within 3\" of a friendly THOUSAND SONS INFANTRY unit, it has Lone Operative.",
+   "Spirit Snare": "When a friendly model with Cabal of Sorcerers within 9\" is destroyed, pick another such model within 9\" of this one: it adds 1 to its Ritual tests for the rest of the battle (max +2).",
+   "Glamour of Tzeentch (Aura, Psychic)": "Friendly THOUSAND SONS INFANTRY units within 6\" of this model have Stealth."
+  },
+  "daemon-prince-of-tzeentch-with-wings": {
+   "Hunter of Souls": "This model's attacks against CHARACTER units can re-roll Hit rolls of 1 and Wound rolls of 1 (the Hit roll and the Wound roll against PSYKER CHARACTERS); when it destroys a CHARACTER unit, it regains up to D3 lost wounds (3 against PSYKERS).",
+   "Aetherstride (Psychic)": "When this model is set up using Deep Strike in your Movement phase, it can be set up more than 6\" horizontally from all enemy units; its Dark Blessing has [SUSTAINED HITS D3] that turn, but it cannot declare a charge."
+  },
+  "lord-of-change": {
+   "Daemon Lord of Tzeentch (Aura)": "Add 1 to the Strength of ranged attacks made by friendly SCINTILLATING LEGIONS units within 6\" of this model.",
+   "Master of Magicks (Psychic)": "In your Shooting phase, give this model's Bolt of Change your choice of [IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS D3] until the end of the phase.",
+   "Daemon Lord of Tzeentch": "Add 1 to the Strength of ranged attacks made by friendly SCINTILLATING LEGIONS units within 6\" of this model.",
+   "Master of Magicks": "In your Shooting phase, give this model's Bolt of Change your choice of [IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS D3] until the end of the phase."
+  },
+  "blue-horrors": {
+   "Split": "When a Blue Horror is destroyed, after the attacker has finished, if this unit survives, roll one D6: on a 4+ add one Brimstone Horror to it.",
+   "Sullen Malevolence (Aura)": "While this unit contains Blue Horrors, subtract 1 from the Leadership of enemy units within 6\".",
+   "Exploding Horrors": "When this unit is selected to fight, pick one enemy unit within Engagement Range: roll one D6 for each Brimstone Horror; on a 4+ that Brimstone Horror is destroyed and the enemy unit suffers 1 mortal wound.",
+   "Sullen Malevolence": "While this unit contains Blue Horrors, subtract 1 from the Leadership of enemy units within 6\"."
+  },
+  "pink-horrors": {
+   "Split": "When a Pink or Blue Horror is destroyed, after the attacker has finished, if this unit survives, roll one D6: on a 4+ a Pink Horror adds two Blue Horrors and a Blue Horror adds one Brimstone Horror.",
+   "Daemonic Icon": "Models in the bearer's unit have Leadership 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit.",
+   "Horrors Are Pink": "If no Pink Horrors remain, this unit uses the Blue Horrors datasheet; while any remain, the Blue Horrors' Sullen Malevolence and Exploding Horrors do not apply.",
+   "HORRORS ARE PINK. HORRORS ARE BLUE. WHERE ONCE THERE WAS ONE, NOW THERE ARE TWO.": "If no Pink Horrors remain, this unit uses the Blue Horrors datasheet; while any remain, the Blue Horrors' Sullen Malevolence and Exploding Horrors do not apply."
+  },
+  "rubric-marines": {
+   "Bringers of Change": "This unit's ranged attacks can re-roll Wound rolls of 1; against targets within range of an objective marker you do not control, they can re-roll the Wound roll instead.",
+   "Icon of Flame": "Ranged weapons of non-CHARACTER models in the bearer's unit have [IGNORES COVER]."
+  },
+  "chaos-rhino": {
+   "Sorcerous Support": "After this model has shot, pick one enemy unit hit: until the end of the phase, friendly models that disembarked from it this turn add 1 to the Hit roll and the Wound roll of psychic attacks against that unit."
+  },
+  "chaos-spawn": {
+   "Regenerating Monstrosities": "At the start of each player's Command phase, one model in this unit regains up to 3 lost wounds."
+  },
+  "screamers": {
+   "Slashing Dive": "After this unit ends a Normal move in your Movement phase, pick one enemy unit it moved over and roll one D6 per model: each 4+ inflicts 1 mortal wound."
+  },
+  "flamers": {
+   "Bounding Leaps": "This unit can shoot in a turn in which it Fell Back."
+  },
+  "scarab-occult-terminators": {
+   "Rites of Coalescence": "While this unit contains a PSYKER model, subtract 1 from the Wound roll of attacks that target it."
+  },
+  "tzaangors": {
+   "Ambushing Hunters": "At the end of your opponent's turn, if this unit is more than 6\" horizontally from all enemy units, you can place it into Strategic Reserves.",
+   "Brayhorn": "The bearer's unit can re-roll Advance and Charge rolls.",
+   "Herd Banner": "While the bearer's unit is within range of an objective marker you control, improve the Leadership of its models by 1.",
+   "Herd banner": "While the bearer's unit is within range of an objective marker you control, improve the Leadership of its models by 1."
+  },
+  "mutalith-vortex-beast": {
+   "Mutating Vortex": "At the end of your Movement phase, roll one D6 for each enemy unit within 6\": on a 2-3 it suffers 1 mortal wound, on a 4-5 D3, on a 6 D6; each unit affected must take a Battle-shock test.",
+   "Immaterial Flare": "While a friendly THOUSAND SONS PSYKER is within 6\" of this model, add 1 to that model's Psychic test result when it Channels the Warp."
+  },
+  "tzaangor-enlightened": {
+   "Prophesied Doom": "When this unit ends a Charge move, pick one enemy unit within Engagement Range and roll one D6 per model within Engagement Range of it: each 4+ inflicts 1 mortal wound."
+  },
+  "tzaangor-enlightened-with-fatecaster-greatbows": {
+   "Malign Trickery": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and it is not within Engagement Range, it can make a Normal move of up to D6\"."
+  },
+  "chaos-land-raider": {
+   "Assault Ramp": "Units that disembark from this model after it made a Normal move can make an assault disembark move."
+  },
+  "chaos-predator-annihilator": {
+   "Ensorcelled Annihilation": "This model's ranged attacks against a MONSTER or VEHICLE unit hit by a THOUSAND SONS PSYKER's psychic attack this phase can re-roll the Hit roll and the Damage roll."
+  },
+  "chaos-predator-destructor": {
+   "Ensorcelled Destruction": "This model's ranged attacks against a unit (excluding MONSTERS and VEHICLES) hit by a THOUSAND SONS PSYKER's psychic attack this phase add 1 to their Strength and Armour Penetration."
+  },
+  "chaos-vindicator": {
+   "Siege Shield": "Its demolisher cannon can target enemy units within Engagement Range if no other friendly units are within Engagement Range of them, and it ignores the Hit penalty for shooting while within Engagement Range."
+  },
+  "heldrake": {
+   "Flame-wreathed": "After this model ends a Normal move, pick one enemy unit it moved over: until the end of the turn, it cannot have the Benefit of Cover."
+  },
+  "defiler": {
+   "Scuttling Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain, and within Engagement Range but cannot end there; it automatically passes desperate escape tests.",
+   "Destroyer of Futures": "Once per phase, this unit can be targeted with Counter-offensive even if another unit was already targeted with it this phase; that use costs 1CP less."
+  },
+  "forgefiend": {
+   "Blazing Salvoes": "After this model has shot, pick one enemy unit hit: until the start of your next turn it is suppressed, subtracting 1 from the Hit roll of its attacks."
+  },
+  "helbrute": {
+   "Terrifying Assault": "After this model shoots or fights, pick one enemy unit hit: it must take a Battle-shock test, subtracting 1 if it is within 9\" of a friendly THOUSAND SONS PSYKER unit.",
+   "Devoted to Destruction": "If this model is equipped with two melee weapons besides its close combat weapon, add 2 to the Attacks of those weapons."
+  },
+  "maulerfiend": {
+   "Snarling Protector": "This unit can be targeted with Heroic Intervention even if another unit was already targeted this phase, for 1CP less. When it declares a charge while a friendly PSYKER unit within 12\" is within Engagement Range of an enemy, it can re-roll the Charge roll but must end within Engagement Range of an enemy engaged with that PSYKER unit."
+  },
+  "sekhetar-robots": {
+   "Prophetic Sentinels": "Once per turn, when you target this unit with Fire Overwatch or Heroic Intervention, that use costs 1CP less."
+  }
+ }
+}

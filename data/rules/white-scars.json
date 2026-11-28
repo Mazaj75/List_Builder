@@ -1,0 +1,63 @@
+{
+ "modifiers": [
+  {
+   "rule": "For the Khan!",
+   "from": [
+    "korsarro-khan"
+   ],
+   "rangedKeywords": [
+    "assault"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "For the Khan!",
+   "from": [
+    "korsarro-khan"
+   ],
+   "meleeKeywords": [
+    "lance"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Hunter's Eye",
+   "enhancement": "hunters-eye-spearpoint-task-force-white-scars",
+   "rangedKeywords": [
+    "ignores cover",
+    "sustained hits 1"
+   ],
+   "auto": true
+  }
+ ],
+ "army": {},
+ "abilities": {
+  "Stormseer's Wisdom": "ADEPTUS ASTARTES model only. The bearer's unit can re-roll Advance rolls.",
+  "Chogorian Huntmaster (Upgrade)": "ADEPTUS ASTARTES MOUNTED or SPEEDER unit only. When this unit is selected to make an ingress move, treat the current battle round number as one higher.",
+  "Hunter's Eye": "ADEPTUS ASTARTES model only. Ranged attacks made by the bearer's unit have [IGNORES COVER] and [SUSTAINED HITS 1].",
+  "Spearpoint Paragon": "ADEPTUS ASTARTES model only. Add 1 to the Strength and improve the Armour Penetration by 1 of the bearer's melee attacks; if its unit made a Charge move this turn, add 2 and improve by 2 instead."
+ },
+ "detachments": {
+  "white-scars.spearpoint-task-force": {
+   "Storm-swift Onslaught": "You can select the assault and tactical doctrines one additional time each per battle. Add 1 to Advance rolls made for friendly ADEPTUS ASTARTES MOUNTED and SPEEDER units. Friendly SUBODEN KHAN units gain Wrath of the First Khan: at the end of the Fight phase, if it was eligible to fight, it can make a Normal move if not within Engagement Range, or a Fall Back move if it is."
+  }
+ },
+ "stratagems": {
+  "mobile-lethality-spearpoint-task-force-white-scars": "Your Movement phase, when a friendly ADEPTUS ASTARTES unit is selected to Advance or Fall Back. Until the end of the turn, Falling Back does not stop it from shooting, and its ranged attacks have [ASSAULT].",
+  "flawless-riders-spearpoint-task-force-white-scars": "Your Movement or Charge phase, when a friendly ADEPTUS ASTARTES MOUNTED unit is selected to move or declare a charge. Until the end of the phase, it has MOBILE.",
+  "spear-thrust-and-sabre-swing-spearpoint-task-force-white-scars": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight. Until the end of the phase, its melee attacks have your choice of [LETHAL HITS] or [LANCE]; if it is MOUNTED, they have both.",
+  "withdraw-and-regroup-spearpoint-task-force-white-scars": "End of your opponent's Fight phase. Target one friendly ADEPTUS ASTARTES MOUNTED or SPEEDER unit not within Engagement Range: place it into Strategic Reserves.",
+  "hunters-instincts-spearpoint-task-force-white-scars": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a friendly ADEPTUS ASTARTES INFANTRY, MOUNTED or SPEEDER unit not within Engagement Range. Your unit can make a Normal move of up to D3+3\"",
+  "evasive-manoeuvers-spearpoint-task-force-white-scars": "Your opponent's Shooting phase, when an enemy unit selects a friendly ADEPTUS ASTARTES MOUNTED or SPEEDER unit as a target. Until the end of the phase, subtract 1 from the Wound roll of that enemy unit's ranged attacks against your unit."
+ },
+ "units": {
+  "korsarro-khan": {
+   "Trophy Taker": "Attacks made by this unit that target a CHARACTER unit can re-roll Hit rolls of 1 and Wound rolls of 1.",
+   "For the Khan!": "Ranged attacks made by this unit have [ASSAULT], and its melee attacks have [LANCE]."
+  },
+  "suboden-khan": {
+   "Spear of Chogoris": "This unit's ranged attacks have [ASSAULT], and Advancing does not stop it from being eligible to declare a charge. While the assault doctrine is active for it, add 1 to its Advance and Charge rolls.",
+   "Skilled Riders": "This model has MOBILE."
+  }
+ }
+}

@@ -1,0 +1,845 @@
+{
+ "about": "Necron rules, summarized in our own words.",
+ "army": {
+  "Reanimation Protocols": "At the end of your Command phase, every friendly NECRONS unit on the battlefield with this ability activates its Reanimation Protocols and heals D3 wounds: damaged models regain wounds and destroyed models can be returned to the unit."
+ },
+ "abilities": {
+  "Necrodermis": "Each attack allocated to this model has its Damage reduced by 1.",
+  "My Will Be Done": "Once per battle round, when its unit is targeted by a Stratagem, reduce that use's CP cost by 1CP.",
+  "Resurrection Orb": "Once per battle per unit, at end of any phase, the unit resurrects, reactivating Reanimation Protocols to heal D6 wounds; only one resurrection per turn.",
+  "Nanoscarab Amulet": "The bearer gains Feel No Pain 5+.",
+  "Damaged: 1-4 Wounds Remaining": "While at 1-4 wounds, this model subtracts 1 from the Hit roll of each of its attacks.",
+  "Damaged: 1-5 Wounds Remaining": "While at 1-5 wounds, this model subtracts 1 from the Hit roll of each of its attacks.",
+  "Dispersion Shield": "The bearer has a 4+ invulnerable save.",
+  "Plasmacyte": "Once per battle per Plasmacyte, when the unit is selected to fight, its melee weapons gain Devastating Wounds until the end of the phase.",
+  "Gloom Prism": "While a friendly NECRONS unit is within 6\", its models have Feel No Pain 4+ against Psychic Attacks.",
+  "Nebuloscope": "The bearer's ranged weapons gain the Ignores Cover ability.",
+  "Shadowloom": "The bearer has the Stealth ability.",
+  "Shieldvanes": "The bearer has a 3+ Save characteristic and a Move characteristic of 8\".",
+  "Damaged: 1-7 Wounds Remaining": "While at 1-7 wounds, this model subtracts 4 from its Objective Control and subtracts 1 from the Hit roll of each of its attacks.",
+  "Ancient Cover": "When this Fortification stops a model from being fully visible to every model in the attacking unit, that model gets the Benefit of Cover against that ranged attack.",
+  "Fortification": "Ranged attacks at enemy units that are only within Engagement Range of your Fortifications take -1 to hit (Pistols excepted). Battle-shocked units Falling Back skip Desperate Escape tests unless they cross enemy models.",
+  "Phase-shifted Cover": "When this Fortification stops a model from being fully visible to every model in the attacking unit, that model gets the Benefit of Cover against that ranged attack.",
+  "Phased Cover": "When this Fortification stops a model from being fully visible to every model in the attacking unit, that model gets the Benefit of Cover against that ranged attack.",
+  "Damaged: 1-15 Wounds Remaining": "While this model has 1-15 wounds remaining, subtract 1 from the Hit roll for each of its attacks.",
+  "C'Tan Power": "This weapon is one of the C'tan Powers. It can only be used in a Shooting phase in which it was selected with the Powers of the C'tan ability.",
+  "Enslaved Star God": "This model cannot be your WARLORD.",
+  "C'tan Shard": "This model cannot be given Enhancements.",
+  "Veil of Darkness": "NECRONS model only. Once per battle, at the end of your opponent's turn, if the bearer's unit is not within Engagement Range of enemy models, you can place it into Strategic Reserves. It gains Deep Strike until your next Shooting phase and must arrive with an ingress move in your next Movement phase.",
+  "Nether-realm Casket": "NECRONS model only. While the bearer is leading a unit, models in that unit have the Stealth ability.",
+  "Phasal Subjugator (Aura)": "NECRONS model only. Add 1 to the Hit roll of attacks made by friendly NECRONS units (excluding CHARACTER units) while they are within 6\" of the bearer.",
+  "Enaegic Dermal Bond": "NECRONS model only. The bearer has Feel No Pain 4+.",
+  "Eternal Madness": "NECRONS model only. In the Fight phase, each time a model in the bearer's unit is destroyed, roll a D6. On a 4+, do not remove it yet: it can still fight after the attacking unit has finished, and is removed once it has fought.",
+  "Ingrained Superiority": "NECRONS model only. Each time a model in the bearer's unit makes an attack that scores a Critical Wound, improve the Armour Penetration of that attack by 1.",
+  "Soulless Reaper": "DESTROYER CULT model only. Each time an enemy unit within Engagement Range of the bearer's unit is selected to Fall Back, roll a D6. On a 3+, it cannot Fall Back and must Remain Stationary instead.",
+  "Eldritch Nightmare": "DESTROYER CULT model only. At the start of the Fight phase, every enemy unit within Engagement Range of the bearer's unit must take a Battle-shock test.",
+  "Dimensional Sanctum": "CRYPTEK model only. Models in the bearer's unit have the Infiltrators ability.",
+  "Hyperphasic Fulcrum": "CRYPTEK model only. While the bearer is leading a unit that is wholly within your Power Matrix, models in that unit re-roll Wound rolls of 1.",
+  "Autodivinator": "CRYPTEK model only. Each time your opponent gains CP from an ability, roll a D6. On a 2+, you gain 1CP as well.",
+  "Metalodermal Tesla Weave": "CRYPTEK model only. Once per phase, when an enemy unit ends a Charge move within Engagement Range of the bearer's unit, roll a D6: on a 2-5 that enemy unit suffers 1 mortal wound, on a 6 it suffers D3 mortal wounds.",
+  "Honourable Combatant": "OVERLORD model only. Each time the bearer's unit destroys an enemy CHARACTER unit, your opponent loses 1CP (if they have any).",
+  "Unflinching Will": "OVERLORD model only. The bearer's melee weapons have the [PRECISION] and [ANTI-INFANTRY 5+] abilities.",
+  "Warrior Noble": "OVERLORD model only. Subtract 1 from the Hit roll of melee attacks that target the bearer's unit.",
+  "Eternal Conqueror": "OVERLORD model only. Models in the bearer's unit can re-roll the Hit roll of attacks that target an enemy unit within range of an objective marker.",
+  "Dimensional Overseer": "NECRONS model only. While the bearer is on the battlefield or in Strategic Reserves, you can pick one extra unit when you use Hyperphasing.",
+  "Arisen Tyrant": "NECRONS model only. Models in the bearer's unit re-roll Hit rolls of 1. If the unit was set up on the battlefield this turn, they can re-roll the whole Hit roll instead.",
+  "Hyperspatial Transfer Node": "NECRONS model only. Each time the bearer's unit Advances, do not roll: add 6\" to its models' Move characteristic until the end of the phase.",
+  "Osteoclave Fulcrum": "NECRONS model only. Models in the bearer's unit have the Deep Strike ability.",
+  "Dread Majesty (Aura)": "OVERLORD or CATACOMB COMMAND BARGE model only. Friendly NECRONS units (excluding MONSTER and TITANIC units) within 6\" of the bearer re-roll Hit rolls of 1 and Wound rolls of 1.",
+  "Miniaturised Nebuloscope": "NECRONS model only. Ranged weapons of models in the bearer's unit have the [IGNORES COVER] ability.",
+  "Demanding Leader": "NECRONS model only. In your Command phase, pick one friendly NECRONS VEHICLE or MOUNTED unit (excluding TITANIC) within 6\" of the bearer. Until your next Command phase, that unit can shoot in a turn in which it Fell Back.",
+  "Chrono-impedance Fields": "NECRONS model only. In your Command phase, pick one friendly NECRONS VEHICLE or MOUNTED unit (excluding TITANIC) within 6\" of the bearer. Until your next Command phase, subtract 1 from the Damage of each attack allocated to that unit.",
+  "Quantum Abacus": "NECRONS model only. Each time you target the bearer's unit with a Stratagem, roll a D6 (add 1 if the unit is within range of an objective marker). On a 4+, you gain 1CP.",
+  "Atomic Disintegrators": "CRYPTEK model only. In your Shooting phase, when the bearer's unit is selected to shoot, you can pick [ANTI-MONSTER 5+] or [ANTI-VEHICLE 5+] as options for Technosorcerous Augmentations as well.",
+  "Gauntlet of Compression": "NECRONS model only. Add 6\" to the Range characteristic of ranged weapons of models in the bearer's unit.",
+  "Gravitic Bolas": "CRYPTEK model only. After the bearer has shot, pick one enemy unit (excluding TITANIC) hit by those attacks. Until the start of your next turn, subtract 2\" from its Move characteristic and subtract 2 from its Charge rolls.",
+  "Destroyer Ankh": "CATACOMB COMMAND BARGE or OVERLORD model only. The bearer gains the DESTROYER CULT keyword, add 2\" to the Move characteristic of models in the bearer's unit, and add 2 to the Attacks characteristic of the bearer's melee weapons.",
+  "Murdermind": "CRYPTEK model only. The bearer gains the DESTROYER CULT keyword and adds 3\" to its Move characteristic.",
+  "Mark of the Nekrosor": "DESTROYER CULT model only. Add 1 to the Hit roll of each attack made by models in the bearer's unit.",
+  "Cursed Circlet": "DESTROYER CULT model only. In your opponent's Shooting phase, after an enemy unit has shot, if one or more models in the bearer's unit were destroyed by those attacks, the bearer's unit can make a surge move of up to D6\".",
+  "Singularity Matrix": "C'TAN SHARD OF THE DECEIVER only (unit upgrade). Once per turn, when your opponent targets a unit within 12\" of the bearer with a Stratagem, the bearer can use its Lord of Deceit ability to make that Stratagem cost 1CP more.",
+  "Quantum Goad": "C'TAN SHARD OF THE NIGHTBRINGER only (unit upgrade). The bearer can declare a charge in a turn in which it Advanced.",
+  "Animus Damper": "C'TAN SHARD OF THE VOID DRAGON only (unit upgrade). Once per turn, at the start of your opponent's Shooting phase, pick one enemy VEHICLE unit visible to the bearer; it must take a Leadership test. Until the end of the phase, subtract 1 from the Hit roll of that unit's attacks, and if the test was failed, subtract 1 from the Wound roll as well.",
+  "Reletavistic Tether": "TRANSCENDENT C'TAN only (unit upgrade). When the bearer is set up with its Transdimensional Displacement ability, it can be placed more than 6\" horizontally away from all enemy models instead of more than 8\". If it ends within 8\" of an enemy model, it cannot declare a charge until the end of the turn.",
+  "Enlivened Sentinels (Upgrade)": "NECRON WARRIORS unit only. The unit has the Scouts 5\" ability.",
+  "Tools of Dominion (Upgrade)": "IMMORTALS unit only. Ranged weapons of models in the unit have the [RAPID FIRE 1] ability.",
+  "Recursive Reanimation (Upgrade)": "TOMB BLADES unit only. Each time this unit uses its Reanimation Protocols, add 1 to the roll.",
+  "Deepening Madness (Upgrade)": "DESTROYER CULT MOUNTED unit only. Ranged weapons of models in the unit have the [ASSAULT] ability.",
+  "Prelocational Optimiser": "NECRONS model only. Each time the bearer's unit is selected to shoot, if it was set up on the battlefield through a Monolith's Eternity Gate this turn, pick [LETHAL HITS] or [SUSTAINED HITS 1]: its ranged weapons have that ability until the end of the phase.",
+  "Mortality Shroud (Aura) (Upgrade)": "OBELISK unit only. In your opponent's Battle-shock step, each enemy unit within 8\" of this unit that is below its Starting Strength must take a Battle-shock test.",
+  "Crucible": "This is a Crucible champion: you build it from a base datasheet by choosing up to one Specialism, one Ability and its weapons (at least one melee weapon, up to two melee and one ranged). Your army can include up to three Crucible units, and they cannot be given Enhancements. The first two weapons are free, each extra one costs 5 pts.",
+  "Adaptive Strategy": "This model's unit can shoot and declare a charge in a turn in which it Fell Back.",
+  "Engrammatic Logic": "Once per battle, at the start of any phase, pick one Battle-shocked friendly NECRONS unit within 12\" of this model. That unit is no longer Battle-shocked.",
+  "Harbinger of Despair": "Once per battle round, at the start of any phase, pick one enemy unit within 18\" of this model. It must take a Battle-shock test, subtracting 1 from the result.",
+  "Harbinger of Destruction": "Each time a model in this unit makes a ranged attack, an unmodified Hit roll of 5+ scores a Critical Hit.",
+  "Living Lightning": "In your Shooting phase, pick one enemy unit within 18\" of and visible to this model and roll four D6: for each 4+, that unit suffers 1 mortal wound.",
+  "Timesplinter Mantle": "While this model is leading a unit, each time an attack targets that unit, subtract 1 from the Hit roll.",
+  "Targeting Relay": "After this model has shot in your Shooting phase, pick one enemy unit hit by those attacks. Until the end of the phase, that unit cannot have the Benefit of Cover.",
+  "Superior Living Metal": "Specialism (NOBLE only). This model has a Save characteristic of 2+.",
+  "Flayer Curse": "Specialism (NOBLE only, +10 pts). This model has Infiltrators and Stealth, cannot take ranged weapons, and can only be attached to FLAYED ONES.",
+  "Ophydian Lord": "Specialism (NOBLE only, +10 pts). This model has a Move characteristic of 10\", gains the DESTROYER CULT keyword and Deep Strike, and can only be attached to OPHYDIAN DESTROYERS.",
+  "Dimensional Oubliette": "Specialism (INFANTRY only). This model has Deep Strike and can only be attached to DEATHMARKS.",
+  "Gravity Displacement Pack": "Specialism (INFANTRY only). This model has a Move characteristic of 10\", gains the FLY keyword and Deep Strike, and can only be attached to TRIARCH PRAETORIANS.",
+  "Implacable Resilience": "Each attack allocated to this model has its Damage reduced by 1.",
+  "United In Destruction": "While leading, melee weapons of the unit have Lethal Hits.",
+  "Reinforced Cover": "When this model stops a target model from being fully visible to the attacking model, the target model has the Benefit of Cover against that ranged attack.",
+  "Defence Line": "When you set this up, every part must be within 1\" of another part. INFANTRY models that have the Benefit of Cover from this Fortification have a 4+ invulnerable save.",
+  "Roof Access": "Friendly INFANTRY models can be set up on, and end moves on, the roof of this model.",
+  "Comms antenna": "In your Command phase, if one or more CHARACTER models are embarked in this model, roll a D6: on a 5+, you gain 1CP.",
+  "Vantage Point": "While a model is on the roof of the tower, improve the Armour Penetration of its ranged weapons by 1.",
+  "Tremor Quake": "When you pick a target for the Aquila macro-cannon in your Shooting phase, that unit and every other enemy INFANTRY unit within 3\" of it must take a Battle-shock test.",
+  "Emergency Plasma Vents": "Each time this model would lose a wound from a failed Hazardous test, roll a D6: on a 4+, that wound is not lost.",
+  "Gates": "When you set this up, each gate section starts open or closed. In your Command phase you can open or close each gate. Open gates do not block movement or visibility.",
+  "Battlements": "Friendly INFANTRY models can be set up on, and end moves on, the flat battlement sections of this model.",
+  "Trench Line": "Friendly INFANTRY models can be set up on, and end moves on, the flat platform of this model.",
+  "Skyshield": "Friendly INFANTRY and FLY models can be set up on, and end moves on, the platform. While on it, models have a 5+ invulnerable save against ranged attacks.",
+  "Repair Aircraft": "At the end of your Movement phase, one friendly AIRCRAFT model on top of this model regains up to D3 lost wounds.",
+  "Automated Defences": "When shooting at the closest enemy unit, add 1 to the Hit roll: with the Punisher gatling cannon against units that are not MONSTER or VEHICLE, with the battle cannon against MONSTER or VEHICLE units, and with the quad-lascannon against FLY units.",
+  "Projected Void Shields (Aura)": "Friendly models wholly within 6\" of this model have a 4+ invulnerable save against ranged attacks.",
+  "Vortex": "When you pick a target for the vortex missile battery, roll a D6 for that unit and for each other enemy unit within 3\" of it. On a 4+, that unit is caught: after the attacks are resolved, each caught unit suffers D3 mortal wounds.",
+  "Inviolable Bastion": "Each attack allocated to this model has its Damage reduced by 1.",
+  "Frenzy": "After an enemy unit has finished making attacks that targeted this model, if this model was not destroyed, it can fight as if it were the Fight phase.",
+  "Borewyrm Infestation": "Twice per battle, at the end of your opponent's turn, if this model is not within Engagement Range of enemy models, you can remove it from the battlefield. In your next Reinforcements step, set it up again more than 9\" horizontally away from all enemy models. If the battle ends while it is off the battlefield, it is destroyed.",
+  "Fearsome Assault": "At the start of the Fight phase, each enemy unit within Engagement Range of this model must take a Battle-shock test.",
+  "Disruptive Influence (Aura)": "While an enemy unit is within 6\" of this model, subtract 1 from the Battle-shock and Leadership tests it takes.",
+  "Drone Commander (Aura)": "While a friendly SPINDLE DRONES unit is within 6\" of this model, add 1 to the Hit roll of attacks made by its models.",
+  "Threat Level Rising": "While this unit is below its Starting Strength, add 1 to the Hit roll of its attacks. While it is Below Half-strength, add 1 to the Wound roll as well.",
+  "Damaged: 1-6 Wounds Remaining": "While this model has 1-6 wounds remaining, subtract 1 from the Hit roll of its attacks.",
+  "Damaged: 1-10 Wounds Remaining": "While this model has 1-10 wounds remaining, subtract 1 from the Hit roll of its attacks.",
+  "Infectious Murder-Madness": "While a friendly NECRONS unit (excluding MONSTER and TITANIC units) is within 6\" of this model, each time a model in that unit makes an attack, that attack has [SUSTAINED HITS 1] if the attacking model is DESTROYER CULT or the target is the closest eligible target."
+ },
+ "units": {
+  "necrons.illuminor-szeras": {
+   "Illuminor": "Gains Lone Operative while it is within 3\" of another friendly NECRONS unit.",
+   "Mechanical Augmentation": "Aura: friendly NECRONS BATTLELINE units within 3\" get +1 AP on their attacks, and attacks that target them get -1 AP.",
+   "Atomic Energy Manipulator": "If it destroyed models in the Fight phase, its Mechanical Augmentation range grows by 3\" for the rest of the battle, up to 12\"."
+  },
+  "necrons.imotekh-the-stormlord": {
+   "Grand Strategist": "While on the battlefield, you gain 1CP at the start of each of your Command phases.",
+   "Lord of the Storm": "Once per battle, at end of your Command phase, roll a D6 per enemy unit within 12\": 2-5 deals D3 mortal wounds, 6 deals D3+3."
+  },
+  "necrons.nekrosor-ammentar": {
+   "Protective Disciples": "Gains Lone Operative while it is within 3\" of another friendly DESTROYER CULT unit.",
+   "Infectious Murder-madness": "Aura: friendly non-Monster, non-Titanic Necrons units within 6\" get Sustained Hits 1 on attacks made by Destroyer Cult models or aimed at their nearest eligible target.",
+   "Prophet of Destruction": "After destroying an enemy unit, pick another friendly Destroyer Cult unit within 9\"; until phase end, its models reroll Wound rolls of 1.",
+   "Nullstone Field Generator": "Aura: friendly Necrons units within 6\" have Feel No Pain 5+ against mortal wounds and Psychic Attacks."
+  },
+  "necrons.orikan-the-diviner": {
+   "Master Chronomancer": "Models in the unit this model leads have a 4+ invulnerable save.",
+   "The Stars Are Right": "Once per battle, at start of Fight phase, triple its Staff of Tomorrow's Attacks and Strength, and its wound rolls score Critical Wounds."
+  },
+  "necrons.trazyn-the-infinite": {
+   "Ancient Collector": "While leading, if its unit ends your Command phase within range of your objective, you keep control until the opponent's control is higher at a phase end.",
+   "Surrogate Hosts": "At start of Command phase, destroy another friendly Necrons Infantry Character (not Skorpekh Lord or Epic Hero) and take its place, keeping its wounds and any led unit."
+  },
+  "necrons.anrakyr-the-traveller-legends": {
+   "Lord of the Pyrrhian Eternals": "While leading, each attack made by its unit adds 1 to the Wound roll.",
+   "Mind in the Machine": "At start of opponent's Shooting phase, an enemy Vehicle within 12\" that can see this model takes a Leadership test; pass gives -1 to Hit, fail stops it shooting."
+  },
+  "necrons.nemesor-zahndrekh-legends": {
+   "Transient Madness": "While leading, at start of your Command phase, roll a D6 to grant the unit Sustained Hits 1, Lethal Hits, or Devastating Wounds until your next Command phase.",
+   "Counter-tactics": "Once per battle, after an opponent uses a Stratagem, raise that Stratagem's CP cost for them by 1CP for the rest of the battle."
+  },
+  "necrons.vargard-obyron-legends": {
+   "Ghostwalk Mantle": "While leading, models in the unit have the Fights First ability.",
+   "The Vargard's Duty": "While in the same unit as Nemesor Zahndrekh, CHARACTER models in that unit have Feel No Pain 4+."
+  },
+  "necrons.ctan-shard-of-the-deceiver": {
+   "Grand Illusion": "After deployment, redeploy up to three Necrons units from your army, and any of them may go into Strategic Reserves regardless of how many are already there."
+  },
+  "necrons.ctan-shard-of-the-nightbringer": {
+   "Drain Life": "At end of Fight phase, roll a D6 per enemy unit within 6\"; on a 4+, that unit suffers D3 mortal wounds."
+  },
+  "necrons.ctan-shard-of-the-void-dragon": {
+   "Matter Absorption": "At start of your Shooting phase, roll a D6 for an enemy Vehicle within 12\"; on a 2+ it takes D3 mortal wounds and this model heals that many wounds."
+  },
+  "necrons.the-silent-king": {
+   "Triarch Abilities": "At start of each battle round, choose one Triarch ability; the unit keeps it until the next battle round starts.",
+   "Phaeron of the Stars": "Aura within 6\" of Szarekh: non-Monster Necrons units reroll Hit and Wound rolls of 1.",
+   "Phaeron of the Blades": "Aura within 6\" of Szarekh: non-Monster Necrons units can reroll Charge rolls and add 1 to melee Strength.",
+   "Relentless March": "Aura: while a friendly NECRONS unit (Monsters included) is within 6\" of Szarekh, its models gain 2\" of Move.",
+   "The Silent King": "Friendly Necrons units within 6\" of Szarekh gain +1 to their Leadership characteristic.",
+   "Damaged: 1-6 Wounds Remaining": "While Szarekh has 1-6 wounds left, halve his weapons' Attacks and subtract 1 from the unit's Hit rolls.",
+   "Supreme Commander": "If the unit is in your army, it must be your Warlord.",
+   "Triarchal Menhirs": "If Szarekh is destroyed, all of the unit's remaining Triarchal Menhir models are destroyed too."
+  },
+  "necrons.chronomancer": {
+   "Timesplinter Mantle": "The unit has Stealth, and melee attacks against it take -1 to Hit.",
+   "Chronometron": "After its unit shoots, if not in Engagement Range, it may make a 5\" Normal move as if it were your Movement phase, then cannot charge that turn."
+  },
+  "necrons.geomancer": {
+   "Vanguard Protocols": "If attached to Canoptek Macrocytes during Declare Battle Formations, this model has Scouts 8\".",
+   "Tectonic Reverberations": "In your Movement phase, pin an enemy unit within 18\" and visible; until your next Movement phase, it takes -2 Move and -2 to Charge rolls.",
+   "Obelisk Node Control": "While within range of an objective you control, enemy units arriving from Reserves cannot be set up within 12\" of this model."
+  },
+  "necrons.hexmark-destroyer": {
+   "Inescapable Death": "Once per turn, this unit can take Fire Overwatch for 0CP even if that Stratagem was used elsewhere; when targeted, its hits score on unmodified 2+.",
+   "Multi-threat Eliminator": "Once per turn, in the opponent's Shooting phase, after an enemy shoots a Necrons unit within 3\", a nearby model can shoot that enemy as if it were your Shooting phase."
+  },
+  "necrons.overlord": {
+   "Implacable Resilience": "Each attack allocated to this model has its Damage reduced by 1."
+  },
+  "necrons.overlord-with-translocation-shroud": {
+   "Translocation Shroud": "When its unit Advances, skip the roll and gain 6\" of Move; Normal, Advance, or Fall Back moves can pass through models and terrain but not end on them."
+  },
+  "necrons.plasmancer": {
+   "Harbinger of Destruction": "While leading, unmodified ranged Hit rolls of 5+ score a Critical Hit for the unit.",
+   "Living Lightning": "In your Shooting phase, roll four D6 against an enemy unit within 18\" and visible; each 4+ inflicts 1 mortal wound, excluding certain Lone Operatives."
+  },
+  "necrons.psychomancer": {
+   "Nightmare Shroud": "Aura: in the Battle-shock step of your opponent's Command phase, enemy units below Starting Strength within 6\" take their Battle-shock test at -1.",
+   "Harbinger of Despair": "Once per turn, at start of one of your phases (Command, Movement, Shooting, Charge, Fight), an enemy within 18\" takes a Battle-shock test at -1."
+  },
+  "necrons.royal-warden": {
+   "Adaptive Strategy": "Its unit can shoot and declare charges in a turn in which it Fell Back.",
+   "Engrammatic Logic": "Once per battle, at start of any phase, remove Battle-shock from one friendly Necrons unit within 12\"."
+  },
+  "necrons.skorpekh-lord": {
+   "United In Destruction": "While leading, melee weapons of the unit have Lethal Hits.",
+   "Crimson Harvest": "When it ends a Charge move, roll a D6 for an enemy unit in Engagement Range: 2-5 deals D3 mortal wounds, 6 deals D3+3."
+  },
+  "necrons.technomancer": {
+   "Rites of Reanimation": "While leading, models in the unit have Feel No Pain 5+.",
+   "Technomancer": "At end of your Movement phase, one friendly Necrons model within 6\" regains up to D3 lost wounds; each model can be chosen once per turn."
+  },
+  "necrons.lord-legends": {
+   "Relentless March": "While leading, models in the unit gain 1\" of Move.",
+   "The Lord's Will": "While leading, the unit can be targeted by Stratagems even while Battle-shocked."
+  },
+  "necrons.transcendent-ctan": {
+   "Transdimensional Displacement": "When selected to Advance in your Movement phase, the move has no maximum distance and can pass through all models, ending more than 8\" from enemy units."
+  },
+  "necrons.lokhust-lord": {
+   "Destroyer Cult": "While leading a unit, its models' ranged attacks score Critical Hits on unmodified Hit rolls of 5+.",
+   "Driven by Hatred": "Against enemy units Below Half-strength, this model may re-roll its Hit rolls and its Wound rolls."
+  },
+  "necrons.catacomb-command-barge": {
+   "Carrier Wave": "While a friendly NECRONS unit is within 6\", its models gain +1 to Objective Control.",
+   "Advanced Quantum Shielding": "When an attack's Strength exceeds this model's Toughness, the attacker subtracts 1 from its Wound roll.",
+   "Resurrection Orb": "Once per battle per unit, at the end of any phase, a friendly NECRONS INFANTRY or MOUNTED unit within 6\" resurrects, healing D6 wounds. Only one resurrection per turn."
+  },
+  "necrons.immortals": {
+   "Implacable Eradication": "Each attack re-rolls Wound rolls of 1. Against an enemy unit within range of an objective marker, you can re-roll the Wound roll instead."
+  },
+  "necrons.necron-warriors": {
+   "Their Number is Legion": "When this unit's Reanimation Protocols activate, you may re-roll the dice that decide how many wounds are reanimated."
+  },
+  "necrons.ghost-ark": {
+   "Repair Barge": "Once per turn, after an enemy unit has attacked, if a friendly Necron Warriors unit within 3\" lost wounds, this model can activate that unit's Reanimation Protocols.",
+   "Transport": "Carries up to 10 Necron Warrior models and 1 Necrons Infantry Character model."
+  },
+  "necrons.doom-scythe": {
+   "Atavistic Instigation": "When targeting an enemy unit with the heavy death ray, the opponent chooses: take Critical Hits on 5+ this phase, or subtract 1 from that unit's Hit rolls until your next Shooting phase."
+  },
+  "necrons.night-shroud-legends": {
+   "Death Sphere Bombardment": "After a Normal move, pick an enemy unit it moved over. Roll six D6; each 3+ inflicts one mortal wound on that unit."
+  },
+  "necrons.canoptek-macrocytes": {
+   "Harassment Swarm": "Enemy units, excluding Monsters and Vehicles, within 3\" subtract 1 from their Hit rolls for each attack.",
+   "Accelerator Mandible": "At the start of the Fight phase, a friendly CANOPTEK unit within 3\" gains +1 Weapon Skill on its weapons until the end of the phase.",
+   "Nanoscarab Projector": "Once per battle round, when a friendly NECRONS unit within 3\" activates Reanimation Protocols, it reanimates one additional wound."
+  },
+  "necrons.canoptek-tomb-crawlers": {
+   "Canoptek Retinue": "At the start of Declare Battle Formations, this unit may join a CRYPTEK-led unit as Bodyguard, adding its models to that unit's starting strength. Only one Tomb Crawlers unit may join.",
+   "Weapon Sentinels": "Ranged attacks against targets within 12\" may ignore any or all modifiers to Ballistic Skill, the Hit roll, and the Wound roll."
+  },
+  "necrons.canoptek-wraiths": {
+   "Wraith Form": "After a Normal move, pick an enemy unit it moved over and roll one D6 per model; each 4+ inflicts one mortal wound on that unit."
+  },
+  "necrons.canoptek-acanthrites-legends": {
+   "Damaged Armour": "After shooting, pick an enemy unit hit. Until phase end, Critical Wounds by friendly Necron attacks against it gain +1 Armour Penetration."
+  },
+  "necrons.cryptothralls": {
+   "Bound Creation": "While in the same unit as a CRYPTEK model, that Cryptek gains Feel No Pain 4+.",
+   "Systematic Vigour": "If a model is destroyed by melee without having fought, roll a D6; on a 2+ it stays, fights after the attacker's unit, then is removed.",
+   "Cryptek Retinue": "At the start of the Declare Battle Formations step, this unit can join one other unit from your army that is led by a CRYPTEK INFANTRY model. A unit can only have one CRYPTOTHRALLS unit joined to it. For the rest of the battle, every model in this unit counts as part of that Bodyguard unit, and that unit's Starting Strength goes up by the number of models that joined it."
+  },
+  "necrons.deathmarks": {
+   "Hyperspace Hunters": "Once per turn, when an enemy unit arrives from Reserves within 18\" and visible, this unit may shoot it as if in your Shooting phase."
+  },
+  "necrons.flayed-ones": {
+   "Flesh Hunger": "Against enemy units Below Half-strength, a successful Hit roll in melee scores a Critical Hit."
+  },
+  "necrons.lychguard": {
+   "Guardian Protocols": "While a NOBLE leads this unit, attacks with Strength above its Toughness subtract 1 from the Wound roll."
+  },
+  "necrons.ophydian-destroyers": {
+   "Tunnelling Horrors": "At the end of the opponent's turn, if unengaged, this unit may go into Strategic Reserves and must make an ingress move in your next Movement phase."
+  },
+  "necrons.skorpekh-destroyers": {
+   "Whirling Onslaught": "Each melee attack re-rolls Hit rolls of 1. If the unit made a Charge move this turn, you can re-roll the Hit roll instead."
+  },
+  "necrons.triarch-praetorians": {
+   "Relentless Combatants": "Charge rolls for this unit may be re-rolled, and it can declare a charge in a turn it Fell Back."
+  },
+  "necrons.canoptek-tomb-sentinel-legends": {
+   "Aggressor Guardian": "Attacks against it within objective range get -1 AP. Its attacks against units within objective range gain +1 AP."
+  },
+  "necrons.canoptek-tomb-stalker-legends": {
+   "Snaking Ambush": "This unit can be targeted by Heroic Intervention regardless of other uses. That use costs 1 CP less and does not block other units."
+  },
+  "necrons.lokhust-destroyers": {
+   "Hard-wired for Destruction": "Ranged attacks at the closest eligible enemy re-roll Hit rolls of 1. Against targets in objective range an opponent controls, all Hit rolls may be re-rolled instead."
+  },
+  "necrons.lokhust-heavy-destroyers": {
+   "Optimised for Slaughter": "Enmitic exterminator attacks re-roll Wound rolls of 1 against non-Monster/Vehicle units. Gauss destructor attacks re-roll Wound rolls of 1 against Monsters and Vehicles."
+  },
+  "necrons.tomb-blades": {
+   "Evasion Engrams": "After shooting, this unit may make a Normal move of up to 6\", but it cannot declare a charge that turn."
+  },
+  "necrons.canoptek-scarab-swarms": {
+   "Self-destruction": "At the start of the Fight phase, if engaged, destroy one model and roll a D6 for an engaged enemy unit (+1 against Vehicles): on 2-5 it suffers D3 mortal wounds, on 6+ it suffers 3.",
+   "Chittering Swarm": "Enemy units in Engagement Range subtract 1 from Objective Control (minimum 1). This unit's OC becomes 1 while within 6\" of a CRYPTEK."
+  },
+  "necrons.monolith": {
+   "Eternity Gate": "In your Movement phase (not the first round), a friendly NECRONS INFANTRY unit may be moved into reserves and then ingress within 6\", unengaged, unable to charge."
+  },
+  "necrons.obelisk": {
+   "Gravitic Pulse": "At the start of the opponent's Movement phase, halve the Move, Advance and Charge rolls of a visible enemy within 18\". Flyers there may suffer D3 mortal wounds on each move's 4+.",
+   "Damaged: 1-8 Wounds Remaining": "While at 1-8 wounds, this model subtracts 4 from its Objective Control and subtracts 1 from the Hit roll of each of its attacks."
+  },
+  "necrons.tesseract-vault": {
+   "Powers of the C'tan": "In your Shooting phase, select up to two different C'tan Powers weapons to equip this model with for that phase, alongside its other weapons.",
+   "Damaged: 1-8 Wounds Remaining": "While at 1-8 wounds, this model subtracts 4 from its Objective Control and may select only one C'tan Powers weapon each Shooting phase."
+  },
+  "necrons.seraptek-heavy-construct": {
+   "Terrifying Monstrosity": "At the start of the Fight phase, each enemy unit within Engagement Range of this model must take a Battle-shock test.",
+   "Damaged: 1-9 Wounds Remaining": "While at 1-9 wounds, this model subtracts 5 from its Objective Control and subtracts 1 from the Hit roll of each of its attacks."
+  },
+  "necrons.night-scythe": {
+   "Invasion Beams": "At the end of the Fight phase, if empty, embark a friendly NECRONS INFANTRY unit within 6\" of this model, provided it is not engaged.",
+   "Quantum Invader": "This model can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of mission rules.",
+   "Transport": "Carries one NECRONS INFANTRY unit."
+  },
+  "necrons.annihilation-barge": {
+   "Malevolent Arcing": "When targeting with the twin tesla destructor, roll a D6 for the target and each other enemy within 3\"; on 5+ that unit suffers D3 mortal wounds after the attacks."
+  },
+  "necrons.canoptek-spyders": {
+   "Canoptek Swarm": "In your Command phase, pick a friendly Canoptek Scarab Swarms unit within 6\" and return one destroyed model to it for each Spyder in this unit.",
+   "Fabricator Claw Array": "A friendly Necrons Vehicle unit within 6\" of the bearer gains Feel No Pain 6+.",
+   "Gloom Prism": "Friendly Necrons units within 6\" of the bearer have Feel No Pain 5+ against mortal wounds and Psychic Attacks."
+  },
+  "necrons.doomsday-ark": {
+   "Overwhelming Obliteration": "If this model Remains Stationary in your Movement phase, its doomsday cannon has Devastating Wounds until the end of the turn."
+  },
+  "necrons.tesseract-ark-legends": {
+   "Gravitational Field": "When an enemy unit declares a charge against this model, subtract 2 from that Charge roll. This does not stack with other Charge roll reductions."
+  },
+  "necrons.canoptek-doomstalker": {
+   "Sentinel Construct": "When this unit shoots with Fire Overwatch, it hits on unmodified Hit rolls of 5+ while resolving that Stratagem."
+  },
+  "necrons.canoptek-reanimator": {
+   "Nanoscarab Reanimation Beam": "While a friendly Necrons unit is within 3\", each time its Reanimation Protocols activate, that unit heals an extra D3 wounds."
+  },
+  "necrons.triarch-stalker": {
+   "Targeting Relay": "After this model shoots in your Shooting phase, one enemy unit it hit cannot have the Benefit of Cover until the end of the phase."
+  },
+  "necrons.convergence-of-dominion": {
+   "Reanimation Nodes": "Friendly Necrons Infantry units within 6\" of this Fortification have Feel No Pain 6+.",
+   "Deployment": "Models in this unit can be set up out of coherency, each wholly within 12\" of another model from the unit; after that, each model counts as a separate unit."
+  },
+  "necrons.gauss-pylon-legends": {
+   "Phase Shift Generator": "Friendly Necrons units within 3\" of this Fortification have a 5+ invulnerable save against ranged attacks."
+  },
+  "necrons.sentry-pylon-legends": {
+   "Teleportation Matrix": "Once per battle, at the end of your opponent's turn, if not in Engagement Range, remove it and set it up again in your next Reinforcements step more than 8\" horizontally from enemies."
+  },
+  "necrons.tomb-citadel-walls-legends": {
+   "Ziggurat Dock": "A friendly Monolith, Obelisk, Tesseract Vault or Sentry Pylon can start on the platform, giving its ranged weapons Heavy while there. Friendly models can move on its ramps and platforms."
+  }
+ },
+ "auras": {
+  "necrons.illuminor-szeras": [
+   "Mechanical Augmentation"
+  ],
+  "necrons.nekrosor-ammentar": [
+   "Infectious Murder-madness",
+   "Nullstone Field Generator"
+  ],
+  "necrons.the-silent-king": [
+   "Phaeron of the Stars",
+   "Phaeron of the Blades",
+   "Relentless March"
+  ],
+  "necrons.psychomancer": [
+   "Nightmare Shroud"
+  ],
+  "necrons.catacomb-command-barge": [
+   "Carrier Wave"
+  ],
+  "necrons.canoptek-macrocytes": [
+   "Harassment Swarm"
+  ],
+  "necrons.canoptek-tomb-sentinel-legends": [
+   "Gloom Prism"
+  ],
+  "necrons.canoptek-tomb-stalker-legends": [
+   "Gloom Prism"
+  ],
+  "necrons.canoptek-spyders": [
+   "Gloom Prism",
+   "Fabricator Claw Array"
+  ],
+  "necrons.canoptek-reanimator": [
+   "Nanoscarab Reanimation Beam"
+  ],
+  "necrons.convergence-of-dominion": [
+   "Reanimation Nodes"
+  ],
+  "necrons.gauss-pylon-legends": [
+   "Phase Shift Generator"
+  ]
+ },
+ "grants": {
+  "necrons.nekrosor-ammentar": {
+   "Nullstone Field Generator": "Feel No Pain 5+*"
+  },
+  "necrons.canoptek-spyders": {
+   "Gloom Prism": "Feel No Pain 5+*"
+  },
+  "necrons.canoptek-tomb-sentinel-legends": {
+   "Gloom Prism": "Feel No Pain 4+*"
+  },
+  "necrons.canoptek-tomb-stalker-legends": {
+   "Gloom Prism": "Feel No Pain 4+*"
+  },
+  "necrons.technomancer": {
+   "Rites of Reanimation": "Feel No Pain 5+*"
+  },
+  "necrons.vargard-obyron-legends": {
+   "The Vargard's Duty": "Feel No Pain 4+*",
+   "Ghostwalk Mantle": "Fights First*"
+  },
+  "necrons.chronomancer": {
+   "Timesplinter Mantle": "Stealth"
+  },
+  "necrons.geomancer": {
+   "Vanguard Protocols": "Scouts 8\"*"
+  },
+  "*": {
+   "Nanoscarab Amulet": "Feel No Pain 5+",
+   "Shadowloom": "Stealth"
+  }
+ },
+ "detachments": {
+  "necrons.awakened-dynasty": {
+   "Command Protocols": "While a NECRONS CHARACTER model is leading a unit, each time a model in that unit makes an attack, add 1 to the Hit roll."
+  },
+  "necrons.annihilation-legion": {
+   "Annihilation Protocol": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll; if one or more of the targets of that charge are Below Half-strength, also add 1 to the Charge roll. Each time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to that attack's Armour Penetration."
+  },
+  "necrons.canoptek-court": {
+   "Power Matrix": "Your deployment zone is always within your Power Matrix. At the start of any phase, if you control at least half the objective markers in No Man's Land, No Man's Land is within your Power Matrix until the end of that phase; the same applies to your opponent's deployment zone if you control at least half the objective markers in it. Each time a model in a CRYPTEK or CANOPTEK unit from your army makes an attack, re-roll a Hit roll of 1; if that unit is wholly within your Power Matrix, you can re-roll the Hit roll instead."
+  },
+  "necrons.obeisance-phalanx": {
+   "Worthy Foes": "In your Command phase, select one enemy unit. Until the start of your next Command phase, each time a NOBLE, LYCHGUARD or TRIARCH unit from your army makes an attack that targets that unit, add 1 to the Wound roll."
+  },
+  "necrons.hypercrypt-legion": {
+   "Hyperphasing": "At the end of your opponent's turn, you can select NECRONS units from your army that are not within Engagement Range of any enemy units: up to 1 in Incursion, up to 2 in Strike Force, up to 3 in Onslaught. Remove them from the battlefield and place them into Strategic Reserves."
+  },
+  "necrons.starshatter-arsenal": {
+   "Relentless Onslaught": "Each time a NECRONS model (excluding MONSTER models) from your army makes an attack that targets a unit within range of one or more objective markers, add 1 to the Hit roll. Ranged weapons equipped by NECRONS VEHICLE and NECRONS MOUNTED models from your army (excluding TITANIC models) have the [ASSAULT] ability."
+  },
+  "necrons.cryptek-conclave": {
+   "Technosorcerous Augmentations": "Ranged weapons equipped by CRYPTEK models from your army have the [ASSAULT] ability. In your Shooting phase, each time a CRYPTEK unit from your army is selected to shoot, choose one of [ANTI-INFANTRY 3+], [ANTI-MOUNTED 4+], [ASSAULT], [HEAVY] or [IGNORES COVER]; until the end of the phase, ranged weapons equipped by models in that unit have that ability."
+  },
+  "necrons.cursed-legion": {
+   "Cold Fervour": "Add 2 to the Strength characteristic of weapons equipped by DESTROYER CULT models from your army. The first time each turn a DESTROYER CULT unit from your army destroys an enemy unit or leaves it Below Half-strength with its attacks, after it has finished its attacks add 2 to the Strength characteristic of weapons equipped by friendly NECRONS models (excluding DESTROYER CULT, MONSTER and TITANIC models) until the end of the turn."
+  },
+  "necrons.pantheon-of-woe": {
+   "Cosmic Distortion": "Friendly NECRONS MONSTER units have the Distortion Fields (Aura) ability: while an enemy unit is within 6\" of such a unit, each attack that targets that enemy unit gets +1 Armour Penetration. At the start of any phase, a NECRONS MONSTER unit can suffer 3 mortal wounds; if it does, its aura range becomes 9\" until the end of that phase."
+  },
+  "necrons.hand-of-the-dynasty": {
+   "Hypermotility Protocols": "Ranged weapons equipped by IMMORTALS and NECRON WARRIORS models from your army have the [ASSAULT] ability. When one of these units Advances, it can still start an action that turn."
+  },
+  "necrons.skyshroud-spearhead": {
+   "Transdimensional Deployment": "TOMB BLADES units from your army have the Deep Strike ability. Each time a TOMB BLADES unit from your army is selected to shoot, if it made an ingress move this turn, add 1 to the Hit roll of its ranged attacks."
+  },
+  "necrons.the-phaerons-armoury": {
+   "Empowered Engines": "Add 6\" to the Move characteristic of NECRONS TITANIC FLY models from your army."
+  }
+ },
+ "retinues": {
+  "necrons.cryptothralls": {
+   "ledBy": [
+    "CRYPTEK",
+    "INFANTRY"
+   ]
+  }
+ },
+ "modifiers": [
+  {
+   "rule": "Master Chronomancer",
+   "leader": "necrons.orikan-the-diviner",
+   "set": {
+    "InvSv": "4+"
+   }
+  },
+  {
+   "rule": "Command Protocols",
+   "detachment": "necrons.awakened-dynasty",
+   "ledBy": [
+    "NECRONS",
+    "CHARACTER"
+   ],
+   "ranged": {
+    "BS": 1
+   },
+   "melee": {
+    "WS": 1
+   }
+  },
+  {
+   "rule": "Relentless March",
+   "leader": "necrons.lord-legends",
+   "models": {
+    "M": 1
+   }
+  },
+  {
+   "rule": "United In Destruction",
+   "leader": "necrons.skorpekh-lord",
+   "meleeKeyword": "lethal hits"
+  },
+  {
+   "rule": "Cold Fervour",
+   "detachment": "necrons.cursed-legion",
+   "keywords": [
+    "DESTROYER CULT"
+   ],
+   "ranged": {
+    "S": 2
+   },
+   "melee": {
+    "S": 2
+   }
+  },
+  {
+   "rule": "Empowered Engines",
+   "detachment": "necrons.the-phaerons-armoury",
+   "keywords": [
+    "TITANIC",
+    "FLY"
+   ],
+   "models": {
+    "M": 6
+   }
+  },
+  {
+   "rule": "Hypermotility Protocols",
+   "detachment": "necrons.hand-of-the-dynasty",
+   "anyKeywords": [
+    [
+     "IMMORTALS"
+    ],
+    [
+     "NECRON WARRIORS"
+    ]
+   ],
+   "rangedKeyword": "assault"
+  },
+  {
+   "rule": "Relentless Onslaught",
+   "detachment": "necrons.starshatter-arsenal",
+   "anyKeywords": [
+    [
+     "VEHICLE"
+    ],
+    [
+     "MOUNTED"
+    ]
+   ],
+   "notKeywords": [
+    "TITANIC"
+   ],
+   "rangedKeyword": "assault"
+  },
+  {
+   "rule": "Technosorcerous Augmentations",
+   "detachment": "necrons.cryptek-conclave",
+   "keywords": [
+    "CRYPTEK"
+   ],
+   "rangedKeyword": "assault"
+  },
+  {
+   "rule": "Bound Creation",
+   "keywords": [
+    "CRYPTEK"
+   ],
+   "withUnit": "necrons.cryptothralls",
+   "addRule": "Feel No Pain 4+"
+  },
+  {
+   "rule": "Rites of Reanimation",
+   "from": [
+    "technomancer"
+   ],
+   "when": "leading",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Timesplinter Mantle",
+   "from": [
+    "chronomancer"
+   ],
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Nebuloscope",
+   "from": [
+    "tomb-blades"
+   ],
+   "gear": "Nebuloscope",
+   "target": "self",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shadowloom",
+   "from": [
+    "tomb-blades"
+   ],
+   "gear": "Shadowloom",
+   "target": "self",
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shieldvanes",
+   "from": [
+    "tomb-blades"
+   ],
+   "gear": "Shieldvanes",
+   "target": "self",
+   "set": {
+    "Sv": "3+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Shieldvanes",
+   "from": [
+    "tomb-blades"
+   ],
+   "gear": "Shieldvanes",
+   "target": "self",
+   "set": {
+    "M": "8\""
+   },
+   "auto": true
+  },
+  {
+   "rule": "Dispersion Shield",
+   "from": [
+    "lychguard"
+   ],
+   "gear": "Dispersion Shield",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Nanoscarab Amulet",
+   "from": [
+    "lokhust-lord"
+   ],
+   "gear": "Nanoscarab Amulet",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Enaegic Dermal Bond",
+   "enhancement": "enaegic-dermal-bond-awakened-dynasty-necrons",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 4+"
+   ]
+  },
+  {
+   "rule": "Nether-realm Casket",
+   "enhancement": "nether-realm-casket-awakened-dynasty-necrons",
+   "when": "leading",
+   "addRule": [
+    "Stealth"
+   ]
+  },
+  {
+   "rule": "Dimensional Sanctum",
+   "enhancement": "dimensional-sanctum-canoptek-court-necrons",
+   "addRule": [
+    "Infiltrators"
+   ]
+  },
+  {
+   "rule": "Unflinching Will",
+   "enhancement": "unflinching-will-obeisance-phalanx-necrons",
+   "target": "self",
+   "meleeKeywords": [
+    "precision",
+    "anti-infantry 5+"
+   ]
+  },
+  {
+   "rule": "Osteoclave Fulcrum",
+   "enhancement": "osteoclave-fulcrum-hypercrypt-legion-necrons",
+   "addRule": [
+    "Deep Strike"
+   ]
+  },
+  {
+   "rule": "Miniaturised Nebuloscope",
+   "enhancement": "miniaturised-nebuloscope-starshatter-arsenal-necrons",
+   "rangedKeywords": [
+    "ignores cover"
+   ]
+  },
+  {
+   "rule": "Gauntlet of Compression",
+   "enhancement": "gauntlet-of-compression-cryptek-conclave-necrons",
+   "ranged": {
+    "range": 6
+   }
+  },
+  {
+   "rule": "Destroyer Ankh",
+   "enhancement": "destroyer-ankh-cursed-legion-necrons",
+   "target": "self",
+   "addKeywords": [
+    "DESTROYER CULT"
+   ],
+   "melee": {
+    "A": 2
+   }
+  },
+  {
+   "rule": "Destroyer Ankh",
+   "enhancement": "destroyer-ankh-cursed-legion-necrons",
+   "models": {
+    "M": 2
+   }
+  },
+  {
+   "rule": "Murdermind",
+   "enhancement": "murdermind-cursed-legion-necrons",
+   "target": "self",
+   "addKeywords": [
+    "DESTROYER CULT"
+   ],
+   "models": {
+    "M": 3
+   }
+  },
+  {
+   "rule": "Mark of the Nekrosor",
+   "enhancement": "mark-of-the-nekrosor-cursed-legion-necrons",
+   "ranged": {
+    "BS": 1
+   },
+   "melee": {
+    "WS": 1
+   }
+  },
+  {
+   "rule": "Enlivened Sentinels (Upgrade)",
+   "enhancement": "enlivened-sentinels-upgrade-hand-of-the-dynasty-necrons",
+   "addRule": [
+    "Scouts 5\""
+   ]
+  },
+  {
+   "rule": "Tools of Dominion (Upgrade)",
+   "enhancement": "tools-of-dominion-upgrade-hand-of-the-dynasty-necrons",
+   "rangedKeywords": [
+    "rapid fire 1"
+   ]
+  },
+  {
+   "rule": "Deepening Madness (Upgrade)",
+   "enhancement": "deepening-madness-upgrade-skyshroud-spearhead-necrons",
+   "rangedKeywords": [
+    "assault"
+   ]
+  }
+ ],
+ "stratagems": {
+  "animus-curse-cryptek-conclave-necrons": "Target: a CRYPTEK model just destroyed by an enemy unit (you can use this even though it was destroyed). Until the end of the battle, friendly NECRONS models can re-roll the Hit roll of attacks against that enemy unit.",
+  "blood-fuelled-cruelty-annihilation-legion-necrons": "Target: a DESTROYER CULT or FLAYED ONES unit that was within Engagement Range of an enemy unit that just Fell Back. Roll a D6: on a 2-5 that enemy unit suffers D3 mortal wounds, on a 6 it suffers 3. Then your unit makes a Normal move, ending as close as possible to that enemy unit.",
+  "chronodistortion-pantheon-of-woe-necrons": "Target: a NECRONS unit picked as the target of an attack. Each time one of its models is destroyed before it has fought, roll a D6 (add 1 if the attacking unit is unravelling): on a 4+ it is not removed yet, fights after the attacking unit has finished, and is then removed.",
+  "chronoshift-starshatter-arsenal-necrons": "Target: a NECRONS VEHICLE or MOUNTED unit (excluding TITANIC) that has not moved this phase. If it Advances, do not roll: add 6\" to its models' Move characteristic until the end of the phase.",
+  "cosmic-precision-hypercrypt-legion-necrons": "Target: a NECRONS unit (excluding MONSTER) arriving with an ingress move. It can be set up anywhere more than 6\" horizontally away from all enemy models, but it cannot declare a charge this turn.",
+  "cosmic-storm-the-phaerons-armoury-necrons": "Target: an OBELISK or TESSERACT VAULT unit selected to shoot. Improve the Armour Penetration of its Tesla sphere weapons by 1.",
+  "countertemporal-shift-canoptek-court-necrons": "Target: a CANOPTEK unit picked as the target of a ranged attack. Until the end of the phase, it can only be targeted by ranged attacks from models within 18\" of it.",
+  "curse-of-the-cryptek-canoptek-court-necrons": "Target: a CRYPTEK model just destroyed by an enemy unit (you can use this even though it was destroyed). Until the end of the battle, add 1 to the Hit roll and Wound roll of attacks made by friendly CANOPTEK models against that enemy unit.",
+  "cynosure-of-eradication-canoptek-court-necrons": "Target: a CRYPTEK or CANOPTEK unit wholly within your Power Matrix. Until the end of the phase, weapons of CRYPTEK and CANOPTEK models in it have [DEVASTATING WOUNDS].",
+  "dimensional-corridor-hypercrypt-legion-necrons": "Target: a NECRONS unit that started the turn on the battlefield and was set up this turn through a MONOLITH's Eternity Gate. It is eligible to declare a charge this phase.",
+  "dimensional-tunnel-starshatter-arsenal-necrons": "Target: a NECRONS VEHICLE or MOUNTED unit (excluding TITANIC). Until the end of the phase, its models can move horizontally through models and terrain features.",
+  "disharmonisation-cascade-pantheon-of-woe-necrons": "Target: a NECRONS MONSTER model that was just destroyed. Until the end of the phase, its Deadly Demise inflicts mortal wounds on a 3+ instead of only on a 6.",
+  "dominance-protocols-hand-of-the-dynasty-necrons": "Target: an IMMORTALS unit, in your Command phase. Until the end of the turn, add 1 to the Objective Control of its models.",
+  "driven-to-butchery-cursed-legion-necrons": "Target: a DESTROYER CULT unit (once per turn). This turn it can shoot and declare a charge even though it Advanced.",
+  "endless-servitude-starshatter-arsenal-necrons": "Target: a NECRONS unit (excluding MONSTER and TITANIC) within range of an objective marker you control. Its Reanimation Protocols activate.",
+  "enslaved-artifice-obeisance-phalanx-necrons": "Target: a NECRONS unit (excluding TITANIC) that has not been selected to shoot or fight this phase. Until the end of the phase, an unmodified Hit roll of 5+ scores a Critical Hit for its models' attacks.",
+  "entrophasic-aura-targeting-pantheon-of-woe-necrons": "Target: a NECRONS unit (excluding MONSTER) that has not been selected to shoot or fight this phase. Until the end of the phase, its attacks re-roll Hit rolls of 1, and against unravelling targets also re-roll Wound rolls of 1.",
+  "entropic-damping-hypercrypt-legion-necrons": "Target: a TITANIC model picked as the target of an attack, within 18\" of the attacking unit. Until the end of the phase, the attacking unit's weapons have [HAZARDOUS].",
+  "evasive-protocols-skyshroud-spearhead-necrons": "Target: a NECRONS MOUNTED unit. Subtract 1 from the Wound roll of ranged attacks against it whose Strength is greater than its Toughness.",
+  "hyperphasic-recall-hypercrypt-legion-necrons": "Target: a NECRONS INFANTRY unit that just lost models to an enemy unit's attacks, and a friendly MONOLITH. Remove the INFANTRY unit and set it up again wholly within 6\" of the MONOLITH and not within Engagement Range of enemy models.",
+  "image-of-death-cursed-legion-necrons": "Target: a DESTROYER CULT unit picked as the target of an attack. Until the end of the phase, subtract 1 from the Hit roll of attacks that target it.",
+  "insanitys-ire-annihilation-legion-necrons": "Target: a DESTROYER CULT or FLAYED ONES unit that is not within Engagement Range and was targeted by an enemy unit this phase. It makes a surge move of up to D6\".",
+  "masks-of-death-annihilation-legion-necrons": "Target: a DESTROYER CULT or FLAYED ONES unit picked as the target of an attack. Until the end of the phase, subtract 1 from the Hit roll of attacks that target it.",
+  "mass-transmogrification-pantheon-of-woe-necrons": "Target: a NECRONS unit (excluding MONSTER) within 6\" of a friendly MONSTER unit that just destroyed an enemy unit (once per turn). If that enemy unit was unravelling at the start of the phase, your unit's Reanimation Protocols activate.",
+  "merciless-reclamation-starshatter-arsenal-necrons": "Target: a NECRONS unit (excluding MONSTER and TITANIC) that has not been selected to shoot or fight this phase. Until the end of the phase, add 1 to the Wound roll of its attacks against targets within range of an objective marker.",
+  "methodical-murder-cursed-legion-necrons": "Target: a NECRONS unit (excluding MONSTER and VEHICLE) that has not been selected to shoot or fight this phase. Until the end of the phase, its weapons have [SUSTAINED HITS 1].",
+  "microscarab-swarm-cryptek-conclave-necrons": "Target: a CRYPTEK INFANTRY unit picked as the target of an attack. Until the end of the phase, NECRON WARRIORS models in it have a 5+ invulnerable save and IMMORTALS models a 4+ invulnerable save.",
+  "molecular-erosion-pantheon-of-woe-necrons": "Target: a NECRONS MONSTER unit (once per battle round). Pick one unravelling enemy unit visible to it: that unit must take a Battle-shock test, subtracting 1 from the result; if it fails, it suffers D3+1 mortal wounds.",
+  "molecular-targeting-cryptek-conclave-necrons": "Target: a NECRONS unit that has not been selected to shoot or fight this phase. Until the end of the phase, its attacks can ignore any or all modifiers to their BS or WS and to the Hit roll; if it is a CRYPTEK unit, they can also ignore modifiers to the Wound roll.",
+  "mortis-protocols-cursed-legion-necrons": "Target: a NECRONS unit (excluding MONSTER and VEHICLE) within 9\" of a DESTROYER CULT unit that just destroyed the first enemy unit of the turn. Its Reanimation Protocols activate.",
+  "murderous-reanimation-annihilation-legion-necrons": "Target: a DESTROYER CULT or FLAYED ONES unit that just destroyed an enemy unit or left it Below Half-strength. Its Reanimation Protocols activate.",
+  "nanoassembly-protocols-obeisance-phalanx-necrons": "Target: a NECRONS VEHICLE unit picked as the target of an attack. Until the end of the phase, subtract 1 from the Damage of each attack allocated to its models.",
+  "nanosaturation-hand-of-the-dynasty-necrons": "Target: an IMMORTALS or NECRON WARRIORS unit that was targeted by an enemy unit. It shoots using snap shooting, but can only target that enemy unit.",
+  "omnilocked-strafing-skyshroud-spearhead-necrons": "Target: a NECRONS MOUNTED unit. Falling Back this turn does not stop it from being eligible to shoot.",
+  "particle-pulse-the-phaerons-armoury-necrons": "Target: a NECRONS TITANIC FLY unit, at the start of your Shooting phase. Pick one enemy unit within 12\" of and visible to it: its detection range is increased by 3\".",
+  "phase-melding-pantheon-of-woe-necrons": "Target: a NECRONS unit within Engagement Range of an unravelling enemy unit that is Falling Back. Every model in that enemy unit must take a Desperate Escape test, subtracting 1 if it is Battle-shocked.",
+  "pitiless-hunters-annihilation-legion-necrons": "Target: a DESTROYER CULT or FLAYED ONES unit that has not been selected to fight this phase. Until the end of the phase, its Pile-in and Consolidation moves can be up to 6\" instead of 3\".",
+  "potentiality-syphon-cryptek-conclave-necrons": "Target: a NECRONS unit within range of an objective marker. Its Reanimation Protocols activate; if it is a CRYPTEK unit, it reanimates 1 extra wound.",
+  "protocol-of-the-conquering-tyrant-awakened-dynasty-necrons": "Target: a NECRONS unit that has not been selected to shoot this phase. Until the end of the phase, its attacks against targets within half range re-roll Hit rolls of 1; if a NECRONS CHARACTER is leading it, they can re-roll the Hit roll instead.",
+  "protocol-of-the-eternal-revenant-awakened-dynasty-necrons": "Target: a NECRONS INFANTRY CHARACTER model that was just destroyed. At the end of the phase, set it back up as close as possible to where it was destroyed and not within Engagement Range of enemy models, as a separate unit with a Starting Strength of 1 and half of its wounds remaining. Each model can only come back this way once per battle.",
+  "protocol-of-the-hungry-void-awakened-dynasty-necrons": "Target: a NECRONS unit that has not been selected to fight this phase. Until the end of the phase, add 1 to the Strength of its melee weapons; if a NECRONS CHARACTER is leading it, also improve their Armour Penetration by 1.",
+  "protocol-of-the-sudden-storm-awakened-dynasty-necrons": "Target: a NECRONS unit. Until the end of the turn, its ranged weapons have [ASSAULT]; if a NECRONS CHARACTER is leading it, it can also re-roll Advance rolls until the end of the phase.",
+  "protocol-of-the-undying-legions-awakened-dynasty-necrons": "Target: a NECRONS unit that just lost models to an enemy unit's attacks. Its Reanimation Protocols activate and reanimate D3 wounds (D3+1 if a NECRONS CHARACTER is leading it).",
+  "protocol-of-the-vengeful-stars-awakened-dynasty-necrons": "Target: a NECRONS CHARACTER unit within 6\" of a NECRONS unit that was just destroyed. After the enemy unit has finished its attacks, your unit can shoot as if it were your Shooting phase, but only at that enemy unit.",
+  "quantum-deflection-hypercrypt-legion-necrons": "Target: a NECRONS VEHICLE unit picked as the target of an attack. Until the end of the phase, its models have a 4+ invulnerable save.",
+  "reactive-reposition-starshatter-arsenal-necrons": "Target: a NECRONS unit (excluding MONSTER and TITANIC) that was just targeted by an enemy unit's attacks. After those attacks, it makes a Normal move of up to D6\".",
+  "reactive-subroutines-canoptek-court-necrons": "Target: a CANOPTEK unit within 8\" of an enemy unit that just ended a move. Your unit makes a Normal move of up to 6\".",
+  "reanimation-crypts-hypercrypt-legion-necrons": "Target: your NECRONS WARLORD. The Reanimation Protocols of each of your NECRONS units in Reserves activate.",
+  "sentinels-of-eternity-obeisance-phalanx-necrons": "Target: a LYCHGUARD or TRIARCH PRAETORIANS unit picked as the target of an attack. Until the end of the phase, each time one of its models is destroyed before it has fought, roll a D6: on a 4+ it is not removed yet, fights after the attacking unit has finished, and is then removed.",
+  "solar-pulse-canoptek-court-necrons": "Target: a CRYPTEK model. Pick one objective marker within 18\" of it: until the end of the phase, weapons of friendly NECRONS models have [IGNORES COVER] against targets within range of that objective marker.",
+  "spreading-madness-cursed-legion-necrons": "Target: a NECRONS unit (excluding MONSTER and VEHICLE) that has not declared a charge this phase. Until the end of the phase, add 2 to its Charge rolls if one or more of its charge targets is within Engagement Range of a friendly unit.",
+  "suboptimal-facade-canoptek-court-necrons": "Target: a CANOPTEK unit picked as a charge target that is wholly within your Power Matrix. Its Reanimation Protocols activate.",
+  "subsurface-quantumweave-the-phaerons-armoury-necrons": "Target: a NECRONS TITANIC FLY unit. Worsen the Armour Penetration of attacks against it by 1 until that enemy unit has finished its attacks.",
+  "suffer-no-rival-obeisance-phalanx-necrons": "Target: a LYCHGUARD or TRIARCH unit that has not been selected to fight this phase. Until the end of the phase, its melee weapons have [PRECISION].",
+  "swift-as-death-skyshroud-spearhead-necrons": "Target: a NECRONS MOUNTED unit that is not within Engagement Range, within 8\" of an enemy unit that just ended a move. It makes a Normal move of up to D3+3\".",
+  "synergistic-empowerment-cryptek-conclave-necrons": "Target: a CRYPTEK unit. Until the end of the phase, pick one friendly NECRONS model (excluding MONSTER and VEHICLE) within 12\" of a CRYPTEK model in it: that model gains the CRYPTEK keyword.",
+  "territorial-obsession-obeisance-phalanx-necrons": "Target: a LYCHGUARD or TRIARCH unit. Until the start of your next Command phase, add 1 to the Objective Control of its models (add 3 instead if it is a VEHICLE).",
+  "the-spoor-of-frailty-annihilation-legion-necrons": "Target: a DESTROYER CULT or FLAYED ONES unit that has not been selected to shoot or fight this phase. Until the end of the phase, add 1 to the Hit roll of its attacks against units below their Starting Strength, and also add 1 to the Wound roll if the target is Below Half-strength.",
+  "unnatural-aggression-cursed-legion-necrons": "2CP. Target: a NECRONS unit (excluding MONSTER and VEHICLE) within 6\" of enemy units it could charge. It declares a charge, which can only target those enemy units.",
+  "untapped-power-cryptek-conclave-necrons": "Target: a CRYPTEK unit that has not been selected to shoot this phase. Until the end of the phase, when it shoots it can pick one extra Technosorcerous Augmentations option.",
+  "unyielding-forms-starshatter-arsenal-necrons": "Target: a NECRONS VEHICLE or MOUNTED unit (excluding TITANIC) picked as the target of an attack. Until the end of the phase, subtract 1 from the Wound roll of attacks against it whose Strength is greater than its Toughness.",
+  "will-of-the-conqueror-hand-of-the-dynasty-necrons": "Target: an IMMORTALS or NECRON WARRIORS unit, at the end of your Movement phase. One objective marker it controls becomes secured for you.",
+  "your-time-is-nigh-obeisance-phalanx-necrons": "Target: your NECRONS WARLORD, after your opponent's WARLORD has been destroyed. Until the end of the battle, enemy units subtract 1 from Battle-shock and Leadership tests."
+ }
+}

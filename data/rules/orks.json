@@ -1,0 +1,559 @@
+{
+ "modifiers": [
+  {
+   "rule": "More Dakka",
+   "from": [
+    "big-mek",
+    "big-mek-in-mega-armour",
+    "big-mek-with-shokk-attack-gun"
+   ],
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Kustom Dakka",
+   "from": [
+    "mek"
+   ],
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Nazdreg's Know-wotz",
+   "from": [
+    "nazdreg"
+   ],
+   "addRule": [
+    "Deep Strike"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Nazdreg's Know-wotz",
+   "from": [
+    "nazdreg"
+   ],
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Displays of Savagery",
+   "detachment": "bully-boyz",
+   "anyKeywords": [
+    [
+     "MEGANOBZ"
+    ],
+    [
+     "NOBZ"
+    ]
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Mob-Handed Brutality",
+   "detachment": "green-tide",
+   "keywords": [
+    "BOYZ"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Dakka! Dakka! Dakka!",
+   "detachment": "shoota-boyz",
+   "keywords": [
+    "INFANTRY",
+    "ORKS"
+   ],
+   "rangedKeywords": [
+    "assault"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Get Stuck In",
+   "detachment": "war-horde",
+   "keywords": [
+    "ORKS"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Powers Of Da Waaagh!",
+   "detachment": "wurrband",
+   "keywords": [
+    "ORKS",
+    "PSYKER"
+   ],
+   "ranged": {
+    "S": 1
+   },
+   "melee": {
+    "S": 1
+   },
+   "weaponKw": "psychic",
+   "auto": true
+  },
+  {
+   "rule": "'Ard Boyz",
+   "enhancement": "ardboyz-upgrade-green-tide-orks",
+   "set": {
+    "Sv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Brutal But Kunnin'",
+   "enhancement": "brutal-but-kunnin-brute-bosses-orks",
+   "target": "self",
+   "melee": {
+    "D": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "It Came from da Drops",
+   "enhancement": "it-came-from-da-drops-da-big-hunt-orks",
+   "target": "self",
+   "models": {
+    "T": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Supa-Snazz Dakka Upgrade",
+   "enhancement": "supa-snazz-dakka-upgrade-wreckas-orks",
+   "rangedKeywords": [
+    "rapid fire 1"
+   ],
+   "weaponName": "snazzgun",
+   "auto": true
+  },
+  {
+   "rule": "Tellyporta Boss",
+   "enhancement": "tellyporta-boss-bully-boyz-orks",
+   "notKeywords": [
+    "VEHICLE"
+   ],
+   "target": "self",
+   "addRule": [
+    "Deep Strike"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Warphead",
+   "enhancement": "warphead-wurrband-orks",
+   "target": "self",
+   "addRule": [
+    "Deadly Demise D6"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Kill Kommanda",
+   "enhancement": "kill-kommanda-taktikal-brigade-orks",
+   "when": "attached",
+   "addRule": [
+    "Infiltrators"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Kill Kommanda",
+   "enhancement": "kill-kommanda-taktikal-brigade-orks",
+   "when": "attached",
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Cybork Boosta",
+   "enhancement": "cybork-boosta-dread-mob-orks",
+   "target": "self",
+   "models": {
+    "M": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Follow Me Ladz",
+   "enhancement": "follow-me-ladz-war-horde-orks",
+   "models": {
+    "M": 2
+   },
+   "auto": true
+  }
+ ],
+ "army": {
+  "Waaagh!": "Friendly ORKS units with this ability can re-roll Advance rolls and can become riled up. While riled up, a unit has a 5+ invulnerable save, its ranged attacks have [ASSAULT], and Advancing does not stop it from being eligible to declare a charge.",
+  "War Cry": "Once per battle, at the start of your Command phase, friendly ORKS units with the Waaagh! ability become riled up until the end of the next turn.",
+  "Da Boss": "At the start of each battle round, if a model with this ability is your WARLORD, you gain 1CP.",
+  "Unstable Energies": "ORKS PSYKER units with this ability have a psyker level (1 or more), and each psychic ability shows its psychic level in its name. Each battle round, a friendly ORKS PSYKER unit can use psychic abilities whose total psychic level is no more than its psyker level (for example, a psyker level 3 unit can use three level 1 abilities, a level 1 and a level 2, or one level 3)",
+  "Pulse Jet": "Pulse jet move: roll one D6 (the pulse roll); the unit can move up to the pulse roll +18\". Vertical distance is ignored, it can move through models and all terrain, and it must end not within Engagement Range. Afterwards it cannot declare a charge or start an action this turn, and attacks that target it subtract 1 from the Hit roll until the start of your next turn."
+ },
+ "abilities": {
+  "Headwoppa's Killchoppa": "ORKS model only. If the bearer's unit made a Charge move this turn, improve the Armour Penetration of the bearer's melee attacks by 1.",
+  "Da Boss is Watchin'": "ORKS model only. Once per battle, in your Movement phase, the bearer's unit becomes riled up until the start of your next turn.",
+  "Kunnin' But Brutal": "ORKS model only. When the bearer's unit is selected to Fall Back, that does not stop it from being eligible to shoot or declare a charge this turn.",
+  "Follow Me Ladz": "ORKS model only. Add 2\" to the Move characteristic of models in the bearer's unit.",
+  "Ferocious Show-off": "ORKS INFANTRY model only. Add 1 to the Attacks of the bearer's melee weapons (add 2 instead while its unit has 11 or more models)",
+  "'Ard Boyz": "BOYZ unit only. Models in this unit have a Save characteristic of 4+.",
+  "Wimp-kickaz (Upgrade)": "NOBZ unit only. Each time an enemy unit within Engagement Range of this unit is selected to Fall Back, it must take Desperate Escape tests; if this unit is riled up, subtract 1 from those tests.",
+  "Tellyporta Boss": "MEGA ARMOUR model only. The bearer's unit (excluding VEHICLE units) has the Deep Strike ability.",
+  "Extra Sneaky (Upgrade)": "GRETCHIN unit only. This unit's detection range is reduced by 3\"",
+  "Minefield Detail (Upgrade)": "GRETCHIN unit only. While it is not embarked, this unit has the Scouts 6\" ability.",
+  "Supa-glowy Fing": "ORKS INFANTRY model only (excluding WEIRDBOY). The bearer's ranged attacks have [ANTI-INFANTRY 4+], [DEVASTATING WOUNDS] and [SUPA-HAZARDOUS] (make two hazard rolls for each such weapon after shooting)",
+  "Targetin' Squigs": "BIG MEK, BIGBOSS or WARBOSS model only. Add 3\" to the Range of the bearer's ranged weapons (excluding [TORRENT] weapons)",
+  "Kill Kommanda": "BIG MEK or WARBOSS INFANTRY model leading KOMMANDOS only. The bearer has the Infiltrators and Stealth abilities.",
+  "Throat-Slittas Upgrade": "KOMMANDOS or STORMBOYZ unit only. Melee attacks made by this unit have [LETHAL HITS] against units that are not MONSTER or VEHICLE units.",
+  "Kaptin's Hat": "BIG MEK or WARBOSS INFANTRY model leading FLASH GITZ only. After both armies have deployed, you can redeploy up to three friendly ORKS INFANTRY units, which can be placed into Strategic Reserves however many units are already there.",
+  "Supa-Snazz Dakka Upgrade": "FLASH GITZ unit only. Snazzgun weapons of models in this unit have [RAPID FIRE 1].",
+  "Glory Hog": "BEAST SNAGGA model only. When the bearer's unit Falls Back, that does not stop it from being eligible to declare a charge.",
+  "It Came from da Drops": "BEASTBOSS ON SQUIGOSAUR model only. Add 1 to the bearer's Toughness characteristic.",
+  "Mekwaaagh! Mastermind": "BIG MEK model only. The bearer's unit is always riled up.",
+  "Temperamental Shokka (Upgrade)": "BIG MEK WITH SHOKK ATTACK GUN model only. In your Shooting phase, when the bearer is selected to shoot, roll one D6: on a 1 its Shokk Attack Gun has [TORRENT] and the bearer is destroyed after its unit has shot; on a 2-5 add 1 to its Attacks; on a 6 it has [SUSTAINED HITS 2].",
+  "Enhanced Runt-maw (Upgrade)": "BIG MEK WITH SHOKK ATTACK GUN model only. After the bearer's unit has shot, pick one enemy unit hit by those attacks: until the start of your next turn it is infested with Snotlings and subtracts 1 from its Leadership tests.",
+  "Cybork Boosta": "BIG MEK or MEK model only. Add 2\" to the bearer's Move characteristic.",
+  "Dreadherder": "BIG MEK model only. While the bearer is within 3\" of a friendly ORKS WALKER unit (excluding BIG MEK units), it has Lone Operative. In your Shooting phase, it can pick one friendly WALKER unit within 3\": that unit's attacks can re-roll Hit rolls of 1 until the end of the turn.",
+  "Targetin' Gizmos (Upgrade)": "WAGON unit only. While a BIG MEK is embarked in this unit, its ranged attacks have [IGNORES COVER]; while it is riled up, they also have [SUSTAINED HITS 1].",
+  "Boss Boomer (Upgrade)": "WAGON unit only. While a WARBOSS is embarked in this unit, it has that WARBOSS's Intimidating Motivation or Keep Huntin' ability.",
+  "Smoky Gubbinz (Upgrade)": "SPEED FREEKS unit only (excluding AIRCRAFT). Each time an attack targets a unit that is not fully visible to the attacker because of models in this unit, the target has the Benefit of Cover against it.",
+  "Competitive Streak": "DEFFKILLA WARTRIKE model only. The bearer's unit can re-roll Charge rolls.",
+  "Flyboss (Upgrade)": "ORKS AIRCRAFT unit only. This unit has the CHARACTER keyword. When it ends an ingress move, each friendly ORKS AIRCRAFT or DEFFKOPTAS unit within 6\" of it becomes riled up until the start of your next turn.",
+  "Impulsive Recon (Upgrade)": "ORKS AIRCRAFT unit only. In your first Movement phase, this unit can make an ingress move.",
+  "Surly as a Squiggoth": "INFANTRY WARBOSS model only. Once per battle, when the bearer is destroyed, at the end of the phase roll one D6: on a 2+ set it back up as close as possible to where it was destroyed and not within Engagement Range, with 3 wounds remaining.",
+  "Brutal But Kunnin'": "WARBOSS model only. Add 1 to the Damage of the bearer's melee attacks.",
+  "Blitzboss": "WARBOSS model only. A TRANSPORT (excluding WALKER) the bearer is embarked in adds 2\" to its Move characteristic and has a 5+ invulnerable save.",
+  "Proper Killy": "WARBOSS model only. The bearer can re-roll Hit rolls of 1.",
+  "Morgog's Finkin' Cap": "WARBOSS model only. Once per battle, at the end of your opponent's Movement phase, if the bearer's unit is not within Engagement Range, it can make a Normal move of up to D6\" (you can re-roll the D6 if it is riled up)",
+  "Da Gobshot Thunderbuss": "WARBOSS model only. The bearer gains a ranged weapon: Range 24\", A 6, BS 4+, S 7, AP -2, D 2, [LETHAL HITS] against units that are not MONSTER or VEHICLE units, [RAPID FIRE 6].",
+  "Da Krunch": "ORKS PSYKER model only. The bearer gains a ranged weapon: Range 24\", A 3, BS 4+, S 5, AP -1, D 1, [BLAST 3], [HAZARDOUS], [LETHAL HITS], [PSYCHIC].",
+  "'Eadbanger": "ORKS PSYKER model only. The bearer gains a ranged weapon: Range 24\", A 2, BS 4+, S 6, AP -3, D 3, [HAZARDOUS], [PRECISION], [PSYCHIC].",
+  "Warphead": "ORKS PSYKER model only. The bearer has a psyker level of 2 and Deadly Demise D6, and can re-roll psychic rolls.",
+  "Flashiest Gitz": "This unit's ranged attacks can re-roll the Hit roll.",
+  "Deff From Above": "In your Shooting phase, if this unit made an ingress move this turn, add 1 to the Hit roll of its ranged attacks.",
+  "Aerial Manoover": "At the end of your opponent's Fight phase, if this unit is not within Engagement Range, you can place it into Strategic Reserves.",
+  "Idol of Belligerence": "In your Movement phase, when a unit embarked in this model is selected to disembark, that unit is riled up until the start of your next turn.",
+  "Waaagh! Effigy": "This unit is riled up."
+ },
+ "detachments": {
+  "orks.war-horde": {
+   "Get Stuck In": "Melee attacks made by friendly ORKS units have [SUSTAINED HITS 1]."
+  },
+  "orks.green-tide": {
+   "Mob-Handed Brutality": "Melee attacks made by friendly BOYZ units have [SUSTAINED HITS 1]. If a friendly ORKS INFANTRY unit made a Charge move this turn, its melee attacks also have [LETHAL HITS] against units that are not MONSTER or VEHICLE units."
+  },
+  "orks.bully-boyz": {
+   "Displays of Savagery": "Melee attacks made by friendly MEGANOBZ and NOBZ units have [SUSTAINED HITS 1]."
+  },
+  "orks.runt-swarm": {
+   "Sneaky Little Gitz": "Friendly GRETCHIN units have the BATTLELINE keyword. When a friendly GRETCHIN unit Advances or Falls Back, that does not stop it from being eligible to start an action."
+  },
+  "orks.shoota-boyz": {
+   "Dakka! Dakka! Dakka!": "Ranged attacks made by friendly ORKS INFANTRY units have [ASSAULT]. While such a unit is riled up, add 3\" to the Range of its ranged weapons."
+  },
+  "orks.taktikal-brigade": {
+   "Suspiciously Well Organised": "Friendly STORMBOYZ units have the BATTLELINE keyword. When a friendly BOYZ, KOMMANDOS or STORMBOYZ unit Falls Back, that does not stop it from being eligible to declare a charge."
+  },
+  "orks.wreckas": {
+   "Wreckin' and Lootin'": "In your Shooting phase, when a friendly BREAKA BOYZ, FLASH GITZ or TANKBUSTAS unit is selected to shoot, its attacks can re-roll Hit rolls of 1 if that unit or its target is within range of an objective marker."
+  },
+  "orks.da-big-hunt": {
+   "Da Hunt Is On": "Improve the Armour Penetration of attacks made by friendly BEAST SNAGGA units against MONSTER and VEHICLE units by 1."
+  },
+  "orks.madcap-meks": {
+   "Unpredictable Genius": "In your Shooting phase, when all ranged attacks of a friendly BIG MEK, MEK GUNZ, MORKANAUT or WAZBOM BLASTAJET unit target one enemy unit, roll one D6: 1 - the target has a 4+ invulnerable save until your unit has shot; 2-3 - another enemy unit within 3\" of the target suffers D3 mortal wounds; 4 - add 1 to the Hit roll of your unit's attacks; 5 - the target counts as having FLY and cannot have the Benefit of Cover until your unit has shot; 6 - subtract 1 from the target's Toughness until your unit has shot."
+  },
+  "orks.dread-mob": {
+   "Try Dat Button!": "In your Shooting or Fight phase, when a friendly ORKS WALKER unit (excluding TITANIC) is selected to attack, you can roll one D6 or two D6 (re-rolling duplicates): 1-2 - add 1 to the Attacks of its weapons; 3-4 - add 2 to their Strength; 5-6 - improve their Armour Penetration by 1. If you rolled two dice, the unit makes one hazard roll after attacking."
+  },
+  "orks.blitz-brigade": {
+   "Unstoppable Momentum": "Friendly WAGON units can re-roll Charge rolls. When a friendly WAGON unit Advances, you can change its Advance roll to 6."
+  },
+  "orks.kult-of-speed": {
+   "Adrenaline Junkies": "Friendly WARBIKERS units have the BATTLELINE keyword. When a friendly SPEED FREEKS unit Advances or Falls Back, its ranged attacks have [ASSAULT] until the end of the turn and that move does not stop it from being eligible to declare a charge."
+  },
+  "orks.flyboyz": {
+   "Skyborne Loons": "Friendly ORKS AIRCRAFT units do not count towards the points limit of your Strategic Reserves. While a friendly ORKS AIRCRAFT or DEFFKOPTAS unit is riled up, add 1 to the Hit roll of its ranged attacks."
+  },
+  "orks.brute-bosses": {
+   "'Ard As Nails": "Each time a friendly WARBOSS model is destroyed, if its unit has not been selected to fight this phase, roll one D6 (add 1 if it is riled up): on a 3+ the WARBOSS is not removed until its unit has fought or the phase ends."
+  },
+  "orks.wurrband": {
+   "Powers Of Da Waaagh!": "Add 1 to the Strength of Psychic attacks made by friendly ORKS PSYKER models, plus 1 more for every 5 models in their unit (or embarked in their model). Friendly ORKS PSYKER models have the Roar of Mork (psychic level 1) and Visions of Violence (psychic level 1) abilities."
+  }
+ },
+ "stratagems": {
+  "breakin-heads-war-horde-orks": "Target: a friendly attached ORKS INFANTRY unit that just became Battle-shocked (you can use this while it is Battle-shocked). Roll one D3: the unit suffers that many mortal wounds, and it is no longer Battle-shocked.",
+  "hit-em-harder-war-horde-orks": "Target: a friendly ORKS unit selected to fight. Its melee attacks have [LETHAL HITS].",
+  "orks-is-never-beaten-war-horde-orks": "Target: a friendly ORKS unit (excluding TITANIC) picked as the target of an enemy unit's attacks. Each time one of its models is destroyed, if the unit has not been selected to fight this phase, roll one D6 (add 1 if it is riled up): on a 4+ the model is not removed until the unit has fought or the phase ends.",
+  "mow-em-down-war-horde-orks": "Target: a friendly ORKS VEHICLE unit (excluding WALKER) that made a Charge move this turn, selected to fight. Its melee attacks have [CLEAVE 1], or if they already have [CLEAVE], its value is increased by 1.",
+  "fungus-fuel-injection-war-horde-orks": "Target: a friendly ORKS MOUNTED or VEHICLE unit selected to move in your Movement phase. Add 2\" to its models' Move characteristic.",
+  "close-range-dakka-war-horde-orks": "Target: a friendly ORKS unit selected to shoot. Its ranged attacks have [RAPID FIRE 1], or if they already have [RAPID FIRE], its value is increased by 1.",
+  "unbridled-carnage-green-tide-orks": "Target: a friendly BOYZ unit that made a Charge move this turn, selected to fight. Add 1 to the Attacks of its melee weapons.",
+  "mob-mentality-green-tide-orks": "Target: a friendly ORKS INFANTRY unit with 13 or more models, at the start of the Battle-shock step of your Command phase. Pick one friendly ORKS unit within 12\" of and visible to it: that unit's Battle-shock tests are passed automatically.",
+  "ere-we-go-green-tide-orks": "Target: a friendly BEAST SNAGGA BOYZ or BOYZ unit selected to move in your Movement phase. Add 2 to its Advance rolls.",
+  "too-arrogant-to-die-bully-boyz-orks": "Target: a friendly MEGANOBZ or NOBZ unit picked as the target of an enemy unit's attacks. Each time one of its models is destroyed, if the unit has not been selected to fight this phase, roll one D6 (add 1 if riled up): on a 4+ the model is not removed until the unit has fought or the phase ends.",
+  "armed-to-da-teef-bully-boyz-orks": "Target: a friendly MEGANOBZ or NOBZ unit selected to shoot or fight. Its attacks can re-roll Hit rolls of 1 (re-roll the whole Hit roll instead if it is riled up)",
+  "hulking-brutes-bully-boyz-orks": "Target: a friendly MEGANOBZ or NOBZ unit picked as the target of ranged attacks. Subtract 1 from the Wound roll of ranged attacks against it whose Strength is greater than its Toughness; for 1CP more, subtract 1 from the Wound roll of all ranged attacks against it instead.",
+  "infested-war-zone-runt-swarm-orks": "2CP. Target: a friendly GRETCHIN unit that was just destroyed by an enemy unit's attacks. Add a new identical GRETCHIN unit, at its Starting Strength with all its wounds, to your Strategic Reserves.",
+  "scarper-runt-swarm-orks": "Target: a friendly GRETCHIN unit not within Engagement Range, when an enemy unit ends a move within 8\" of it in your opponent's Movement phase. It makes a Normal move of up to D6\" (up to 6\" if it is an attached unit)",
+  "grot-shields-runt-swarm-orks": "Target: a friendly GRETCHIN unit within 3\" of a friendly ORKS INFANTRY unit (excluding GRETCHIN) picked as the target of ranged attacks. Each time one of those ranged attacks hits that ORKS unit, the attack sequence ends and the GRETCHIN unit suffers 1 mortal wound instead (not against [TORRENT] attacks)",
+  "kustom-dakka-shoota-boyz-orks": "Target: a friendly ORKS INFANTRY unit selected to shoot. Add 1 to the Wound roll of its ranged attacks against units that are not MONSTER or VEHICLE units.",
+  "glowin-dakka-shoota-boyz-orks": "Target: a friendly ORKS INFANTRY unit selected to shoot. Improve the Armour Penetration of its ranged attacks against targets within 9\" by 1.",
+  "never-enough-dakka-shoota-boyz-orks": "Target: a friendly ORKS INFANTRY unit selected to shoot. Its ranged attacks have [SUSTAINED HITS 1].",
+  "dubious-restraint-taktikal-brigade-orks": "Target: a friendly BOYZ, KOMMANDOS or STORMBOYZ unit, at the start or end of your Movement phase. One objective marker it controls becomes secured for you.",
+  "mind-mostly-on-the-mission-taktikal-brigade-orks": "Target: a friendly BOYZ, KOMMANDOS or STORMBOYZ unit selected to Advance or Fall Back. That move does not stop it from being eligible to start an action.",
+  "while-their-backs-are-turned-taktikal-brigade-orks": "Target: a friendly BOYZ, KOMMANDOS or STORMBOYZ unit not within Engagement Range that was within Engagement Range at the start of the phase, at the end of your opponent's Movement phase. It makes a Normal move of up to 6\"",
+  "drive-by-bustin-wreckas-orks": "Target: a friendly ORKS TRANSPORT unit selected to shoot. Add 1 to the Hit roll of its ranged attacks made with Firing Deck weapons.",
+  "grab-it-wreckas-orks": "Target: a friendly BREAKA BOYZ, FLASH GITZ or TANKBUSTAS unit not within Engagement Range that has just shot. It makes a Normal move of up to 6\" that must end within range of an objective marker, and it cannot declare a charge this turn.",
+  "gun-crazy-show-offs-wreckas-orks": "Target: a friendly FLASH GITZ or TANKBUSTAS unit hit by an enemy unit that has just shot in your opponent's Shooting phase. It shoots, but can only target that enemy unit.",
+  "where-dya-fink-youre-going-da-big-hunt-orks": "Target: a friendly BEAST SNAGGA unit, when an enemy unit within Engagement Range of it is selected to Fall Back. That enemy unit must take Desperate Escape tests; if it is a MONSTER or VEHICLE, it makes three extra tests for each BEAST SNAGGA unit it is within Engagement Range of (subtract 1 if it is Battle-shocked)",
+  "goaded-into-action-da-big-hunt-orks": "Target: a friendly BEAST SNAGGA unit not within Engagement Range that lost a wound to an enemy unit that has just shot. It makes a surge move of up to D6\" (you can re-roll the D6 if it is riled up)",
+  "instinctive-hunters-da-big-hunt-orks": "Target: a friendly BEAST SNAGGA unit not within Engagement Range and within 6\" of a battlefield edge, at the end of your opponent's Fight phase. Place it into Strategic Reserves.",
+  "vindictive-artillerists-madcap-meks-orks": "Target: a friendly MEK GUNZ unit selected to shoot. Pick one: its ranged attacks have [LETHAL HITS]; or [SUSTAINED HITS 1]; or [HAZARDOUS], [LETHAL HITS] and [SUSTAINED HITS 1] together.",
+  "crazed-rampage-dread-mob-orks": "Target: a friendly ORKS WALKER unit (excluding TITANIC) picked as the target of melee attacks. Each time one of its models is destroyed, if the unit has not been selected to fight this phase, roll one D6 (add 3 if it is a DEFF DREAD): on a 4+ the model is not removed until the unit has fought or the phase ends.",
+  "dread-power-dread-mob-orks": "Target: one friendly ORKS WALKER unit, in your Movement phase. It is riled up until the start of your next turn.",
+  "stomping-juggernaut-dread-mob-orks": "Target: a friendly ORKS WALKER unit selected to move or declaring a charge. It has MOBILE.",
+  "keep-it-runnin-blitz-brigade-orks": "Target: a friendly ORKS INFANTRY unit not within Engagement Range that was eligible to fight this phase, wholly within 6\" of a friendly TRANSPORT it can embark in, at the end of the Fight phase. It embarks in that TRANSPORT.",
+  "readied-brawlers-blitz-brigade-orks": "Target: a friendly WAGON unit that has just ended a Normal move in your Movement phase. Units embarked in it can make an assault disembark move.",
+  "impending-krunch-blitz-brigade-orks": "Target: a friendly WAGON unit that has just ended a Charge move. Each enemy unit within Engagement Range of it must take a Battle-shock test, subtracting 1 from the result.",
+  "delicious-eating-squigs-kult-of-speed-orks": "Target: one friendly RUKKATRUKK SQUIGBUGGIES unit, in your Movement phase. Pick any number of friendly ORKS INFANTRY units within 3\" of it: each regains 3 lost wounds.",
+  "dakkastorm-kult-of-speed-orks": "Target: a friendly SPEED FREEKS unit selected to shoot. Its ranged attacks have [SUSTAINED HITS 1].",
+  "speediest-freeks-kult-of-speed-orks": "Target: a friendly SPEED FREEKS unit picked as the target of ranged attacks. Those attacks fail on an unmodified Hit roll of 1-3.",
+  "flyin-headbutt-flyboyz-orks": "Target: a friendly ORKS AIRCRAFT unit that was just destroyed, before Deadly Demise is rolled. It does not use Deadly Demise; instead pick one enemy unit within 12\" of it and roll eight D6: each 4+ inflicts 1 mortal wound on that unit. Then remove your unit.",
+  "long-uncontrolled-bursts-flyboyz-orks": "Target: a friendly ORKS AIRCRAFT or DEFFKOPTAS unit selected to shoot. Its ranged attacks against FLY units can re-roll the Hit roll.",
+  "whirligig-evasion-flyboyz-orks": "Target: a friendly DEFFKOPTAS unit not within Engagement Range and within 8\" of an enemy unit that just ended a move in your opponent's Movement phase. It makes a Normal move of up to D6\" (up to 6\" if it is riled up)"
+ },
+ "units": {
+  "boss-snikrot": {
+   "Kunnin' Infiltrator": "At the end of your opponent's Fight phase, if every model in this unit is hidden and it is not within Engagement Range, you can place it into Strategic Reserves.",
+   "Deff from the Shadows (First battle round onwards)": "From the first battle round onwards, at the end of your opponent's Movement phase, if this unit is in Strategic Reserves, it can make an ingress move."
+  },
+  "ghazghkull-thraka": {
+   "Da Grand Warlord's Ladz": "While this unit is within 3\" of another friendly ORKS INFANTRY unit, it has Lone Operative.",
+   "Makari, Hoist Dat Banner": "Once per battle, in your Movement phase, pick a number of friendly ORKS units up to the current battle round number: they become riled up until the start of your next turn.",
+   "Prophet of Da Great Waaagh!": "While a friendly ORKS unit is within 6\" of this model, add 1 to the Hit roll and Wound roll of its melee attacks.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord."
+  },
+  "nazdreg": {
+   "Intimidating Motivation": "Once per battle round, in your Movement phase at the start or end of this unit's move, pick one friendly ORKS unit within 6\": it is no longer Battle-shocked and is riled up until the start of your next turn.",
+   "Nazdreg's Know-wotz": "This unit has the Deep Strike ability, and its ranged attacks have [IGNORES COVER].",
+   "Supreme Kunnin'": "Once per phase, in your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and it is not within Engagement Range, it can make a Normal move of up to D6\" (up to 5\" instead if it is riled up)"
+  },
+  "zodgrod-wortsnagga": {
+   "Super Runts": "This unit is riled up, and its Scavenged shivs add 1 to their Attacks, WS and Strength."
+  },
+  "mozrog-skragbad": {
+   "One Last Kill": "In the Fight phase, each time this model is destroyed, if its unit has not been selected to fight this phase, roll one D6: on a 2+ it is not removed until its unit has fought or the phase ends.",
+   "Da Bigger Dey Iz...": "This unit's melee attacks against MONSTER or VEHICLE units can re-roll the Wound roll.",
+   "Beast Snagga Following": "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), it has Lone Operative."
+  },
+  "wazdakka-gutsmek": {
+   "Full Throttle": "In your Command phase, pick one Throttlerokkit Shokka Engine ability: this unit has it until the start of your next Command phase.",
+   "Turbo Engine": "When this unit Advances or Falls Back, that does not stop it from being eligible to declare a charge.",
+   "Shokk Attack Engine": "In your Command phase, if this unit is not within Engagement Range, you can place it into Strategic Reserves.",
+   "Pulse Jet": "In your Movement phase, when this unit is selected to move and is not within Engagement Range, it can make a pulse jet move."
+  },
+  "bannernob": {
+   "Waaagh! Banner": "Add 1 to this unit's Charge rolls."
+  },
+  "beastboss": {
+   "Keep Huntin'! (Once per battle round, per army)": "Once per battle round, in your Movement phase at the start or end of this unit's move, pick one friendly BEAST SNAGGA unit within 6\": it is no longer Battle-shocked and is riled up until the start of your next turn.",
+   "Dodge Dis": "Add 1 to the Hit roll of this unit's attacks.",
+   "Keep Huntin'": "Once per battle round, in your Movement phase at the start or end of this unit's move, pick one friendly BEAST SNAGGA unit within 6\": it is no longer Battle-shocked and is riled up until the start of your next turn."
+  },
+  "big-mek": {
+   "More Dakka": "This unit's ranged attacks have [IGNORES COVER]; while it is riled up, they also have [SUSTAINED HITS 1].",
+   "Shokk-boosta": "In your Movement phase, when this unit Advances, you can change its Advance roll to 6; it can then move through all models, and makes a hazard roll for each of its models afterwards."
+  },
+  "big-mek-in-mega-armour": {
+   "Fix Dat Armour Up": "Once per battle, in your Command phase, this unit regains 3 lost wounds.",
+   "More Dakka": "This unit's ranged attacks have [IGNORES COVER]; while it is riled up, they also have [SUSTAINED HITS 1].",
+   "Kustom Force Field": "This unit has a 4+ invulnerable save against ranged attacks."
+  },
+  "big-mek-with-shokk-attack-gun": {
+   "More Dakka": "This unit's ranged attacks have [IGNORES COVER]; while it is riled up, they also have [SUSTAINED HITS 1].",
+   "Support Shokka": "While this model is within 3\" of a friendly ORKS INFANTRY unit (excluding Big Mek With Shokk Attack Gun units), it has Lone Operative."
+  },
+  "bigboss": {
+   "Sumfin' to Prove": "Add 1 to the Hit roll of this unit's melee attacks."
+  },
+  "mek": {
+   "Kustom Dakka": "This unit's ranged attacks have [IGNORES COVER].",
+   "Clever Know-wotz": "In your Movement phase, at the start or end of this unit's move, pick one friendly ORKS VEHICLE unit (excluding AIRCRAFT and TITANIC) within 3\": it regains D3 lost wounds, and add 1 to the Hit roll of its attacks until the start of your next Movement phase."
+  },
+  "painboss": {
+   "Push Dat Bit Back In": "Once per battle, in your Command phase, pick one friendly BEAST SNAGGA unit within 6\": it regains 3 lost wounds.",
+   "Hardy Bioniks": "Subtract 1 from the Wound roll of attacks that target this unit whose Strength is greater than its Toughness.",
+   "Runnin' Wiv da Herd": "While this model is attached to a MOUNTED unit, it loses the INFANTRY keyword, gains MOBILE and MOUNTED, and adds 4\" to its Move characteristic."
+  },
+  "painboy": {
+   "Crude Surgery": "In your Command phase, this unit regains 3 lost wounds.",
+   "Catch Dat Red Bit (Once per battle, per unit)": "Once per battle, when this unit uses Crude Surgery, add D3 to the wounds it regains."
+  },
+  "runtherd": {
+   "That'll Learn Ya": "Once per battle round, when this unit becomes Battle-shocked while it has 4 or more Gretchin, roll one D3: that many Gretchin are destroyed, and the unit is no longer Battle-shocked."
+  },
+  "warboss": {
+   "Boss' Ammo Runt (Once per battle, per unit)": "Once per battle, when this unit is selected to shoot in your Shooting phase, add 1 to the Hit roll of its ranged attacks.",
+   "Might is Right": "If this unit made a Charge move this turn, add 3 to the Attacks and 2 to the Strength of this model's melee attacks.",
+   "Intimidating Motivation": "Once per battle round, in your Movement phase at the start or end of this unit's move, pick one friendly ORKS unit within 6\": it is no longer Battle-shocked and is riled up until the start of your next turn."
+  },
+  "warboss-in-mega-armour": {
+   "Krushin' Impetus": "When this unit ends a Charge move, pick one enemy unit within Engagement Range of it and roll one D6 for each of its models within Engagement Range: each 3+ inflicts 1 mortal wound on that unit.",
+   "Intimidating Motivation": "Once per battle round, in your Movement phase at the start or end of this unit's move, pick one friendly ORKS unit within 6\": it is no longer Battle-shocked and is riled up until the start of your next turn."
+  },
+  "weirdboy": {
+   "Da Jump (Psychic level 1)": "Psychic level 1, once per battle round for your army. In your Movement phase, if this unit is not Battle-shocked, make a psychic roll (one D6): on a 1 it becomes Battle-shocked; if it succeeds, place it into Strategic Reserves and it has Deep Strike.",
+   "Warpath (Psychic level 1)": "Psychic level 1. In the Fight phase, if this unit is not Battle-shocked, make a psychic roll (one D6): on a 1 it becomes Battle-shocked; if it succeeds, its melee attacks re-roll Wound rolls of 1 and have [PSYCHIC].",
+   "Waaagh! Energy (Psyker level 1)": "This model is a psyker (psyker level 1) and has the psychic abilities listed on its datasheet."
+  },
+  "beastboss-on-squigosaur": {
+   "Thundering Stampede (Aura)": "While a friendly BEAST SNAGGA unit is within 6\" of this model, add 1 to its Charge rolls.",
+   "Keep Huntin'": "Once per battle round, in your Movement phase at the start or end of this unit's move, pick one friendly BEAST SNAGGA unit within 6\": it is no longer Battle-shocked and is riled up until the start of your next turn.",
+   "Boss of da Hunt": "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), it has Lone Operative.",
+   "Keep Huntin'! (Once per battle round, per army)": "Once per battle round, in your Movement phase at the start or end of this unit's move, pick one friendly BEAST SNAGGA unit within 6\": it is no longer Battle-shocked and is riled up until the start of your next turn."
+  },
+  "deffkilla-wartrike": {
+   "Get Back in da Race!": "Once per battle round, in your Movement phase at the start or end of this unit's move, pick one friendly SPEED FREEKS unit within 6\": it and any units embarked in it are no longer Battle-shocked and are riled up until the start of your next turn.",
+   "Fuel-mixa Grot": "Add 1 to this unit's Advance rolls."
+  },
+  "big-mek-dakkarig": {
+   "Even More Dakka": "While this unit is riled up, its ranged attacks have [SUSTAINED HITS 1].",
+   "Blitz Dem Gitz": "In your Shooting phase, when its Blitzkannon targets a unit that is not a MONSTER or VEHICLE unit, add 6 to that weapon's Attacks."
+  },
+  "beast-snagga-boyz": {
+   "Mobbed": "When this unit ends a Charge move, each enemy MONSTER or VEHICLE unit within Engagement Range of it must take a Battle-shock test, subtracting 1 from the result (2 if this unit has 13 or more models)"
+  },
+  "boyz": {
+   "Ammo Runts (Once per battle, per unit)": "Once per battle, when this unit is selected to shoot in your Shooting phase, add 1 to the Hit roll of its ranged attacks.",
+   "Tide of Muscle": "In the Fight phase, if this unit made a Charge move this turn, its melee attacks have [LETHAL HITS].",
+   "Never Too Busy to Fight": "Being within Engagement Range does not stop this unit from being eligible to start an action."
+  },
+  "breaka-boyz": {
+   "Bomb Squigs": "Once per turn, up to twice per battle: when this unit ends a Normal move in your Movement phase, pick one enemy unit within 12\" of and visible to it and roll one D6: on a 3+ that unit suffers D3 mortal wounds.",
+   "Trophy Hunters": "Add 1 to this unit's Charge rolls."
+  },
+  "flash-gitz": {
+   "Finderz Keeperz": "In your Shooting phase, if this unit or its target is within range of an objective marker, improve the Armour Penetration of its ranged attacks by 1."
+  },
+  "gretchin": {
+   "Downtrodden": "When working out transport capacity, every two Gretchin models (rounding up) take up the space of one model.",
+   "Thievin' Scavengers": "At the end of your Movement phase, if this unit controls an objective marker, that objective marker becomes secured for you."
+  },
+  "kommandos": {
+   "Found 'Em!": "In your Movement phase, pick one enemy unit within 12\" of this unit: its detection range is increased by 3\" until the end of the turn.",
+   "Taktikal Know-wotz": "In the Declare Battle Formations step, this unit can be split into two units of 5 models; pick which of them has Bomb Squig and which has Found 'Em!",
+   "Nowhere to Hide": "Add 1 to the Hit roll of this unit's attacks against hidden units.",
+   "Bomb Squig": "Once per battle, when this unit ends a Normal move in your Movement phase, pick one enemy unit within 12\" of and visible to it and roll one D6: on a 3+ that unit suffers D3 mortal wounds."
+  },
+  "meganobz": {
+   "Arrogant Invulnerability": "Worsen the Armour Penetration of attacks that target this unit by 1.",
+   "Krumpin' Time": "In the Fight phase, while this unit is riled up, add 1 to the Hit roll of its attacks."
+  },
+  "nobz": {
+   "Get Out da Way!": "When this unit makes a Charge move, it can move through models (excluding MONSTER and VEHICLE models)",
+   "Ammo Runts (Once per battle, per unit)": "Once per battle, when this unit is selected to shoot, add 1 to the Hit roll of its ranged attacks.",
+   "Paired Krumpas": "Attacks made with a Kustom krumpa by this model can re-roll the Hit roll and the Wound roll."
+  },
+  "trukk": {
+   "Pilin' Out": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked in it can make a rapid disembark move."
+  },
+  "blitza-bommer": {
+   "Boom Bomb": "At the end of your opponent's Fight phase, pick one enemy unit (excluding units with Lone Operative) within 24\" of and visible to this model and roll one D6: on a 1-3 it suffers D3 mortal wounds, on a 4-5 it suffers 3, and on a 6 it suffers D3+3."
+  },
+  "burna-bommer": {
+   "Burna Bomb": "At the end of your opponent's Fight phase, pick one enemy unit (excluding units with Lone Operative and MONSTER or VEHICLE units) within 36\" of and visible to this model and roll one D6: on a 2+ it suffers D3 mortal wounds and cannot be hidden until the end of your next turn, and this model's ranged attacks have [IGNORES COVER] until then."
+  },
+  "dakkajet": {
+   "Strafing Run": "In your Shooting phase, add 1 to the Hit roll of this unit's ranged attacks against units that do not have FLY."
+  },
+  "wazbom-blastajet": {
+   "Go fer da Weak Spot": "In your Shooting phase, add 1 to the Wound roll of this unit's ranged attacks against MONSTER and VEHICLE units.",
+   "Blastajet Force Field": "Models in this unit have a 5+ invulnerable save and do not have the SMOKE keyword."
+  },
+  "stormboyz": {
+   "Rokkit Charge": "If this unit made a Charge move this turn, when it is selected to fight you can use this ability: add 1 to the Attacks and Strength of its melee attacks, and they have [HAZARDOUS]."
+  },
+  "tankbustas": {
+   "Rokkit Barrage": "After this unit has shot, pick one enemy unit hit by those attacks: it must take a Battle-shock test, subtracting 1 from the result.",
+   "Bomb Squigs": "Once per turn, up to twice per battle: after this unit makes a Normal move in your Movement phase, pick one enemy unit within 12\" of and visible to it and roll one D6: on a 3+ that unit suffers D3 mortal wounds.",
+   "Pulsa Rokkit": "Once per battle, when this unit is selected to shoot, pick one enemy MONSTER or VEHICLE unit within 24\": this unit's attacks against it improve their Armour Penetration by 1 and have [LETHAL HITS]."
+  },
+  "hunta-rig": {
+   "Fully Loaded Butchery": "Add 2 to the Attacks of its Butcha boyz weapon for each model embarked in it (up to +22)",
+   "Tramplasquig Charge": "When this unit is targeted with the Crushing Impact Stratagem, it costs 1CP less."
+  },
+  "kill-rig": {
+   "Beastscent": "In your Movement phase, when a unit embarked in this model is selected to disembark, if this unit is not Battle-shocked, roll one D6: on a 1 this unit becomes Battle-shocked. Until the end of the turn, add 1 to the Wound roll of the disembarking unit's attacks against MONSTER and VEHICLE units.",
+   "Warpath (Psychic level 1)": "Psychic level 1. When this unit is selected to fight, if it is not Battle-shocked, make a psychic roll (one D6): on a 1 it becomes Battle-shocked; its melee attacks have [LETHAL HITS] and [PSYCHIC].",
+   "Wurrboy (psyker level 1)": "This model is a psyker (psyker level 1) and has the psychic abilities listed on its datasheet.",
+   "Warpath": "Psychic level 1. When this unit is selected to fight, if it is not Battle-shocked, make a psychic roll (one D6): on a 1 it becomes Battle-shocked; its melee attacks have [LETHAL HITS] and [PSYCHIC]."
+  },
+  "gargantuan-squiggoth": {
+   "Walking Bastion": "This unit's attacks ignore modifiers to their BS or WS and to the Hit roll."
+  },
+  "squighog-boyz": {
+   "Bomb Squig": "Once per battle, after this unit makes a Normal move in your Movement phase, pick one enemy unit within 12\" of and visible to it and roll one D6: on a 3+ that unit suffers D3 mortal wounds.",
+   "Brutal Impact": "If this unit made a Charge move this turn, add 1 to the Damage of its attacks."
+  },
+  "warbikers": {
+   "High-speed Carnage": "If this unit made a Charge move this turn, add 1 to the Strength and Damage of its melee attacks."
+  },
+  "wartrakks": {
+   "Bust 'Em": "In your Shooting phase, after this unit has shot, pick one enemy unit hit by those attacks: it is busted until the end of the turn, and attacks made by friendly SPEED FREEKS units against it have [LETHAL HITS].",
+   "Speednob Support": "While every model in this unit is within 3\" of another friendly SPEED FREEKS unit (excluding Wartrakks units), this unit has Lone Operative."
+  },
+  "gorkanaut": {
+   "Gut Hatch": "When this model ends a Normal move in your Movement phase, units embarked in it can make an assault disembark move.",
+   "Big an' Stompy": "This unit's melee attacks can re-roll Hit rolls of 1."
+  },
+  "morkanaut": {
+   "Gut Hatch": "When this model ends a Normal move in your Movement phase, units embarked in it can make an assault disembark move.",
+   "Big an' Shooty": "In your Shooting phase, this unit's ranged attacks can re-roll Hit rolls of 1."
+  },
+  "battlewagon": {
+   "Mobile Fortress": "Subtract 1 from the Damage of ranged attacks that target this unit."
+  },
+  "gunwagon": {
+   "Mobile Arsenal": "In your Shooting phase, this unit's ranged attacks can re-roll Hit rolls of 1."
+  },
+  "mek-gunz": {
+   "Madcap Artillery": "In your Shooting phase, if each Mek Gun's ranged weapons are all the same, pick one enemy unit hit and apply the effect for that weapon until your next turn: Bubblechukka - wobbled; Kustom mega-kannon - zapped (subtract 1 from its Leadership); Smasha gun - smashed (subtract 2\" from its Move); Traktor kannon - grounded (it cannot take to the skies)"
+  },
+  "rukkatrukk-squigbuggies": {
+   "Squig Barrage": "In your Shooting phase, after this unit has shot, pick one enemy unit (excluding MONSTER and VEHICLE units) hit by its Squig launchas: until your next turn, subtract 1 from the Hit roll of its attacks."
+  },
+  "warbuggies": {
+   "Drive-by Skorchin'": "In your Movement phase, pick one enemy unit (excluding MONSTER and VEHICLE units) within 6\" of and visible to this unit: it cannot be targeted with Fire Overwatch until the end of the turn."
+  },
+  "deff-dread": {
+   "Dread 'Ard": "Subtract 1 from the Damage of attacks that target this unit."
+  },
+  "killa-kans": {
+   "Spiteful Power Trip": "Add 1 to the Hit roll of this unit's attacks against units that contain no models with a Toughness of 7 or more."
+  },
+  "biged-bossbunka": {
+   "Raucous Occupants": "While this model is within range of your home objective, add the Objective Control of the models embarked in it to its own.",
+   "Fortification": "While an enemy unit is only within Engagement Range of FORTIFICATION units, it can still be targeted by ranged attacks, but those subtract 1 from the Hit roll (not [CLOSE-QUARTERS] attacks). If that enemy unit Falls Back while only within Engagement Range of FORTIFICATION units and is not Battle-shocked, its hazard rolls are passed automatically.",
+   "Ramshackle Cover": "Each time an attack targets a unit that is not fully visible to the attacker because of this model, the target has the Benefit of Cover against it."
+  }
+ }
+}

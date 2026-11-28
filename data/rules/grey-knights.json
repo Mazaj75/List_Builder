@@ -1,0 +1,308 @@
+{
+ "modifiers": [
+  {
+   "rule": "Hammerhand (Psychic)",
+   "from": [
+    "brother-captain"
+   ],
+   "when": "leading",
+   "meleeKeywords": [
+    "lethal hits"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Champion of the Order of Purifiers (Psychic)",
+   "from": [
+    "castellan-crowe"
+   ],
+   "when": "leading",
+   "ranged": {
+    "A": 1
+   },
+   "weaponName": "purifying flame",
+   "auto": true
+  },
+  {
+   "rule": "Sanctic Hood",
+   "from": [
+    "brotherhood-librarian"
+   ],
+   "when": "leading",
+   "addRule": [
+    "Feel No Pain 4+ (Psychic attacks)"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Sanctuary (Psychic)",
+   "from": [
+    "grand-master-voldus"
+   ],
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Ancient's Banner",
+   "from": [
+    "brotherhood-terminator-squad",
+    "paladin-squad"
+   ],
+   "gear": "Ancient's Banner",
+   "target": "self",
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Sanctic Reaper",
+   "enhancement": "sanctic-reaper-hallowed-conclave-grey-knights",
+   "target": "self",
+   "melee": {
+    "A": 3
+   },
+   "auto": true
+  },
+  {
+   "rule": "Phial of the Abyss",
+   "enhancement": "phial-of-the-abyss-warpbane-task-force-grey-knights",
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Psychic Celerity",
+   "enhancement": "psychic-celerity-argent-assault-grey-knights",
+   "addRule": [
+    "+1 to Charge rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Boons of Deimos (Upgrade)",
+   "enhancement": "boons-of-deimos-upgrade-fires-of-purgation-grey-knights",
+   "ranged": {
+    "S": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Astral Overlap (Upgrade)",
+   "enhancement": "astral-overlap-upgrade-immaterial-interdiction-grey-knights",
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  }
+ ],
+ "army": {
+  "Gate of Infinity": "At the end of your opponent's Fight phase, pick up to 2 (Incursion), 3 (Strike Force) or 4 (Onslaught) units with this ability that are not within Engagement Range: place them into Strategic Reserves. They can make an ingress move in your next Movement phase, even in the first battle round."
+ },
+ "abilities": {
+  "Banishing Wave (Psychic)": "GREY KNIGHTS model only. When the bearer's unit is set up using Deep Strike, roll one D6 for each enemy unit within 12\": on 2-5 it suffers 1 mortal wound, on a 6 D3 mortal wounds.",
+  "Blinding Aura": "GREY KNIGHTS model only. When the bearer's unit is set up using Deep Strike, enemy units cannot use Fire Overwatch against it until the end of the turn.",
+  "Purity of Purpose": "GREY KNIGHTS model only. When the bearer's unit is set up using Deep Strike, you can re-roll its Charge rolls until the end of the turn.",
+  "Tome of Forbidden Ways": "GREY KNIGHTS model only. While the bearer is on the battlefield or in Strategic Reserves, you can pick one more unit for Gate of Infinity.",
+  "Eye of the Augurium": "GREY KNIGHTS model only. You can target the bearer's unit with Heroic Intervention even if it was already used on another unit this phase (that use costs 1CP more).",
+  "Inescapable Judgement (Psychic)": "GREY KNIGHTS model only. When an enemy unit within Engagement Range of the bearer's unit Falls Back, roll one D6: on 2-5 it suffers D3 mortal wounds, on a 6 D3+3.",
+  "Sanctic Reaper": "GREY KNIGHTS TERMINATOR model only. Add 3 to the Attacks of the bearer's melee weapons.",
+  "Nemesis Rounds": "GREY KNIGHTS TERMINATOR model only. When the bearer's unit uses Fire Overwatch, it hits on an unmodified 5+.",
+  "Sigil of the Hunt": "GREY KNIGHTS model only. In your Shooting phase, the bearer's unit re-rolls Hit rolls of 1.",
+  "Ephemeral Tome": "GREY KNIGHTS INFANTRY model only. At the start of your Shooting phase, if the bearer's unit is not within Engagement Range, it can make a Normal move of up to D6\"; it cannot declare a charge that turn.",
+  "Sixty-sixth Seal": "GREY KNIGHTS model only. In your Shooting phase, improve the Armour Penetration of the bearer's unit's attacks by 1.",
+  "Pyresoul (Psychic)": "GREY KNIGHTS model only. At the start of your Shooting phase, pick one visible enemy unit within 24\": it suffers D3 mortal wounds.",
+  "Driven by Duty": "GREY KNIGHTS WALKER model only. When the bearer's unit Piles In or Consolidates, the bearer can move up to 6\" instead of 3\".",
+  "Quickening Foci": "GREY KNIGHTS INFANTRY model only. When the bearer's unit disembarks from a TRANSPORT in your Movement phase, you can re-roll its Charge rolls until the end of the turn.",
+  "Sigil of Exigence": "GREY KNIGHTS model only. Once per battle, when the bearer's unit is targeted by a ranged attack in your opponent's Shooting phase, remove it and set it back up more than 8\" from all enemy models; your opponent can pick new targets if needed.",
+  "Spiritus Machina": "GREY KNIGHTS INFANTRY model only. In your Shooting phase, if the bearer's unit disembarked from a TRANSPORT this turn, it re-rolls Wound rolls this phase.",
+  "Grimoire of Conjunctions": "GREY KNIGHTS model only. Once per battle, at the start of the Fight phase, add 4 to the Strength of the bearer's melee weapons until the end of the phase.",
+  "Shield of Prophecy": "GREY KNIGHTS model only. Once per battle, at the start of a battle round, add 2 to the Toughness of models in the bearer's unit until the end of the round.",
+  "One Foot in the Future": "GREY KNIGHTS model only. When the bearer's unit ends an ingress move, it can make a Normal move of up to D6\"; it cannot declare a charge that turn.",
+  "Doomseer's Amulet": "GREY KNIGHTS model only. When the bearer's unit is set up as Reinforcements, pick one visible enemy unit within 12\": it takes a Battle-shock test, subtracting 1.",
+  "Mandulian Reliquary": "GREY KNIGHTS model only. While the bearer's unit is not Battle-shocked, add 3 to the bearer's Objective Control.",
+  "Radiant Champion": "GREY KNIGHTS INFANTRY model only. The bearer's melee weapons have [PRECISION]; while wholly within Hallowed Ground, each melee wound it scores also inflicts 1 mortal wound.",
+  "Phial of the Abyss": "GREY KNIGHTS INFANTRY model only. Models in the bearer's unit have Stealth.",
+  "Paragon of Sanctity": "GREY KNIGHTS model only. Once per battle, at the start of any phase, one visible friendly GREY KNIGHTS unit within 18\" counts as within Hallowed Ground until the end of the phase.",
+  "Psychic Celerity": "GREY KNIGHTS TERMINATOR model only. Add 1 to Charge rolls for the bearer's unit.",
+  "Vigilance of Titan": "GREY KNIGHTS TERMINATOR model only. At the start of your Shooting phase, pick one visible enemy unit within 12\": add 6\" to its detection range.",
+  "Boons of Deimos (Upgrade)": "PURGATION SQUAD unit only. Add 2 to the Strength of this unit's ranged attacks.",
+  "Predestined Coordinates (Upgrade)": "INTERCEPTOR SQUAD unit only. This unit can make an ingress move in your first Movement phase.",
+  "Astral Overlap (Upgrade)": "INTERCEPTOR SQUAD unit only. This unit has Stealth.",
+  "Precognicient Volleys (Upgrade)": "PURGATION SQUAD unit only. This unit's snap shooting attacks hit on an unmodified 5+."
+ },
+ "detachments": {
+  "grey-knights.brotherhood-strike": {
+   "Fury of Titan": "Units set up using Deep Strike re-roll Hit rolls of 1 and Wound rolls of 1 until the end of that turn."
+  },
+  "grey-knights.hallowed-conclave": {
+   "Duty Before All": "GREY KNIGHTS TERMINATOR units can shoot and declare a charge in a turn in which they Fell Back."
+  },
+  "grey-knights.banishers": {
+   "Channelled Force": "When a GREY KNIGHTS unit is selected to fight, it can take a Leadership test: if passed, its [PSYCHIC] melee weapons have [SUSTAINED HITS 1] or [LETHAL HITS] (your choice) until the end of the phase."
+  },
+  "grey-knights.sanctic-spearhead": {
+   "Mailed Fist": "When a GREY KNIGHTS VEHICLE unit Advances, do not roll: add 6\" to its Move until the end of the phase, and its ranged weapons have [ASSAULT] until the end of the turn."
+  },
+  "grey-knights.augurium-task-force": {
+   "Prescient Redeployment": "From the second battle round, at the start of your Movement phase, if you did not pick the maximum number of units for Gate of Infinity at the end of your opponent's previous turn, you can place one eligible GREY KNIGHTS unit into Strategic Reserves."
+  },
+  "grey-knights.warpbane-task-force": {
+   "Hallowed Ground": "Your deployment zone, and the area within 6\" of each PURIFIER SQUAD, is Hallowed Ground; No Man's Land or your opponent's deployment zone becomes Hallowed Ground at the start of a phase if you control at least half its objective markers. GREY KNIGHTS units re-roll Hit rolls of 1; PURIFIER SQUADS and units wholly within Hallowed Ground can re-roll the Hit roll instead."
+  },
+  "grey-knights.argent-assault": {
+   "DAUNTLESS CHAMPIONS": "When a PALADIN SQUAD is selected to fight, add 1 to the Wound roll of its attacks whose Strength is lower than the target's Toughness."
+  },
+  "grey-knights.fires-of-purgation": {
+   "SEARING SOULFLAME": "When a PURGATION SQUAD's Righteous Persecution pins an enemy unit, that unit subtracts 1 from its Battle-shock test."
+  },
+  "grey-knights.immaterial-interdiction": {
+   "ECHOJUMP": "After an INTERCEPTOR SQUAD shoots, it can make a surge move of up to D6+1\" (it cannot use Personal Teleporters that turn)."
+  }
+ },
+ "stratagems": {
+  "truesilver-channelling-brotherhood-strike-grey-knights": "2CP. Your Fight phase. Target one GREY KNIGHTS INFANTRY unit that has not fought: its [PSYCHIC] weapons have [DEVASTATING WOUNDS] until the end of the phase.",
+  "combat-manifestation-brotherhood-strike-grey-knights": "Your Movement phase. Target one GREY KNIGHTS unit arriving by Deep Strike: set it up more than 6\" from all enemy models; it cannot declare a charge this turn.",
+  "purgation-pattern-brotherhood-strike-grey-knights": "Your Shooting phase. Target one GREY KNIGHTS unit set up by Deep Strike this turn that has not shot: its weapons have [SUSTAINED HITS 1] until the end of the phase.",
+  "duty-unending-brotherhood-strike-grey-knights": "Your opponent's Movement phase, just after an enemy unit Falls Back from a GREY KNIGHTS unit. If that unit is no longer within Engagement Range and has Deep Strike, place it into Strategic Reserves.",
+  "shining-veil-brotherhood-strike-grey-knights": "Your opponent's Shooting phase, after an enemy unit selects a GREY KNIGHTS unit as a target. It has Stealth until the end of the phase.",
+  "expeditious-exit-brotherhood-strike-grey-knights": "2CP. End of your opponent's Fight phase. Target one GREY KNIGHTS PSYKER INFANTRY unit whose models all have Deep Strike (even within Engagement Range): place it into Strategic Reserves.",
+  "giants-of-the-battlefield-hallowed-conclave-grey-knights": "Your Fight phase. Target one GREY KNIGHTS TERMINATOR unit that has not fought: add 1 to the Attacks of its melee weapons until the end of the phase.",
+  "unending-fidelity-hallowed-conclave-grey-knights": "Your opponent's Shooting or Fight phase, after an enemy unit selects a GREY KNIGHTS INFANTRY unit as a target. Each model destroyed before it has shot or fought this phase stays on a 4+, shoots or fights after the attacker, then is removed.",
+  "point-blank-purgation-hallowed-conclave-grey-knights": "Your Shooting phase. Target one GREY KNIGHTS INFANTRY unit that has not shot: its storm bolters have [PISTOL] and [TWIN-LINKED] until the end of the phase.",
+  "grind-them-underfoot-hallowed-conclave-grey-knights": "Your Charge phase, after a GREY KNIGHTS TERMINATOR unit ends a Charge move. Pick one enemy unit within Engagement Range and roll one D6 per model of yours within Engagement Range of it: each 4+ inflicts 1 mortal wound (max 6).",
+  "precognitive-strategies-hallowed-conclave-grey-knights": "Your opponent's Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move. One GREY KNIGHTS INFANTRY unit within 8\" of it and not within Engagement Range can make a Normal move of up to D6\".",
+  "shining-resolve-hallowed-conclave-grey-knights": "Your opponent's Shooting phase, after an enemy unit selects a GREY KNIGHTS INFANTRY unit as a target. Subtract 1 from the Wound roll of attacks whose Strength exceeds its Toughness.",
+  "hexwrought-reprisal-banishers-grey-knights": "End of any phase. Target one GREY KNIGHTS PSYKER unit that suffered mortal wounds this phase: pick one enemy unit that caused them and roll one D6 per mortal wound suffered; each 2+ inflicts 1 mortal wound on it (max 6).",
+  "warding-chant-banishers-grey-knights": "Your opponent's Shooting or Fight phase, after an enemy unit selects a GREY KNIGHTS PSYKER unit as a target. Its models have Feel No Pain 5+ against attacks with an unmodified Damage of 1.",
+  "chaos-bane-banishers-grey-knights": "Your Shooting phase. Target one GREY KNIGHTS PSYKER unit that has not shot: its ranged weapons have [ANTI-CHAOS 4+] until the end of the phase.",
+  "celerity-banishers-grey-knights": "Your Charge phase. Target one GREY KNIGHTS PSYKER INFANTRY unit: it can declare a charge in a turn in which it Advanced.",
+  "circle-of-sanctuary-banishers-grey-knights": "Start of your opponent's Movement phase. Target one GREY KNIGHTS CHARACTER model: enemy Reinforcements cannot be set up within 12\" of it this phase.",
+  "shadow-of-anarch-banishers-grey-knights": "Your opponent's Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move. One GREY KNIGHTS PSYKER unit within 8\" of it and not within Engagement Range can make a Normal move of up to 6\", or go into Strategic Reserves if it has Deep Strike.",
+  "truesilver-will-sanctic-spearhead-grey-knights": "Any phase, after a GREY KNIGHTS PSYKER VEHICLE unit suffers a mortal wound. Its models have Feel No Pain 4+ against mortal wounds until the end of the phase.",
+  "abominus-class-targets-sanctic-spearhead-grey-knights": "Your Shooting or Fight phase. Target one GREY KNIGHTS unit that has not shot or fought: add 1 to the Wound roll of its attacks against MONSTER or VEHICLE units.",
+  "armoured-aegis-sanctic-spearhead-grey-knights": "Your Command phase. Target one GREY KNIGHTS PSYKER VEHICLE unit: one model regains up to 3 lost wounds.",
+  "redoubled-assault-sanctic-spearhead-grey-knights": "Your Movement phase, after a GREY KNIGHTS VEHICLE unit Falls Back. It can still shoot and declare a charge this turn.",
+  "force-wave-sanctic-spearhead-grey-knights": "Your Movement or Charge phase. Target one GREY KNIGHTS VEHICLE unit: its moves can pass through terrain features this phase.",
+  "argent-wrath-sanctic-spearhead-grey-knights": "Your Charge phase, after a GREY KNIGHTS VEHICLE unit ends a Charge move. Each enemy unit within 3\" takes a Battle-shock test, subtracting 1.",
+  "aggressive-anticipation-augurium-task-force-grey-knights": "Your Shooting or Fight phase. Target one GREY KNIGHTS PSYKER unit that has not shot or fought: it re-rolls Hit rolls.",
+  "appointed-hour-augurium-task-force-grey-knights": "Your Shooting or Fight phase. Target one GREY KNIGHTS PSYKER unit that has not shot or fought: its attacks score a Critical Hit on an unmodified 5+ this phase.",
+  "forewarned-evasion-augurium-task-force-grey-knights": "Your opponent's Shooting or Fight phase, after an enemy unit selects a GREY KNIGHTS WALKER unit as a target. Subtract 1 from the Hit roll of attacks against it.",
+  "necessary-end-augurium-task-force-grey-knights": "Your Fight phase, after an enemy unit selects a GREY KNIGHTS INFANTRY unit as a target. Each model destroyed before fighting rolls one D6: if it beats the battle round number, it fights after the attacker, then is removed.",
+  "redirected-strike-augurium-task-force-grey-knights": "End of your Command phase. Target one GREY KNIGHTS PSYKER unit with Deep Strike not within Engagement Range: place it into Strategic Reserves.",
+  "mirage-of-echoes-augurium-task-force-grey-knights": "Your opponent's Reinforcements step, after an enemy unit is set up. One GREY KNIGHTS PSYKER unit with Deep Strike within 12\" of it and not within Engagement Range can be placed into Strategic Reserves.",
+  "sanctified-kill-zone-warpbane-task-force-grey-knights": "Your Shooting or Fight phase. Target one GREY KNIGHTS unit wholly within Hallowed Ground that has not shot or fought: it re-rolls Wound rolls of 1 (PURIFIER SQUADS re-roll the Wound roll).",
+  "flames-of-sanctity-warpbane-task-force-grey-knights": "End of your Fight phase. Target one PURIFIER SQUAD that was eligible to fight: roll one D6 per enemy unit within 6\" (+1 with Castellan Crowe); each 4+ inflicts D3 mortal wounds.",
+  "hallowed-beacon-warpbane-task-force-grey-knights": "Your Reinforcements step. Target one GREY KNIGHTS INFANTRY unit (excluding TERMINATORS) arriving by Deep Strike: set it up wholly within Hallowed Ground, more than 6\" from all enemy models.",
+  "fires-of-covenant-warpbane-task-force-grey-knights": "Start of your opponent's Movement phase. Target one GREY KNIGHTS INFANTRY unit: each time an enemy unit is set up or ends a move within 6\" this phase, roll one D6 (+2 if wholly within Hallowed Ground); on a 4+ it suffers D3 mortal wounds.",
+  "aegis-eternal-warpbane-task-force-grey-knights": "Your opponent's Shooting phase, after an enemy unit selects a GREY KNIGHTS INFANTRY unit as a target. Its models wholly within Hallowed Ground have a 4+ invulnerable save until the end of the phase.",
+  "repelling-sphere-warpbane-task-force-grey-knights": "Start of your opponent's Charge phase. Target one GREY KNIGHTS INFANTRY unit: enemy units charging it subtract 1 from the Charge roll (2 if it is wholly within Hallowed Ground).",
+  "truesilver-aegis-argent-assault-grey-knights": "Any phase, when a PALADIN SQUAD suffers a mortal wound. It has Feel No Pain 4+ against mortal wounds until the end of the phase.",
+  "a-threat-ended-argent-assault-grey-knights": "Your Fight phase, when a PALADIN SQUAD is selected to fight. Its melee weapons have [PRECISION].",
+  "aura-of-vengeance-argent-assault-grey-knights": "Your Fight phase, when an enemy unit selects a PALADIN SQUAD as a target. That enemy unit's melee weapons have [HAZARDOUS].",
+  "soul-locked-fires-of-purgation-grey-knights": "Your Movement phase, when a PURGATION SQUAD Falls Back. It can still shoot this turn.",
+  "focused-immolation-fires-of-purgation-grey-knights": "Your Shooting phase, when a PURGATION SQUAD is selected to shoot. Pick one enemy unit: its ranged attacks against it have [DEVASTATING WOUNDS] and [SUSTAINED HITS 1].",
+  "spiritsear-fires-of-purgation-grey-knights": "Your Shooting phase, after a PURGATION SQUAD has shot. One Battle-shocked enemy unit it hit suffers D3+1 mortal wounds.",
+  "blades-from-the-beyond-immaterial-interdiction-grey-knights": "Fight phase, when an INTERCEPTOR SQUAD that charged this turn is selected to fight. Its melee weapons have [LANCE].",
+  "by-thought-alone-immaterial-interdiction-grey-knights": "Your Shooting phase, when an INTERCEPTOR SQUAD starts an action. It can still shoot this turn.",
+  "responsive-displacement-immaterial-interdiction-grey-knights": "Your opponent's Movement phase, when an enemy unit Falls Back from an INTERCEPTOR SQUAD that is then unengaged. The INTERCEPTOR SQUAD can make a Normal move of up to D3+3\"."
+ },
+ "units": {
+  "castellan-crowe": {
+   "Champion of the Order of Purifiers (Psychic)": "While this model is leading a unit, add 1 to the Attacks of purifying flame weapons in that unit.",
+   "Foesight (Psychic)": "This model can re-roll Hit rolls against CHARACTER units."
+  },
+  "grand-master-voldus": {
+   "Sanctuary (Psychic)": "This model's unit has Stealth, and melee attacks against it subtract 1 from the Hit roll.",
+   "Hammer Aflame (Psychic)": "When this model is selected to fight, pick one enemy unit within Engagement Range and roll one D6: on 2-3 it suffers 1 mortal wound, on 4-5 D3, on a 6 D3+3."
+  },
+  "brother-captain": {
+   "Hammerhand (Psychic)": "While this model is leading a unit, melee weapons in that unit have [LETHAL HITS].",
+   "Eye of Judgement (Psychic)": "This model can re-roll Wound rolls."
+  },
+  "brotherhood-champion": {
+   "Clarion of Haste (Psychic)": "While this model is leading a unit, that unit can declare a charge in a turn in which it Advanced.",
+   "Inspiring Exemplar": "When this model destroys an enemy CHARACTER in the Fight phase, you gain 1CP and its Nemesis force weapon gains +1 Attacks for the rest of the battle."
+  },
+  "brotherhood-chaplain": {
+   "Zealous Path": "While this model is leading a unit, you can re-roll that unit's Charge rolls.",
+   "Litanies of Sanctity": "Once per battle, at the start of any phase, one Battle-shocked friendly GREY KNIGHTS unit within 12\" is no longer Battle-shocked."
+  },
+  "brotherhood-librarian": {
+   "Sanctic Hood": "While this model is leading a unit, models in that unit have Feel No Pain 4+ against Psychic Attacks.",
+   "Haloed in Soulfire (Psychic)": "While this model is leading a unit, that unit can only be targeted by ranged attacks from within 18\"."
+  },
+  "brotherhood-techmarine": {
+   "Techmarine": "While within 3\" of one or more friendly GREY KNIGHTS VEHICLE units, this model has Lone Operative.",
+   "Blessing of the Omnissiah": "In your Command phase, pick one friendly VEHICLE within 3\": it regains up to D3 lost wounds and adds 1 to its Hit rolls until your next Command phase (each model once per turn).",
+   "Guardians of the Machine": "When an enemy unit ends a Charge move within Engagement Range of friendly GREY KNIGHTS VEHICLES within 6\", you can target this unit with Heroic Intervention for 1CP less, even if it was already used this phase."
+  },
+  "grand-master": {
+   "Warrior Strategist": "Once per battle round, when this model's unit is targeted with a Stratagem, reduce its cost by 1CP.",
+   "Might of Titan (Psychic)": "Once per battle, at the start of the Fight phase, add 3 to the Attacks and Strength of this model's melee weapons until the end of the phase."
+  },
+  "grand-master-in-nemesis-dreadknight": {
+   "Surge of Wrath (Psychic)": "This model's melee attacks against MONSTER or VEHICLE units can re-roll Hit, Wound and Damage rolls.",
+   "Warrior Strategist": "Once per battle round, when this model's unit is targeted with a Stratagem, reduce its cost by 1CP."
+  },
+  "venerable-dreadnought": {
+   "Guidance of the Ancients (Psychic)": "After this model shoots, pick one enemy unit it hit: GREY KNIGHTS attacks against it add 1 to the Hit roll until the end of the phase."
+  },
+  "brotherhood-terminator-squad": {
+   "Force Edge (Psychic)": "Improve the Armour Penetration of this unit's melee attacks against units (excluding MONSTERS and VEHICLES) by 1.",
+   "Ancient's Banner": "Add 1 to the Objective Control of models in the bearer's unit.",
+   "Apothecary's Narthecium": "In your Command phase, if the bearer is alive, return 1 destroyed non-CHARACTER model to its unit."
+  },
+  "strike-squad": {
+   "Sanctifying Ritual (Psychic)": "At the end of your Command phase, if this unit is within range of an objective marker you control, it stays yours until your opponent's Level of Control is greater at the end of a phase."
+  },
+  "interceptor-squad": {
+   "Personal Teleporters": "After this unit shoots, if it is not within Engagement Range, it can make a Normal move of up to 6\"; if it does, it cannot declare a charge that turn."
+  },
+  "paladin-squad": {
+   "Attuned Onslaught (Psychic)": "When this unit makes a Charge move, add 1 to the Damage of Paladin melee weapons in the unit until the end of the turn.",
+   "Ancient's Banner": "Add 1 to the Objective Control of models in the bearer's unit.",
+   "Apothecary's Narthecium": "In your Command phase, if the bearer is alive, return 1 destroyed non-CHARACTER model to its unit."
+  },
+  "purgation-squad": {
+   "Righteous Persecution": "After this unit shoots, one enemy unit it hit (excluding MONSTERS and VEHICLES) is pinned until the start of your next turn: subtract 2\" from its Move and 2 from its Charge rolls."
+  },
+  "purifier-squad": {
+   "Sanctity of Purpose": "This unit re-rolls Wound rolls of 1; against targets within range of an objective marker it can re-roll the Wound roll instead."
+  },
+  "nemesis-dreadknight": {
+   "Indomitable Spirit (Psychic)": "This model can shoot and declare a charge in a turn in which it Advanced or Fell Back."
+  },
+  "grey-knights-thunderhawk-gunship": {
+   "Aerial Assault": "Units with Deep Strike that disembark after this model made a Normal move make an assault disembark move.",
+   "Thunderhawk Cluster Bombs": "After this model ends a Normal move, pick one enemy unit it moved over and roll six D6: each 3+ inflicts 1 mortal wound."
+  },
+  "land-raider": {
+   "Assault Ramp": "Units that disembark after this model made a Normal move make an assault disembark move."
+  },
+  "land-raider-crusader": {
+   "Assault Ramp": "Units that disembark after this model made a Normal move make an assault disembark move."
+  },
+  "land-raider-redeemer": {
+   "Assault Ramp": "Units that disembark after this model made a Normal move make an assault disembark move."
+  },
+  "stormhawk-interceptor": {
+   "Interceptor": "Add 1 to the Hit roll of this model's ranged attacks against FLY units."
+  },
+  "stormraven-gunship": {
+   "Armoured Resilience": "Subtract 1 from the Damage of attacks allocated to this model."
+  },
+  "stormtalon-gunship": {
+   "Strafing Run": "Add 1 to the Hit roll of this model's ranged attacks against units without FLY."
+  },
+  "razorback": {
+   "Fire Focus": "After this model shoots, pick one enemy unit it hit: until the end of the turn, units that disembarked from it this turn improve the Armour Penetration of attacks against it by 1 (once per turn per enemy unit)."
+  },
+  "rhino": {
+   "Truesilver Aegis (Aura)": "Friendly GREY KNIGHTS units wholly within 6\" have Feel No Pain 6+ against mortal wounds."
+  }
+ }
+}

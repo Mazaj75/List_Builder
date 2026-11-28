@@ -1,0 +1,209 @@
+{
+  "version": "1",
+  "groups": [
+    {
+      "id": "chaos",
+      "name": "Chaos",
+      "factions": [
+        {
+          "id": "chaos.chaos-daemons",
+          "name": "Chaos Daemons",
+          "file": "factions/chaos-daemons.json"
+        },
+        {
+          "id": "chaos.chaos-knights",
+          "name": "Chaos Knights",
+          "file": "factions/chaos-knights.json"
+        },
+        {
+          "id": "chaos.chaos-space-marines",
+          "name": "Chaos Space Marines",
+          "file": "factions/chaos-space-marines.json"
+        },
+        {
+          "id": "chaos.death-guard",
+          "name": "Death Guard",
+          "file": "factions/death-guard.json"
+        },
+        {
+          "id": "chaos.emperors-children",
+          "name": "Emperor's Children",
+          "file": "factions/emperors-children.json"
+        },
+        {
+          "id": "chaos.thousand-sons",
+          "name": "Thousand Sons",
+          "file": "factions/thousand-sons.json"
+        },
+        {
+          "id": "chaos.titanicus-traitoris",
+          "name": "Titanicus Traitoris",
+          "file": "factions/titanicus-traitoris.json"
+        },
+        {
+          "id": "chaos.world-eaters",
+          "name": "World Eaters",
+          "file": "factions/world-eaters.json"
+        }
+      ]
+    },
+    {
+      "id": "imperium",
+      "name": "Imperium",
+      "factions": [
+        {
+          "id": "imperium.adepta-sororitas",
+          "name": "Adepta Sororitas",
+          "file": "factions/adepta-sororitas.json"
+        },
+        {
+          "id": "imperium.adeptus-custodes",
+          "name": "Adeptus Custodes",
+          "file": "factions/adeptus-custodes.json"
+        },
+        {
+          "id": "imperium.adeptus-mechanicus",
+          "name": "Adeptus Mechanicus",
+          "file": "factions/adeptus-mechanicus.json"
+        },
+        {
+          "id": "imperium.adeptus-titanicus",
+          "name": "Adeptus Titanicus",
+          "file": "factions/adeptus-titanicus.json"
+        },
+        {
+          "id": "imperium.agents-of-the-imperium",
+          "name": "Agents of the Imperium",
+          "file": "factions/agents-of-the-imperium.json"
+        },
+        {
+          "id": "imperium.astra-militarum",
+          "name": "Astra Militarum",
+          "file": "factions/astra-militarum.json"
+        },
+        {
+          "id": "imperium.grey-knights",
+          "name": "Grey Knights",
+          "file": "factions/grey-knights.json"
+        },
+        {
+          "id": "imperium.imperial-knights",
+          "name": "Imperial Knights",
+          "file": "factions/imperial-knights.json"
+        }
+      ]
+    },
+    {
+      "id": "imperium-adeptus-astartes",
+      "name": "Imperium - Adeptus Astartes",
+      "factions": [
+        {
+          "id": "imperium-adeptus-astartes.black-templars",
+          "name": "Black Templars",
+          "file": "factions/black-templars.json"
+        },
+        {
+          "id": "imperium-adeptus-astartes.blood-angels",
+          "name": "Blood Angels",
+          "file": "factions/blood-angels.json"
+        },
+        {
+          "id": "imperium-adeptus-astartes.dark-angels",
+          "name": "Dark Angels",
+          "file": "factions/dark-angels.json"
+        },
+        {
+          "id": "imperium-adeptus-astartes.deathwatch",
+          "name": "Deathwatch",
+          "file": "factions/deathwatch.json"
+        },
+        {
+          "id": "imperium-adeptus-astartes.imperial-fists",
+          "name": "Imperial Fists",
+          "file": "factions/imperial-fists.json"
+        },
+        {
+          "id": "imperium-adeptus-astartes.iron-hands",
+          "name": "Iron Hands",
+          "file": "factions/iron-hands.json"
+        },
+        {
+          "id": "imperium-adeptus-astartes.raven-guard",
+          "name": "Raven Guard",
+          "file": "factions/raven-guard.json"
+        },
+        {
+          "id": "imperium-adeptus-astartes.salamanders",
+          "name": "Salamanders",
+          "file": "factions/salamanders.json"
+        },
+        {
+          "id": "imperium-adeptus-astartes.space-marines",
+          "name": "Space Marines",
+          "file": "factions/space-marines.json"
+        },
+        {
+          "id": "imperium-adeptus-astartes.space-wolves",
+          "name": "Space Wolves",
+          "file": "factions/space-wolves.json"
+        },
+        {
+          "id": "imperium-adeptus-astartes.ultramarines",
+          "name": "Ultramarines",
+          "file": "factions/ultramarines.json"
+        },
+        {
+          "id": "imperium-adeptus-astartes.white-scars",
+          "name": "White Scars",
+          "file": "factions/white-scars.json"
+        }
+      ]
+    },
+    {
+      "id": "xenos",
+      "name": "Xenos",
+      "factions": [
+        {
+          "id": "xenos.aeldari",
+          "name": "Aeldari",
+          "file": "factions/aeldari.json"
+        },
+        {
+          "id": "xenos.drukhari",
+          "name": "Drukhari",
+          "file": "factions/drukhari.json"
+        },
+        {
+          "id": "xenos.genestealer-cults",
+          "name": "Genestealer Cults",
+          "file": "factions/genestealer-cults.json"
+        },
+        {
+          "id": "xenos.leagues-of-votann",
+          "name": "Leagues of Votann",
+          "file": "factions/leagues-of-votann.json"
+        },
+        {
+          "id": "xenos.necrons",
+          "name": "Necrons",
+          "file": "factions/necrons.json"
+        },
+        {
+          "id": "xenos.orks",
+          "name": "Orks",
+          "file": "factions/orks.json"
+        },
+        {
+          "id": "xenos.tau-empire",
+          "name": "T'au Empire",
+          "file": "factions/tau-empire.json"
+        },
+        {
+          "id": "xenos.tyranids",
+          "name": "Tyranids",
+          "file": "factions/tyranids.json"
+        }
+      ]
+    }
+  ]
+}

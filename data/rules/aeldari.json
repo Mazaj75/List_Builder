@@ -1,0 +1,993 @@
+{
+ "modifiers": [
+  {
+   "rule": "Aspect Training",
+   "from": [
+    "autarch"
+   ],
+   "when": "leading",
+   "withKw": [
+    "HOWLING BANSHEES"
+   ],
+   "addRule": [
+    "Fights First"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Aspect Training",
+   "from": [
+    "autarch"
+   ],
+   "when": "leading",
+   "withKw": [
+    "HOWLING BANSHEES",
+    "STRIKING SCORPIONS"
+   ],
+   "addRule": [
+    "Infiltrators"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Aspect Training",
+   "from": [
+    "autarch"
+   ],
+   "when": "leading",
+   "withKw": [
+    "HOWLING BANSHEES",
+    "STRIKING SCORPIONS"
+   ],
+   "addRule": [
+    "Scouts 7\""
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Aspect Training",
+   "from": [
+    "autarch"
+   ],
+   "when": "leading",
+   "withKw": [
+    "HOWLING BANSHEES",
+    "STRIKING SCORPIONS"
+   ],
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Runes of Battle (Psychic)",
+   "from": [
+    "warlock-skyrunners"
+   ],
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "meleeKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Piratical Hero",
+   "from": [
+    "prince-yriel"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Piratical Hero",
+   "from": [
+    "prince-yriel"
+   ],
+   "when": "leading",
+   "ranged": {
+    "BS": 1
+   },
+   "melee": {
+    "WS": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Burning Lance",
+   "from": [
+    "fuegan"
+   ],
+   "when": "leading",
+   "ranged": {
+    "range": 6
+   },
+   "weaponKw": "melta",
+   "auto": true
+  },
+  {
+   "rule": "Storm of Blades",
+   "from": [
+    "ynnari-succubus"
+   ],
+   "when": "leading",
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Way of the Blade",
+   "from": [
+    "the-visarch"
+   ],
+   "when": "leading",
+   "addRule": [
+    "Fights First"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Yvraine's Champion",
+   "from": [
+    "the-visarch"
+   ],
+   "when": "leading",
+   "addRule": [
+    "Feel No Pain 4+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Treacherous Illusion (Psychic)",
+   "from": [
+    "shadowseer"
+   ],
+   "meleeKeywords": [
+    "hazardous"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Acrobatic Grace",
+   "from": [
+    "skyweavers"
+   ],
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Blade of the Clans",
+   "from": [
+    "clanblade"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Faolchú",
+   "from": [
+    "corsair-voidscarred"
+   ],
+   "gear": "Faolchú",
+   "target": "self",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Mistshield",
+   "from": [
+    "corsair-voidreavers",
+    "corsair-voidscarred"
+   ],
+   "gear": "Mistshield",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Serpent shield",
+   "from": [
+    "storm-guardians"
+   ],
+   "gear": "Serpent shield",
+   "target": "self",
+   "set": {
+    "InvSv": "5+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Scattershield",
+   "from": [
+    "wraithknight",
+    "wraithknight-with-ghostglaive"
+   ],
+   "gear": "Scattershield",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Grav-talon",
+   "from": [
+    "ynnari-reavers"
+   ],
+   "gear": "Grav-talon",
+   "target": "self",
+   "meleeKeywords": [
+    "lance"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shimmershield",
+   "from": [
+    "dire-avengers",
+    "shining-spears"
+   ],
+   "gear": "Shimmershield",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Shadow Field",
+   "from": [
+    "ynnari-archon"
+   ],
+   "gear": "Shadow Field",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Forceshield",
+   "from": [
+    "wraithblades"
+   ],
+   "gear": "Forceshield",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Skilled Crews",
+   "detachment": "armoured-warhost",
+   "keywords": [
+    "AELDARI",
+    "VEHICLE"
+   ],
+   "rangedKeywords": [
+    "assault"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Firstdrawn Blade",
+   "enhancement": "firstdrawn-blade-windrider-host-aeldari",
+   "addRule": [
+    "Scouts 9\""
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Seersight Strike",
+   "enhancement": "seersight-strike-windrider-host-aeldari",
+   "target": "self",
+   "rangedKeywords": [
+    "anti-monster 2+",
+    "anti-vehicle 2+"
+   ],
+   "meleeKeywords": [
+    "anti-monster 2+",
+    "anti-vehicle 2+"
+   ],
+   "weaponKw": "psychic",
+   "auto": true
+  },
+  {
+   "rule": "Mistweave",
+   "enhancement": "mistweave-ghosts-of-the-webway-aeldari",
+   "when": "leading",
+   "addRule": [
+    "Infiltrators"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Psychic Destroyer",
+   "enhancement": "psychic-destroyer-warhost-aeldari",
+   "target": "self",
+   "ranged": {
+    "D": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Craftworld's Champion",
+   "enhancement": "craftworlds-champion-guardian-battlehost-aeldari",
+   "target": "self",
+   "set": {
+    "OC": "5"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Gaze of Ynnead",
+   "enhancement": "gaze-of-ynnead-devoted-of-ynnead-aeldari",
+   "target": "self",
+   "rangedKeywords": [
+    "devastating wounds"
+   ],
+   "weaponName": "eldritch storm",
+   "auto": true
+  },
+  {
+   "rule": "Borrowed Vigour",
+   "enhancement": "borrowed-vigour-devoted-of-ynnead-aeldari",
+   "target": "self",
+   "melee": {
+    "A": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Stone of Eldritch Fury",
+   "enhancement": "stone-of-eldritch-fury-seer-council-aeldari",
+   "target": "self",
+   "ranged": {
+    "range": 12
+   },
+   "weaponKw": "psychic",
+   "auto": true
+  },
+  {
+   "rule": "Aspect of Murder",
+   "enhancement": "aspect-of-murder-aspect-host-aeldari",
+   "target": "self",
+   "melee": {
+    "D": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Aspect of Murder",
+   "enhancement": "aspect-of-murder-aspect-host-aeldari",
+   "target": "self",
+   "meleeKeywords": [
+    "precision"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Strategic Savant",
+   "enhancement": "strategic-savant-aspect-host-aeldari",
+   "when": "leading",
+   "withKw": [
+    "ASPECT WARRIORS"
+   ],
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Key of Ghosts",
+   "enhancement": "key-of-ghosts-serpents-brood-aeldari",
+   "addRule": [
+    "Scouts 6\""
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Weavers' Wail",
+   "enhancement": "weavers-wail-serpents-brood-aeldari",
+   "target": "self",
+   "melee": {
+    "S": 3
+   },
+   "auto": true
+  },
+  {
+   "rule": "Weavers' Wail",
+   "enhancement": "weavers-wail-serpents-brood-aeldari",
+   "target": "self",
+   "melee": {
+    "A": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Alacritous Assault",
+   "enhancement": "alacritous-assault-eldritch-raiders-aeldari",
+   "meleeKeywords": [
+    "lance"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Exotic Munitions",
+   "enhancement": "exotic-munitions-eldritch-raiders-aeldari",
+   "rangedKeywords": [
+    "anti-monster 5+",
+    "anti-vehicle 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Voidstone",
+   "enhancement": "voidstone-corsair-coterie-aeldari",
+   "set": {
+    "InvSv": "5+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Mistweave",
+   "enhancement": "mistweave-fateful-performance-aeldari",
+   "addRule": [
+    "Infiltrators"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shadowfall Masks (Upgrade)",
+   "enhancement": "shadowfall-masks-upgrade-twilight-flickers-aeldari",
+   "addRule": [
+    "Fights First"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Prelude Performer",
+   "enhancement": "prelude-performer-twilight-flickers-aeldari",
+   "addRule": [
+    "Scouts 6\""
+   ],
+   "auto": true
+  }
+ ],
+ "army": {
+  "Battle Focus": "ASURYANI armies gain 2/4/6 Battle Focus tokens (Incursion/Strike Force/Onslaught) at the start of each battle round; spend one to trigger an Agile Manoeuvre; unspent tokens are lost at the end of the round.",
+  "Swift as the Wind": "Agile Manoeuvre: when a unit makes a Normal, Advance or Fall Back move, add 2\" to its Move for that phase; each Agile Manoeuvre can be used once per phase, on different units.",
+  "Flitting Shadows": "Agile Manoeuvre: when a unit moves, is set up, or declares a charge, enemy units cannot use Fire Overwatch against it that turn.",
+  "Star Engines": "Agile Manoeuvre: when a VEHICLE unit Advances, its ranged weapons have [ASSAULT] until the end of the turn.",
+  "Sudden Strike": "Agile Manoeuvre: after a unit makes a Charge move, it can pile in and consolidate up to 6\" instead of 3\" that turn.",
+  "Opportunity Seized": "Agile Manoeuvre: when an enemy unit ends a Fall Back move, one eligible non-TITANIC unit that started the phase within Engagement Range of it can make a Normal move of D6+1\".",
+  "Fade Back": "Agile Manoeuvre: in your opponent's Shooting phase, a non-TITANIC unit hit by attacks can make a Normal move of D6+1\".",
+  "Disparate Paths": "HARLEQUINS can be included in ASURYANI armies without the ASURYANI keyword; HARLEQUINS and YNNARI cannot be your Army Faction unless a rule says otherwise.",
+  "Strands of Fate": "At the start of the battle, roll six D6; you can re-roll all of them, but each re-roll removes one die. The kept dice are Fate dice: each can be used once to replace an Advance, Battle-shock, Charge, Damage, Hit, saving throw or Wound roll."
+ },
+ "abilities": {
+  "Phoenix Gem": "ASURYANI model only. The first time the bearer is destroyed, remove it; at the end of the phase roll one D6: on a 2+ set it back up near where it was destroyed and not within Engagement Range, with full wounds.",
+  "Timeless Strategist": "ASURYANI model only. Gain 1 extra Battle Focus token at the start of each battle round while the bearer (or a TRANSPORT it is embarked in) is on the battlefield.",
+  "Gift of Foresight": "ASURYANI model only. Once per battle round, you can target the bearer's unit with the Command Re-roll Stratagem for 0CP.",
+  "Psychic Destroyer": "ASURYANI PSYKER model only. Add 1 to the Damage of the bearer's ranged [PSYCHIC] weapons.",
+  "Firstdrawn Blade": "ASURYANI MOUNTED model only. The bearer's unit has Scouts 9\".",
+  "Mirage Field": "ASURYANI MOUNTED model only. Subtract 1 from the Hit roll of attacks that target the bearer's unit.",
+  "Seersight Strike": "ASURYANI MOUNTED PSYKER model only. The bearer's [PSYCHIC] weapons have [ANTI-MONSTER 2+] and [ANTI-VEHICLE 2+].",
+  "Echoes of Ulthanesh": "ASURYANI MOUNTED model only. In your Command phase, roll one D6 (add 1 if the bearer is outside your deployment zone, and 1 more if it is in your opponent's deployment zone): on a 5+ you gain 1CP.",
+  "Light of Clarity": "SPIRITSEER model only. In your Command phase, pick one friendly WRAITH CONSTRUCT unit within 12\": add 1 (INFANTRY) or 3 (MONSTER) to its Objective Control until your next Command phase.",
+  "Stave of Kurnous": "SPIRITSEER model only. In your Command phase, pick one WRAITH CONSTRUCT unit (excluding TITANIC) within 12\": its attacks have [PRECISION] on Critical Wounds until your next Command phase.",
+  "Rune of Mists": "SPIRITSEER model only. In your Command phase, pick one WRAITH CONSTRUCT unit within 12\": it has the Benefit of Cover against ranged attacks made from more than 18\" away until your next Command phase.",
+  "Higher Duty": "SPIRITSEER model only. In your opponent's Movement phase, when an enemy unit ends a move within 8\" of the bearer and it is not within Engagement Range, the bearer can make a Normal move of up to 6\".",
+  "Craftworld's Champion": "ASURYANI model only. The bearer has an Objective Control characteristic of 5.",
+  "Ethereal Pathway": "ASURYANI model only. When deploying armies, up to two GUARDIANS units gain Infiltrators.",
+  "Protector of the Paths": "ASURYANI model only. While the bearer leads DIRE AVENGERS or GUARDIANS, once per battle round you can target that unit with Fire Overwatch for 0CP; it hits on an unmodified 5+ (4+ if within range of an objective marker you control).",
+  "Breath of Vaul": "ASURYANI model only. While the bearer leads STORM GUARDIANS, that unit can re-roll the roll for the number of attacks of its flamers and the Damage rolls of its fusion guns.",
+  "Cegorach's Coil": "TROUPE MASTER model only. After the bearer's unit ends a Charge move, roll one D6 for each model in it within Engagement Range of an enemy unit: each 4+ inflicts 1 mortal wound (max 6).",
+  "Mask of Secrets": "HARLEQUINS model only. When an enemy unit (excluding MONSTER and VEHICLE units) within Engagement Range of the bearer Falls Back, it must make a desperate escape, subtracting 1 if it is Battle-shocked.",
+  "Murder's Jest": "DEATH JESTER model only. The bearer's successful Hit rolls against Below Half-strength units are Critical Hits.",
+  "Mistweave": "SHADOWSEER model only. The bearer's unit has Infiltrators.",
+  "Gaze of Ynnead": "FARSEER model only. The bearer's Eldritch Storm weapon has [DEVASTATING WOUNDS].",
+  "Storm of Whispers": "WARLOCK model only. After the bearer has shot, pick one enemy unit it hit: that unit must take a Battle-shock test.",
+  "Borrowed Vigour": "ARCHON model only. Add 2 to the Attacks of the bearer's melee weapons.",
+  "Morbid Might": "SUCCUBUS model only. The bearer's melee attacks can re-roll the Wound roll.",
+  "Lucid Eye": "ASURYANI PSYKER model only. In your Command phase, you can add or subtract 1 from one Fate die.",
+  "Runes of Warding": "ASURYANI PSYKER model only. The bearer's unit has Feel No Pain 4+ against mortal wounds, psychic attacks and Critical Wounds from [DEVASTATING WOUNDS].",
+  "Stone of Eldritch Fury": "ASURYANI PSYKER model only. Add 12\" to the Range of the bearer's ranged [PSYCHIC] weapons.",
+  "Torc of Morai-Heg": "ASURYANI PSYKER model only. Once per turn, when your opponent uses a Stratagem on a unit within 12\" of the bearer, that use costs 1CP more.",
+  "Aspect of Murder": "AUTARCH or AUTARCH WAYLEAPER model only. Add 1 to the Damage of the bearer's melee weapons, and those weapons have [PRECISION].",
+  "Mantle of Wisdom": "AUTARCH or AUTARCH WAYLEAPER model only. While the bearer leads an ASPECT WARRIORS unit, each time that unit is selected to shoot or fight, it gains both Path of the Warrior abilities until the end of the phase.",
+  "Shimmerstone": "AUTARCH or AUTARCH WAYLEAPER model only. While the bearer leads an ASPECT WARRIORS unit, subtract 1 from the Wound roll of ranged attacks that target that unit.",
+  "Strategic Savant": "AUTARCH or AUTARCH WAYLEAPER model only. While the bearer leads an ASPECT WARRIORS unit, add 1 to the Objective Control of models in that unit.",
+  "Spirit Stone of Raelyth": "AELDARI PSYKER model only. While within 3\" of a friendly AELDARI VEHICLE unit, the bearer has Lone Operative; at the start or end of its move in your Movement phase, one friendly AELDARI VEHICLE model within 3\" regains up to D3 lost wounds.",
+  "Guiding Presence": "AELDARI PSYKER model only. At the start of your Shooting phase, pick one friendly AELDARI VEHICLE unit within 6\" of and visible to the bearer: its ranged attacks add 1 to the Hit roll.",
+  "A Foot in the Future": "TROUPE MASTER model only. The bearer's unit can re-roll Charge rolls.",
+  "Camouflaged Snipers (Upgrade)": "RANGERS unit only. This unit's ranged attacks do not stop it from being hidden.",
+  "Assassins' Eye (Upgrade)": "RANGERS or SHROUD RUNNERS unit only. This unit's ranged attacks that target a CHARACTER unit improve their Armour Penetration by 1.",
+  "Shadowfall Masks (Upgrade)": "TROUPE unit only. This unit has Fights First.",
+  "Prelude Performer": "HARLEQUINS model only. The bearer's unit has Scouts 6\".",
+  "Key of Ghosts": "HARLEQUINS model only (excluding SOLITAIRE). Models in the bearer's unit have Scouts 6\".",
+  "Weavers' Wail": "TROUPE MASTER model only. Add 3 to the Strength and 1 to the Attacks of the bearer's melee weapons.",
+  "Fanged Leer": "DEATH JESTER model only. When using the bearer's Cruel Amusement ability, you can pick two abilities for its shrieker cannon instead of one.",
+  "Shedskin Raiment": "SHADOWSEER model only. After both players have deployed, pick up to three HARLEQUINS units from your army and redeploy them into Strategic Reserves, regardless of how many units are already there.",
+  "Pirate Prince": "PRINCE YRIEL unit only. Each time you spend a Battle Focus token for this unit, roll one D6: on a 3+ you gain 1 Battle Focus token.",
+  "Alacritous Assault": "ANHRATHE unit only. Melee weapons in this unit have [LANCE].",
+  "Exotic Munitions": "ANHRATHE unit only. Ranged weapons in this unit have [ANTI-MONSTER 5+] and [ANTI-VEHICLE 5+].",
+  "Adrenal Infusions": "ANHRATHE INFANTRY unit only. This unit can perform the Fade Back Agile Manoeuvre without spending a Battle Focus token, even if other units have done so, and doing so does not stop other units using it.",
+  "Infamy (Aura)": "ANHRATHE unit only. Aura: while an enemy unit is within 3\" of this unit, subtract 1 from the Objective Control of its models (to a minimum of 1).",
+  "Webway Pathstone": "ANHRATHE unit only. Models in this unit have Deep Strike; once per battle, at the end of your opponent's turn, if this unit is not within Engagement Range, it can be placed into Strategic Reserves.",
+  "Archraider": "ANHRATHE CHARACTER unit only. At the start of the battle, one CHARACTER model in this unit gains the Lord of Deceit aura: once per turn, when your opponent targets a unit within 12\" of it with a Stratagem, you can increase that use's cost by 1CP.",
+  "Voidstone": "ANHRATHE INFANTRY unit only. Models in this unit have a 5+ invulnerable save."
+ },
+ "detachments": {
+  "aeldari.warhost": {
+   "Martial Grace": "Gain 1 extra Battle Focus token at the start of each battle round; Swift as the Wind adds 1\" more; Agile Manoeuvres that roll a D6 add 1 to the result."
+  },
+  "aeldari.windrider-host": {
+   "Ride the Wind": "ASURYANI MOUNTED and VYPER units can start the battle in Reserves and arrive as if from Strategic Reserves (the battle round counts as one higher for them). At the end of your opponent's turn, up to 1/2/3 such units not within Engagement Range can be placed into Reserves. WINDRIDERS gain the BATTLELINE keyword."
+  },
+  "aeldari.spirit-conclave": {
+   "Shepherds of the Dead": "An enemy unit that destroys an ASURYANI PSYKER gains a Vengeful Dead token; WRAITH CONSTRUCT attacks against such units add 1 to the Hit roll and the Wound roll. PSYKERS give WRAITHBLADES, WRAITHGUARD and WRAITHLORDS within 12\" access to Battle Focus. WRAITHBLADES and WRAITHGUARD gain the BATTLELINE keyword."
+  },
+  "aeldari.guardian-battlehost": {
+   "Defend At All Costs": "Attacks made by DIRE AVENGER, GUARDIAN, SUPPORT WEAPON and WAR WALKER units add 1 to the Hit roll if the attacking unit or its target is within range of an objective marker."
+  },
+  "aeldari.ghosts-of-the-webway": {
+   "Acrobatic Onslaught": "HARLEQUINS units can move through enemy models when making Charge moves. TROUPE units gain BATTLELINE and an Objective Control of 2. You can include up to three each of DEATH JESTER, SHADOWSEER and TROUPE MASTER, and a HARLEQUINS CHARACTER can be your Warlord."
+  },
+  "aeldari.devoted-of-ynnead": {
+   "Strength from Death": "Lethal Intent: at the end of your opponent's Shooting phase, if a YNNARI unit was destroyed, one YNNARI INFANTRY or MOUNTED unit within 6\" can make a Normal move of D6+1\". Lethal Surge: once per turn, Fade Back can be a surge move of D6+1\" instead. Lethal Reprisal: at the start of the Fight phase, one YNNARI unit (excluding TITANIC) below its Starting Strength gains Fights First. Your army must include YVRAINE and/or THE YNCARNE, and one of them must be your Warlord."
+  },
+  "aeldari.seer-council": {
+   "Strands of Fate": "At the start of the first battle round, roll 3/6/9 D6 (Incursion/Strike Force/Onslaught) as Fate dice. Discarding a die of a matching value reduces a Stratagem's cost by 1CP: 1 Presentiment of Dread, 2 Forewarned, 3 Unshrouded Truth, 4 Fate Inescapable, 5 Isha's Fury, 6 Psychic Shield."
+  },
+  "aeldari.aspect-host": {
+   "Path of the Warrior": "Each time an ASPECT WARRIORS or AVATAR OF KHAINE unit from your army is selected to shoot or fight, it gains one chosen ability until the end of the phase: re-roll Hit rolls of 1 for its attacks, or re-roll Wound rolls of 1 for its attacks."
+  },
+  "aeldari.armoured-warhost": {
+   "Skilled Crews": "Ranged attacks made by friendly AELDARI VEHICLE units have [ASSAULT]."
+  },
+  "aeldari.fateful-performance": {
+   "Acrobatic Onslaught": "While a friendly HARLEQUINS unit is making a Charge move, it can move through enemy models."
+  },
+  "aeldari.path-of-the-outcast": {
+   "Far-reaching Doom": "When a friendly RANGERS or SHROUD RUNNERS unit is selected to shoot, add 6\" to the detection range of enemy units until that unit has shot."
+  },
+  "aeldari.twilight-flickers": {
+   "Dance of Distortion": "Friendly HARLEQUINS units have Stealth."
+  },
+  "aeldari.serpents-brood": {
+   "Boons of the Brood": "Weapons of friendly HARLEQUINS MOUNTED and HARLEQUINS VEHICLE models have [SUSTAINED HITS 1]; when a friendly HARLEQUINS unit disembarks from a TRANSPORT, its weapons gain [SUSTAINED HITS 1] until the end of the turn. TROUPE units gain BATTLELINE and TROUPE models have Objective Control 2; you can include up to three each of DEATH JESTER, SHADOWSEER and TROUPE MASTER, and a HARLEQUINS CHARACTER can be your Warlord."
+  },
+  "aeldari.eldritch-raiders": {
+   "Yriel's Own": "AELDARI units can declare a charge in a turn in which they Advanced, and ANHRATHE, RANGERS and SHROUD RUNNERS units can re-roll Advance rolls. Each ANHRATHE unit can be given up to one Corsair Enhancement (each unique in your army), increasing its points cost by the amount shown.",
+   "Veterans of the Void": "Each time you add an ANHRATHE unit to your army, it can be given up to one Corsair Enhancement (each unique in your army), increasing that unit's points cost by the amount shown."
+  },
+  "aeldari.corsair-coterie": {
+   "Relentless Raiders": "While you control an objective marker, each enemy unit that ends a Normal, Advance, Fall Back or Charge move within range of it rolls one D6: on a 2+ it suffers D3 mortal wounds. ANHRATHE units have Void Thieves: objective markers they control remain under your control at the end of the phase unless the enemy's Level of Control is greater. Each ANHRATHE unit can be given up to one Corsair Enhancement (each unique in your army), increasing its points cost by the amount shown.",
+   "Veterans of the Void": "Each time you add an ANHRATHE unit to your army, it can be given up to one Corsair Enhancement (each unique in your army), increasing that unit's points cost by the amount shown."
+  }
+ },
+ "stratagems": {
+  "lightning-fast-reactions-warhost-aeldari": "Your opponent's Shooting or Fight phase, after an enemy unit selects targets. Target one ASURYANI unit (excluding WRAITH CONSTRUCT) that was selected: subtract 1 from the Hit roll of attacks against it this phase.",
+  "skyborne-sanctuary-warhost-aeldari": "End of the Fight phase. Target one ASURYANI unit not within Engagement Range and one friendly TRANSPORT: if the unit is within 6\" of that TRANSPORT, it can embark in it.",
+  "feigned-retreat-warhost-aeldari": "Your Movement phase, after an ASURYANI unit Falls Back. It can still shoot and declare a charge this turn.",
+  "blitzing-firepower-warhost-aeldari": "Your Shooting phase. Target one ASURYANI unit that has not shot: its ranged weapons have [SUSTAINED HITS 1] against targets within 12\" (if they already have it, Critical Hits are scored on an unmodified 5+ instead).",
+  "fire-and-fade-warhost-aeldari": "Your Shooting phase, after an ASURYANI INFANTRY unit (excluding AIRCRAFT, ASURMEN and WRAITH CONSTRUCT) has shot. It can make a Normal move of up to D6+1\", but cannot declare a charge or embark this turn.",
+  "webway-tunnel-warhost-aeldari": "End of your opponent's Fight phase. Target one ASURYANI INFANTRY unit within 9\" of a battlefield edge and not within Engagement Range: place it into Strategic Reserves.",
+  "death-from-on-high-windrider-host-aeldari": "Your Shooting or Fight phase. Target one MOUNTED or VYPER unit that was set up from Reserves this turn and has not shot or fought: its attacks can re-roll the Wound roll.",
+  "overflight-windrider-host-aeldari": "End of your Shooting or Fight phase. Target one MOUNTED unit that destroyed one or more enemy units this phase: it can make a Normal move of up to 7\".",
+  "wind-of-blades-windrider-host-aeldari": "Your Movement phase. Target one MOUNTED or VYPER unit that has not moved: it can shoot and declare a charge this turn after Advancing or Falling Back.",
+  "daring-riders-windrider-host-aeldari": "The Reinforcements step. Target one MOUNTED or VYPER unit in Reserves: it can be set up more than 6\" from all enemy units; if it is within 8\" of any, it cannot declare a charge this turn.",
+  "focused-firepower-windrider-host-aeldari": "Your Shooting phase. Target one MOUNTED or VYPER unit that has not shot: improve the Armour Penetration of its attacks by 1.",
+  "spiralling-evasion-windrider-host-aeldari": "Your opponent's Shooting phase, after an enemy unit selects targets. Target one MOUNTED or VYPER unit that was selected: it has a 4+ invulnerable save until the end of the phase.",
+  "seers-eye-spirit-conclave-aeldari": "Your Shooting or Fight phase. Target one AELDARI PSYKER unit and one WRAITH CONSTRUCT unit within 12\" of it that has not fought: pick one visible enemy unit; your WRAITH CONSTRUCT unit's attacks against it ignore modifiers to Armour Penetration and/or Damage.",
+  "wraithbone-armour-spirit-conclave-aeldari": "Your opponent's Shooting or Fight phase, after an enemy unit selects targets. Target one WRAITH CONSTRUCT unit (excluding TITANIC) that was selected: subtract 1 from the Damage of attacks allocated to it.",
+  "blades-from-beyond-spirit-conclave-aeldari": "Fight phase. Target one WRAITHBLADES, WRAITHLORD or WRAITHKNIGHT unit that has not fought: its melee weapons have [DEVASTATING WOUNDS].",
+  "soul-bridge-spirit-conclave-aeldari": "Your Command phase. Target one WRAITHBLADES, WRAITHGUARD or WRAITHLORD unit and one ASURYANI PSYKER: until your next Command phase, that unit counts as being within 12\" of that PSYKER for its Psychic Guidance and Spirit Guides abilities.",
+  "spirit-token-spirit-conclave-aeldari": "Start of your Movement phase. Target one WRAITHBLADES or WRAITHGUARD unit within range of an objective marker you control: it remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+  "crushing-strides-spirit-conclave-aeldari": "Your Charge phase, after a WRAITHBLADES, WRAITHLORD or WRAITHKNIGHT unit ends a Charge move. Pick one enemy unit within Engagement Range and roll one D6 per WRAITHBLADES model, 4 D6 for a WRAITHLORD or 6 D6 for a WRAITHKNIGHT: each 3+ inflicts 1 mortal wound.",
+  "warding-salvoes-guardian-battlehost-aeldari": "Your Shooting or Fight phase. Target one DIRE AVENGERS or GUARDIANS unit that has not shot or fought: its attacks against targets within range of an objective marker can re-roll the Wound roll.",
+  "shield-nodes-guardian-battlehost-aeldari": "Your opponent's Shooting or Fight phase, after an enemy unit selects targets. Target one DIRE AVENGERS or GUARDIANS unit within range of an objective marker: subtract 1 from the Wound roll of attacks against it.",
+  "vauls-vengeance-guardian-battlehost-aeldari": "Your opponent's Shooting or Fight phase, after an enemy unit destroys a DIRE AVENGERS or GUARDIANS unit. A WAR WALKERS unit can shoot as if it were your Shooting phase, but only at that enemy unit (once per battle round).",
+  "time-to-strike-guardian-battlehost-aeldari": "Your Movement phase. Target one STORM GUARDIANS unit that has not moved: if it Advances, add 6\" instead of rolling, and it can shoot and declare a charge this turn.",
+  "blades-of-asuryan-guardian-battlehost-aeldari": "Your Shooting phase. Target one DIRE AVENGERS or GUARDIANS unit that has not shot: its ranged weapons have [PISTOL].",
+  "cost-of-victory-guardian-battlehost-aeldari": "End of your opponent's Fight phase. Target one GUARDIANS unit not within Engagement Range: place it into Strategic Reserves and return all its destroyed models.",
+  "staged-death-ghosts-of-the-webway-aeldari": "Any phase, just after a HARLEQUINS CHARACTER model is destroyed. At the end of the phase, set it back up near where it was destroyed and not within Engagement Range, with half its wounds (once per battle).",
+  "heroes-fall-ghosts-of-the-webway-aeldari": "Fight phase, after an enemy unit selects a HARLEQUINS unit as a target. Each time a model in your unit that has not fought is destroyed, roll one D6: on a 4+ it is not removed until it has fought.",
+  "mocking-flight-ghosts-of-the-webway-aeldari": "Your Movement phase, after a HARLEQUINS unit Falls Back. It can still shoot and declare a charge this turn.",
+  "tricksters-retort-ghosts-of-the-webway-aeldari": "Your opponent's Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move. Target one TROUPE unit within 8\" of it: it can make a Normal move of up to 6\".",
+  "bloody-dance-ghosts-of-the-webway-aeldari": "End of your opponent's Charge phase. Target one HARLEQUINS INFANTRY or MOUNTED unit within 6\" of enemy units it could charge: it can declare a charge against them and resolve it (no Charge bonuses apply).",
+  "exit-the-stage-ghosts-of-the-webway-aeldari": "End of your opponent's Fight phase. Target one HARLEQUINS unit not within Engagement Range: place it into Strategic Reserves.",
+  "pall-of-dread-devoted-of-ynnead-aeldari": "Any phase, just after a YNNARI unit within range of an objective marker you controlled at the end of the previous phase is destroyed. That objective marker remains under your control until your opponent's Level of Control over it is greater than yours.",
+  "macabre-resilience-devoted-of-ynnead-aeldari": "Your opponent's Shooting or Fight phase, after an enemy unit selects targets. Target one YNNARI INFANTRY or MOUNTED unit (excluding WRAITH CONSTRUCT) that was selected: subtract 1 from the Wound roll of attacks against it.",
+  "emissaries-of-ynnead-devoted-of-ynnead-aeldari": "Fight phase, after a YNNARI INFANTRY unit selects targets. Its attacks can re-roll Hit rolls of 1 (or the Hit roll if it is below Starting Strength).",
+  "parting-the-veil-devoted-of-ynnead-aeldari": "2CP. Fight phase, after an enemy unit selects a YNNARI unit as a target. Models in your unit that are destroyed before they have fought are not removed until they have fought.",
+  "soulsight-devoted-of-ynnead-aeldari": "Your Shooting phase. Target one YNNARI unit that has not shot: its ranged weapons have [LETHAL HITS] and [IGNORES COVER].",
+  "death-answers-death-devoted-of-ynnead-aeldari": "End of your opponent's Shooting phase. Target one YNNARI unit (excluding WRAITH CONSTRUCT) that had models destroyed this phase: it can shoot as if it were your Shooting phase.",
+  "presentiment-of-dread-seer-council-aeldari": "Command phase. Target one ASURYANI PSYKER model: pick one enemy unit within 18\" of and visible to it; that unit must take a Battle-shock test, subtracting 1 from the result.",
+  "forewarned-seer-council-aeldari": "Fight phase, just after an enemy unit has selected its targets. Target one ASURYANI INFANTRY unit (excluding WRAITH CONSTRUCT) that was selected and is within 9\" of a friendly ASURYANI PSYKER: until the end of the phase, subtract 1 from the Hit roll and the Wound roll of attacks against it.",
+  "unshrouded-truth-seer-council-aeldari": "Your Movement phase. Target one ASURYANI INFANTRY unit (excluding WRAITH CONSTRUCT) that has not moved, was not set up this phase and is within 9\" of a friendly ASURYANI PSYKER: place it into Strategic Reserves; it has Deep Strike and must make an ingress move this phase (even in your first turn).",
+  "fate-inescapable-seer-council-aeldari": "Your Shooting phase. Target one ASURYANI INFANTRY unit (excluding WRAITH CONSTRUCT) that has not shot and is within 9\" of a friendly ASURYANI PSYKER: until the end of the phase its ranged weapons have [IGNORES COVER], and a Critical Wound improves that attack's Armour Penetration by 1.",
+  "ishas-fury-seer-council-aeldari": "Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. Target one ASURYANI PSYKER model within 9\" of it: roll six D6; for each 3+ that enemy unit suffers 1 mortal wound.",
+  "psychic-shield-seer-council-aeldari": "Your opponent's Shooting phase, just after an enemy unit has selected its targets. Target one ASURYANI INFANTRY unit (excluding WRAITH CONSTRUCT) that was selected and is within 9\" of a friendly ASURYANI PSYKER: until the end of the phase, it can only be targeted by ranged attacks from within 18\".",
+  "warrior-focus-aspect-host-aeldari": "Your Shooting or Fight phase. Target one ASPECT WARRIORS or AVATAR OF KHAINE unit that has not shot or fought: until the end of the phase, its attacks can ignore any or all modifiers to BS, WS, Strength, Armour Penetration, Damage and the Hit roll.",
+  "to-their-final-breath-aspect-host-aeldari": "Fight phase, just after an enemy unit has selected its targets. Target one ASPECT WARRIORS or AVATAR OF KHAINE unit that was selected; you can remove one Aspect Shrine token. Until the end of the phase, each time a model in it that has not fought is destroyed, roll one D6 (add 1 if a token was removed): on a 4+ it is not removed until it has fought.",
+  "skyborne-sanctuary-aspect-host-aeldari": "End of the Fight phase. Target one ASURYANI unit not within Engagement Range that was eligible to fight, and one friendly TRANSPORT: if your unit is wholly within 6\" of it, it can embark in it.",
+  "doom-inescapable-aspect-host-aeldari": "Your Shooting phase. Target one AVATAR OF KHAINE model that has not shot: until the end of the phase its Wailing Doom ranged weapon has a Range of 18\" and a Damage of 8.",
+  "preternatural-precision-aspect-host-aeldari": "Your Shooting phase. Target one ASPECT WARRIORS unit that has not shot; you can remove one Aspect Shrine token. Pick one of [IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS 1] (two if a token was removed) for its ranged weapons until the end of the phase.",
+  "khaines-vengeance-aspect-host-aeldari": "Your opponent's Movement phase, just after an enemy unit (excluding MONSTERS and VEHICLES) is selected to Fall Back. Target one ASPECT WARRIORS or AVATAR OF KHAINE unit within Engagement Range of it: every model in that enemy unit must take a desperate escape test, subtracting 1 if it is Battle-shocked.",
+  "layered-wards-armoured-warhost-aeldari": "Any phase, when a friendly AELDARI VEHICLE unit suffers a mortal wound. Target that unit: it has Feel No Pain 5+ against mortal wounds.",
+  "soulsight-armoured-warhost-aeldari": "Your Shooting phase, when a friendly AELDARI VEHICLE unit is selected to shoot. Its attacks can re-roll one Hit roll, one Wound roll and one Damage roll.",
+  "vectored-engines-armoured-warhost-aeldari": "Your Movement phase, when a friendly AELDARI VEHICLE unit Falls Back. It can still shoot this turn.",
+  "heroes-fall-fateful-performance-aeldari": "Fight phase, when an enemy unit selects a friendly HARLEQUINS unit as a target. Each time a model in your unit is destroyed, if it has not fought this phase, roll one D6: on a 4+ it is not removed until it has fought or the phase ends.",
+  "exit-the-stage-fateful-performance-aeldari": "End of your opponent's Fight phase. Target one HARLEQUINS unit not within Engagement Range: place it into Strategic Reserves.",
+  "deceptive-feint-fateful-performance-aeldari": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a HARLEQUINS INFANTRY unit not within Engagement Range. That unit can make a Normal move of up to D3+3\".",
+  "eldritch-suppression-path-of-the-outcast-aeldari": "Your Shooting phase, after a RANGERS or SHROUD RUNNERS unit has shot. Pick one enemy unit hit: it must take a Battle-shock test, subtracting 1 if a model in it was destroyed by those attacks.",
+  "casting-back-the-veil-path-of-the-outcast-aeldari": "Your Shooting phase, after a RANGERS or SHROUD RUNNERS unit has shot. Pick one enemy unit hit: add 6\" to its detection range.",
+  "nomads-of-the-hidden-way-path-of-the-outcast-aeldari": "Your Shooting phase, after a RANGERS or SHROUD RUNNERS unit has shot. It can make a Normal move of up to D6\", and cannot declare a charge or embark this turn.",
+  "presaged-rehearsal-twilight-flickers-aeldari": "Fight phase, when a TROUPE unit is selected to fight. Its melee attacks have [LANCE].",
+  "captivating-performance-twilight-flickers-aeldari": "End of your Movement phase. Target one TROUPE unit: pick one objective marker it controls; it becomes secured for you.",
+  "phantasmal-mirage-twilight-flickers-aeldari": "Your Shooting phase, after a HARLEQUINS VEHICLE unit has shot. It can make a Normal move of up to D6\", and cannot declare a charge this turn.",
+  "fangs-of-the-brood-serpents-brood-aeldari": "Start of the Fight phase. Target one TROUPE unit: until the end of the phase, when using its Dance of Death ability, you can pick three abilities instead of one.",
+  "venomous-wrath-serpents-brood-aeldari": "Your Shooting phase. Target one HARLEQUINS VEHICLE unit that has not shot: after it has shot, if it is not within Engagement Range, it can make a Normal move of up to 6\"; it cannot declare a charge this turn.",
+  "striking-stride-serpents-brood-aeldari": "Your Charge phase. Target one HARLEQUINS unit: it can declare a charge in a turn in which it Advanced.",
+  "weavers-coils-serpents-brood-aeldari": "End of your Fight phase. Target one HARLEQUINS MOUNTED unit that was eligible to fight: if it is not within Engagement Range it can make a Normal move, otherwise a Fall Back move, of up to 6\".",
+  "weaving-stride-serpents-brood-aeldari": "Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. Target one HARLEQUINS INFANTRY unit within 8\" of it: it can make a Normal move of up to 6\".",
+  "skyward-lunge-serpents-brood-aeldari": "End of your opponent's Fight phase. Target one HARLEQUINS VEHICLE or HARLEQUINS MOUNTED unit not within Engagement Range: place it into Strategic Reserves.",
+  "raiders-spoils-eldritch-raiders-aeldari": "Command phase. Target one ANHRATHE unit within Engagement Range of enemy units: add 1 to the Objective Control of its models until the start of the next Command phase.",
+  "ruthless-killers-eldritch-raiders-aeldari": "Your Shooting or Fight phase. Target one CORSAIR VOIDSCARRED unit that has not shot or fought: add 1 to the Damage of its attacks until the end of the phase.",
+  "yriels-example-eldritch-raiders-aeldari": "Fight phase, just after an enemy unit has selected its targets. Target one AELDARI INFANTRY unit (excluding WRAITH CONSTRUCT) that was selected: its models have Feel No Pain 5+ until the end of the phase.",
+  "no-prey-too-big-eldritch-raiders-aeldari": "Your Shooting phase. Target one ANHRATHE, RANGERS or SHROUD RUNNERS unit that has not shot: its attacks whose Strength is less than the target's highest Toughness add 1 to the Wound roll.",
+  "impeding-fire-eldritch-raiders-aeldari": "Start of your opponent's Charge phase. Target one RANGERS, SHROUD RUNNERS or STARFANG unit: pick one enemy unit (excluding TITANIC) within 36\" of and visible to it; it subtracts 2 from its Charge rolls this phase.",
+  "withdraw-and-reinforce-eldritch-raiders-aeldari": "End of your opponent's Fight phase. Target one ANHRATHE unit not within Engagement Range: place it into Strategic Reserves; if it is below Starting Strength, return all its destroyed non-CHARACTER models.",
+  "pirates-due-corsair-coterie-aeldari": "Fight phase. Target one AELDARI unit that has not fought: its attacks can re-roll Wound rolls of 1; if it is ANHRATHE, its attacks against enemy units within range of an objective marker can re-roll the Wound roll instead.",
+  "lethal-ruse-corsair-coterie-aeldari": "Your Movement phase, just after an AELDARI unit Falls Back. It can still declare a charge this turn; if it is ANHRATHE, pick one enemy unit it was within Engagement Range of and roll six D6: each 4+ inflicts 1 mortal wound.",
+  "outcast-ambush-corsair-coterie-aeldari": "Your Shooting phase. Target one RANGERS or SHROUD RUNNERS unit that has not shot: its ranged weapons have [IGNORES COVER] and [RAPID FIRE 1] and improve their Armour Penetration by 1 until the end of the phase.",
+  "into-the-breach-corsair-coterie-aeldari": "Your Shooting phase, just after an ANHRATHE unit destroyed one or more enemy units. After it has finished shooting, it can make a Normal move of up to D6+1\".",
+  "cloak-and-shadow-corsair-coterie-aeldari": "Your opponent's Shooting phase, just after an enemy unit has selected its targets. Target one AELDARI INFANTRY unit within range of an objective marker you control that was selected: until the end of the phase it has Stealth and can only be targeted by ranged attacks from within 18\".",
+  "vengeful-sorrow-corsair-coterie-aeldari": "Your opponent's Shooting phase, just after an enemy unit has shot. Target one AELDARI INFANTRY unit that lost models to those attacks and is not Battle-shocked or within Engagement Range: it can make a surge move of up to D6+1\"."
+ },
+ "units": {
+  "asurmen": {
+   "Tactical Acumen": "After this model's unit shoots in your Shooting phase, it can make a Normal move of up to 6\", but cannot declare a charge that turn.",
+   "Hand of Asuryan": "Once per battle, when this model is selected to shoot, its Bloody Twins have Damage 3, [ANTI-INFANTRY 5+] and [DEVASTATING WOUNDS] until the end of the phase."
+  },
+  "baharroth": {
+   "Cloudstrider": "While this model is leading a unit, that unit can be placed into Strategic Reserves at the end of your opponent's turn if it is not within Engagement Range. When it arrives using Deep Strike, it can be set up more than 6\" horizontally from all enemy units, but cannot declare a charge that turn.",
+   "Cry of the Wind": "Each time this model is set up on the battlefield, until the end of the turn its ranged attacks score a Critical Hit on an unmodified Hit roll of 6."
+  },
+  "eldrad-ulthran": {
+   "Diviner of Futures": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
+   "Doom": "At the end of your Movement phase, pick one enemy unit within 18\" of and visible to this model: until your next Command phase, friendly AELDARI attacks against it add 1 to the Wound roll.",
+   "Doom (Psychic)": "At the end of your Movement phase, pick one enemy unit within 18\" of and visible to this model: until your next Command phase, friendly AELDARI attacks against it add 1 to the Wound roll."
+  },
+  "fuegan": {
+   "Burning Lance": "While this model is leading a unit, add 6\" to the Range of [MELTA] weapons in that unit.",
+   "Unquenchable Resolve": "The first time this model is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up near where it was destroyed with full wounds, not within Engagement Range."
+  },
+  "jain-zar": {
+   "Whirling Death": "While this model is leading a unit, that unit does not make Advance rolls; instead add 6\" to its Move, and its models ignore vertical distance when Advancing.",
+   "Storm of Silence": "This model's attacks that target a CHARACTER unit can re-roll the Wound roll."
+  },
+  "kharseth": {
+   "Aethersense (Psychic)": "Enemy units arriving from Reserves cannot be set up within 12\" of this model.",
+   "Fury of the Void (Psychic)": "After this model's unit has shot, pick one enemy unit hit by Dread of the Deep Void: it is riven until the end of the turn, and friendly AELDARI attacks against it add 1 to their Strength."
+  },
+  "lhykhis": {
+   "Empyric Ambush": "While this model is leading a unit, that unit can declare a charge in a turn in which it used its Flickerjump ability.",
+   "Whispering Web": "After this model shoots in your Shooting phase, pick one enemy unit hit: until the end of the turn, friendly AELDARI attacks against it score a Critical Hit on an unmodified 5+."
+  },
+  "maugan-ra": {
+   "Harvester of Souls": "While this model is leading a unit, if all of that unit's attacks target one enemy unit, roll one D6 for that unit and for each other enemy unit within 3\" of it: on a 5+ that unit suffers D3 mortal wounds after the attacks are resolved.",
+   "Face of Death": "After this model has shot, pick one enemy unit hit: it must take a Battle-shock test, subtracting 1 from the result."
+  },
+  "prince-yriel": {
+   "Piratical Hero": "While this model is leading a unit, that unit's attacks have [SUSTAINED HITS 1] and add 1 to the Hit roll.",
+   "Prince of Corsairs": "After both armies have deployed, if this unit is on the battlefield, you can redeploy up to three AELDARI units, placing them into Strategic Reserves if you wish regardless of limits."
+  },
+  "solitaire": {
+   "Blitz": "Once per battle, in your Movement phase before this model makes a Normal move, add 2D6\" to its Move and 3 to the Attacks of its Solitaire weapons until the end of the turn.",
+   "Blur of Movement": "This model can declare a charge in a turn in which it Advanced.",
+   "Path of Damnation": "This model cannot be your Warlord.",
+   "Flip Belt": "When the bearer's unit makes a Normal, Advance, Fall Back or Charge move, ignore vertical distance for that move."
+  },
+  "the-visarch": {
+   "Servant of the Whispering God": "This model cannot be included in an army with EPIC HERO units (except YNNARI ones).",
+   "Way of the Blade": "While this model is leading a unit, models in that unit have Fights First.",
+   "Yvraine's Champion": "While this model is leading a unit, other CHARACTER models in that unit have Feel No Pain 4+."
+  },
+  "yvraine": {
+   "Servant of the Whispering God": "This model cannot be included in an army with EPIC HERO units (except YNNARI ones).",
+   "Word of the Phoenix (Psychic)": "While this model is leading a unit, in your Command phase roll one D6: on a 2+ return up to D3+1 destroyed Bodyguard models to that unit with full wounds.",
+   "Herald of Ynnead": "At the start of the Fight phase, pick one enemy unit within Engagement Range of this unit: until the end of the phase, friendly AELDARI attacks against it can re-roll Wound rolls of 1.",
+   "Servant of The Whispering God": "This model cannot be included in an army with EPIC HERO units (except YNNARI ones)."
+  },
+  "avatar-of-khaine": {
+   "Molten Form": "Halve the Damage of attacks allocated to this model.",
+   "The Bloody-Handed (Aura)": "Add 1 to the Advance and Charge rolls of friendly AELDARI units within 6\" of this model."
+  },
+  "the-yncarne": {
+   "Servant of the Whispering God": "This model cannot be included in an army with EPIC HERO units (except YNNARI ones).",
+   "Inevitable Death": "Once per opponent's turn, when another friendly AELDARI unit is destroyed, this model can be set up near where that unit was, not within Engagement Range, and it can still move later.",
+   "Ethereal Form": "Each time this model destroys an enemy unit, it regains up to D3 lost wounds.",
+   "Avatar of The Whispering God": "This model cannot be included in an army with any EPIC HERO that is not YNNARI, and vice versa."
+  },
+  "autarch": {
+   "Superlative Strategist": "While this model is leading a unit, that unit can re-roll Advance rolls and any rolls made for Agile Manoeuvres.",
+   "Path of Command": "Once per battle round, when this unit is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
+   "Aspect Training": "While this model leads HOWLING BANSHEES it has Fights First; while it leads STRIKING SCORPIONS it has Infiltrators, Scouts 7\" and Stealth."
+  },
+  "autarch-wayleaper": {
+   "Indomitable Strength of Will": "While this model is leading a unit, each time a Battle Focus token is spent on that unit, roll one D6: on a 3+ you gain 1 Battle Focus token.",
+   "Path of Command": "Once per battle round, when this unit is targeted with a Stratagem, reduce that use's CP cost by 1CP."
+  },
+  "death-jester": {
+   "Death is Not Enough": "After this model has shot, pick one enemy unit (excluding MONSTER and VEHICLE units) hit: it must take a Battle-shock test, subtracting 1 if any model was destroyed by those attacks.",
+   "Cruel Amusement": "Each time this model is selected to shoot, its shrieker cannon gains one of [IGNORES COVER], [PRECISION] or [SUSTAINED HITS 3] until the end of the phase.",
+   "Flip Belt": "When the bearer's unit makes a Normal, Advance, Fall Back or Charge move, ignore vertical distance for that move.",
+   "Travelling Players": "Unless a rule says otherwise, only one of this model can be included in your army."
+  },
+  "farseer": {
+   "Branching Fates (Psychic)": "While this model is leading a unit, once per phase you can change one Hit, Wound or Damage roll made for a model in that unit to an unmodified 6.",
+   "Guide (Psychic)": "At the end of your Movement phase, pick one enemy unit within 18\" of and visible to this model: until your next Command phase, friendly AELDARI attacks against it add 1 to the Hit roll.",
+   "Branching Fates": "While this model is leading a unit, once per phase you can change one Hit, Wound or Damage roll made for a model in that unit to an unmodified 6."
+  },
+  "shadowseer": {
+   "Fog of Dreams (Psychic)": "While this model is leading a unit, that unit can only be targeted by ranged attacks from within 18\".",
+   "Treacherous Illusion (Psychic)": "Enemy melee weapons that target this unit have [HAZARDOUS].",
+   "Flip Belt": "When the bearer's unit makes a Normal, Advance, Fall Back or Charge move, ignore vertical distance for that move.",
+   "Travelling Players": "Unless a rule says otherwise, only one of this model can be included in your army."
+  },
+  "spiritseer": {
+   "Spiritseer": "While this model is within 3\" of a friendly WRAITH CONSTRUCT unit, it has Lone Operative.",
+   "Spirit Mark (Psychic)": "Once per turn, in your Movement phase, when this model moves, pick one friendly WRAITH CONSTRUCT unit within 6\" and one enemy unit: until your next Movement phase, that unit's weapons have [SUSTAINED HITS 1] against that enemy unit.",
+   "Tears of Isha (Psychic)": "In your Command phase, pick one friendly WRAITH CONSTRUCT unit within 6\": return one destroyed model to it, or one model in it regains up to D3 lost wounds.",
+   "Spirit Mark": "Once per turn, in your Movement phase, when this model moves, pick one friendly WRAITH CONSTRUCT unit within 6\" and one enemy unit: until your next Movement phase, that unit's weapons have [SUSTAINED HITS 1] against that enemy unit."
+  },
+  "troupe-master": {
+   "Choreographer of War": "While this model is leading a unit, that unit can pile in and consolidate up to 6\", and those moves only need to end closer to the closest enemy unit.",
+   "Cegorach's Favour": "This model's melee attacks can re-roll Hit rolls of 1 and add 1 to the Wound roll.",
+   "Flip Belt": "When the bearer's unit makes a Normal, Advance, Fall Back or Charge move, ignore vertical distance for that move.",
+   "Travelling Players": "Unless a rule says otherwise, only one of this model can be included in your army."
+  },
+  "warlock": {
+   "Runes of Fortune (Psychic)": "When an enemy unit declares a charge against this unit, subtract 2 from that Charge roll.",
+   "Psychic Communion (Psychic)": "When this unit is selected to shoot, add 1 to the Attacks and Strength of its Destructor for each other friendly AELDARI PSYKER within 6\" (max +2) until the end of the phase.",
+   "Psychic Communion": "When this unit is selected to shoot, add 1 to the Attacks and Strength of its Destructor for each other friendly AELDARI PSYKER within 6\" (max +2) until the end of the phase."
+  },
+  "ynnari-archon": {
+   "Overlord": "While this model is leading a unit, that unit's attacks can re-roll Wound rolls of 1; if it is below Starting Strength, they can re-roll the Wound roll instead.",
+   "Reborn Mastermind": "Once per battle round, when this unit is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
+   "Shadow Field": "The bearer's invulnerable saves cannot be re-rolled; the first time it fails an invulnerable save, it loses its invulnerable save for the rest of the battle."
+  },
+  "ynnari-succubus": {
+   "Storm of Blades": "While this model is leading a unit, melee weapons in that unit have [SUSTAINED HITS 1].",
+   "Empowered by Death": "At the start of the Fight phase, if this unit is below Starting Strength, its models have Fights First until the end of the phase."
+  },
+  "clanblade": {
+   "Blade of the Clans": "Melee attacks made by this unit have [SUSTAINED HITS 1].",
+   "Cornered Prey": "When an enemy unit within Engagement Range of this unit Falls Back, it must make a desperate escape, subtracting 1 if it is Battle-shocked."
+  },
+  "farseer-skyrunner": {
+   "Branching Fates (Psychic)": "While this model is leading a unit, once per phase you can change one Hit, Wound or Damage roll made for a model in that unit to an unmodified 6.",
+   "Misfortune (Psychic)": "At the end of your Movement phase, pick one enemy unit within 18\" of and visible to this model: until your next Command phase, its attacks subtract 1 from the Wound roll."
+  },
+  "leystalker": {
+   "Drakolithe": "Once per battle per token, when an enemy unit ends a move within 8\" of this unit, roll one D6: on a 3+ that enemy unit suffers 1 mortal wound.",
+   "Drakolithe (Once per battle, per token)": "Once per battle per token, when an enemy unit ends a move within 8\" of this unit, roll one D6: on a 3+ that enemy unit suffers 1 mortal wound.",
+   "Panicked Quarry": "After this unit shoots in your Shooting phase, pick one enemy unit (excluding MONSTER and VEHICLE units) hit by those attacks: it must take a Battle-shock test, subtracting 1 from the result."
+  },
+  "stonesinger": {
+   "Elemental Ensnarement": "At the end of your Fight phase, this unit can attempt to ensnare (becoming Battle-shocked on a roll of 1) one enemy MONSTER or VEHICLE unit within 18\" of and visible to it: until your next turn, subtract 2\" from its Move."
+  },
+  "corsair-voidreavers": {
+   "Reavers of the Void": "This unit's attacks can re-roll Hit rolls of 1; if the target is within range of an objective marker, they can re-roll the Hit roll instead.",
+   "Mistshield": "The bearer has a 4+ invulnerable save."
+  },
+  "guardian-defenders": {
+   "Fleet of Foot": "This unit can perform the Fade Back Agile Manoeuvre without spending a Battle Focus token, even if other units have already done so this phase.",
+   "Crewed Platform": "When the last Guardian Defender model in this unit is destroyed, any remaining Heavy Weapon Platform models are also destroyed."
+  },
+  "storm-guardians": {
+   "Stormblades": "At the end of your Command phase, an objective marker this unit is within range of remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+   "Crewed Platform": "When the last Storm Guardian model in this unit is destroyed, any remaining Serpent's Scale Platform models are also destroyed.",
+   "Serpent Shield": "Models in the bearer's unit have a 5+ invulnerable save.",
+   "Serpent shield": "Models in the bearer's unit have a 5+ invulnerable save."
+  },
+  "ynnari-kabalite-warriors": {
+   "Sadistic Raiders": "At the end of your Command phase, an objective marker this unit (or its TRANSPORT) is within range of remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+   "Phantasm Grenade Launcher": "The bearer's unit has the GRENADES keyword.",
+   "Phantasm grenade launcher": "The bearer's unit has the GRENADES keyword."
+  },
+  "ynnari-wyches": {
+   "No Escape": "When an enemy unit (excluding MONSTER and VEHICLE units) within Engagement Range of this unit Falls Back, its models must take desperate escape tests, subtracting 1 if it is Battle-shocked."
+  },
+  "starweaver": {
+   "Rapid Embarkation": "At the end of the Fight phase, if this model is empty, one friendly HARLEQUINS INFANTRY unit of 6 or fewer models within 6\" and not within Engagement Range can embark in it, even if it disembarked this turn."
+  },
+  "wave-serpent": {
+   "Wave Serpent Shield": "Subtract 1 from the Wound roll of ranged attacks that target this model whose Strength is greater than its Toughness."
+  },
+  "ynnari-raider": {
+   "Aethersails": "When this model Advances, do not make an Advance roll; instead add 6\" to its Move until the end of the phase."
+  },
+  "ynnari-venom": {
+   "Lithe Embarkation": "At the end of the Fight phase, if this model is empty, one friendly YNNARI INFANTRY unit of 6 or fewer models within 6\" and not within Engagement Range can embark in it, even if it disembarked this turn."
+  },
+  "crimson-hunter": {
+   "Skyhunter": "Ranged attacks made by this model that target FLY units add 1 to the Hit roll and the Wound roll."
+  },
+  "hemlock-wraithfighter": {
+   "Mindshock Pod": "Enemy units within 9\" of this model subtract 1 from Battle-shock and Leadership tests.",
+   "Mindshock Pod (Aura, Psychic)": "Enemy units within 9\" of this model subtract 1 from Battle-shock and Leadership tests."
+  },
+  "corsair-skyreavers": {
+   "Raid and Run": "At the end of the Fight phase, if this unit was eligible to fight, it can make a Normal move of up to D3+3\" if it is not within Engagement Range, or a Fall Back move of up to D3+3\" if it is."
+  },
+  "corsair-voidscarred": {
+   "Piratical Raiders": "At the start of the battle, pick one enemy unit: this unit's weapons have [LETHAL HITS] and [PRECISION] against it.",
+   "Channeller Stones": "Once per turn, the first time a saving throw is failed for the bearer's unit, change that attack's Damage to 0.",
+   "Faolchú": "Ranged weapons in the bearer's unit have [IGNORES COVER].",
+   "Mistshield": "The bearer has a 4+ invulnerable save."
+  },
+  "d-cannon-platform": {
+   "Support Artillery": "At the start of the Declare Battle Formations step, this model can join one GUARDIAN DEFENDERS unit and counts as part of it for the rest of the battle.",
+   "Support Weapon": "While other models in its unit are alive, this model has Toughness 3 when attacks target that unit.",
+   "Structural Collapse": "Its D-cannon can re-roll Damage rolls of 1; against TITANIC units, it can re-roll the Damage roll instead."
+  },
+  "dark-reapers": {
+   "Inescapable Accuracy": "This unit's ranged attacks ignore modifiers to BS and the Hit roll.",
+   "Aspect Shrine Token": "Once per battle per token, you can change one Hit or Wound roll made for a non-CHARACTER model in this unit to an unmodified 6."
+  },
+  "dire-avengers": {
+   "Bladestorm": "This unit's ranged weapons have [SUSTAINED HITS 1] against targets within half range.",
+   "Shimmershield": "The bearer has a 4+ invulnerable save.",
+   "Aspect Shrine Token": "Once per battle per token, you can change one Hit or Wound roll made for a non-CHARACTER model in this unit to an unmodified 6."
+  },
+  "fire-dragons": {
+   "Assured Destruction": "This unit's ranged attacks that target MONSTER or VEHICLE units can re-roll the Hit roll, the Wound roll and the Damage roll.",
+   "Aspect Shrine Token": "Once per battle per token, you can change one Hit or Wound roll made for a non-CHARACTER model in this unit to an unmodified 6."
+  },
+  "howling-banshees": {
+   "Acrobatic": "This unit can declare a charge in a turn in which it Advanced or Fell Back.",
+   "Aspect Shrine Token": "Once per battle per token, you can change one Hit or Wound roll made for a non-CHARACTER model in this unit to an unmodified 6."
+  },
+  "rangers": {
+   "Path of the Outcast": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and it is not within Engagement Range, it can make a Normal move of up to D6\"."
+  },
+  "shadow-weaver-platform": {
+   "Support Artillery": "At the start of the Declare Battle Formations step, this model can join one GUARDIAN DEFENDERS unit and counts as part of it for the rest of the battle.",
+   "Support Weapon": "While other models in its unit are alive, this model has Toughness 3 when attacks target that unit.",
+   "Monofilament Snare": "After this model has shot, one enemy unit hit by its shadow weaver is snared until your next turn: when it moves, roll one D6 per model, and it suffers 1 mortal wound for each 1."
+  },
+  "striking-scorpions": {
+   "Mandiblasters": "If this unit made a Charge move this turn, its melee attacks score a Critical Hit on an unmodified Hit roll of 5+.",
+   "Aspect Shrine Token": "Once per battle per token, you can change one Hit or Wound roll made for a non-CHARACTER model in this unit to an unmodified 6."
+  },
+  "swooping-hawks": {
+   "Grenade Pack Flyover": "Once per turn, after this unit moves or is set up, pick one enemy unit within 8\" of and visible to it and roll one D6 per model: each 4+ inflicts 1 mortal wound (max 6).",
+   "Aspect Shrine Token": "Once per battle per token, you can change one Hit or Wound roll made for a non-CHARACTER model in this unit to an unmodified 6."
+  },
+  "troupe": {
+   "Dance of Death": "At the start of the Fight phase, pick one until the end of the phase: re-roll Hit rolls of 1; add 1 to the Wound roll; or subtract 1 from the Hit roll of attacks that target this unit.",
+   "Flip Belt": "When the bearer's unit makes a Normal, Advance, Fall Back or Charge move, ignore vertical distance for that move."
+  },
+  "vibro-cannon-platform": {
+   "Support Weapon": "While other models in its unit are alive, this model has Toughness 3 when attacks target that unit.",
+   "Sonic Destruction": "In your Shooting phase, each vibro cannon attack against an enemy unit adds 1 to its Strength, Armour Penetration and Damage for each other friendly VIBRO CANNON PLATFORM that targeted that unit this phase.",
+   "Support Artillery": "At the start of the Declare Battle Formations step, this model can join one GUARDIAN DEFENDERS unit and counts as part of it for the rest of the battle (it cannot embark in a TRANSPORT)."
+  },
+  "warlock-conclave": {
+   "Protect (Psychic)": "While a FARSEER is leading this unit, subtract 1 from the Wound roll of attacks that target it.",
+   "Psychic Communion (Psychic)": "When this unit is selected to shoot, each WARLOCK adds 1 to the Attacks and Strength of its Destructor for each other friendly AELDARI PSYKER within 6\" (max +2)."
+  },
+  "warp-spiders": {
+   "Flickerjump": "When this unit makes a Normal move in your Movement phase, it can have a Move of 24\", but cannot declare a charge that turn; at the end of the phase roll one D6 per model, and each 1 inflicts 1 mortal wound.",
+   "Aspect Shrine Token": "Once per battle per token, you can change one Hit or Wound roll made for a non-CHARACTER model in this unit to an unmodified 6."
+  },
+  "wraithblades": {
+   "Malevolent Souls": "When a model in this unit is destroyed by a melee attack before it has fought this phase, roll one D6: on a 3+ it is not removed until it has fought.",
+   "Psychic Guidance": "While within 12\" of a friendly AELDARI PSYKER, models in this unit have Leadership 6+ and add 1 to the Hit roll.",
+   "Forceshield": "The bearer has a 4+ invulnerable save."
+  },
+  "wraithguard": {
+   "War Construct": "This unit can shoot in a turn in which it Fell Back.",
+   "Psychic Guidance": "While within 12\" of a friendly AELDARI PSYKER, models in this unit have Leadership 6+ and add 1 to the Hit roll."
+  },
+  "ynnari-incubi": {
+   "Tormentors": "At the start of the Fight phase, each enemy unit within Engagement Range of this unit must take a Battle-shock test."
+  },
+  "wraithknight": {
+   "Titanic Strides": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain up to 4\" tall; it can cross taller terrain, but roll one D6 afterwards and on a 1 it becomes Battle-shocked.",
+   "Point-blank Devastation": "Re-roll the roll to determine the number of attacks for its heavy wraithcannons or suncannon when targeting a unit within half range.",
+   "Scattershield": "The bearer has a 4+ invulnerable save, and subtract 1 from the Damage of attacks allocated to it.",
+   "Point‐blank Devastation": "Re-roll the roll to determine the number of attacks for its heavy wraithcannons or suncannon when targeting a unit within half range."
+  },
+  "wraithknight-with-ghostglaive": {
+   "Titanic Agility": "When this model makes a Normal, Advance or Fall Back move, it can move through models and terrain, and can move within Engagement Range but cannot end there.",
+   "Scattershield": "The bearer has a 4+ invulnerable save, and subtract 1 from the Damage of attacks allocated to it."
+  },
+  "wraithlord": {
+   "Fated Hero": "At the start of the battle, pick INFANTRY, MONSTER, MOUNTED or VEHICLE: this model's attacks against units with that keyword can re-roll Hit rolls of 1 and Wound rolls of 1.",
+   "Psychic Guidance": "While within 12\" of a friendly AELDARI PSYKER, improve this model's BS and WS by 1, and it has Leadership 6+."
+  },
+  "phantom-titan": {
+   "Titanic Advance": "When this model makes a Normal, Advance or Fall Back move, it can move over models (excluding TITANIC) and terrain up to 4\" tall as if they were not there.",
+   "Towering Wraith Construct": "Stratagems that target this model cost three times their usual CP.",
+   "Flawless Poise": "This model can shoot and declare a charge in a turn in which it Fell Back."
+  },
+  "revenant-titan": {
+   "Titanic Advance": "When this model makes a Normal, Advance or Fall Back move, it can move over models (excluding TITANIC) and terrain up to 4\" tall as if they were not there.",
+   "Towering Wraith Construct": "Stratagems that target this model cost twice their usual CP.",
+   "Revenant Jet Pack": "When this model Advances, do not make an Advance roll; instead add 8\" to its Move until the end of the phase."
+  },
+  "dragon-knights": {
+   "On the Hunt": "Falling Back does not stop this unit from shooting or declaring a charge.",
+   "Agile Reach": "When this unit fights, models within 3\" of an enemy unit that is engaged with this unit can make melee attacks against it.",
+   "Drakolithe": "Once per battle per token, when an enemy unit ends a move within 8\" of this unit, roll one D6: on a 3+ that enemy unit suffers 1 mortal wound.",
+   "Drakolithe (Once per battle, per token)": "Once per battle per token, when an enemy unit ends a move within 8\" of this unit, roll one D6: on a 3+ that enemy unit suffers 1 mortal wound."
+  },
+  "shining-spears": {
+   "Extreme Mobility": "When this unit makes a Normal, Advance, Fall Back or Charge move, ignore vertical distance.",
+   "Shimmershield": "The bearer has a 4+ invulnerable save."
+  },
+  "shroud-runners": {
+   "Target Acquisition": "After this unit shoots in your Shooting phase, pick one enemy unit hit by its long rifles: it cannot have the Benefit of Cover until the end of the phase."
+  },
+  "skyweavers": {
+   "Acrobatic Grace": "This unit has Stealth, and subtract 1 from the Hit roll of melee attacks that target it."
+  },
+  "warlock-skyrunners": {
+   "Runes of Battle (Psychic)": "Weapons equipped by models in this unit have [IGNORES COVER].",
+   "Psychic Communion (Psychic)": "When this unit is selected to shoot, each WARLOCK adds 1 to the Attacks and Strength of its Destructor for each other friendly AELDARI PSYKER within 6\" (max +2)."
+  },
+  "windriders": {
+   "Swift Demise": "This unit's ranged attacks can re-roll Hit rolls of 1; if the target is the closest eligible target, they can re-roll the Hit roll instead."
+  },
+  "ynnari-reavers": {
+   "Eviscerating Fly-by": "When this unit ends a Normal move, pick one enemy unit (excluding MONSTER and VEHICLE units) it moved over and roll one D6 per model: each 4+ inflicts 1 mortal wound.",
+   "Cluster Caltrops": "For each model with cluster caltrops, you can re-roll one D6 when making Eviscerating Fly-by rolls.",
+   "Grav-talon": "The bearer's melee weapons have [LANCE].",
+   "Cluster caltrops": "For each model with cluster caltrops, you can re-roll one D6 when making Eviscerating Fly-by rolls."
+  },
+  "falcon": {
+   "Fire Support": "After this model has shot, pick one enemy unit hit: until the end of the turn, friendly models that disembarked from this TRANSPORT this turn can re-roll the Wound roll against it."
+  },
+  "fire-prism": {
+   "Linked Fire": "When selecting targets for its prism cannon, you can measure range and visibility from another friendly FIRE PRISM visible to it; the weapon has Attacks 1 when doing so.",
+   "Crystal Matrix": "Each time this model is selected to shoot, you can re-roll one Hit roll and one Wound roll."
+  },
+  "night-spinner": {
+   "Monofilament Web": "After this model has shot, if its doomweaver hit an enemy unit, that unit is pinned until the start of your next turn: subtract 2 from its Move and Charge rolls."
+  },
+  "starfangs": {
+   "Hallucinogen Grenades": "At the start of your opponent's Shooting phase, pick one AELDARI INFANTRY unit within 36\": it has Stealth until the end of the phase."
+  },
+  "voidweaver": {
+   "Polychromatic Camouflage": "This unit can only be targeted by ranged attacks from within 18\"."
+  },
+  "vyper": {
+   "Harassment Fire": "After this unit has shot, pick one enemy unit hit: until the start of your next turn it is suppressed, subtracting 1 from the Hit roll of its attacks."
+  },
+  "war-walkers": {
+   "Crystalline Targeting": "After this unit shoots in your Shooting phase, pick one enemy unit hit: until the end of the phase, friendly AELDARI attacks against it improve their Armour Penetration by 1."
+  }
+ }
+}

@@ -1,0 +1,584 @@
+{
+ "modifiers": [
+  {
+   "rule": "Bloodmaster",
+   "from": [
+    "bloodmaster"
+   ],
+   "when": "leading",
+   "addRule": [
+    "+1 to Wound rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Changecaster",
+   "from": [
+    "changecaster"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Fateskimmer",
+   "from": [
+    "fateskimmer"
+   ],
+   "when": "leading",
+   "meleeKeywords": [
+    "lethal hits"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Blazing Warpfire (Psychic)",
+   "from": [
+    "exalted-flamer"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "assault"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Blessed by the Plague God",
+   "from": [
+    "epidemius"
+   ],
+   "when": "leading",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Keep Counting!",
+   "from": [
+    "spoilpox-scrivener"
+   ],
+   "when": "leading",
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Meet Your Quota!",
+   "from": [
+    "spoilpox-scrivener"
+   ],
+   "when": "leading",
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Lord of Decapitations",
+   "from": [
+    "skulltaker"
+   ],
+   "when": "leading",
+   "meleeKeywords": [
+    "devastating wounds"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Fluxmaster",
+   "from": [
+    "fluxmaster"
+   ],
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shining Aegis",
+   "from": [
+    "keeper-of-secrets"
+   ],
+   "gear": "Shining Aegis",
+   "target": "self",
+   "set": {
+    "Sv": "3+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Collar of Khorne",
+   "from": [
+    "flesh-hounds"
+   ],
+   "gear": "Collar of Khorne",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 3+ (Psychic attacks)"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Loci of Power",
+   "detachment": "lords-of-the-warp",
+   "keywords": [
+    "CHARACTER",
+    "LEGIONES DAEMONICA"
+   ],
+   "notKeywords": [
+    "MONSTER"
+   ],
+   "models": {
+    "Ld": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Loci of Power",
+   "detachment": "lords-of-the-warp",
+   "keywords": [
+    "CHARACTER",
+    "LEGIONES DAEMONICA"
+   ],
+   "notKeywords": [
+    "MONSTER"
+   ],
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "The Endless Gift",
+   "enhancement": "the-endless-gift-daemonic-incursion-chaos-daemons",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Brazenmaw",
+   "enhancement": "brazenmaw-blood-legion-chaos-daemons",
+   "addRule": [
+    "+2 to Charge rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Neverblade",
+   "enhancement": "neverblade-scintillating-legion-chaos-daemons",
+   "target": "self",
+   "melee": {
+    "S": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Neverblade",
+   "enhancement": "neverblade-scintillating-legion-chaos-daemons",
+   "target": "self",
+   "melee": {
+    "A": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Neverblade",
+   "enhancement": "neverblade-scintillating-legion-chaos-daemons",
+   "target": "self",
+   "melee": {
+    "AP": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Leaping Shadows",
+   "enhancement": "leaping-shadows-shadow-legion-chaos-daemons",
+   "addRule": [
+    "Scouts 9\""
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Apocalyptic Steeds (Upgrade)",
+   "enhancement": "apocalyptic-steeds-upgrade-cavalcade-of-chaos-chaos-daemons",
+   "models": {
+    "M": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Swollen with Power (Upgrade)",
+   "enhancement": "swollen-with-power-upgrade-lords-of-the-warp-chaos-daemons",
+   "target": "self",
+   "models": {
+    "W": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Bane-forged Weapons (Upgrade)",
+   "enhancement": "bane-forged-weapons-upgrade-warptide-chaos-daemons",
+   "ranged": {
+    "S": 1
+   },
+   "melee": {
+    "S": 1
+   },
+   "auto": true
+  }
+ ],
+ "army": {
+  "The Shadow of Chaos": "Your deployment zone is always within your Shadow of Chaos. If at the start of a phase you control at least half the objective markers in No Man's Land (or in your opponent's deployment zone), that area is also within your Shadow until the end of the phase. Daemonic Manifestation: friendly LEGIONES DAEMONICA units within your Shadow add 1 to Battle-shock tests; when passed, one model regains up to D3 lost wounds (BATTLELINE units instead return up to D3 destroyed non-CHARACTER models). Daemonic Terror: enemy units within your Shadow, or within 6\" of a friendly Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane or Skarbrand, subtract 1 from Battle-shock tests and suffer D3 mortal wounds when they fail one.",
+  "Daemonic Pact": "If every model in your army is CHAOS KNIGHTS or HERETIC ASTARTES, you can include LEGIONES DAEMONICA units up to 250/500/750 points (Incursion/Strike Force/Onslaught). They cannot be your Warlord or take Enhancements, and every KHORNE, TZEENTCH, NURGLE or SLAANESH non-BATTLELINE unit needs a BATTLELINE unit of the same god."
+ },
+ "abilities": {
+  "A'rgath, The King of Blades": "KHORNE LEGIONES DAEMONICA model only. Add 1 to the Attacks and Strength of the bearer's melee weapons (2 instead while within your Shadow of Chaos).",
+  "Soulstealer": "SLAANESH LEGIONES DAEMONICA model only. Each time the bearer destroys an enemy model in melee, roll one D6 (+1 within your Shadow of Chaos): on a 4+ it regains 1 lost wound.",
+  "The Endless Gift": "NURGLE LEGIONES DAEMONICA model only. The bearer has Feel No Pain 5+.",
+  "The Everstave": "TZEENTCH LEGIONES DAEMONICA model only. Add 1 to the Strength and 3\" to the Range of the bearer's ranged weapons (2 and 6\" instead within your Shadow of Chaos).",
+  "Leaping Shadows": "Shadow Legion model only. Models in the bearer's unit have Scouts 9\".",
+  "Mantle of Gloom (Aura)": "Shadow Legion model only. Subtract 1 from the Objective Control of enemy models in units within Engagement Range of the bearer's unit.",
+  "Fade to Darkness": "Shadow Legion model only. At the end of the Fight phase, if the bearer's unit destroyed an enemy unit and is not within Engagement Range, you can place it into Strategic Reserves.",
+  "Malice Made Manifest": "Shadow Legion model only. At the start of the Fight phase, pick one enemy unit within Engagement Range of the bearer's unit and roll one D6: on 2-5 it suffers D3 mortal wounds, on a 6 it suffers 3.",
+  "Slaughterthirst (Aura)": "KHORNE LEGIONES DAEMONICA model only. Weapons of friendly KHORNE LEGIONES DAEMONICA units (excluding MONSTERS) within 6\" have [LANCE].",
+  "Fury's Cage": "KHORNE LEGIONES DAEMONICA MONSTER only. When the bearer is selected to fight, it can suffer D3+1 mortal wounds; if it does, it re-rolls Hit and Wound rolls this phase.",
+  "Brazenmaw": "KHORNE LEGIONES DAEMONICA model only. Add 2 to Charge rolls for the bearer's unit.",
+  "Gateway Unto Damnation": "KHORNE LEGIONES DAEMONICA MONSTER only. The bearer's Deadly Demise triggers on a 2+ instead of a 6; once it has destroyed an enemy unit, it has Deadly Demise D3+3.",
+  "False Majesty (Aura)": "SLAANESH LEGIONES DAEMONICA model only. Friendly SLAANESH LEGIONES DAEMONICA units (excluding MONSTERS) within 6\" add 1 to the Wound roll of melee attacks.",
+  "Dreaming Crown (Aura)": "SLAANESH LEGIONES DAEMONICA model only. Friendly SLAANESH LEGIONES DAEMONICA units (excluding MONSTERS) within 6\" add 1 to the Hit roll of melee attacks.",
+  "Avatar of Perfection": "SLAANESH LEGIONES DAEMONICA MONSTER only. At the start of each phase, if no other friendly units are within 6\", the bearer can re-roll Advance and Charge rolls and ignores modifiers to its Move, Advance and Charge rolls.",
+  "Soul Glutton": "SLAANESH LEGIONES DAEMONICA MONSTER only. At the end of the Fight phase, if the bearer destroyed enemy models this phase, it regains up to D3 lost wounds.",
+  "Cankerblight (Aura)": "NURGLE LEGIONES DAEMONICA model only. When an enemy unit (excluding MONSTERS and VEHICLES) within 6\" fails a Battle-shock test, you can destroy one of its models instead of Daemonic Terror inflicting mortal wounds.",
+  "Maggot Maws": "NURGLE LEGIONES DAEMONICA model only. In your Shooting phase, one enemy unit within 6\" must take a Battle-shock test, then roll one D6: on a 3+ it suffers D3 mortal wounds (Daemonic Terror inflicts none).",
+  "Droning Shroud (Aura)": "NURGLE LEGIONES DAEMONICA MONSTER only. Friendly NURGLE LEGIONES DAEMONICA units within 6\" can only be targeted by ranged attacks from models within 18\".",
+  "Font of Spores (Aura)": "NURGLE LEGIONES DAEMONICA MONSTER only. Improve the Armour Penetration of weapons of friendly NURGLE LEGIONES DAEMONICA units within 6\" by 1.",
+  "Inescapable Eye": "TZEENTCH LEGIONES DAEMONICA model only. In your Command phase, if the bearer is on the battlefield and your opponent has Flux tokens, you gain one extra Flux token.",
+  "Infernal Puppeteer": "TZEENTCH LEGIONES DAEMONICA MONSTER only. When the bearer is selected to shoot, add 9\" to the detection range of enemy units visible to friendly TZEENTCH LEGIONES DAEMONICA units until it has shot.",
+  "Neverblade": "TZEENTCH LEGIONES DAEMONICA MONSTER only. Add 2 to the Strength and 1 to the Attacks of the bearer's melee weapons, improve their Armour Penetration by 1, and add 1 to their Hit roll.",
+  "Improbable Shield (Aura)": "TZEENTCH LEGIONES DAEMONICA model only. Friendly TZEENTCH LEGIONES DAEMONICA units within 6\" have Feel No Pain 4+ against Psychic Attacks and mortal wounds.",
+  "Apocalyptic Steeds (Upgrade)": "LEGIONES DAEMONICA MOUNTED unit only. Add 1\" to this unit's Move.",
+  "Soul-shattering Charge (Upgrade)": "LEGIONES DAEMONICA MOUNTED unit only. When this unit is selected to fight in a turn in which it made a Charge move, it gains an extra melee bonus for that fight.",
+  "Swollen with Power (Upgrade)": "LEGIONES DAEMONICA CHARACTER only (excluding MONSTERS). Add 2 to the bearer's Wounds.",
+  "Bane-forged Weapons (Upgrade)": "LEGIONES DAEMONICA BATTLELINE unit only. Add 1 to the Strength of this unit's attacks.",
+  "Soul-hungry Slaughterers (Upgrade)": "LEGIONES DAEMONICA BATTLELINE unit only. Targeting this unit with Heroic Intervention or Fire Overwatch costs 1CP less."
+ },
+ "detachments": {
+  "chaos-daemons.daemonic-incursion": {
+   "Warp Rifts": "LEGIONES DAEMONICA units arriving by Deep Strike wholly within your Shadow of Chaos, or within 6\" of certain matching DAEMON leaders, can be set up more than 6\" instead of more than 8\" from enemy models."
+  },
+  "chaos-daemons.shadow-legion": {
+   "First Prince of Chaos": "Shadow Legion units gain a bonus by god: KHORNE units can charge in a turn they Advanced; TZEENTCH units have Stealth against melee attacks; NURGLE units subtract 1 from the Wound roll of attacks whose Strength exceeds their Toughness; SLAANESH units cannot be targeted by Fire Overwatch; UNDIVIDED HERETIC ASTARTES units gain Dark Pacts and Deep Strike. You cannot include Daemon Princes or Epic Heroes other than Be'lakor, but can include some HERETIC ASTARTES units up to a points limit."
+  },
+  "chaos-daemons.blood-legion": {
+   "Murdercall": "In your opponent's Movement phase, when an enemy unit (excluding AIRCRAFT) ends a move within 8\" of one or more friendly KHORNE units, one of those units can make a surge move of up to D6\".",
+   "Blood Tainted": "When a KHORNE unit destroys an enemy unit that was within range of an objective marker at the start of the phase and you control that marker, it remains under your control until your opponent's Level of Control is greater at the end of a phase."
+  },
+  "chaos-daemons.legion-of-excess": {
+   "Beguiling Aura": "SLAANESH units can declare a charge in a turn in which they Fell Back.",
+   "Seductive Gambit": "After a SLAANESH unit ends a Charge move, you can give up its Fights First for that turn; if you do, it re-rolls Hit rolls and Wound rolls of 1 this turn."
+  },
+  "chaos-daemons.plague-legion": {
+   "Melancholic Miasma": "Enemy units within 9\" of friendly NURGLE units count as being within your Shadow of Chaos; in each of your opponent's Command phases, one such enemy unit must take a Battle-shock test."
+  },
+  "chaos-daemons.scintillating-legion": {
+   "Fates In Flux": "You start with three Flux tokens and can spend them to re-roll dice and tests for TZEENTCH units; each time you spend one your opponent gains one. Your opponent can spend their tokens to re-roll their own rolls, giving them to you, and you gain one in your Command phase if they have any."
+  },
+  "chaos-daemons.cavalcade-of-chaos": {
+   "Unholy Avalanche": "A friendly LEGIONES DAEMONICA MOUNTED unit that Fell Back this turn can still shoot and declare a charge."
+  },
+  "chaos-daemons.lords-of-the-warp": {
+   "Loci of Power": "Add 1 to the Leadership and Objective Control of friendly LEGIONES DAEMONICA CHARACTER models (excluding MONSTERS)."
+  },
+  "chaos-daemons.warptide": {
+   "Shudderblink": "When a friendly LEGIONES DAEMONICA BATTLELINE unit Advances, its ranged weapons have [ASSAULT] until the end of the turn and it can still declare a charge."
+  }
+ },
+ "stratagems": {
+  "corrupt-realspace-daemonic-incursion-chaos-daemons": "Your Command phase. Target one unit within range of an objective marker you control: it stays yours until your opponent's Level of Control is greater at the end of a phase, and the area within 6\" of it counts as your Shadow of Chaos.",
+  "warp-surge-daemonic-incursion-chaos-daemons": "Your Charge phase. Target one unit within your Shadow of Chaos: it can declare a charge in a turn in which it Advanced.",
+  "draught-of-terror-daemonic-incursion-chaos-daemons": "Your Shooting or Fight phase. Target one unit that has not been selected to shoot or fight: improve the Armour Penetration of its attacks by 1, and it can re-roll Wound rolls against Battle-shocked units.",
+  "denizens-of-the-warp-daemonic-incursion-chaos-daemons": "Your Movement phase, when a unit arrives by Deep Strike. It can be set up anywhere more than 6\" from all enemy models.",
+  "the-realm-of-chaos-daemonic-incursion-chaos-daemons": "End of your opponent's turn. Target one or two units not within Engagement Range: place them into Strategic Reserves; they must arrive in your next Movement phase.",
+  "daemonic-invulnerability-daemonic-incursion-chaos-daemons": "Your opponent's Shooting phase, after an enemy unit selects targets. Target one of those units: re-roll invulnerable saving throws of 1 until the end of the phase.",
+  "spiteful-demise-shadow-legion-chaos-daemons": "Any phase, when a Shadow Legion unit is destroyed. Roll one D6 for each enemy unit within Engagement Range of its last model: on a 4+ (3+ for SLAANESH) that unit suffers D3 mortal wounds.",
+  "channelled-wrath-shadow-legion-chaos-daemons": "Fight phase. Target one unit that has not fought: its melee weapons have [LANCE]; KHORNE units also improve their Armour Penetration by 1.",
+  "death-denied-shadow-legion-chaos-daemons": "Your Command phase. Target one unit: one model regains up to 3 lost wounds; a TZEENTCH unit can instead return one destroyed non-CHARACTER model.",
+  "encroaching-darkness-shadow-legion-chaos-daemons": "Your Shooting phase. Target HERETIC ASTARTES and DAEMON units that arrived from Reserves this turn: their ranged weapons have [IGNORES COVER].",
+  "shade-path-shadow-legion-chaos-daemons": "2CP. Start of your opponent's Charge phase. Pick one visible enemy unit within 12\" of a Shadow Legion unit: subtract 1 from its Charge rolls; if your unit is NURGLE, it must also take a Battle-shock test.",
+  "binding-shadow-shadow-legion-chaos-daemons": "End of your opponent's Fight phase. Target Shadow Legion units not within Engagement Range: place them into Strategic Reserves.",
+  "wrath-undeniable-blood-legion-chaos-daemons": "Fight phase, after an enemy unit selects a KHORNE unit as a target. Each time a model in it is destroyed, if it has not fought, roll one D6: on a 4+ it is not removed and can fight after the attacking unit, then it is removed.",
+  "gore-hungry-onslaught-blood-legion-chaos-daemons": "Your Movement or Charge phase. Target one KHORNE unit: its models can move through terrain features this phase.",
+  "skulls-beget-blood-blood-legion-chaos-daemons": "Your Shooting phase. Target one KHORNE INFANTRY or MOUNTED unit not within Engagement Range: pick one visible enemy unit within 12\" not within Engagement Range and roll one D6 per model in your unit; each 4+ inflicts 1 mortal wound.",
+  "blood-begets-skulls-blood-legion-chaos-daemons": "Your Charge phase. Target one KHORNE unit: it can declare a charge in a turn in which it Advanced.",
+  "fools-flight-blood-legion-chaos-daemons": "2CP. Your opponent's Movement phase, just after an enemy unit Falls Back. One KHORNE unit not within Engagement Range can declare a charge against that unit and make a Charge move.",
+  "sheathed-in-brass-blood-legion-chaos-daemons": "Your opponent's Shooting phase, after an enemy unit selects a KHORNE unit as a target. Its models have a Save of 3+ until the end of the phase.",
+  "rapturous-agony-legion-of-excess-chaos-daemons": "Fight phase, after a SLAANESH unit has fought. One model in that unit regains up to D3 lost wounds for each enemy unit destroyed by its attacks this phase.",
+  "archagonists-legion-of-excess-chaos-daemons": "2CP. Fight phase. Target one SLAANESH MONSTER unit, or up to two other SLAANESH units, that have not fought: add 1 to the Wound roll of their attacks.",
+  "sensory-excruciation-legion-of-excess-chaos-daemons": "Your Command phase. Target one SLAANESH MONSTER unit: each enemy unit within your Shadow of Chaos must take a Battle-shock test, subtracting 1 if it is Below Half-strength.",
+  "phantasmal-longing-legion-of-excess-chaos-daemons": "Your Movement or Charge phase. Target one SLAANESH unit: its models can move through terrain features this phase.",
+  "cavalcade-of-blades-legion-of-excess-chaos-daemons": "Your Charge phase, after a SLAANESH unit ends a Charge move. Pick one enemy unit within Engagement Range and roll one D6 per model in your unit; each 4+ inflicts 1 mortal wound.",
+  "overwhelming-excess-legion-of-excess-chaos-daemons": "Your opponent's Shooting or Fight phase, after an enemy unit selects a SLAANESH unit as a target. Subtract 1 from the Hit roll of attacks against it.",
+  "seeping-virulence-plague-legion-chaos-daemons": "Fight phase. Target one NURGLE unit that has not fought: its attacks score a Critical Hit on an unmodified Hit roll of 5+.",
+  "fever-visions-plague-legion-chaos-daemons": "Your Shooting or Fight phase. Target one NURGLE unit: add 1 to the Hit roll of its attacks; afterwards one enemy unit it hit must take a Battle-shock test.",
+  "foetid-resurgence-plague-legion-chaos-daemons": "2CP. Your Command phase. Target one NURGLE unit: return destroyed models to it, or a MONSTER regains lost wounds.",
+  "rot-and-renewal-plague-legion-chaos-daemons": "Your Movement or Charge phase. Target one NURGLE unit: its models can move through terrain features this phase.",
+  "murkshadows-plague-legion-chaos-daemons": "Your Movement phase. Target one NURGLE INFANTRY unit: add 5\" to its Normal move.",
+  "plague-of-woes-plague-legion-chaos-daemons": "Your opponent's Command phase, after an enemy unit takes a Melancholic Miasma Battle-shock test. One other enemy unit within range must also take one.",
+  "impossible-eclipse-scintillating-legion-chaos-daemons": "Any phase. Target one TZEENTCH MONSTER unit: No Man's Land or your opponent's deployment zone counts as your Shadow of Chaos; using it there gives your opponent an extra Flux token.",
+  "pyrogenesis-scintillating-legion-chaos-daemons": "Your Shooting or Fight phase. Target one TZEENTCH unit: add 1 to the Strength of its weapons; spend a Flux token to also add 1 more and improve Armour Penetration by 1.",
+  "flickering-reality-scintillating-legion-chaos-daemons": "Fight phase, after an enemy unit selects a TZEENTCH unit as a target. Attacks against it fail on certain Hit rolls until the end of the phase; a Flux token can re-roll that check.",
+  "fateborne-nightmares-scintillating-legion-chaos-daemons": "Your Movement or Charge phase. Target one TZEENTCH unit: its models can move through terrain features this phase.",
+  "ficklefire-scintillating-legion-chaos-daemons": "Your Shooting phase. Target one TZEENTCH unit within Engagement Range: it can shoot without penalty at enemies it is engaged with, but may suffer mortal wounds afterwards.",
+  "delirium-unmade-scintillating-legion-chaos-daemons": "End of your opponent's Fight phase. Target one TZEENTCH unit not within Engagement Range (or two if you spend a Flux token): place them into Strategic Reserves.",
+  "from-beyond-the-veil-cavalcade-of-chaos-chaos-daemons": "2CP. End of your Movement phase. Target one LEGIONES DAEMONICA MOUNTED unit in Strategic Reserves: it can make an ingress move.",
+  "warp-riders-cavalcade-of-chaos-chaos-daemons": "Your Movement phase, when a LEGIONES DAEMONICA MOUNTED unit is selected to move. It gains MOBILE.",
+  "inescapable-manifestations-cavalcade-of-chaos-chaos-daemons": "Your opponent's Movement phase, when an enemy unit engaged with a LEGIONES DAEMONICA MOUNTED unit is selected to Fall Back. It must use desperate escape mode, subtracting 1 from those rolls if it is Battle-shocked.",
+  "carnival-of-excess-lords-of-the-warp-chaos-daemons": "Fight phase, after an enemy unit has fought. Target one SLAANESH LEGIONES DAEMONICA CHARACTER (excluding MONSTERS) that has not fought: it has Fights First and must be the next unit you select to fight.",
+  "call-to-murder-lords-of-the-warp-chaos-daemons": "Fight phase, when a KHORNE LEGIONES DAEMONICA CHARACTER (excluding MONSTERS) that made a Charge move this turn is selected to fight. Add 1 to the Attacks of its melee weapons.",
+  "bilious-blessing-lords-of-the-warp-chaos-daemons": "Start of your Shooting phase. Target one NURGLE LEGIONES DAEMONICA CHARACTER (excluding MONSTERS): pick one visible enemy unit within 8\" and roll seven D6; each 4+ inflicts 1 mortal wound.",
+  "skirling-magicks-lords-of-the-warp-chaos-daemons": "Your Shooting phase, when a TZEENTCH LEGIONES DAEMONICA CHARACTER (excluding MONSTERS) is selected to shoot. Its ranged weapons have [LETHAL HITS].",
+  "daemonic-infestation-warptide-chaos-daemons": "Your Command phase. Target one LEGIONES DAEMONICA BATTLELINE unit (excluding PINK HORRORS): it regains up to 3 lost wounds.",
+  "soulseeing-warptide-chaos-daemons": "Start of your Shooting phase. Target one LEGIONES DAEMONICA BATTLELINE unit: pick one visible enemy unit within 12\"; add 6\" to its detection range.",
+  "incorporeal-entities-warptide-chaos-daemons": "Your opponent's Shooting phase, after an enemy unit selects a LEGIONES DAEMONICA BATTLELINE unit as a target. Subtract 1 from the Wound roll of ranged attacks whose Strength exceeds its Toughness."
+ },
+ "units": {
+  "karanak": {
+   "Pack Leader": "While this model is leading a unit, you can re-roll Advance and Charge rolls for that unit.",
+   "Prey of the Blood God": "At the start of the first battle round, pick one enemy unit as its prey: this model can re-roll melee Wound rolls against it. When the prey is destroyed, pick a new one.",
+   "Brass Collar of Bloody Vengeance": "The bearer has Feel No Pain 3+ against Psychic Attacks and mortal wounds."
+  },
+  "epidemius": {
+   "Blessed by the Plague God": "While this model is leading a unit, models in that unit have a 4+ invulnerable save.",
+   "Tally of Pestilence": "Keep count of enemy models destroyed by your NURGLE LEGIONES DAEMONICA models. At the start of your Command phase, if the tally is 7 or more, gain 1CP and reset it to 0."
+  },
+  "skulltaker": {
+   "Lord of Decapitations": "While this model is leading a unit, melee weapons in that unit have [DEVASTATING WOUNDS].",
+   "Skulls for Khorne": "This model can re-roll Hit and Wound rolls against CHARACTER units; you gain 1CP each time it destroys an enemy CHARACTER unit."
+  },
+  "the-changeling": {
+   "Formless Horror": "When an enemy unit selects this model as a target, it must first take a Battle-shock test; if failed, it cannot target this model this phase.",
+   "Mischief and Confusion": "At the start of your opponent's Shooting phase, pick one visible enemy unit within 12\" and roll one D6: on 2-5 subtract 1 from its Hit rolls this phase; on a 6 it cannot shoot this phase."
+  },
+  "the-masque-of-slaanesh": {
+   "The Eternal Dance": "At the start of the Fight phase, pick one enemy unit within 6\": until the end of the phase, add 1 to the Wound roll of friendly SLAANESH LEGIONES DAEMONICA melee attacks against it, and subtract 1 from the Wound roll of its melee attacks.",
+   "Dazzling Acrobatics": "This model can declare a charge in a turn in which it Advanced or Fell Back."
+  },
+  "belakor": {
+   "The Dark Master (Aura)": "The area within 6\" of this model counts as your army's Shadow of Chaos.",
+   "Shadow Form Abilities": "At the start of each battle round, pick one: Wreathed in Shadows (friendly LEGIONES DAEMONICA or Shadow Legion units within 6\" can only be targeted by ranged attacks from within 18\"), Pall of Despair (in your opponent's Battle-shock step, enemy units below Starting Strength within 9\" must test, and this model regains up to D3 wounds per failure) or Shadow Lord (friendly LEGIONES DAEMONICA or Shadow Legion units within 6\" re-roll Hit rolls of 1). It lasts until the end of the round.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord."
+  },
+  "kairos-fateweaver": {
+   "Greater Daemon of Tzeentch (Aura)": "Friendly TZEENTCH LEGIONES DAEMONICA units within 6\" count as being within your army's Shadow of Chaos.",
+   "One Head Looks Forward": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for it: if passed, you gain 1CP.",
+   "One Head Looks Back (Aura)": "Once per turn, when your opponent targets a unit within 12\" with a Stratagem, you can increase the cost of that use by 1CP."
+  },
+  "rotigus": {
+   "Greater Daemon of Nurgle (Aura)": "Friendly NURGLE LEGIONES DAEMONICA units within 6\" count as being within your army's Shadow of Chaos.",
+   "Virulent Blessing (Psychic)": "At the start of the Fight phase, pick one visible enemy unit within 24\": until the end of the phase, add 1 to the Damage of attacks by NURGLE LEGIONES DAEMONICA models allocated to it.",
+   "Deluge of Nurgle (Aura)": "Subtract 2\" from the Move and 1 from the Objective Control of enemy units within 6\"."
+  },
+  "shalaxi-helbane": {
+   "Greater Daemon of Slaanesh (Aura)": "Friendly SLAANESH LEGIONES DAEMONICA units within 6\" count as being within your army's Shadow of Chaos.",
+   "No Prey Can Evade": "You can re-roll Advance and Charge rolls for this model.",
+   "Monarch of the Hunt": "At the start of the first battle round, pick one enemy unit as its quarry: this model re-rolls melee Hit and Wound rolls against it. When it is destroyed, pick a new one."
+  },
+  "skarbrand": {
+   "Greater Daemon of Khorne (Aura)": "Friendly KHORNE LEGIONES DAEMONICA units within 6\" count as being within your army's Shadow of Chaos.",
+   "Rage Embodied (Aura)": "Add 1 to the Attacks of melee weapons of friendly KHORNE LEGIONES DAEMONICA units within 6\".",
+   "Murderlust": "This model can declare a charge in a turn in which it Advanced."
+  },
+  "syllesske": {
+   "Prince of Slaanesh": "While this model is leading a unit, melee attacks by that unit score a Critical Wound on an unmodified Wound roll of 5+.",
+   "Delightful Agonies": "The first time this model is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up as close as possible to where it was destroyed, not within Engagement Range, with full wounds."
+  },
+  "horticulous-slimux": {
+   "Beast Handler": "While this model is leading a unit, you can re-roll its Charge rolls. Once per battle, you can target that unit with Heroic Intervention for 1CP less, even if it was already used on another unit this phase.",
+   "Seed the Garden of Nurgle": "At the end of your Movement phase, if this model is within an Area Terrain feature, that feature counts as your Shadow of Chaos for the rest of the battle."
+  },
+  "the-blue-scribes": {
+   "P'tarix's Sorcerous Syphon (Aura)": "Subtract 1 from the Wound roll of Psychic Attacks made by enemy units within 12\".",
+   "Xirat'p's Sorcerous Barrages (Psychic)": "At the end of your Movement phase, roll one D6 for each enemy unit within 6\": on 2-3 it suffers 1 mortal wound, on 4-5 D3 mortal wounds, on a 6 D6 mortal wounds."
+  },
+  "bloodmaster": {
+   "Bloodmaster": "While this model is leading a unit, add 1 to the Wound roll of attacks by models in that unit.",
+   "A Gory Path": "When this model's unit Consolidates, its models can move up to 6\" instead of 3\"."
+  },
+  "changecaster": {
+   "Changecaster": "While this model is leading a unit, ranged weapons in that unit have [SUSTAINED HITS 1].",
+   "Storm of Mutating Sorcery (Psychic)": "In your Shooting phase, after this model has shot, pick one enemy INFANTRY unit it hit: that unit must take a Battle-shock test."
+  },
+  "contorted-epitome": {
+   "Swallow Energy (Psychic)": "While this model is leading a unit, models in that unit have Feel No Pain 4+ against mortal wounds and Psychic Attacks.",
+   "Horrible Fascination (Psychic)": "At the start of your opponent's Shooting phase, pick one enemy unit within 12\" and roll one D6: on a 1 this model suffers D3 mortal wounds; on 2-5 subtract 1 from that unit's Hit rolls this phase; on a 6 it cannot shoot this phase."
+  },
+  "exalted-flamer": {
+   "Blazing Warpfire (Psychic)": "While this model is leading a unit, ranged weapons in that unit have [ASSAULT].",
+   "Flames of Change (Psychic)": "After this model shoots, pick one enemy unit hit (excluding MONSTERS and VEHICLES) and roll one D6: on a 4+ it is set aflame until the end of your opponent's next turn, subtracting 2\" from its Move and 2 from its Advance and Charge rolls.",
+   "Manifestation of Destruction": "While this model is leading a unit, models in that unit can shoot in a turn in which they Fell Back."
+  },
+  "infernal-enrapturess": {
+   "Harmonic Alignment": "While this model is leading a unit, in your Command phase, return up to D3 destroyed Bodyguard models to that unit.",
+   "Discordant Disruption (Aura)": "Psychic weapons of enemy PSYKER units within 12\" have [HAZARDOUS]."
+  },
+  "poxbringer": {
+   "Poxbringer": "While this model is leading a unit, attacks by that unit score a Critical Hit on an unmodified Hit roll of 5+.",
+   "Feculent Despair (Aura, Psychic)": "Subtract 1 from Battle-shock tests taken by enemy units within 6\"."
+  },
+  "sloppity-bilepiper": {
+   "Jolly Gutpipes": "While this model is leading a unit, add 1\" to that unit's Move and you can re-roll its Advance rolls.",
+   "Disease of Mirth (Aura)": "At the start of the Fight phase, each enemy unit (excluding MONSTERS and VEHICLES) within 6\" must take a Battle-shock test."
+  },
+  "spoilpox-scrivener": {
+   "Keep Counting!": "While this model is leading a unit, melee weapons in that unit have [SUSTAINED HITS 1].",
+   "Meet Your Quota!": "While this model is leading a unit, add 1 to the Objective Control of models in that unit."
+  },
+  "tranceweaver": {
+   "Tranceweaver": "Models in this unit re-roll Hit rolls of 1; against a unit within range of an objective marker they re-roll the Hit roll instead.",
+   "Symphony of Pain (Psychic)": "At the end of your Movement phase, pick one Battle-shocked enemy unit within 12\": until the end of the turn, SLAANESH LEGIONES DAEMONICA attacks against it can re-roll Hit and Wound rolls."
+  },
+  "bloodthirster": {
+   "Daemon Lord of Khorne (Aura)": "Add 1 to the Hit roll of melee attacks by friendly KHORNE LEGIONES DAEMONICA units within 6\".",
+   "Relentless Carnage": "At the end of the Fight phase, pick one enemy unit within Engagement Range and roll eight D6: each 4+ inflicts 1 mortal wound.",
+   "Greater Daemon of Khorne (Aura)": "Friendly KHORNE LEGIONES DAEMONICA units within 6\" count as being within your army's Shadow of Chaos."
+  },
+  "daemon-prince-of-chaos": {
+   "Daemonic Allegiance": "Pick KHORNE (add 2 to the Strength of hellforged weapons), TZEENTCH (add 3 to the Attacks of the infernal cannon), NURGLE (add 1 to Toughness) or SLAANESH (add 2\" to Move); the model gains that keyword.",
+   "Daemonic Lord": "While within 3\" of one or more friendly LEGIONES DAEMONICA INFANTRY units, this model has the Lone Operative ability.",
+   "Prince of Darkness (Aura)": "Models in friendly LEGIONES DAEMONICA units within 6\" have Stealth.",
+   "Unholy Vigour": "Once per battle, at the start of any phase, this model gains a 3+ invulnerable save until the end of the phase."
+  },
+  "daemon-prince-of-chaos-with-wings": {
+   "Daemonic Allegiance": "Pick KHORNE (add 2 to the Strength of hellforged weapons), TZEENTCH (add 3 to the Attacks of the infernal cannon), NURGLE (add 1 to Toughness) or SLAANESH (add 2\" to Move); the model gains that keyword.",
+   "Malefic Destruction": "Once per battle, at the start of the Fight phase, add 3 to the Attacks of this model's hellforged weapons until the end of the phase.",
+   "Harbinger of Death": "Each time this model is selected to fight, pick [LETHAL HITS], [PRECISION] or [SUSTAINED HITS 1] for its hellforged weapons until the end of the phase."
+  },
+  "great-unclean-one": {
+   "Greater Daemon of Nurgle (Aura)": "Friendly NURGLE LEGIONES DAEMONICA units within 6\" count as being within your army's Shadow of Chaos.",
+   "Daemon Lord of Nurgle (Aura)": "Add 1 to the Toughness of models in friendly NURGLE LEGIONES DAEMONICA units within 6\".",
+   "Nurgle's Rot (Psychic)": "At the end of your Movement phase, pick one enemy unit within 12\": subtract 1 from the Toughness of its models until your next Movement phase."
+  },
+  "keeper-of-secrets": {
+   "Daemon Lord of Slaanesh (Aura)": "Improve the Armour Penetration of melee weapons of friendly SLAANESH LEGIONES DAEMONICA units within 6\" by 1.",
+   "Mesmerising Form": "Subtract 1 from the Hit roll of attacks that target this model.",
+   "Greater Daemon of Slaanesh (Aura)": "Friendly SLAANESH LEGIONES DAEMONICA units within 6\" count as being within your army's Shadow of Chaos.",
+   "Shining Aegis": "The bearer has a Save characteristic of 3+."
+  },
+  "lord-of-change": {
+   "Daemon Lord of Tzeentch (Aura)": "Add 1 to the Strength of ranged attacks by friendly TZEENTCH LEGIONES DAEMONICA units within 6\".",
+   "Master of Magicks (Psychic)": "In your Shooting phase, pick [IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS D3] for its Bolt of Change until the end of the phase.",
+   "Greater Daemon of Tzeentch (Aura)": "Friendly TZEENTCH LEGIONES DAEMONICA units within 6\" count as being within your army's Shadow of Chaos."
+  },
+  "fateskimmer": {
+   "Fateskimmer": "While this model is leading a unit, melee weapons in that unit have [LETHAL HITS].",
+   "Rider of the Immaterial Winds": "Once per battle, at the end of your opponent's turn, if this model's unit is not within Engagement Range, you can place it into Strategic Reserves."
+  },
+  "fluxmaster": {
+   "Fluxmaster": "This model's unit has Stealth, and melee attacks that target it subtract 1 from the Hit roll.",
+   "Altered Reality (Psychic)": "Once per battle round, you can change one Hit roll, Wound roll or saving throw made for this model to an unmodified 6."
+  },
+  "rendmaster-on-blood-throne": {
+   "Blood Throne": "At the start of the Fight phase, pick one visible enemy unit within 18\": until the end of the phase, add 1 to the Strength, Armour Penetration and Damage of friendly KHORNE attacks against it.",
+   "Champion Slayer": "This model's melee attacks against CHARACTER or MONSTER units can re-roll the Wound roll; each time it destroys one, it regains up to D6 lost wounds."
+  },
+  "skullmaster": {
+   "Skullmaster's Fury": "While this model is leading a unit, after that unit ends a Charge move, its Juggernaut's bladed horns have [DEVASTATING WOUNDS] until the end of the turn.",
+   "Devastating Charge": "When this model's unit ends a Charge move, each enemy unit within Engagement Range must take a Battle-shock test."
+  },
+  "tormentbringer": {
+   "Tormentbringer (Aura)": "Melee weapons of friendly SLAANESH LEGIONES DAEMONICA units within 6\" have [SUSTAINED HITS 1].",
+   "Hysterical Frenzy": "While this model is leading a unit, each time a model in that unit is destroyed before it has fought this phase, it can fight after the attacking unit, then it is removed."
+  },
+  "bloodletters": {
+   "Bane of Cowards": "When an enemy unit (excluding MONSTERS and VEHICLES) in Engagement Range of this unit Falls Back, its models must take Desperate Escape tests, subtracting 1 if it is also Battle-shocked.",
+   "Daemonic Icon": "Models in the bearer's unit have a Leadership of 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "blue-horrors": {
+   "Split": "Each time a Blue Horror is destroyed, if the unit is not destroyed, roll one D6: on a 4+ add one Brimstone Horror to the unit.",
+   "Sullen Malevolence (Aura)": "While this unit contains one or more Blue Horrors, worsen the Leadership of enemy units within 6\" by 1.",
+   "Exploding Horrors": "When this unit is selected to fight, pick one enemy unit in Engagement Range and any Brimstone Horrors: roll one D6 for each; on a 4+ that Brimstone Horror is destroyed and the enemy unit suffers 1 mortal wound."
+  },
+  "pink-horrors": {
+   "Split": "Each time a Pink Horror is destroyed, if the unit is not destroyed, roll one D6: on a 4+ add two Blue Horrors to the unit. Each time a Blue Horror is destroyed, on a 4+ add one Brimstone Horror.",
+   "HORRORS ARE PINK. HORRORS ARE BLUE. WHERE ONCE THERE WAS ONE, NOW THERE ARE TWO.": "Each time a Pink Horror is destroyed, if the unit is not destroyed, roll one D6: on a 4+ add two Blue Horrors to the unit. Each time a Blue Horror is destroyed, on a 4+ add one Brimstone Horror.",
+   "Daemonic Icon": "Models in the bearer's unit have a Leadership of 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "daemonettes": {
+   "Horrifying Beauty": "At the start of the Fight phase, each enemy unit within Engagement Range of this unit must take a Battle-shock test, subtracting 1 if it is Below Half-strength.",
+   "Daemonic Icon": "Models in the bearer's unit have a Leadership of 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "nurglings": {
+   "Mischief Makers": "When an enemy unit (excluding TITANIC) within Engagement Range of this unit is selected to fight, subtract 1 from the Hit roll of its melee attacks until the end of the phase."
+  },
+  "plaguebearers": {
+   "Infected Outbreak": "At the end of your Command phase, if this unit is within range of an objective marker you control, it stays yours until your opponent's Level of Control is greater at the end of a phase.",
+   "Daemonic Icon": "Models in the bearer's unit have a Leadership of 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "beasts-of-nurgle": {
+   "Grotesque Regeneration": "At the end of each phase, each surviving Beast of Nurgle model in this unit that lost wounds regains all of them."
+  },
+  "fiends": {
+   "Soporific Musk": "When an enemy unit (excluding MONSTERS and VEHICLES) in Engagement Range of this unit Falls Back, its models must take Desperate Escape tests, subtracting 1 if it is also Battle-shocked."
+  },
+  "flesh-hounds": {
+   "Hunters from the Warp": "At the end of your opponent's turn, if this unit is not within Engagement Range, you can place it into Strategic Reserves.",
+   "Collar of Khorne": "The bearer has Feel No Pain 3+ against Psychic Attacks."
+  },
+  "screamers": {
+   "Slashing Dive": "After this unit ends a Normal move, pick one enemy unit it moved over and roll one D6 per model: each 4+ inflicts 1 mortal wound."
+  },
+  "flamers": {
+   "Bounding Leaps": "This unit can shoot in a turn in which it Fell Back."
+  },
+  "bloodcrushers": {
+   "Brass Stampede": "After this unit ends a Charge move, pick one enemy unit within Engagement Range and roll one D6 per model: each 4+ inflicts D3 mortal wounds.",
+   "Daemonic Icon": "Models in the bearer's unit have a Leadership of 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "burning-chariot": {
+   "Eldritch Flames (Psychic)": "After this model shoots, pick one enemy unit hit: it cannot have the Benefit of Cover until the end of the phase."
+  },
+  "hellflayers": {
+   "Cutting Down the Foe": "In a turn in which this unit made a Charge move, add 1 to the Strength and Damage of its melee attacks."
+  },
+  "plague-drones": {
+   "Death's Heads": "After this unit shoots, pick one enemy unit hit: until the end of the turn, friendly NURGLE LEGIONES DAEMONICA units can re-roll Wound rolls against it.",
+   "Daemonic Icon": "Models in the bearer's unit have a Leadership of 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "seekers": {
+   "Unholy Speed": "You can re-roll Advance and Charge rolls for this unit.",
+   "Daemonic Icon": "Models in the bearer's unit have a Leadership of 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "skull-cannon": {
+   "Skulls of the Fallen": "After this model shoots, pick one enemy unit hit: it must take a Battle-shock test."
+  },
+  "soul-grinder": {
+   "Scuttling Walker": "When this model makes a Normal or Advance move, it can move over friendly MONSTER and VEHICLE models and terrain 4\" or less in height as if they were not there.",
+   "Daemonic Allegiance": "Pick KHORNE, TZEENTCH, NURGLE or SLAANESH: the model gains that keyword and its matching extra weapon (torrent of burning blood, warp gaze, phlegm bombardment or scream of despair)."
+  },
+  "feculent-gnarlmaw": {
+   "Shroud of Flies (Aura)": "Friendly NURGLE LEGIONES DAEMONICA units within 6\" have Stealth.",
+   "Diseased Cover": "Models not fully visible to an attacker because of this FORTIFICATION have the Benefit of Cover against its ranged attacks.",
+   "Fortification": "Enemy units in Engagement Range only of your FORTIFICATIONS can still be shot at (non-Pistol ranged attacks subtract 1 from the Hit roll); Battle-shocked units Falling Back from it skip Desperate Escape tests unless moving over enemy models.",
+   "Shroud of Flies": "Friendly NURGLE LEGIONES DAEMONICA units within 6\" have Stealth."
+  },
+  "skull-altar": {
+   "Shadow of Khorne (Aura)": "The area within 6\" counts as your army's Shadow of Chaos, and friendly KHORNE LEGIONES DAEMONICA units within 6\" can re-roll Battle-shock tests.",
+   "Cover": "Models not fully visible to an attacker because of this FORTIFICATION have the Benefit of Cover against its ranged attacks.",
+   "Fortification": "Enemy units in Engagement Range only of your FORTIFICATIONS can still be shot at (non-Pistol ranged attacks subtract 1 from the Hit roll); Battle-shocked units Falling Back from it skip Desperate Escape tests unless moving over enemy models.",
+   "Shadow of Khorne": "The area within 6\" counts as your army's Shadow of Chaos, and friendly KHORNE LEGIONES DAEMONICA units within 6\" can re-roll Battle-shock tests."
+  }
+ }
+}

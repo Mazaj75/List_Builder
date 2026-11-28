@@ -1,0 +1,504 @@
+{
+ "modifiers": [
+  {
+   "rule": "Galvanic Field",
+   "from": [
+    "tech-priest-manipulus"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "lethal hits"
+   ],
+   "meleeKeywords": [
+    "lethal hits"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Lord of the Machine Cult",
+   "from": [
+    "tech-priest-dominus"
+   ],
+   "when": "leading",
+   "notKeywords": [
+    "ELECTRO-PRIESTS"
+   ],
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Lord of the Machine Cult",
+   "from": [
+    "tech-priest-dominus"
+   ],
+   "when": "leading",
+   "keywords": [
+    "ELECTRO-PRIESTS"
+   ],
+   "addRule": [
+    "Feel No Pain 4+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Seekers of Divine Arcana",
+   "from": [
+    "technoarcheologist"
+   ],
+   "when": "leading",
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Omnispex",
+   "from": [
+    "skitarii-rangers",
+    "skitarii-vanguard"
+   ],
+   "gear": "Omnispex",
+   "target": "self",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Cyber-psalm Programming",
+   "detachment": "cohort-cybernetica",
+   "keywords": [
+    "LEGIO CYBERNETICA"
+   ],
+   "models": {
+    "M": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Malphonic Susurrus",
+   "enhancement": "malphonic-susurrus-rad-zone-corps-adeptus-mechanicus",
+   "when": "leading",
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Peerless Eradicator",
+   "enhancement": "peerless-eradicator-rad-zone-corps-adeptus-mechanicus",
+   "when": "leading",
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Autoclavic Denunciation",
+   "enhancement": "autoclavic-denunciation-rad-zone-corps-adeptus-mechanicus",
+   "target": "self",
+   "rangedKeywords": [
+    "anti-infantry 2+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Autoclavic Denunciation",
+   "enhancement": "autoclavic-denunciation-rad-zone-corps-adeptus-mechanicus",
+   "target": "self",
+   "rangedKeywords": [
+    "anti-monster 4+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Clandestine Infiltrator",
+   "enhancement": "clandestine-infiltrator-skitarii-hunter-cohort-adeptus-mechanicus",
+   "addRule": [
+    "Infiltrators"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Clandestine Infiltrator",
+   "enhancement": "clandestine-infiltrator-skitarii-hunter-cohort-adeptus-mechanicus",
+   "addRule": [
+    "Scouts 6\""
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Temporcopia",
+   "enhancement": "temporcopia-data-psalm-conclave-adeptus-mechanicus",
+   "addRule": [
+    "Fights First"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Arch-negator",
+   "enhancement": "arch-negator-cohort-cybernetica-adeptus-mechanicus",
+   "target": "self",
+   "rangedKeywords": [
+    "anti-vehicle 4+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Inloaded Lethality",
+   "enhancement": "inloaded-lethality-haloscreed-battle-clade-adeptus-mechanicus",
+   "target": "self",
+   "melee": {
+    "A": 3
+   },
+   "auto": true
+  },
+  {
+   "rule": "Inloaded Lethality",
+   "enhancement": "inloaded-lethality-haloscreed-battle-clade-adeptus-mechanicus",
+   "target": "self",
+   "melee": {
+    "D": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Explorator Dispensation",
+   "enhancement": "explorator-dispensation-cohort-acquisitus-adeptus-mechanicus",
+   "addRule": [
+    "Infiltrators"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Stealth-screened Cybercanids (Upgrade)",
+   "enhancement": "stealth-screened-cybercanids-upgrade-cohort-acquisitus-adeptus-mechanicus",
+   "addRule": [
+    "Lone Operative"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Electromiasmic Brazier",
+   "enhancement": "electromiasmic-brazier-luminen-auto-choir-adeptus-mechanicus",
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Belicosa-class Capacitor Vanes",
+   "enhancement": "belicosa-class-capacitor-vanes-eradication-cohort-adeptus-mechanicus",
+   "ranged": {
+    "range": 6
+   },
+   "auto": true
+  },
+  {
+   "rule": "Belicosa-class Capacitor Vanes",
+   "enhancement": "belicosa-class-capacitor-vanes-eradication-cohort-adeptus-mechanicus",
+   "ranged": {
+    "S": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Omnissiah's Fury",
+   "enhancement": "omnissiahs-fury-eradication-cohort-adeptus-mechanicus",
+   "target": "self",
+   "melee": {
+    "A": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Omnissiah's Fury",
+   "enhancement": "omnissiahs-fury-eradication-cohort-adeptus-mechanicus",
+   "target": "self",
+   "melee": {
+    "AP": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Omnissiah's Fury",
+   "enhancement": "omnissiahs-fury-eradication-cohort-adeptus-mechanicus",
+   "target": "self",
+   "melee": {
+    "D": 1
+   },
+   "auto": true
+  }
+ ],
+ "army": {
+  "Doctrina Imperatives": "At the start of each battle round, pick the Protector or Conqueror Imperative for your army until the end of the round. Protector: ranged weapons have [HEAVY] and improve their BS by 1; units that are BATTLELINE or within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit also subtract 1 from the Hit roll of melee attacks against them. Conqueror: ranged weapons have [ASSAULT] and melee weapons improve their WS by 1; units that are BATTLELINE or within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit also improve the Armour Penetration of their attacks by 1."
+ },
+ "abilities": {
+  "Radial Suffusion": "ADEPTUS MECHANICUS model only. From the second battle round, while the bearer is on the battlefield, Fallout also affects enemy units within 6\" of your opponent's deployment zone.",
+  "Malphonic Susurrus": "ADEPTUS MECHANICUS model only. While the bearer is leading a unit, models in that unit have Stealth.",
+  "Peerless Eradicator": "ADEPTUS MECHANICUS model only. While the bearer is leading a unit, ranged weapons in that unit have [SUSTAINED HITS 1].",
+  "Autoclavic Denunciation": "ADEPTUS MECHANICUS model only. The bearer's ranged weapons have [ANTI-INFANTRY 2+] and [ANTI-MONSTER 4+].",
+  "Cantic Thrallnet": "SKITARII MARSHAL model only. At the start of each battle round, pick one friendly SKITARII unit within 12\": both Imperatives are active for it until the next battle round.",
+  "Clandestine Infiltrator": "SKITARII model only. The bearer and the unit it leads have Infiltrators and Scouts 6\".",
+  "Veiled Hunter": "SKITARII MARSHAL model only. After both armies have deployed, redeploy up to three SKITARII INFANTRY units; they can be placed into Strategic Reserves regardless of the usual limits.",
+  "Battle-sphere Uplink": "SKITARII model only. After the bearer's unit shoots, if it is not within Engagement Range, it can make a Normal move of up to 6\"; it then cannot declare a charge that turn.",
+  "Mechanicus Locum": "TECH-PRIEST model only. The bearer has a Leadership of 6+. Once per battle, at the start of any phase, one Battle-shocked friendly CULT MECHANICUS unit within 12\" is no longer Battle-shocked.",
+  "Mantle of the Gnosticarch": "TECH-PRIEST model only. Change the Damage of attacks allocated to the bearer to 1.",
+  "Data-blessed Autosermon": "TECH-PRIEST model only. Once per battle, at the start of your Command phase, the Benediction you did not pick also applies to the bearer's unit until your next Command phase.",
+  "Temporcopia": "TECH-PRIEST model only. The bearer's unit has Fights First.",
+  "Magos": "TECH-PRIEST model only. At the end of your Command phase, if the bearer is within range of your Acquisition objective, roll one D6: on a 4+ gain 1CP.",
+  "Genetor": "TECH-PRIEST model only. While the bearer is leading a unit within range of your Acquisition objective, models in that unit have a 4+ invulnerable save.",
+  "Logis": "TECH-PRIEST model only. While the bearer is leading a unit, add 1 to the Hit roll of that unit's attacks against targets within range of your Acquisition objective.",
+  "Artisan": "TECH-PRIEST model only. While the bearer is leading a unit within range of your Acquisition objective, once per phase you can change one Hit roll, Wound roll or saving throw for that unit to an unmodified 6.",
+  "Necromechanic": "TECH-PRIEST model only. Once per battle round, when a saving throw fails for a friendly LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE within 12\", change the Damage of that attack to 0.",
+  "Lord of Machines": "TECH-PRIEST model only. Once per turn, at the start of your opponent's Shooting phase, one visible enemy VEHICLE within 12\" takes a Leadership test: if passed, subtract 1 from its Hit rolls this phase; if failed, it cannot shoot this phase.",
+  "Emotionless Clarity": "TECH-PRIEST model only. Once per turn, when a friendly LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE with Deadly Demise within 12\" is destroyed, its mortal wounds are inflicted without rolling.",
+  "Arch-negator": "TECH-PRIEST model only. The bearer's ranged weapons have [ANTI-VEHICLE 4+].",
+  "Omnicogitator": "SKITARII MARSHAL model only. Both Imperatives are active for the bearer's unit.",
+  "Martial Signatum Amplificator": "TECH-PRIEST model only. Models in the bearer's unit gain the SKITARII keyword.",
+  "Belicosa-class Capacitor Vanes": "ADEPTUS MECHANICUS model only. Add 6\" to the Range and 1 to the Strength of ranged weapons in the bearer's unit.",
+  "Omnissiah's Fury": "SKITARII MARSHAL model only. Add 2 to the Attacks of the bearer's melee weapons and 1 to their Armour Penetration and Damage.",
+  "Transoracular Dyad Wafers": "CYBERNETICA DATASMITH model only. While attached to a KASTELAN ROBOTS unit, that unit has HALO OVERRIDE for the battle and cannot be picked for Noospheric Transference.",
+  "Cognitive Reinforcement": "ADEPTUS MECHANICUS model only (excluding CYBERNETICA DATASMITH). Both Imperatives are active for the bearer's unit.",
+  "Sanctified Ordnance": "ADEPTUS MECHANICUS model only. Add 6\" to the Range of ranged weapons in the bearer's unit, and it can re-roll Hazardous tests.",
+  "Inloaded Lethality": "TECH-PRIEST DOMINUS or TECH-PRIEST MANIPULUS model only. Add 3 to the Attacks and 1 to the Damage of the bearer's melee weapons.",
+  "Explorator Dispensation": "SKITARII MARSHAL model only. The bearer's unit has Infiltrators.",
+  "Stealth-screened Cybercanids (Upgrade)": "SERBERYS RAIDERS unit only. This unit has Lone Operative (15\").",
+  "Vingh's Wafers of Dynamism": "CYBERNETICA DATASMITH model only. At the start of the first battle round, if the bearer is attached, its unit has MOBILE for the battle.",
+  "TL-4ø9": "TECH-PRIEST model only. The bearer gains a ranged weapon: 24\", A3, BS 2+, S11, AP -2, D D3+2, [DEVASTATING WOUNDS], [HAZARDOUS].",
+  "Voltagheist Reliquary": "TECH-PRIEST model only. Enemy units cannot target the bearer's unit with snap shooting attacks.",
+  "Electromiasmic Brazier": "TECH-PRIEST model only. The bearer's unit has Stealth."
+ },
+ "detachments": {
+  "adeptus-mechanicus.rad-zone-corps": {
+   "Rad-Bombardment": "At the start of the first battle round, for each enemy unit in your opponent's deployment zone, your opponent picks take cover or stand firm and you roll one D6: stand firm, on a 3+ it suffers D3 mortal wounds; take cover, it becomes Battle-shocked and on a 5+ suffers D3 mortal wounds. In battle rounds 2-5, at the start of your Command phase, roll one D6 for each enemy unit in their deployment zone: on a 3+ it suffers 1 mortal wound and takes a Battle-shock test (Fallout)."
+  },
+  "adeptus-mechanicus.skitarii-hunter-cohort": {
+   "Stealth Optimisation": "Friendly SKITARII INFANTRY, SKITARII MOUNTED and IRONSTRIDER BALLISTARII units have Stealth."
+  },
+  "adeptus-mechanicus.data-psalm-conclave": {
+   "Benedictions of the Omnissiah": "At the start of the first battle round, pick one Benediction for CULT MECHANICUS units for the battle: Panegyric Procession (improve the Armour Penetration of ranged attacks against targets within half range by 1) or Citation in Savagery (units that charged this turn add 1 to the Strength and Attacks of their melee weapons when they fight)."
+  },
+  "adeptus-mechanicus.explorator-maniple": {
+   "Acquisition at any Cost": "At the start of each Command phase, pick one objective marker as your Acquisition objective until your next Command phase. ADEPTUS MECHANICUS attacks re-roll Wound rolls of 1 if the attacking unit or its target is within range of that objective."
+  },
+  "adeptus-mechanicus.cohort-cybernetica": {
+   "Cyber-psalm Programming": "Add 2\" to the Move of LEGIO CYBERNETICA units, and add 1 to their models' Objective Control while they are not Battle-shocked."
+  },
+  "adeptus-mechanicus.eradication-cohort": {
+   "Murderous Imperative": "SKITARII models re-roll Hit rolls of 1 while the Protector Imperative is active for their unit, and Wound rolls of 1 while the Conqueror Imperative is active."
+  },
+  "adeptus-mechanicus.haloscreed-battle-clade": {
+   "Noospheric Transference": "In your Command phase, pick 1 (Incursion), 2 (Strike Force) or 3 (Onslaught) ADEPTUS MECHANICUS units (including embarked ones): they gain HALO OVERRIDE until your next Command phase, and you pick one Override for them: Electromotive Energisation (+2\" Move), Microactuator Bracing (+1 Toughness), Predation Protocols (can charge after Advancing) or Muted Servomotors (Stealth)."
+  },
+  "adeptus-mechanicus.cohort-acquisitus": {
+   "Noospheric Recon": "Friendly PTERAXII, INFILTRATORS, RANGERS, SERBERYS RAIDERS and SERBERYS SULPHURHOUNDS units gain RECON AUGURY and Enhanced Augurs: in your Shooting phase, pick one visible enemy unit within 12\"; it is analysed and its detection range is increased by 3\"."
+  },
+  "adeptus-mechanicus.lords-of-the-forge": {
+   "War-form Mantles": "Friendly TECH-PRIEST models have a 4+ invulnerable save and Feel No Pain 5+. They also have Baffling Data Screed: when selected to shoot while not Battle-shocked, roll one D6; on a 2+ pick one enemy VEHICLE within 12\" to take a Battle-shock test, subtracting 1 (each enemy unit once per turn)."
+  },
+  "adeptus-mechanicus.luminen-auto-choir": {
+   "Cyber-static Canticles": "Ranged attacks of friendly CORPUSCARII units have [LETHAL HITS]. After a friendly FULGURITE unit has fought, it regains up to D3 lost wounds."
+  }
+ },
+ "stratagems": {
+  "baleful-halo-rad-zone-corps-adeptus-mechanicus": "2CP. Fight phase, after an enemy unit selects an ADEPTUS MECHANICUS unit (excluding VEHICLES) as a target. Subtract 1 from the Wound roll of attacks against it (and a non-BATTLELINE SKITARII unit within 6\" if it is BATTLELINE) until the end of the phase.",
+  "extinction-order-rad-zone-corps-adeptus-mechanicus": "Your Command phase. Target one TECH-PRIEST and one objective marker within 24\": roll one D6 per enemy unit within range of it; on a 4+ it suffers 1 mortal wound and takes a Battle-shock test.",
+  "aggressor-imperative-rad-zone-corps-adeptus-mechanicus": "Your Movement phase. Target one SKITARII unit that has not moved (plus a non-BATTLELINE SKITARII unit within 6\" if BATTLELINE): if it Advances, do not roll; add 6\" to its Move instead.",
+  "pre-calibrated-purge-solution-rad-zone-corps-adeptus-mechanicus": "Your Shooting phase. Target one ADEPTUS MECHANICUS unit that has not shot (plus a non-BATTLELINE SKITARII unit within 6\" if BATTLELINE): re-roll ranged Hit rolls against targets in your opponent's deployment zone.",
+  "lethal-dosage-rad-zone-corps-adeptus-mechanicus": "Your Shooting phase. Target one ADEPTUS MECHANICUS unit that has not shot: its ranged weapons have [LETHAL HITS] until the end of the phase.",
+  "bulwark-imperative-rad-zone-corps-adeptus-mechanicus": "2CP. Your opponent's Shooting phase, after an enemy unit selects a SKITARII unit as a target. It (and a non-BATTLELINE SKITARII unit within 6\" if BATTLELINE) has a 4+ invulnerable save until the end of the phase.",
+  "bionic-endurance-skitarii-hunter-cohort-adeptus-mechanicus": "Your opponent's Shooting or Fight phase, after an enemy unit selects a SICARIAN, PTERAXII or SYDONIAN unit as a target. It has Feel No Pain 5+ until the end of the phase.",
+  "binharic-offence-skitarii-hunter-cohort-adeptus-mechanicus": "2CP. Start of your Shooting or Fight phase. Pick two SKITARII units that have not shot or fought and one enemy unit: improve the Armour Penetration of their weapons by 1, but they can only target that enemy unit.",
+  "expedited-purge-protocol-skitarii-hunter-cohort-adeptus-mechanicus": "Your Charge phase. Target one SKITARII unit: it can declare a charge in a turn in which it Advanced.",
+  "isolate-and-destroy-skitarii-hunter-cohort-adeptus-mechanicus": "Your Shooting phase. Target one SICARIAN, PTERAXII, SYDONIAN, IRONSTRIDER BALLISTARII or SKITARII MOUNTED unit that has not shot: add 1 to the Wound roll against targets with no other enemy units within 6\".",
+  "shroud-protocols-skitarii-hunter-cohort-adeptus-mechanicus": "Your opponent's Shooting phase, after an enemy unit selects a SKITARII INFANTRY unit as a target. It can only be targeted by attackers within 18\" until the end of the phase.",
+  "programmed-withdrawal-skitarii-hunter-cohort-adeptus-mechanicus": "End of your opponent's Fight phase. Target up to two SICARIAN units or one SKITARII INFANTRY or MOUNTED unit more than 3\" from all enemies: place them into Strategic Reserves.",
+  "incantation-of-the-iron-soul-data-psalm-conclave-adeptus-mechanicus": "Any phase, after a mortal wound is allocated to a CULT MECHANICUS model. Its unit has Feel No Pain 4+ against mortal wounds until the end of the phase.",
+  "chant-of-the-remorseless-fist-data-psalm-conclave-adeptus-mechanicus": "Fight phase. Target one CULT MECHANICUS unit that has not fought: add 1 to the Wound roll of its melee attacks.",
+  "verse-of-vengeance-data-psalm-conclave-adeptus-mechanicus": "Fight phase, after an enemy unit selects a CULT MECHANICUS unit as a target. Each model destroyed before it has fought rolls one D6: on a 4+ it fights after the attacker, then is removed.",
+  "tribute-of-emphatic-veneration-data-psalm-conclave-adeptus-mechanicus": "Start of your Movement phase. Target one CULT MECHANICUS unit: one enemy unit within 18\" takes a Battle-shock test; if failed, subtract 1 from its Hit rolls until your next Command phase.",
+  "litany-of-the-electromancer-data-psalm-conclave-adeptus-mechanicus": "Your Shooting phase. Target one CULT MECHANICUS unit: roll one D6 per enemy unit within 6\" (+1 for ELECTRO-PRIESTS); on a 5+ it suffers D3 mortal wounds.",
+  "luminescent-blessing-data-psalm-conclave-adeptus-mechanicus": "Your opponent's Shooting phase, after an enemy unit selects a CULT MECHANICUS unit as a target. Its CULT MECHANICUS models have a 4+ invulnerable save until the end of the phase.",
+  "cached-acquisition-explorator-maniple-adeptus-mechanicus": "Any phase, when an ADEPTUS MECHANICUS unit is destroyed within range of an objective marker you control. It stays yours until your opponent's Level of Control is greater at the end of a phase.",
+  "priority-reclamation-explorator-maniple-adeptus-mechanicus": "Fight phase, just before an ADEPTUS MECHANICUS unit Consolidates. It can move up to 6\" if it ends within range of your Acquisition objective.",
+  "infoslave-skull-explorator-maniple-adeptus-mechanicus": "Your Command phase. Target one TECH-PRIEST and one other objective marker within 24\": it also counts as an Acquisition objective until your next Command phase.",
+  "auto-oracular-retrieval-explorator-maniple-adeptus-mechanicus": "2CP. Your Shooting phase. Target one ADEPTUS MECHANICUS unit that disembarked this turn: add 1 to the Wound roll of its ranged attacks against units within range of your Acquisition objective.",
+  "incense-exhausts-explorator-maniple-adeptus-mechanicus": "Your opponent's Shooting phase, after an enemy unit selects an ADEPTUS MECHANICUS INFANTRY unit as a target. It and one friendly SMOKE unit within 6\" have Stealth and the Benefit of Cover until the end of the phase.",
+  "reactive-safeguard-explorator-maniple-adeptus-mechanicus": "Your opponent's Charge phase, after an enemy unit declares a charge against an ADEPTUS MECHANICUS INFANTRY unit within range of your Acquisition objective. It can embark in a friendly TRANSPORT if every model is within 3\" of it.",
+  "motive-imperative-cohort-cybernetica-adeptus-mechanicus": "Your Command phase. Target one ADEPTUS MECHANICUS VEHICLE unit: add 3\" to its Move and 1 to its Advance and Charge rolls until your next Command phase.",
+  "auto-divinatory-targeting-cohort-cybernetica-adeptus-mechanicus": "Your Command phase. Target one LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit and one objective marker: until your next Command phase its ranged weapons have BS 3+ and [IGNORES COVER] but can only target units within range of that objective.",
+  "machine-spirit-resurgent-cohort-cybernetica-adeptus-mechanicus": "Your Command phase. Target one LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE below Starting Strength: it re-rolls Hit rolls (and Wound rolls if Below Half-strength) until your next Command phase.",
+  "machine-superiority-cohort-cybernetica-adeptus-mechanicus": "Your Command phase. Target one LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE: until the end of the turn it can shoot after Falling Back and ignore any or all modifiers to its characteristics, rolls and tests (except saving throws).",
+  "transcendent-cogitation-cohort-cybernetica-adeptus-mechanicus": "Your Command phase. Target one LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE: both Imperatives are active for it until your next Command phase.",
+  "benevolence-of-the-omnissiah-cohort-cybernetica-adeptus-mechanicus": "Your Command phase. Target one LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE: its models have Feel No Pain 6+ (5+ against mortal wounds) until your next Command phase.",
+  "servo-driven-charge-eradication-cohort-adeptus-mechanicus": "Fight phase. Target one ADEPTUS MECHANICUS unit that has not fought: its melee weapons have [LANCE] until the end of the phase.",
+  "unrelenting-aggression-eradication-cohort-adeptus-mechanicus": "Your Movement phase, after an ADEPTUS MECHANICUS unit Falls Back. It can still shoot this turn (SKITARII can also declare a charge).",
+  "unshackled-wrath-eradication-cohort-adeptus-mechanicus": "Your Shooting phase. Target one SKITARII unit that has not shot: its ranged weapons have [SUSTAINED HITS 1] or [LETHAL HITS], or all of [SUSTAINED HITS 1], [LETHAL HITS] and [HAZARDOUS], until the end of the phase.",
+  "threat-cogitation-targeters-eradication-cohort-adeptus-mechanicus": "Your Shooting phase. Target one SKITARII VEHICLE that has not shot: re-roll Damage rolls of its ranged attacks allocated to MONSTER or VEHICLE models.",
+  "precision-onslaught-eradication-cohort-adeptus-mechanicus": "Charge phase, after a SICARIAN unit declares a charge. When it ends its Charge move, pick one enemy unit within Engagement Range and roll one D6 per model within Engagement Range of it: each 4+ inflicts 1 mortal wound.",
+  "analytic-reprisals-eradication-cohort-adeptus-mechanicus": "Your opponent's Shooting phase, after an enemy unit has shot. One SKITARII INFANTRY unit that lost models to those attacks can shoot that enemy unit as if it were your Shooting phase.",
+  "eradication-protocols-haloscreed-battle-clade-adeptus-mechanicus": "Your Shooting or Fight phase. Target one ADEPTUS MECHANICUS unit that has not shot or fought: it re-rolls Wound rolls of 1 (and Hit rolls of 1 if HALO OVERRIDE).",
+  "targeting-override-haloscreed-battle-clade-adeptus-mechanicus": "Your Shooting or Fight phase. Target one ADEPTUS MECHANICUS unit that has not shot or fought: its attacks score a Critical Hit on an unmodified 5+.",
+  "neural-overload-haloscreed-battle-clade-adeptus-mechanicus": "Your Movement phase. Target one ADEPTUS MECHANICUS unit (a HALO OVERRIDE unit suffers D3 mortal wounds): pick one Override for it until your next Command phase (they stack on HALO OVERRIDE units).",
+  "aggressive-impulse-haloscreed-battle-clade-adeptus-mechanicus": "Your Movement phase. Target one SKORPIUS DUNERIDER that has not moved: units disembarking from it after a Normal move make an assault disembark move this turn.",
+  "guided-retreat-haloscreed-battle-clade-adeptus-mechanicus": "Your Movement phase, when an ADEPTUS MECHANICUS unit Falls Back. It can still shoot and declare a charge (and HALO OVERRIDE units re-roll hazard rolls).",
+  "analytical-divination-haloscreed-battle-clade-adeptus-mechanicus": "Your opponent's Movement phase, after an enemy unit ends a move. One ADEPTUS MECHANICUS INFANTRY unit (excluding KATAPHRON) within 8\" and not in Engagement Range can make a Normal move of up to D6\" (6\" if HALO OVERRIDE).",
+  "defect-scrutiny-cohort-acquisitus-adeptus-mechanicus": "Your Shooting phase, when an ADEPTUS MECHANICUS unit is selected to shoot. Pick one visible enemy unit within 12\" of a friendly RECON AUGURY unit: its ranged attacks against it have [IGNORES COVER].",
+  "repolarised-augurs-cohort-acquisitus-adeptus-mechanicus": "Start of your opponent's Movement phase. Target one RECON AUGURY unit not within Engagement Range: subtract 3\" from its detection range until the end of the turn.",
+  "clandestine-reposition-cohort-acquisitus-adeptus-mechanicus": "End of your opponent's Fight phase. Target one INFILTRATORS or PTERAXII unit not within Engagement Range: place it into Strategic Reserves.",
+  "scriptural-prognosis-lords-of-the-forge-adeptus-mechanicus": "Your opponent's Shooting or Fight phase, when an enemy unit targets a TECH-PRIEST unit within range of an objective marker. Worsen the Armour Penetration of attacks against it by 1 until that unit has attacked.",
+  "overloaded-safeguards-lords-of-the-forge-adeptus-mechanicus": "Your Movement phase, when a TECH-PRIEST unit Falls Back. It can still shoot and declare a charge this turn.",
+  "holy-avarice-lords-of-the-forge-adeptus-mechanicus": "Your Shooting phase, when a TECH-PRIEST unit starts an action. It can still shoot this turn.",
+  "echoes-of-the-conduit-wars-luminen-auto-choir-adeptus-mechanicus": "Your Shooting or Fight phase, when an ELECTRO-PRIESTS unit is selected to attack. Its attacks against targets within range of an objective marker re-roll Hit and Wound rolls of 1.",
+  "chant-of-electrotraction-luminen-auto-choir-adeptus-mechanicus": "Your Movement phase, when an ELECTRO-PRIESTS unit Advances. It can still declare a charge this turn.",
+  "momentum-feedback-luminen-auto-choir-adeptus-mechanicus": "Your opponent's Shooting phase, after an enemy unit has shot at an ELECTRO-PRIESTS unit not within Engagement Range. That unit can make a surge move of up to D6\"."
+ },
+ "units": {
+  "belisarius-cawl": {
+   "Supreme Commander": "If this model is in your army, it must be your Warlord.",
+   "Canticles of the Omnissiah": "In each of your Command phases, pick one canticle for this model until your next Command phase: Invocation of Machine Vengeance (pick one enemy unit; friendly ADEPTUS MECHANICUS attacks against it can re-roll the Hit roll), Mantra of Discipline (this model has BATTLELINE, and friendly ADEPTUS MECHANICUS units within 6\" add 1 to their Objective Control and to Battle-shock and Leadership tests) or Shroudpsalm (friendly ADEPTUS MECHANICUS units within 6\" have Stealth).",
+   "Mechanicus Bodyguard": "While within 3\" of one or more other friendly ADEPTUS MECHANICUS units, this model has Lone Operative.",
+   "Self-repair Mechanisms": "In each of your Command phases, this model regains up to D3 lost wounds."
+  },
+  "thulia-ghuld": {
+   "Supreme Commander": "If this model is in your army, it must be your Warlord.",
+   "Rod of the War Forge": "In each of your Command phases, pick one for a friendly SKITARII unit (or this model's unit) within 6\" until your next Command phase: Fanatical Devotion (it can shoot and charge after Advancing), Adaptive Tactics (it can shoot and charge after Falling Back) or The Fires of Mars (both Imperatives are active for it).",
+   "Mechanicus Bodyguard": "While within 3\" of one or more other friendly ADEPTUS MECHANICUS units, this model has Lone Operative.",
+   "Secutor of Olympus": "At the start of your Shooting phase, pick one enemy VEHICLE within 12\" and roll one D6: on a 2+ it suffers D3+1 mortal wounds."
+  },
+  "skitarii-marshal": {
+   "Control Edict": "While this model is leading a unit, models in that unit can re-roll the Hit roll.",
+   "Servo-skull Uplink": "Once per battle, at the start of any phase, one Battle-shocked friendly SKITARII unit within 6\" is no longer Battle-shocked."
+  },
+  "sydonian-skatros": {
+   "Dread Snipers": "In your Shooting phase, after this model has shot, one enemy unit it hit takes a Battle-shock test.",
+   "Achillan Eye": "Re-roll Wound rolls of radium jezzail attacks against INFANTRY and of transuranic arquebus attacks against MONSTERS or VEHICLES.",
+   "Sydonian Sentinel": "This model cannot be your Warlord."
+  },
+  "tech-priest-dominus": {
+   "Lord of the Machine Cult": "While this model is leading a unit, models in that unit have Feel No Pain 5+ (4+ if the unit has ELECTRO-PRIESTS).",
+   "Data-spike": "At the start of the Fight phase, pick one enemy VEHICLE within Engagement Range and roll one D6: on a 4+ it suffers D6 mortal wounds and worsens the WS of its melee weapons by 1 until the end of the phase.",
+   "Dataspike": "At the start of the Fight phase, pick one enemy VEHICLE within Engagement Range and roll one D6: on a 4+ it suffers D6 mortal wounds and worsens the WS of its melee weapons by 1 until the end of the phase."
+  },
+  "tech-priest-enginseer": {
+   "Enginseer": "While within 3\" of one or more friendly ADEPTUS MECHANICUS VEHICLES and not leading a unit, this model has Lone Operative.",
+   "Omnissiah's Blessing": "In your Command phase, pick one friendly ADEPTUS MECHANICUS model within 3\": it regains up to D3 lost wounds; a VEHICLE also has Feel No Pain 5+ until your next Command phase (each model once per phase).",
+   "Vengeance for the Omnissiah": "When a friendly ADEPTUS MECHANICUS VEHICLE within 12\" is destroyed, this model's Omnissian axe has 6 Attacks for the rest of the battle."
+  },
+  "tech-priest-manipulus": {
+   "Galvanic Field": "While this model is leading a unit, weapons in that unit have [LETHAL HITS].",
+   "Defend the Divine Work": "Once per battle, at the start of any phase, models in this model's unit have a 4+ invulnerable save until the end of the phase."
+  },
+  "technoarcheologist": {
+   "Seekers of Divine Arcana": "While this model is leading a unit, add 1 to the Objective Control of models in that unit.",
+   "Cogitative Instincts": "Enemy Reinforcements cannot be set up within 12\" of this model."
+  },
+  "cybernetica-datasmith": {
+   "Battle Protocols": "At the start of the battle, if leading KASTELAN ROBOTS, that unit is in Aegis Protocol (+1 Toughness); in each of your Command phases you can switch it to Protector Protocol (+2 ranged Attacks), Conqueror Protocol (+2 melee Attacks) or back to Aegis.",
+   "Data-severed": "When no KASTELAN ROBOT models remain in this model's unit, the unit loses VEHICLE and gains INFANTRY."
+  },
+  "skitarii-rangers": {
+   "Objective Scouted": "At the end of your Command phase, if this unit is within range of an objective marker you control, it stays yours until your opponent's Level of Control is greater at the end of a phase.",
+   "Enhanced Data-tether": "Each time the bearer's unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP.",
+   "Omnispex": "Ranged weapons in the bearer's unit have [IGNORES COVER].",
+   "Enhanced data-tether": "Each time the bearer's unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP."
+  },
+  "skitarii-vanguard": {
+   "Rad-saturation (Aura)": "Subtract 1 from the Objective Control of models in enemy units (excluding VEHICLES) within 3\".",
+   "Enhanced Data-tether": "Each time the bearer's unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP.",
+   "Omnispex": "Ranged weapons in the bearer's unit have [IGNORES COVER].",
+   "Enhanced data-tether": "Each time the bearer's unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP."
+  },
+  "skorpius-dunerider": {
+   "Broad Spectrum Data-tether": "Each time this unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP.",
+   "Fire Support": "After this model shoots, pick one enemy unit it hit: until the end of the phase, models that disembarked from it re-roll Wound rolls against that unit."
+  },
+  "archaeopter-fusilave": {
+   "Bomb Rack": "At the end of your opponent's Fight phase, pick one visible enemy unit (excluding Lone Operatives) within 24\" and roll six D6: each 4+ inflicts 1 mortal wound.",
+   "Chaff Launcher": "The bearer has the SMOKE keyword.",
+   "Command Uplink": "Each time the bearer's unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP."
+  },
+  "archaeopter-stratoraptor": {
+   "Strafing Run": "Add 1 to the Hit roll of this model's ranged attacks against units without FLY.",
+   "Chaff Launcher": "The bearer has the SMOKE keyword.",
+   "Command Uplink": "Each time the bearer's unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP."
+  },
+  "archaeopter-transvector": {
+   "Aerial Deployment": "This unit can make an ingress move in your first Movement phase.",
+   "Chaff Launcher": "The bearer has the SMOKE keyword.",
+   "Command Uplink": "Each time the bearer's unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP."
+  },
+  "corpuscarii-electro-priests": {
+   "Electro-shock": "After this unit shoots, one enemy unit it hit (excluding MONSTERS and VEHICLES) is shocked until the end of your opponent's next turn: subtract 2\" from its Move and 2 from its Advance and Charge rolls."
+  },
+  "fulgurite-electro-priests": {
+   "Electro-infusion": "While a CHARACTER is leading this unit, subtract 1 from the Wound roll of attacks against it."
+  },
+  "hastarii-exterminators": {
+   "Broad-spectrum Targeting Augurs": "Eradication caster attacks against units (excluding MONSTERS and VEHICLES) have [SUSTAINED HITS 1]."
+  },
+  "hastarii-fusiliers": {
+   "Monocular Targeting Helms": "Neutron fusil attacks against MONSTER or VEHICLE units have [IGNORES COVER]."
+  },
+  "kataphron-breachers": {
+   "Breaching Command": "This unit re-rolls Hit rolls of 1; while within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit it can re-roll the Hit roll instead."
+  },
+  "kataphron-destroyers": {
+   "Sentinel Directives": "When this unit uses Fire Overwatch, it hits on an unmodified 5+."
+  },
+  "pteraxii-skystalkers": {
+   "Ride the Thermals": "After this unit shoots, if it is not within Engagement Range, it can make a Normal move of up to 6\" (12\" if every model ends within 6\" of a friendly BATTLELINE unit); it then cannot declare a charge that turn."
+  },
+  "pteraxii-sterylizors": {
+   "Searing Conflagration": "Phosphor torch attacks against units within range of an objective marker re-roll Wound rolls of 1 (the Wound roll while within 6\" of a friendly BATTLELINE unit)."
+  },
+  "servitor-battleclade": {
+   "Network Override": "While a Tech-Priest is in this unit, it can start an action after Advancing and can shoot in a turn in which it started an action.",
+   "ATTACHED UNIT": "A TECH-PRIEST Leader can be attached to this unit, as it could to other units it is able to lead."
+  },
+  "sicarian-infiltrators": {
+   "Voices in the Code": "At the start of the Fight phase, each enemy unit within Engagement Range of this unit takes a Battle-shock test.",
+   "Neurostatic Interference (Aura)": "Enemy units within 6\" subtract 1 from Battle-shock and Leadership tests (2 while this unit is within 6\" of a friendly BATTLELINE unit)."
+  },
+  "sicarian-ruststalkers": {
+   "Optimised Gait": "Add 1 to Advance and Charge rolls for this unit (2 while within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit)."
+  },
+  "serberys-raiders": {
+   "Tactica Obliqua": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" and this unit is not within Engagement Range, it can make a Normal move of up to D6\" (6\" if every model ends within 6\" of a friendly BATTLELINE unit).",
+   "Enhanced Data-tether": "Each time the bearer's unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP.",
+   "Enhanced data-tether": "Each time the bearer's unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP."
+  },
+  "serberys-sulphurhounds": {
+   "Line-breakers": "After this unit ends a Charge move, pick one enemy unit within Engagement Range and roll one D6 per model within Engagement Range of it (+2 dice if the charge started within 6\" of a friendly BATTLELINE unit): each 4+ inflicts 1 mortal wound."
+  },
+  "skorpius-disintegrator": {
+   "Broad Spectrum Data-tether": "Each time this unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP.",
+   "Blistering Salvoes": "Add 1 to the Hit roll of belleros energy cannon attacks against INFANTRY and of ferrumite cannon attacks against MONSTERS or VEHICLES."
+  },
+  "ironstrider-ballistarii": {
+   "Elevated Strider": "This unit can shoot in a turn in which it Fell Back or Advanced, and re-rolls Desperate Escape tests.",
+   "Broad Spectrum Data-tether": "Each time this unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP."
+  },
+  "kastelan-robots": {
+   "Robotic Bodyguard": "While a CYBERNETICA DATASMITH is leading this unit, that model has Feel No Pain 4+.",
+   "Repulsor Grid": "After an enemy unit has shot at this unit, each unmodified saving throw of 6 made for this unit inflicts 1 mortal wound on that enemy unit."
+  },
+  "onager-dunecrawler": {
+   "Emanatus Force Field (Aura)": "Friendly ADEPTUS MECHANICUS BATTLELINE models within 6\" have a 4+ invulnerable save against ranged attacks.",
+   "Scuttling Walker": "This model can move through friendly MONSTER and VEHICLE models and terrain 4\" or less in height when it makes a Normal, Advance or Fall Back move.",
+   "Broad Spectrum Data-tether": "The bearer loses SMOKE; each time it is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP.",
+   "Broad spectrum data-tether": "The bearer loses SMOKE; each time it is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP."
+  },
+  "sydonian-dragoons-with-radium-jezzails": {
+   "Focused Hunters": "At the start of the battle, pick one enemy unit: this unit re-rolls Hit rolls against it for the battle.",
+   "Broad Spectrum Data-tether": "Each time this unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP."
+  },
+  "sydonian-dragoons-with-taser-lances": {
+   "Dynamic Efficiency": "This unit can declare a charge in a turn in which it Advanced or Fell Back, and re-rolls Desperate Escape tests.",
+   "Broad Spectrum Data-tether": "Each time this unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP."
+  }
+ }
+}

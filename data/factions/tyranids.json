@@ -1,0 +1,8210 @@
+{
+ "id": "xenos.tyranids",
+ "name": "Tyranids",
+ "source": "40kdc-data (CC BY 4.0)",
+ "detachments": [
+  {
+   "id": "tyranids.ambush-predators",
+   "name": "Ambush Predators",
+   "points": 1,
+   "dispositions": [
+    "disruption"
+   ],
+   "rules": [
+    "Mindhunger"
+   ]
+  },
+  {
+   "id": "tyranids.assimilation-swarm",
+   "name": "Assimilation Swarm",
+   "points": 2,
+   "dispositions": [
+    "priority-assets"
+   ],
+   "rules": [
+    "Feed the Swarm"
+   ]
+  },
+  {
+   "id": "tyranids.crusher-stampede",
+   "name": "Crusher Stampede",
+   "points": 2,
+   "dispositions": [
+    "purge-the-foe"
+   ],
+   "rules": [
+    "Enraged Behemoths"
+   ]
+  },
+  {
+   "id": "tyranids.invasion-fleet",
+   "name": "Invasion Fleet",
+   "points": 3,
+   "dispositions": [
+    "priority-assets",
+    "take-and-hold"
+   ],
+   "rules": [
+    "Hyper-adaptations"
+   ]
+  },
+  {
+   "id": "tyranids.subterranean-assault",
+   "name": "Subterranean Assault",
+   "points": 3,
+   "dispositions": [
+    "reconnaissance",
+    "disruption"
+   ],
+   "rules": [
+    "Surprise Assault"
+   ]
+  },
+  {
+   "id": "tyranids.synaptic-nexus",
+   "name": "Synaptic Nexus",
+   "points": 2,
+   "dispositions": [
+    "disruption"
+   ],
+   "rules": [
+    "Synaptic Imperatives"
+   ]
+  },
+  {
+   "id": "tyranids.talons-of-the-norn-queen",
+   "name": "Talons of the Norn Queen",
+   "points": 1,
+   "dispositions": [
+    "take-and-hold"
+   ],
+   "rules": [
+    "Higher Imperatives"
+   ]
+  },
+  {
+   "id": "tyranids.unending-swarm",
+   "name": "Unending Swarm",
+   "points": 2,
+   "dispositions": [
+    "take-and-hold"
+   ],
+   "rules": [
+    "Insurmountable Odds"
+   ]
+  },
+  {
+   "id": "tyranids.vanguard-onslaught",
+   "name": "Vanguard Onslaught",
+   "points": 2,
+   "dispositions": [
+    "reconnaissance"
+   ],
+   "rules": [
+    "Questing Tendrils",
+    "Vanguard Prime"
+   ]
+  },
+  {
+   "id": "tyranids.warrior-bioform-onslaught",
+   "name": "Warrior Bioform Onslaught",
+   "points": 1,
+   "dispositions": [
+    "take-and-hold"
+   ],
+   "rules": [
+    "Leader-beasts"
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "id": "tyranids.cryptophotaic-camouflage-upgrade-ambush-predators-tyranids",
+   "name": "Cryptophotaic Camouflage (Upgrade)",
+   "detachment": "tyranids.ambush-predators",
+   "points": 15,
+   "units": [
+    "tyranids.von-ryans-leapers"
+   ],
+   "nonCharacter": true
+  },
+  {
+   "id": "tyranids.encircling-horrors-upgrade-ambush-predators-tyranids",
+   "name": "Encircling Horrors (Upgrade)",
+   "detachment": "tyranids.ambush-predators",
+   "points": 20,
+   "units": [
+    "tyranids.lictor",
+    "tyranids.neurolictor",
+    "tyranids.von-ryans-leapers"
+   ],
+   "nonCharacter": true
+  },
+  {
+   "id": "tyranids.biophagic-flow-aura-assimilation-swarm-tyranids",
+   "name": "Biophagic Flow (Aura)",
+   "detachment": "tyranids.assimilation-swarm",
+   "points": 10,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.instinctive-defence-assimilation-swarm-tyranids",
+   "name": "Instinctive Defence",
+   "detachment": "tyranids.assimilation-swarm",
+   "points": 15,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.parasitic-biomorphology-assimilation-swarm-tyranids",
+   "name": "Parasitic Biomorphology",
+   "detachment": "tyranids.assimilation-swarm",
+   "points": 25,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.regenerating-monstrosity-assimilation-swarm-tyranids",
+   "name": "Regenerating Monstrosity",
+   "detachment": "tyranids.assimilation-swarm",
+   "points": 20,
+   "keywords": [
+    "TYRANIDS"
+   ],
+   "exclude": [
+    "MONSTER"
+   ]
+  },
+  {
+   "id": "tyranids.enraged-reserves-crusher-stampede-tyranids",
+   "name": "Enraged Reserves",
+   "detachment": "tyranids.crusher-stampede",
+   "points": 20,
+   "keywords": [
+    "MONSTER",
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.monstrous-nemesis-crusher-stampede-tyranids",
+   "name": "Monstrous Nemesis",
+   "detachment": "tyranids.crusher-stampede",
+   "points": 25,
+   "keywords": [
+    "MONSTER",
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.null-nodules-crusher-stampede-tyranids",
+   "name": "Null Nodules",
+   "detachment": "tyranids.crusher-stampede",
+   "points": 10,
+   "keywords": [
+    "MONSTER",
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.ominous-presence-crusher-stampede-tyranids",
+   "name": "Ominous Presence",
+   "detachment": "tyranids.crusher-stampede",
+   "points": 15,
+   "keywords": [
+    "MONSTER",
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.adaptive-biology-invasion-fleet-tyranids",
+   "name": "Adaptive Biology",
+   "detachment": "tyranids.invasion-fleet",
+   "points": 25,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.alien-cunning-invasion-fleet-tyranids",
+   "name": "Alien Cunning",
+   "detachment": "tyranids.invasion-fleet",
+   "points": 30,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.perfectly-adapted-invasion-fleet-tyranids",
+   "name": "Perfectly Adapted",
+   "detachment": "tyranids.invasion-fleet",
+   "points": 15,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.synaptic-linchpin-invasion-fleet-tyranids",
+   "name": "Synaptic Linchpin",
+   "detachment": "tyranids.invasion-fleet",
+   "points": 20,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.synaptic-strategy-subterranean-assault-tyranids",
+   "name": "Synaptic Strategy",
+   "detachment": "tyranids.subterranean-assault",
+   "points": 15,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.tremor-senses-subterranean-assault-tyranids",
+   "name": "Tremor Senses",
+   "detachment": "tyranids.subterranean-assault",
+   "points": 20,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.trygon-prime-subterranean-assault-tyranids",
+   "name": "Trygon Prime",
+   "detachment": "tyranids.subterranean-assault",
+   "points": 20,
+   "keywords": [
+    "TRYGON"
+   ]
+  },
+  {
+   "id": "tyranids.vanguard-intellect-subterranean-assault-tyranids",
+   "name": "Vanguard Intellect",
+   "detachment": "tyranids.subterranean-assault",
+   "points": 15,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.power-of-the-hive-mind-synaptic-nexus-tyranids",
+   "name": "Power of the Hive Mind",
+   "detachment": "tyranids.synaptic-nexus",
+   "points": 10,
+   "keywords": [
+    "PSYKER",
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.psychostatic-disruption-synaptic-nexus-tyranids",
+   "name": "Psychostatic Disruption",
+   "detachment": "tyranids.synaptic-nexus",
+   "points": 30,
+   "keywords": [
+    "SYNAPSE",
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.synaptic-control-synaptic-nexus-tyranids",
+   "name": "Synaptic Control",
+   "detachment": "tyranids.synaptic-nexus",
+   "points": 20,
+   "keywords": [
+    "SYNAPSE",
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.the-dirgeheart-of-kharis-aura-synaptic-nexus-tyranids",
+   "name": "The Dirgeheart of Kharis (Aura)",
+   "detachment": "tyranids.synaptic-nexus",
+   "points": 15,
+   "keywords": [
+    "SYNAPSE",
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.destabilising-predation-upgrade-talons-of-the-norn-queen-tyranids",
+   "name": "Destabilising Predation (Upgrade)",
+   "detachment": "tyranids.talons-of-the-norn-queen",
+   "points": 20,
+   "units": [
+    "tyranids.norn-emissary"
+   ],
+   "nonCharacter": true
+  },
+  {
+   "id": "tyranids.synaptoprescience-upgrade-talons-of-the-norn-queen-tyranids",
+   "name": "Synaptoprescience (Upgrade)",
+   "detachment": "tyranids.talons-of-the-norn-queen",
+   "points": 30,
+   "units": [
+    "tyranids.norn-assimilator"
+   ],
+   "nonCharacter": true
+  },
+  {
+   "id": "tyranids.adrenalised-onslaught-unending-swarm-tyranids",
+   "name": "Adrenalised Onslaught",
+   "detachment": "tyranids.unending-swarm",
+   "points": 15,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.naturalised-camouflage-unending-swarm-tyranids",
+   "name": "Naturalised Camouflage",
+   "detachment": "tyranids.unending-swarm",
+   "points": 30,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.piercing-talons-unending-swarm-tyranids",
+   "name": "Piercing Talons",
+   "detachment": "tyranids.unending-swarm",
+   "points": 25,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.relentless-hunger-unending-swarm-tyranids",
+   "name": "Relentless Hunger",
+   "detachment": "tyranids.unending-swarm",
+   "points": 20,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.chameleonic-vanguard-onslaught-tyranids",
+   "name": "Chameleonic",
+   "detachment": "tyranids.vanguard-onslaught",
+   "points": 15,
+   "keywords": [
+    "VANGUARD INVADER"
+   ]
+  },
+  {
+   "id": "tyranids.hunting-grounds-vanguard-onslaught-tyranids",
+   "name": "Hunting Grounds",
+   "detachment": "tyranids.vanguard-onslaught",
+   "points": 30,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.neuronode-vanguard-onslaught-tyranids",
+   "name": "Neuronode",
+   "detachment": "tyranids.vanguard-onslaught",
+   "points": 20,
+   "keywords": [
+    "TYRANIDS"
+   ]
+  },
+  {
+   "id": "tyranids.stalker-vanguard-onslaught-tyranids",
+   "name": "Stalker",
+   "detachment": "tyranids.vanguard-onslaught",
+   "points": 10,
+   "keywords": [
+    "VANGUARD INVADER"
+   ]
+  },
+  {
+   "id": "tyranids.elevated-might-warrior-bioform-onslaught-tyranids",
+   "name": "Elevated Might",
+   "detachment": "tyranids.warrior-bioform-onslaught",
+   "points": 30,
+   "units": [
+    "tyranids.tyranid-prime-with-lash-whip",
+    "tyranids.winged-tyranid-prime"
+   ]
+  },
+  {
+   "id": "tyranids.ocular-adaptation-warrior-bioform-onslaught-tyranids",
+   "name": "Ocular Adaptation",
+   "detachment": "tyranids.warrior-bioform-onslaught",
+   "points": 20,
+   "units": [
+    "tyranids.tyranid-prime-with-lash-whip",
+    "tyranids.winged-tyranid-prime"
+   ]
+  }
+ ],
+ "dispositions": [
+  {
+   "id": "take-and-hold",
+   "name": "Take and Hold",
+   "icon": "castle"
+  },
+  {
+   "id": "disruption",
+   "name": "Disruption",
+   "icon": "bolt"
+  },
+  {
+   "id": "purge-the-foe",
+   "name": "Purge the Foe",
+   "icon": "flame"
+  },
+  {
+   "id": "priority-assets",
+   "name": "Priority Assets",
+   "icon": "star"
+  },
+  {
+   "id": "reconnaissance",
+   "name": "Reconnaissance",
+   "icon": "crosshair"
+  }
+ ],
+ "categories": [
+  {
+   "id": "epic-hero",
+   "name": "Epic Hero",
+   "units": [
+    {
+     "id": "tyranids.deathleaper",
+     "name": "Deathleaper",
+     "points": 80,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 80
+      }
+     ],
+     "limits": [
+      1
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Deathleaper",
+        "M": "8\"",
+        "T": "6",
+        "Sv": "3+",
+        "W": "7",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": "4+",
+        "base": "⌀60mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Lictor claws and talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "precision"
+        ],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Fights First",
+       "Infiltrators",
+       "Lone Operative",
+       "Stealth"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Fear of the Unseen (Aura)",
+       "Feeder Tendrils",
+       "Hunter Organism"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Deathleaper",
+       "This model is equipped with: Lictor claws and talons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "EPIC HERO",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "DEATHLEAPER"
+      ],
+      "slots": [
+       {
+        "model": "Deathleaper",
+        "picks": 1,
+        "choices": [
+         [
+          "Lictor claws and talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Deathleaper": [
+        "Lictor claws and talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Deathleaper",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.old-one-eye",
+     "name": "Old One Eye",
+     "points": 130,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 130
+      }
+     ],
+     "limits": [
+      1
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Old One Eye",
+        "M": "8\"",
+        "T": "9",
+        "Sv": "2+",
+        "W": "9",
+        "Ld": "8+",
+        "OC": "3",
+        "InvSv": null,
+        "base": "70x105mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Old One Eye's claws and talons – Sweep",
+        "range": "Melee",
+        "A": "12",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       },
+       {
+        "name": "Old One Eye's claws and talons – Strike",
+        "range": "Melee",
+        "A": "6",
+        "S": "14",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Feel No Pain 5+"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Alpha Leader",
+       "Unstoppable Monster"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Old One Eye",
+       "This model is equipped with: Old One Eye's claws and talons."
+      ],
+      "keywords": [
+       "MONSTER",
+       "CHARACTER",
+       "EPIC HERO",
+       "GREAT DEVOURER",
+       "OLD ONE EYE"
+      ],
+      "slots": [
+       {
+        "model": "Old One Eye",
+        "picks": 1,
+        "choices": [
+         [
+          "Old One Eye's claws and talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Old One Eye": [
+        "Old One Eye's claws and talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Old One Eye",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tyranids.carnifexes"
+      ]
+     }
+    },
+    {
+     "id": "tyranids.the-red-terror",
+     "name": "The Red Terror",
+     "points": 120,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 120
+      }
+     ],
+     "limits": [
+      1
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "The Red Terror",
+        "M": "10\"",
+        "T": "8",
+        "Sv": "3+",
+        "W": "9",
+        "Ld": "8+",
+        "OC": "3",
+        "InvSv": null,
+        "base": "⌀100mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Gaping maw",
+        "range": "Melee",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "D3+2",
+        "kw": [
+         "extra attacks",
+         "devastating wounds",
+         "precision"
+        ],
+        "WS": "2+"
+       },
+       {
+        "name": "Scything talons",
+        "range": "Melee",
+        "A": "12",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Subterranean Hunter",
+       "Swallow Whole"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 The Red Terror",
+       "This model is equipped with: Gaping maw; Scything talons."
+      ],
+      "keywords": [
+       "CHARACTER",
+       "EPIC HERO",
+       "GREAT DEVOURER",
+       "MONSTER",
+       "BURROWER",
+       "VANGUARD INVADER",
+       "THE RED TERROR",
+       "MOBILE"
+      ],
+      "slots": [
+       {
+        "model": "The Red Terror",
+        "picks": 1,
+        "choices": [
+         [
+          "Gaping maw",
+          "Scything talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "The Red Terror": [
+        "Gaping maw",
+        "Scything talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "The Red Terror",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.the-swarmlord",
+     "name": "The Swarmlord",
+     "points": 210,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 210
+      }
+     ],
+     "limits": [
+      1
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "The Swarmlord",
+        "M": "8\"",
+        "T": "10",
+        "Sv": "2+",
+        "W": "10",
+        "Ld": "7+",
+        "OC": "3",
+        "InvSv": "4+",
+        "base": "⌀60mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Synaptic pulse",
+        "range": "18\"",
+        "A": "D6+3",
+        "S": "5",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "psychic",
+         "torrent"
+        ],
+        "BS": "N/A"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Bone sabres",
+        "range": "Melee",
+        "A": "8",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "twin-linked"
+        ],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Domination of the Hive Mind (Aura)",
+       "Hive Commander",
+       "Malign Presence (Aura)"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 The Swarmlord",
+       "This model is equipped with: Bone sabres; Synaptic pulse."
+      ],
+      "keywords": [
+       "MONSTER",
+       "CHARACTER",
+       "EPIC HERO",
+       "PSYKER",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "HIVE TYRANT",
+       "THE SWARMLORD"
+      ],
+      "slots": [
+       {
+        "model": "The Swarmlord",
+        "picks": 1,
+        "choices": [
+         [
+          "Bone sabres",
+          "Synaptic pulse"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "The Swarmlord": [
+        "Bone sabres",
+        "Synaptic pulse"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "The Swarmlord",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tyranids.tyrant-guard"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "character",
+   "name": "Character",
+   "units": [
+    {
+     "id": "tyranids.broodlord",
+     "name": "Broodlord",
+     "points": 80,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 80
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Broodlord",
+        "M": "8\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "6",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": "4+",
+        "base": "42x75mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Broodlord claws and talons",
+        "range": "Melee",
+        "A": "5",
+        "S": "6",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "devastating wounds",
+         "twin-linked"
+        ],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Scouts 8\""
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Hypnotic Gaze (Psychic)",
+       "Vicious Insight"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Broodlord",
+       "This model is equipped with: Broodlord claws and talons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "PSYKER",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "SYNAPSE",
+       "BROODLORD"
+      ],
+      "slots": [
+       {
+        "model": "Broodlord",
+        "picks": 1,
+        "choices": [
+         [
+          "Broodlord claws and talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Broodlord": [
+        "Broodlord claws and talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Broodlord",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tyranids.genestealers"
+      ]
+     }
+    },
+    {
+     "id": "tyranids.hive-tyrant",
+     "name": "Hive Tyrant",
+     "points": 195,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 195
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Hive Tyrant",
+        "M": "8\"",
+        "T": "10",
+        "Sv": "2+",
+        "W": "10",
+        "Ld": "7+",
+        "OC": "3",
+        "InvSv": "4+",
+        "base": "⌀60mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Heavy venom cannon",
+        "range": "36\"",
+        "A": "D3",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "blast"
+        ],
+        "BS": "2+"
+       },
+       {
+        "name": "Stranglethorn cannon",
+        "range": "36\"",
+        "A": "D6+1",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "blast"
+        ],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Monstrous bonesword and lash whip",
+        "range": "Melee",
+        "A": "6",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "twin-linked"
+        ],
+        "WS": "2+"
+       },
+       {
+        "name": "Monstrous scything talons",
+        "range": "Melee",
+        "A": "4",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Onslaught (Aura, Psychic)",
+       "Will of the Hive Mind"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Monstrous bonesword and lash whip can be replaced with Heavy venom cannon or Stranglethorn cannon or Monstrous scything talons.",
+       "Monstrous scything talons can be replaced with Heavy venom cannon or Stranglethorn cannon."
+      ],
+      "composition": [
+       "1 Hive Tyrant",
+       "This model is equipped with: Monstrous bonesword and lash whip; Monstrous scything talons."
+      ],
+      "keywords": [
+       "MONSTER",
+       "CHARACTER",
+       "PSYKER",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "HIVE TYRANT"
+      ],
+      "slots": [
+       {
+        "model": "Hive Tyrant",
+        "picks": 1,
+        "choices": [
+         [
+          "Heavy venom cannon",
+          "Monstrous bonesword and lash whip"
+         ],
+         [
+          "Heavy venom cannon",
+          "Monstrous scything talons"
+         ],
+         [
+          "Monstrous bonesword and lash whip",
+          "Monstrous scything talons"
+         ],
+         [
+          "Monstrous bonesword and lash whip",
+          "Stranglethorn cannon"
+         ],
+         [
+          "Monstrous scything talons",
+          "Stranglethorn cannon"
+         ],
+         [
+          "Monstrous scything talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Hive Tyrant": [
+        "Monstrous bonesword and lash whip",
+        "Monstrous scything talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Hive Tyrant",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tyranids.tyrant-guard"
+      ]
+     }
+    },
+    {
+     "id": "tyranids.hyperadapted-raveners",
+     "name": "Hyperadapted Raveners",
+     "points": 165,
+     "pointsOptions": [
+      {
+       "models": 5,
+       "cost": 165,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 5,
+       "cost": 175,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Ravener Prime",
+        "M": "10\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "6",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀40mm"
+       },
+       {
+        "name": "Raveners",
+        "M": "10\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "3",
+        "Ld": "8+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Venom bolt",
+        "range": "12\"",
+        "A": "D6+3",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "assault",
+         "ignores cover",
+         "torrent"
+        ],
+        "BS": "N/A"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Prime claws and talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "5",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "anti-monster 5+",
+         "anti-vehicle 5+",
+         "twin-linked"
+        ],
+        "WS": "3+"
+       },
+       {
+        "name": "Ravener heavy claws and talons",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "anti-monster 5+",
+         "anti-vehicle 5+",
+         "twin-linked"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deep Strike",
+       "Leader"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Alpha Invader",
+       "Hypersensory Array"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Ravener Prime",
+       "4 Raveners",
+       "Every Ravener Prime is equipped with: Prime claws and talons.",
+       "Every Raveners is equipped with: Ravener heavy claws and talons; Venom bolt."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "BURROWER",
+       "HYPERADAPTED RAVENERS",
+       "CHARACTER",
+       "SYNAPSE"
+      ],
+      "limits": [
+       {
+        "model": "",
+        "items": [
+         "Venom bolt"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Ravener Prime",
+        "picks": 1,
+        "choices": [
+         [
+          "Prime claws and talons"
+         ]
+        ]
+       },
+       {
+        "model": "Raveners",
+        "picks": 1,
+        "choices": [
+         [
+          "Ravener heavy claws and talons",
+          "Venom bolt"
+         ],
+         [
+          "Ravener heavy claws and talons"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Ravener Prime": [
+        "Prime claws and talons"
+       ],
+       "Raveners": [
+        "Ravener heavy claws and talons",
+        "Venom bolt"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Ravener Prime",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Raveners",
+        "min": 4,
+        "max": 4
+       }
+      ],
+      "leads": [
+       "tyranids.raveners"
+      ]
+     }
+    },
+    {
+     "id": "tyranids.neurotyrant",
+     "name": "Neurotyrant",
+     "points": 120,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 120
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Neurotyrant",
+        "M": "6\"",
+        "T": "8",
+        "Sv": "4+",
+        "W": "9",
+        "Ld": "7+",
+        "OC": "3",
+        "InvSv": "4+",
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Psychic scream",
+        "range": "18\"",
+        "A": "2D6",
+        "S": "5",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "ignores cover",
+         "psychic",
+         "torrent"
+        ],
+        "BS": "N/A"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Neurotyrant claws and lashes",
+        "range": "Melee",
+        "A": "6",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Leader"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Neuroloids",
+       "Node Lash (Psychic)",
+       "Psychic Terror (Psychic)"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Neurotyrant",
+       "This model is equipped with: Psychic scream; Neurotyrant claws and lashes."
+      ],
+      "keywords": [
+       "MONSTER",
+       "CHARACTER",
+       "FLY",
+       "PSYKER",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "NEUROTYRANT"
+      ],
+      "slots": [
+       {
+        "model": "Neurotyrant",
+        "picks": 1,
+        "choices": [
+         [
+          "Neurotyrant claws and lashes",
+          "Psychic scream"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Neurotyrant": [
+        "Neurotyrant claws and lashes",
+        "Psychic scream"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Neurotyrant",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tyranids.neurogaunts",
+       "tyranids.tyrant-guard",
+       "tyranids.zoanthropes"
+      ]
+     }
+    },
+    {
+     "id": "tyranids.parasite-of-mortrex",
+     "name": "Parasite of Mortrex",
+     "points": 65,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 65
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Parasite of Mortrex",
+        "M": "12\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "5",
+        "Ld": "8+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Barbed ovipositor",
+        "range": "Melee",
+        "A": "1",
+        "S": "3",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "anti-infantry 3+",
+         "extra attacks"
+        ],
+        "WS": "2+"
+       },
+       {
+        "name": "Clawed limbs",
+        "range": "Melee",
+        "A": "6",
+        "S": "5",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Deep Strike",
+       "Stealth",
+       "Lone Operative"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "It Itches!",
+       "Parasitic Infection"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Parasite of Mortrex",
+       "This model is equipped with: Clawed limbs; Barbed ovipositor."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "FLY",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "SYNAPSE",
+       "PARASITE OF MORTREX"
+      ],
+      "slots": [
+       {
+        "model": "Parasite of Mortrex",
+        "picks": 1,
+        "choices": [
+         [
+          "Barbed ovipositor",
+          "Clawed limbs"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Parasite of Mortrex": [
+        "Barbed ovipositor",
+        "Clawed limbs"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Parasite of Mortrex",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.tervigon",
+     "name": "Tervigon",
+     "points": 150,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 150
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Tervigon",
+        "M": "8\"",
+        "T": "11",
+        "Sv": "2+",
+        "W": "16",
+        "Ld": "7+",
+        "OC": "5",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Stinger salvoes",
+        "range": "24\"",
+        "A": "8",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Massive crushing claws",
+        "range": "Melee",
+        "A": "4",
+        "S": "12",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [],
+        "WS": "4+"
+       },
+       {
+        "name": "Massive scything talons – Sweep",
+        "range": "Melee",
+        "A": "8",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "3+"
+       },
+       {
+        "name": "Massive scything talons – Strike",
+        "range": "Melee",
+        "A": "4",
+        "S": "9",
+        "AP": "-2",
+        "D": "D6",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D6"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Brood Progenitor (Aura, Psychic)",
+       "Spawn Termagants",
+       "Damaged: 1-5 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Massive scything talons can be replaced with Massive crushing claws."
+      ],
+      "composition": [
+       "1 Tervigon",
+       "This model is equipped with: Massive scything talons; Stinger salvoes."
+      ],
+      "keywords": [
+       "MONSTER",
+       "CHARACTER",
+       "PSYKER",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "TERVIGON"
+      ],
+      "slots": [
+       {
+        "model": "Tervigon",
+        "picks": 1,
+        "choices": [
+         [
+          "Massive crushing claws"
+         ],
+         [
+          "Massive scything talons"
+         ]
+        ]
+       },
+       {
+        "model": "Tervigon",
+        "picks": 1,
+        "choices": [
+         [
+          "Stinger salvoes"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Tervigon": [
+        "Massive scything talons",
+        "Stinger salvoes"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Tervigon",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.tyranid-prime-with-lash-whip",
+     "name": "Tyranid Prime with Lash Whip",
+     "points": 75,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 75
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Tyranid Prime with Lash Whip",
+        "M": "10\"",
+        "T": "5",
+        "Sv": "3+",
+        "W": "6",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Lash whip",
+        "range": "Melee",
+        "A": "8",
+        "S": "4",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "2+"
+       },
+       {
+        "name": "Rending claw",
+        "range": "Melee",
+        "A": "4",
+        "S": "8",
+        "AP": "-2",
+        "D": "3",
+        "kw": [],
+        "WS": "2+"
+       },
+       {
+        "name": "Scything talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "6",
+        "AP": "-2",
+        "D": "2",
+        "kw": [],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Leader"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Aggressive Leader-beast",
+       "Alpha Warrior"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Tyranid Prime with Lash Whip",
+       "This model is equipped with: Rending claw; Lash whip; Scything talons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "TYRANID PRIME WITH LASH WHIP"
+      ],
+      "slots": [
+       {
+        "model": "Tyranid Prime with Lash Whip",
+        "picks": 1,
+        "choices": [
+         [
+          "Lash whip",
+          "Rending claw",
+          "Scything talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Tyranid Prime with Lash Whip": [
+        "Lash whip",
+        "Rending claw",
+        "Scything talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Tyranid Prime with Lash Whip",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tyranids.hormagaunts",
+       "tyranids.termagants",
+       "tyranids.tyranid-warriors-with-melee-bio-weapons",
+       "tyranids.tyranid-warriors-with-ranged-bio-weapons"
+      ]
+     }
+    },
+    {
+     "id": "tyranids.winged-hive-tyrant",
+     "name": "Winged Hive Tyrant",
+     "points": 185,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 185
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Winged Hive Tyrant",
+        "M": "12\"",
+        "T": "9",
+        "Sv": "2+",
+        "W": "10",
+        "Ld": "7+",
+        "OC": "3",
+        "InvSv": "4+",
+        "base": "⌀60mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Heavy venom cannon",
+        "range": "36\"",
+        "A": "D3",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "blast"
+        ],
+        "BS": "2+"
+       },
+       {
+        "name": "Stranglethorn cannon",
+        "range": "36\"",
+        "A": "D6+1",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "blast"
+        ],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Monstrous bonesword and lash whip",
+        "range": "Melee",
+        "A": "6",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "twin-linked"
+        ],
+        "WS": "2+"
+       },
+       {
+        "name": "Monstrous scything talons",
+        "range": "Melee",
+        "A": "4",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "2+"
+       },
+       {
+        "name": "Tyrant talons",
+        "range": "Melee",
+        "A": "5",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3",
+       "Deep Strike"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Paroxysm (Psychic)",
+       "Will of the Hive Mind"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Monstrous bonesword and lash whip can be replaced with Monstrous scything talons or Stranglethorn cannon or Heavy venom cannon."
+      ],
+      "composition": [
+       "1 Winged Hive Tyrant",
+       "This model is equipped with: Monstrous bonesword and lash whip; Tyrant talons."
+      ],
+      "keywords": [
+       "MONSTER",
+       "CHARACTER",
+       "PSYKER",
+       "FLY",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "VANGUARD INVADER",
+       "HIVE TYRANT",
+       "WINGED HIVE TYRANT"
+      ],
+      "slots": [
+       {
+        "model": "Winged Hive Tyrant",
+        "picks": 1,
+        "choices": [
+         [
+          "Heavy venom cannon"
+         ],
+         [
+          "Monstrous bonesword and lash whip"
+         ],
+         [
+          "Monstrous scything talons"
+         ],
+         [
+          "Stranglethorn cannon"
+         ]
+        ]
+       },
+       {
+        "model": "Winged Hive Tyrant",
+        "picks": 1,
+        "choices": [
+         [
+          "Tyrant talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Winged Hive Tyrant": [
+        "Monstrous bonesword and lash whip",
+        "Tyrant talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Winged Hive Tyrant",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.winged-tyranid-prime",
+     "name": "Winged Tyranid Prime",
+     "points": 65,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 65
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Winged Tyranid Prime",
+        "M": "12\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "6",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Prime talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Deep Strike"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Alpha Warrior",
+       "Death Blow"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Winged Tyranid Prime",
+       "This model is equipped with: Prime talons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "FLY",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "VANGUARD INVADER",
+       "WINGED TYRANID PRIME"
+      ],
+      "slots": [
+       {
+        "model": "Winged Tyranid Prime",
+        "picks": 1,
+        "choices": [
+         [
+          "Prime talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Winged Tyranid Prime": [
+        "Prime talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Winged Tyranid Prime",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tyranids.gargoyles",
+       "tyranids.tyranid-warriors-with-melee-bio-weapons",
+       "tyranids.tyranid-warriors-with-ranged-bio-weapons"
+      ]
+     }
+    }
+   ],
+   "required": 1
+  },
+  {
+   "id": "battleline",
+   "name": "Battleline",
+   "units": [
+    {
+     "id": "tyranids.gargoyles",
+     "name": "Gargoyles",
+     "points": 75,
+     "pointsOptions": [
+      {
+       "models": 10,
+       "cost": 75
+      },
+      {
+       "models": 11,
+       "models_max": 20,
+       "cost": 150
+      }
+     ],
+     "limits": [
+      4
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Gargoyles",
+        "M": "12\"",
+        "T": "3",
+        "Sv": "6+",
+        "W": "1",
+        "Ld": "8+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "small flying base"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Fleshborer",
+        "range": "18\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Blinding venom",
+        "range": "Melee",
+        "A": "1",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Winged Swarm"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "10-20 Gargoyle",
+       "Every model is equipped with: Fleshborer; Blinding venom."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "BATTLELINE",
+       "FLY",
+       "GREAT DEVOURER",
+       "ENDLESS MULTITUDE",
+       "VANGUARD INVADER",
+       "GARGOYLES"
+      ],
+      "slots": [
+       {
+        "model": "Gargoyle",
+        "picks": 1,
+        "choices": [
+         [
+          "Blinding venom",
+          "Fleshborer"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Gargoyle": [
+        "Blinding venom",
+        "Fleshborer"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Gargoyle",
+        "min": 10,
+        "max": 20
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.hormagaunts",
+     "name": "Hormagaunts",
+     "points": 70,
+     "pointsOptions": [
+      {
+       "models": 10,
+       "cost": 70
+      },
+      {
+       "models": 11,
+       "models_max": 20,
+       "cost": 120
+      }
+     ],
+     "limits": [
+      4
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Hormagaunts",
+        "M": "10\"",
+        "T": "3",
+        "Sv": "5+",
+        "W": "1",
+        "Ld": "8+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Hormagaunt talons",
+        "range": "Melee",
+        "A": "3",
+        "S": "3",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Bounding Leap"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "10-20 Hormagaunt",
+       "Every model is equipped with: Hormagaunt talons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "BATTLELINE",
+       "GREAT DEVOURER",
+       "ENDLESS MULTITUDE",
+       "HORMAGAUNTS"
+      ],
+      "slots": [
+       {
+        "model": "Hormagaunt",
+        "picks": 1,
+        "choices": [
+         [
+          "Hormagaunt talons"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Hormagaunt": [
+        "Hormagaunt talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Hormagaunt",
+        "min": 10,
+        "max": 20
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.termagants",
+     "name": "Termagants",
+     "points": 55,
+     "pointsOptions": [
+      {
+       "models": 10,
+       "cost": 55
+      },
+      {
+       "models": 11,
+       "models_max": 20,
+       "cost": 110
+      }
+     ],
+     "limits": [
+      4
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Termagants",
+        "M": "6\"",
+        "T": "3",
+        "Sv": "5+",
+        "W": "1",
+        "Ld": "8+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Fleshborer",
+        "range": "18\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Shardlauncher",
+        "range": "18\"",
+        "A": "D3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "blast",
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Spike rifle",
+        "range": "24\"",
+        "A": "1",
+        "S": "4",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Strangleweb",
+        "range": "18\"",
+        "A": "D6",
+        "S": "2",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault",
+         "devastating wounds",
+         "torrent"
+        ],
+        "BS": "N/A"
+       },
+       {
+        "name": "Termagant devourer",
+        "range": "18\"",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Termagant spinefists",
+        "range": "12\"",
+        "A": "2",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault",
+         "pistol",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Chitinous claws and teeth",
+        "range": "Melee",
+        "A": "1",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Skulking Horrors"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Fleshborer can be replaced with Strangleweb.",
+       "Fleshborer can be replaced with Termagant devourer or Termagant spinefists.",
+       "Fleshborer can be replaced with Shardlauncher.",
+       "Fleshborer can be replaced with Spike rifle."
+      ],
+      "composition": [
+       "10-20 Termagant",
+       "Every model is equipped with: Fleshborer; Chitinous claws and teeth."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "BATTLELINE",
+       "GREAT DEVOURER",
+       "ENDLESS MULTITUDE",
+       "TERMAGANTS"
+      ],
+      "limits": [
+       {
+        "model": "Termagant",
+        "items": [
+         "Shardlauncher"
+        ],
+        "breakpoints": [
+         {
+          "models": 10,
+          "choices": 1
+         },
+         {
+          "models": 20,
+          "choices": 2
+         }
+        ]
+       },
+       {
+        "model": "Termagant",
+        "items": [
+         "Spike rifle"
+        ],
+        "breakpoints": [
+         {
+          "models": 10,
+          "choices": 1
+         },
+         {
+          "models": 20,
+          "choices": 2
+         }
+        ]
+       },
+       {
+        "model": "Termagant",
+        "items": [
+         "Strangleweb"
+        ],
+        "breakpoints": [
+         {
+          "models": 10,
+          "choices": 1
+         },
+         {
+          "models": 20,
+          "choices": 2
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Termagant",
+        "picks": 1,
+        "choices": [
+         [
+          "Chitinous claws and teeth"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Termagant",
+        "picks": 1,
+        "choices": [
+         [
+          "Fleshborer"
+         ],
+         [
+          "Shardlauncher"
+         ],
+         [
+          "Spike rifle"
+         ],
+         [
+          "Strangleweb"
+         ],
+         [
+          "Termagant devourer"
+         ],
+         [
+          "Termagant spinefists"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Termagant": [
+        "Chitinous claws and teeth",
+        "Fleshborer"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Termagant",
+        "min": 10,
+        "max": 20
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "infantry",
+   "name": "Infantry",
+   "units": [
+    {
+     "id": "tyranids.barbgaunts",
+     "name": "Barbgaunts",
+     "points": 50,
+     "pointsOptions": [
+      {
+       "models": 5,
+       "cost": 50
+      },
+      {
+       "models": 6,
+       "models_max": 10,
+       "cost": 100
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Barbgaunts",
+        "M": "6\"",
+        "T": "4",
+        "Sv": "4+",
+        "W": "2",
+        "Ld": "8+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Barblauncher",
+        "range": "24\"",
+        "A": "D6",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "blast",
+         "heavy"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Chitinous claws and teeth",
+        "range": "Melee",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Disruption Bombardment"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "5-10 Barbgaunt",
+       "Every model is equipped with: Barblauncher; Chitinous claws and teeth."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "BARBGAUNTS"
+      ],
+      "slots": [
+       {
+        "model": "Barbgaunt",
+        "picks": 1,
+        "choices": [
+         [
+          "Barblauncher",
+          "Chitinous claws and teeth"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Barbgaunt": [
+        "Barblauncher",
+        "Chitinous claws and teeth"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Barbgaunt",
+        "min": 5,
+        "max": 10
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.biovores",
+     "name": "Biovores",
+     "points": 60,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 60
+      },
+      {
+       "models": 2,
+       "cost": 100
+      },
+      {
+       "models": 3,
+       "cost": 140
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Biovores",
+        "M": "5\"",
+        "T": "6",
+        "Sv": "3+",
+        "W": "5",
+        "Ld": "8+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀80mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Spore Mine launcher",
+        "range": "48\"",
+        "A": "D3",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "blast",
+         "devastating wounds",
+         "heavy",
+         "indirect fire"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Chitin-barbed limbs",
+        "range": "Melee",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 1"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Seed Spore Mines"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1-3 Biovore",
+       "Every model is equipped with: Spore Mine launcher; Chitin-barbed limbs."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "BIOVORES"
+      ],
+      "slots": [
+       {
+        "model": "Biovore",
+        "picks": 1,
+        "choices": [
+         [
+          "Chitin-barbed limbs",
+          "Spore Mine launcher"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Biovore": [
+        "Chitin-barbed limbs",
+        "Spore Mine launcher"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Biovore",
+        "min": 1,
+        "max": 3
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.genestealers",
+     "name": "Genestealers",
+     "points": 75,
+     "pointsOptions": [
+      {
+       "models": 5,
+       "cost": 75,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 6,
+       "models_max": 10,
+       "cost": 140,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 5,
+       "cost": 85,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 6,
+       "models_max": 10,
+       "cost": 150,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Genestealers",
+        "M": "8\"",
+        "T": "4",
+        "Sv": "5+",
+        "W": "2",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": "5+",
+        "base": "⌀32mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Genestealers claws and talons",
+        "range": "Melee",
+        "A": "4",
+        "S": "4",
+        "AP": "-2",
+        "D": "1",
+        "kw": [],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Scouts 8\""
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Vanguard Predator"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "5-10 Genestealer",
+       "Every model is equipped with: Genestealers claws and talons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "GENESTEALERS"
+      ],
+      "slots": [
+       {
+        "model": "Genestealer",
+        "picks": 1,
+        "choices": [
+         [
+          "Genestealers claws and talons"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Genestealer": [
+        "Genestealers claws and talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Genestealer",
+        "min": 5,
+        "max": 10
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.hive-guard",
+     "name": "Hive Guard",
+     "points": 80,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 80,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 160,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 90,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 170,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Hive Guard",
+        "M": "6\"",
+        "T": "7",
+        "Sv": "3+",
+        "W": "4",
+        "Ld": "8+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Impaler cannon",
+        "range": "36\"",
+        "A": "4",
+        "S": "5",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "heavy",
+         "indirect fire"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Shockcannon",
+        "range": "24\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "3",
+        "kw": [
+         "anti-vehicle 2+"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Chitinous claws and teeth",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Defensive Stance"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Shockcannon can be replaced with Impaler cannon."
+      ],
+      "composition": [
+       "3-6 Hive Guard",
+       "Every model is equipped with: Chitinous claws and teeth; Shockcannon."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "HIVE GUARD"
+      ],
+      "slots": [
+       {
+        "model": "Hive Guard",
+        "picks": 1,
+        "choices": [
+         [
+          "Chitinous claws and teeth"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Hive Guard",
+        "picks": 1,
+        "choices": [
+         [
+          "Impaler cannon"
+         ],
+         [
+          "Shockcannon"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Hive Guard": [
+        "Chitinous claws and teeth",
+        "Shockcannon"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Hive Guard",
+        "min": 3,
+        "max": 6
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.lictor",
+     "name": "Lictor",
+     "points": 60,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 60
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Lictor",
+        "M": "8\"",
+        "T": "6",
+        "Sv": "4+",
+        "W": "6",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Lictor claws and talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "precision"
+        ],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Stealth",
+       "Infiltrators",
+       "Lone Operative",
+       "Fights First"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Pheromone Trail",
+       "Feeder Tendrils"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Lictor",
+       "This model is equipped with: Lictor claws and talons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "LICTOR"
+      ],
+      "slots": [
+       {
+        "model": "Lictor",
+        "picks": 1,
+        "choices": [
+         [
+          "Lictor claws and talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Lictor": [
+        "Lictor claws and talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Lictor",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.neurogaunts",
+     "name": "Neurogaunts",
+     "points": 45,
+     "pointsOptions": [
+      {
+       "models": 11,
+       "cost": 45
+      },
+      {
+       "models": 12,
+       "models_max": 21,
+       "cost": 90
+      },
+      {
+       "models": 22,
+       "cost": 90
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Neurogaunt",
+        "M": "6\"",
+        "T": "3",
+        "Sv": "6+",
+        "W": "1",
+        "Ld": "8+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀25mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Chitinous claws and teeth",
+        "range": "Melee",
+        "A": "1",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Neurocytes"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1-2 Neurogaunt Nodebeast",
+       "10-20 Neurogaunt",
+       "Every Neurogaunt Nodebeast is equipped with: Chitinous claws and teeth.",
+       "Every Neurogaunt is equipped with: Chitinous claws and teeth."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "ENDLESS MULTITUDE",
+       "NEUROGAUNTS"
+      ],
+      "slots": [
+       {
+        "model": "Neurogaunt Nodebeast",
+        "picks": 1,
+        "choices": [
+         [
+          "Chitinous claws and teeth"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Neurogaunt",
+        "picks": 1,
+        "choices": [
+         [
+          "Chitinous claws and teeth"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Neurogaunt Nodebeast": [
+        "Chitinous claws and teeth"
+       ],
+       "Neurogaunt": [
+        "Chitinous claws and teeth"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Neurogaunt Nodebeast",
+        "min": 1,
+        "max": 2
+       },
+       {
+        "name": "Neurogaunt",
+        "min": 10,
+        "max": 20
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.neurolictor",
+     "name": "Neurolictor",
+     "points": 80,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 80,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 90,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Neurolictor",
+        "M": "8\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "7",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": "4+",
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Piercing claws and talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "6",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "precision"
+        ],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Stealth",
+       "Infiltrators",
+       "Lone Operative"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Neural Disruption",
+       "Psychological Saboteur (Aura)",
+       "Feeder Tendrils"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Neurolictor",
+       "This model is equipped with: Piercing claws and talons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "SYNAPSE",
+       "NEUROLICTOR"
+      ],
+      "slots": [
+       {
+        "model": "Neurolictor",
+        "picks": 1,
+        "choices": [
+         [
+          "Piercing claws and talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Neurolictor": [
+        "Piercing claws and talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Neurolictor",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.pyrovores",
+     "name": "Pyrovores",
+     "points": 40,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 40,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 2,
+       "cost": 70,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 100,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 50,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 2,
+       "cost": 80,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 3,
+       "cost": 110,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Pyrovores",
+        "M": "5\"",
+        "T": "6",
+        "Sv": "3+",
+        "W": "5",
+        "Ld": "8+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀80mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Flamespurt",
+        "range": "12\"",
+        "A": "D6+1",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "ignores cover",
+         "torrent",
+         "twin-linked"
+        ],
+        "BS": "N/A"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Chitin-barbed limbs",
+        "range": "Melee",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 1"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Burning Spray"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1-3 Pyrovore",
+       "Every model is equipped with: Chitin-barbed limbs; Flamespurt."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "HARVESTER",
+       "PYROVORES"
+      ],
+      "slots": [
+       {
+        "model": "Pyrovore",
+        "picks": 1,
+        "choices": [
+         [
+          "Chitin-barbed limbs",
+          "Flamespurt"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Pyrovore": [
+        "Chitin-barbed limbs",
+        "Flamespurt"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Pyrovore",
+        "min": 1,
+        "max": 3
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.raveners",
+     "name": "Raveners",
+     "points": 125,
+     "pointsOptions": [
+      {
+       "models": 5,
+       "cost": 125,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 5,
+       "cost": 135,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Raveners",
+        "M": "10\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "3",
+        "Ld": "8+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Ravener claws and talons",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "twin-linked"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Death From Below"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "5 Ravener",
+       "Every model is equipped with: Ravener claws and talons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "BURROWER",
+       "RAVENERS"
+      ],
+      "slots": [
+       {
+        "model": "Ravener",
+        "picks": 1,
+        "choices": [
+         [
+          "Ravener claws and talons"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Ravener": [
+        "Ravener claws and talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Ravener",
+        "min": 5,
+        "max": 5
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.tyranid-warriors-with-melee-bio-weapons",
+     "name": "Tyranid Warriors with Melee Bio-weapons",
+     "points": 75,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 75
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 150
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Tyranid Warrior",
+        "M": "6\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "3",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Tyranid Warrior claws and talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "5",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "twin-linked"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Adaptive Instincts"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Tyranid Prime",
+       "2-5 Tyranid Warrior",
+       "Every Tyranid Prime is equipped with: Tyranid Warrior claws and talons.",
+       "Every Tyranid Warrior is equipped with: Tyranid Warrior claws and talons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "TYRANID WARRIORS WITH MELEE BIO-WEAPONS"
+      ],
+      "slots": [
+       {
+        "model": "Tyranid Prime",
+        "picks": 1,
+        "choices": [
+         [
+          "Tyranid Warrior claws and talons"
+         ]
+        ]
+       },
+       {
+        "model": "Tyranid Warrior",
+        "picks": 1,
+        "choices": [
+         [
+          "Tyranid Warrior claws and talons"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Tyranid Prime": [
+        "Tyranid Warrior claws and talons"
+       ],
+       "Tyranid Warrior": [
+        "Tyranid Warrior claws and talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Tyranid Prime",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Tyranid Warrior",
+        "min": 2,
+        "max": 5
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.tyranid-warriors-with-ranged-bio-weapons",
+     "name": "Tyranid Warriors with Ranged Bio-weapons",
+     "points": 60,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 60
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 120
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Tyranid Warrior",
+        "M": "6\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "3",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Barbed strangler",
+        "range": "36\"",
+        "A": "D6+1",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Deathspitter",
+        "range": "24\"",
+        "A": "3",
+        "S": "5",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Devourer",
+        "range": "18\"",
+        "A": "5",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Spinefists",
+        "range": "12\"",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault",
+         "pistol",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Venom cannon",
+        "range": "36\"",
+        "A": "D3",
+        "S": "9",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Tyranid Warrior claws and talons",
+        "range": "Melee",
+        "A": "5",
+        "S": "5",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Adaptable Predators"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Devourer can be replaced with Venom cannon or Barbed strangler or Spinefists or Deathspitter.",
+       "Devourer can be replaced with Barbed strangler or Venom cannon or Spinefists or Deathspitter."
+      ],
+      "composition": [
+       "1 Tyranid Prime",
+       "2-5 Tyranid Warrior",
+       "Every Tyranid Prime is equipped with: Tyranid Warrior claws and talons; Devourer.",
+       "Every Tyranid Warrior is equipped with: Tyranid Warrior claws and talons; Devourer."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "TYRANID WARRIORS WITH RANGED BIO-WEAPONS"
+      ],
+      "limits": [
+       {
+        "model": "",
+        "items": [
+         "Barbed strangler"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         },
+         {
+          "models": 6,
+          "choices": 2
+         }
+        ]
+       },
+       {
+        "model": "",
+        "items": [
+         "Venom cannon"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 1
+         },
+         {
+          "models": 6,
+          "choices": 2
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Tyranid Prime",
+        "picks": 1,
+        "choices": [
+         [
+          "Barbed strangler"
+         ],
+         [
+          "Deathspitter"
+         ],
+         [
+          "Devourer"
+         ],
+         [
+          "Spinefists"
+         ],
+         [
+          "Venom cannon"
+         ]
+        ]
+       },
+       {
+        "model": "Tyranid Prime",
+        "picks": 1,
+        "choices": [
+         [
+          "Tyranid Warrior claws and talons"
+         ]
+        ]
+       },
+       {
+        "model": "Tyranid Warrior",
+        "picks": 1,
+        "choices": [
+         [
+          "Barbed strangler"
+         ],
+         [
+          "Deathspitter"
+         ],
+         [
+          "Devourer"
+         ],
+         [
+          "Spinefists"
+         ],
+         [
+          "Venom cannon"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Tyranid Warrior",
+        "picks": 1,
+        "choices": [
+         [
+          "Tyranid Warrior claws and talons"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Tyranid Prime": [
+        "Devourer",
+        "Tyranid Warrior claws and talons"
+       ],
+       "Tyranid Warrior": [
+        "Devourer",
+        "Tyranid Warrior claws and talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Tyranid Prime",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Tyranid Warrior",
+        "min": 2,
+        "max": 5
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.tyrant-guard",
+     "name": "Tyrant Guard",
+     "points": 80,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 80
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 170
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Tyrant Guard",
+        "M": "6\"",
+        "T": "8",
+        "Sv": "3+",
+        "W": "4",
+        "Ld": "8+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Bone cleaver, lash whip and rending claws",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "3+"
+       },
+       {
+        "name": "Crushing claws and rending claws",
+        "range": "Melee",
+        "A": "2",
+        "S": "8",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "twin-linked"
+        ],
+        "WS": "4+"
+       },
+       {
+        "name": "Scything talons and rending claws",
+        "range": "Melee",
+        "A": "5",
+        "S": "5",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Guardian Organism"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Scything talons and rending claws can be replaced with Bone cleaver, lash whip and rending claws or Crushing claws and rending claws."
+      ],
+      "composition": [
+       "3-6 Tyrant Guard",
+       "Every model is equipped with: Scything talons and rending claws."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "TYRANT GUARD"
+      ],
+      "slots": [
+       {
+        "model": "Tyrant Guard",
+        "picks": 1,
+        "choices": [
+         [
+          "Bone cleaver, lash whip and rending claws"
+         ],
+         [
+          "Crushing claws and rending claws"
+         ],
+         [
+          "Scything talons and rending claws"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Tyrant Guard": [
+        "Scything talons and rending claws"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Tyrant Guard",
+        "min": 3,
+        "max": 6
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.venomthropes",
+     "name": "Venomthropes",
+     "points": 55,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 55
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 110
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Venomthropes",
+        "M": "6\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "3",
+        "Ld": "8+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Toxic lashes",
+        "range": "Melee",
+        "A": "5",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "anti-infantry 2+"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Stealth"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Foul Spores (Aura)"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "3-6 Venomthrope",
+       "Every model is equipped with: Toxic lashes."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "FLY",
+       "GREAT DEVOURER",
+       "VENOMTHROPES"
+      ],
+      "slots": [
+       {
+        "model": "Venomthrope",
+        "picks": 1,
+        "choices": [
+         [
+          "Toxic lashes"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Venomthrope": [
+        "Toxic lashes"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Venomthrope",
+        "min": 3,
+        "max": 6
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.von-ryans-leapers",
+     "name": "Von Ryan's Leapers",
+     "points": 55,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 55
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 105
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Von Ryan's Leapers",
+        "M": "10\"",
+        "T": "5",
+        "Sv": "4+",
+        "W": "3",
+        "Ld": "8+",
+        "OC": "1",
+        "InvSv": "6+",
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Leaper's talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "5",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Fights First",
+       "Infiltrators",
+       "Stealth"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Pouncing Leap"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "3-6 Von Ryan's Leaper",
+       "Every model is equipped with: Leaper's talons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "VON RYAN’S LEAPERS"
+      ],
+      "slots": [
+       {
+        "model": "Von Ryan's Leaper",
+        "picks": 1,
+        "choices": [
+         [
+          "Leaper's talons"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Von Ryan's Leaper": [
+        "Leaper's talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Von Ryan's Leaper",
+        "min": 3,
+        "max": 6
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.zoanthropes",
+     "name": "Zoanthropes",
+     "points": 90,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 90
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 190
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Zoanthrope",
+        "M": "5\"",
+        "T": "5",
+        "Sv": "5+",
+        "W": "3",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": "4+",
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Warp Blast – Witchfire",
+        "range": "24\"",
+        "A": "D3",
+        "S": "7",
+        "AP": "-2",
+        "D": "D3",
+        "kw": [
+         "blast",
+         "psychic"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Warp Blast – Focused witchfire",
+        "range": "24\"",
+        "A": "1",
+        "S": "12",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "lethal hits",
+         "psychic"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Chitinous claws and teeth",
+        "range": "Melee",
+        "A": "2",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Spirit Leech (Aura, Psychic)",
+       "Warp Field (Aura, Psychic)"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Neurothrope",
+       "2-5 Zoanthrope",
+       "Every Neurothrope is equipped with: Warp Blast; Chitinous claws and teeth.",
+       "Every Zoanthrope is equipped with: Chitinous claws and teeth; Warp Blast."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "PSYKER",
+       "FLY",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "ZOANTHROPES"
+      ],
+      "slots": [
+       {
+        "model": "Neurothrope",
+        "picks": 1,
+        "choices": [
+         [
+          "Chitinous claws and teeth",
+          "Warp Blast"
+         ]
+        ]
+       },
+       {
+        "model": "Zoanthrope",
+        "picks": 1,
+        "choices": [
+         [
+          "Chitinous claws and teeth",
+          "Warp Blast"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Neurothrope": [
+        "Chitinous claws and teeth",
+        "Warp Blast"
+       ],
+       "Zoanthrope": [
+        "Chitinous claws and teeth",
+        "Warp Blast"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Neurothrope",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Zoanthrope",
+        "min": 2,
+        "max": 5
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "swarm",
+   "name": "Swarm",
+   "units": [
+    {
+     "id": "tyranids.ripper-swarms",
+     "name": "Ripper Swarms",
+     "points": 30,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 30
+      },
+      {
+       "models": 2,
+       "cost": 40
+      },
+      {
+       "models": 3,
+       "cost": 50
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Ripper Swarms",
+        "M": "6\"",
+        "T": "2",
+        "Sv": "6+",
+        "W": "4",
+        "Ld": "8+",
+        "OC": "0",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Spinemaws",
+        "range": "6\"",
+        "A": "4",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "5+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Chitinous claws and teeth",
+        "range": "Melee",
+        "A": "6",
+        "S": "2",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "sustained hits 1"
+        ],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Chitinous Horrors (Aura)"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Can be equipped with Spinemaws."
+      ],
+      "composition": [
+       "1-3 Ripper Swarm",
+       "Every model is equipped with: Chitinous claws and teeth."
+      ],
+      "keywords": [
+       "SWARM",
+       "GREAT DEVOURER",
+       "HARVESTER",
+       "RIPPER SWARMS"
+      ],
+      "slots": [
+       {
+        "model": "Ripper Swarm",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "Spinemaws"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Ripper Swarm",
+        "picks": 1,
+        "choices": [
+         [
+          "Chitinous claws and teeth"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Ripper Swarm": [
+        "Chitinous claws and teeth"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Ripper Swarm",
+        "min": 1,
+        "max": 3
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "beast",
+   "name": "Beast",
+   "units": [
+    {
+     "id": "tyranids.mucolid-spores",
+     "name": "Mucolid Spores",
+     "points": 30,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 30
+      },
+      {
+       "models": 2,
+       "cost": 60
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Mucolid Spores",
+        "M": "4\"",
+        "T": "4",
+        "Sv": "7+",
+        "W": "3",
+        "Ld": "8+",
+        "OC": "0",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Bio-minefield",
+       "Floating Death"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1-2 Mucolid Spore"
+      ],
+      "keywords": [
+       "BEAST",
+       "FLY",
+       "GREAT DEVOURER",
+       "MUCOLID SPORES"
+      ],
+      "slots": [
+       {
+        "model": "Mucolid Spore",
+        "picks": 1,
+        "choices": [
+         []
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Mucolid Spore": []
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Mucolid Spore",
+        "min": 1,
+        "max": 2
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.spore-mines",
+     "name": "Spore Mines",
+     "points": 55,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 55
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 110
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Spore Mines",
+        "M": "4\"",
+        "T": "1",
+        "Sv": "7+",
+        "W": "1",
+        "Ld": "8+",
+        "OC": "0",
+        "InvSv": null,
+        "base": "⌀25mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Bio-minefield",
+       "Floating Death"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "3-6 Spore Mine"
+      ],
+      "keywords": [
+       "BEAST",
+       "FLY",
+       "GREAT DEVOURER",
+       "SPORE MINES"
+      ],
+      "slots": [
+       {
+        "model": "Spore Mine",
+        "picks": 1,
+        "choices": [
+         []
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Spore Mine": []
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Spore Mine",
+        "min": 3,
+        "max": 6
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "monster",
+   "name": "Monster",
+   "units": [
+    {
+     "id": "tyranids.carnifexes",
+     "name": "Carnifexes",
+     "points": 90,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 90
+      },
+      {
+       "models": 2,
+       "cost": 180
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Carnifexes",
+        "M": "8\"",
+        "T": "9",
+        "Sv": "2+",
+        "W": "8",
+        "Ld": "8+",
+        "OC": "3",
+        "InvSv": null,
+        "base": "70x105mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Bio-plasma",
+        "range": "12\"",
+        "A": "D3",
+        "S": "7",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "assault",
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Deathspitters with slimer maggots",
+        "range": "24\"",
+        "A": "6",
+        "S": "7",
+        "AP": "-2",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Devourers with brainleech worms",
+        "range": "18\"",
+        "A": "12",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Heavy venom cannon",
+        "range": "36\"",
+        "A": "D3",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Spine banks",
+        "range": "6\"",
+        "A": "5",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Stranglethorn cannon",
+        "range": "36\"",
+        "A": "D6+1",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Carnifex crushing claws",
+        "range": "Melee",
+        "A": "4",
+        "S": "12",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [],
+        "WS": "4+"
+       },
+       {
+        "name": "Carnifex extra scything talons",
+        "range": "Melee",
+        "A": "2",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "4+"
+       },
+       {
+        "name": "Carnifex scything talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [],
+        "WS": "4+"
+       },
+       {
+        "name": "Chitinous claws and teeth",
+        "range": "Melee",
+        "A": "4",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 1"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Blistering Assault"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Can be equipped with Spine banks.",
+       "Can be equipped with Bio-plasma.",
+       "Carnifex extra scything talons can be replaced with Stranglethorn cannon or Carnifex crushing claws or Devourers with brainleech worms or Deathspitters with slimer maggots or Heavy venom cannon.",
+       "Carnifex extra scything talons and Carnifex scything talons can be replaced with Deathspitters with slimer maggots and Stranglethorn cannon or Carnifex crushing claws and Deathspitters with slimer maggots or Deathspitters with slimer maggots or Devourers with brainleech worms and Stranglethorn cannon or Devourers with brainleech worms and Heavy venom cannon or Carnifex crushing claws and Heavy venom cannon or Carnifex crushing claws and Devourers with brainleech worms or Devourers with brainleech worms or Carnifex crushing claws or Deathspitters with slimer maggots and Devourers with brainleech worms or Deathspitters with slimer maggots and Heavy venom cannon or Carnifex crushing claws and Stranglethorn cannon.",
+       "Carnifex scything talons can be replaced with Carnifex crushing claws or Deathspitters with slimer maggots or Devourers with brainleech worms."
+      ],
+      "composition": [
+       "1-2 Carnifex",
+       "Every model is equipped with: Carnifex scything talons; Carnifex extra scything talons; Chitinous claws and teeth."
+      ],
+      "keywords": [
+       "MONSTER",
+       "GREAT DEVOURER",
+       "CARNIFEXES"
+      ],
+      "slots": [
+       {
+        "model": "Carnifex",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "Bio-plasma"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Carnifex",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "Spine banks"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Carnifex",
+        "picks": 1,
+        "choices": [
+         [
+          "Carnifex crushing claws",
+          "Carnifex extra scything talons"
+         ],
+         [
+          "Carnifex crushing claws",
+          "Carnifex scything talons"
+         ],
+         [
+          "Carnifex crushing claws",
+          "Deathspitters with slimer maggots"
+         ],
+         [
+          "Carnifex crushing claws",
+          "Deathspitters with slimer maggots"
+         ],
+         [
+          "Carnifex crushing claws",
+          "Devourers with brainleech worms"
+         ],
+         [
+          "Carnifex crushing claws",
+          "Devourers with brainleech worms"
+         ],
+         [
+          "Carnifex crushing claws",
+          "Heavy venom cannon"
+         ],
+         [
+          "Carnifex crushing claws",
+          "Stranglethorn cannon"
+         ],
+         [
+          "Carnifex crushing claws"
+         ],
+         [
+          "Carnifex extra scything talons",
+          "Carnifex scything talons"
+         ],
+         [
+          "Carnifex extra scything talons",
+          "Deathspitters with slimer maggots"
+         ],
+         [
+          "Carnifex extra scything talons",
+          "Devourers with brainleech worms"
+         ],
+         [
+          "Carnifex scything talons",
+          "Deathspitters with slimer maggots"
+         ],
+         [
+          "Carnifex scything talons",
+          "Devourers with brainleech worms"
+         ],
+         [
+          "Carnifex scything talons",
+          "Heavy venom cannon"
+         ],
+         [
+          "Carnifex scything talons",
+          "Stranglethorn cannon"
+         ],
+         [
+          "Deathspitters with slimer maggots",
+          "Devourers with brainleech worms"
+         ],
+         [
+          "Deathspitters with slimer maggots",
+          "Heavy venom cannon"
+         ],
+         [
+          "Deathspitters with slimer maggots",
+          "Stranglethorn cannon"
+         ],
+         [
+          "Deathspitters with slimer maggots"
+         ],
+         [
+          "Devourers with brainleech worms",
+          "Heavy venom cannon"
+         ],
+         [
+          "Devourers with brainleech worms",
+          "Stranglethorn cannon"
+         ],
+         [
+          "Devourers with brainleech worms"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Carnifex",
+        "picks": 1,
+        "choices": [
+         [
+          "Chitinous claws and teeth"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Carnifex": [
+        "Carnifex extra scything talons",
+        "Carnifex scything talons",
+        "Chitinous claws and teeth"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Carnifex",
+        "min": 1,
+        "max": 2
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.exocrine",
+     "name": "Exocrine",
+     "points": 135,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 135,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 145,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Exocrine",
+        "M": "8\"",
+        "T": "10",
+        "Sv": "3+",
+        "W": "14",
+        "Ld": "8+",
+        "OC": "4",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Bio-plasmic cannon",
+        "range": "36\"",
+        "A": "D6+3",
+        "S": "9",
+        "AP": "-3",
+        "D": "3",
+        "kw": [
+         "blast",
+         "heavy"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Powerful limbs",
+        "range": "Melee",
+        "A": "3",
+        "S": "7",
+        "AP": "0",
+        "D": "2",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Symbiotic Targeting",
+       "Damaged: 1-5 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Exocrine",
+       "This model is equipped with: Powerful limbs; Bio-plasmic cannon."
+      ],
+      "keywords": [
+       "MONSTER",
+       "GREAT DEVOURER",
+       "EXOCRINE"
+      ],
+      "slots": [
+       {
+        "model": "Exocrine",
+        "picks": 1,
+        "choices": [
+         [
+          "Bio-plasmic cannon",
+          "Powerful limbs"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Exocrine": [
+        "Bio-plasmic cannon",
+        "Powerful limbs"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Exocrine",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.harpy",
+     "name": "Harpy",
+     "points": 185,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 185
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Harpy",
+        "M": "-",
+        "T": "9",
+        "Sv": "3+",
+        "W": "12",
+        "Ld": "8+",
+        "OC": "-",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Stinger salvoes",
+        "range": "24\"",
+        "A": "8",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "Twin heavy venom cannon",
+        "range": "36\"",
+        "A": "D3",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "blast",
+         "twin-linked"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Twin stranglethorn cannon",
+        "range": "36\"",
+        "A": "D6+1",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "blast",
+         "twin-linked"
+        ],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Scything wings",
+        "range": "Melee",
+        "A": "4",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Spore Mine Cysts",
+       "Damaged: 1-4 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Twin stranglethorn cannon can be replaced with Twin heavy venom cannon."
+      ],
+      "composition": [
+       "1 Harpy",
+       "This model is equipped with: Scything wings; Stinger salvoes; Twin stranglethorn cannon."
+      ],
+      "keywords": [
+       "MONSTER",
+       "FLY",
+       "AIRCRAFT",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "HARPY"
+      ],
+      "slots": [
+       {
+        "model": "Harpy",
+        "picks": 1,
+        "choices": [
+         [
+          "Scything wings",
+          "Stinger salvoes"
+         ]
+        ]
+       },
+       {
+        "model": "Harpy",
+        "picks": 1,
+        "choices": [
+         [
+          "Twin heavy venom cannon"
+         ],
+         [
+          "Twin stranglethorn cannon"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Harpy": [
+        "Scything wings",
+        "Stinger salvoes",
+        "Twin stranglethorn cannon"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Harpy",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.harridan",
+     "name": "Harridan",
+     "points": 610,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 610,
+       "unit_count_min": 1,
+       "unit_count_max": 1
+      },
+      {
+       "models": 1,
+       "cost": 660,
+       "unit_count_min": 2,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Harridan",
+        "M": "14\"",
+        "T": "10",
+        "Sv": "3+",
+        "W": "30",
+        "Ld": "8+",
+        "OC": "0",
+        "InvSv": null,
+        "base": "unique"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Dire bio-cannon",
+        "range": "48\"",
+        "A": "D6+6",
+        "S": "10",
+        "AP": "-3",
+        "D": "3",
+        "kw": [
+         "blast"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Gargantuan scything talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "14",
+        "AP": "-2",
+        "D": "D6",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 2D6",
+       "Hover"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Frenzied Metabolism",
+       "Damaged: 1-10 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Harridan",
+       "This model is equipped with: Gargantuan scything talons; 2 Dire bio-cannon."
+      ],
+      "keywords": [
+       "MONSTER",
+       "TITANIC",
+       "FLY",
+       "TRANSPORT",
+       "GREAT DEVOURER",
+       "HARRIDAN"
+      ],
+      "slots": [
+       {
+        "model": "Harridan",
+        "picks": 1,
+        "choices": [
+         [
+          "Dire bio-cannon",
+          "Gargantuan scything talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Harridan": [
+        "Dire bio-cannon",
+        "Gargantuan scything talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Harridan",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.haruspex",
+     "name": "Haruspex",
+     "points": 125,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 125,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 135,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Haruspex",
+        "M": "8\"",
+        "T": "11",
+        "Sv": "3+",
+        "W": "14",
+        "Ld": "8+",
+        "OC": "4",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Grasping tongue",
+        "range": "12\"",
+        "A": "1",
+        "S": "6",
+        "AP": "-2",
+        "D": "D6+1",
+        "kw": [
+         "precision"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Ravenous maw",
+        "range": "Melee",
+        "A": "14",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "3+"
+       },
+       {
+        "name": "Shovelling claws",
+        "range": "Melee",
+        "A": "4",
+        "S": "14",
+        "AP": "-2",
+        "D": "D6+1",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Grisly Spectacle",
+       "Damaged: 1-5 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Haruspex",
+       "This model is equipped with: Grasping tongue; Ravenous maw; Shovelling claws."
+      ],
+      "keywords": [
+       "MONSTER",
+       "GREAT DEVOURER",
+       "HARVESTER",
+       "HARUSPEX"
+      ],
+      "slots": [
+       {
+        "model": "Haruspex",
+        "picks": 1,
+        "choices": [
+         [
+          "Grasping tongue",
+          "Ravenous maw",
+          "Shovelling claws"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Haruspex": [
+        "Grasping tongue",
+        "Ravenous maw",
+        "Shovelling claws"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Haruspex",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.hierophant",
+     "name": "Hierophant",
+     "points": 810,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 810,
+       "unit_count_min": 1,
+       "unit_count_max": 1
+      },
+      {
+       "models": 1,
+       "cost": 910,
+       "unit_count_min": 2,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Hierophant",
+        "M": "12\"",
+        "T": "14",
+        "Sv": "2+",
+        "W": "30",
+        "Ld": "8+",
+        "OC": "12",
+        "InvSv": "5+",
+        "base": "hull"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Bio-plasma torrent",
+        "range": "12\"",
+        "A": "3D6",
+        "S": "7",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "assault",
+         "torrent"
+        ],
+        "BS": "N/A"
+       },
+       {
+        "name": "Dire bio-cannon",
+        "range": "48\"",
+        "A": "D6+6",
+        "S": "10",
+        "AP": "-3",
+        "D": "3",
+        "kw": [
+         "blast"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Lashwhip pods",
+        "range": "Melee",
+        "A": "10",
+        "S": "5",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "3+"
+       },
+       {
+        "name": "Titanic scything talons",
+        "range": "Melee",
+        "A": "8",
+        "S": "20",
+        "AP": "-2",
+        "D": "D6+1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 2D6"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Apex-beast",
+       "Stalking Forward",
+       "Damaged: 1-10 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Hierophant",
+       "This model is equipped with: Titanic scything talons; 2 Dire bio-cannon; Bio-plasma torrent; Lashwhip pods."
+      ],
+      "keywords": [
+       "MONSTER",
+       "TITANIC",
+       "TOWERING",
+       "TRANSPORT",
+       "GREAT DEVOURER",
+       "HIEROPHANT",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Hierophant",
+        "picks": 1,
+        "choices": [
+         [
+          "Bio-plasma torrent",
+          "Dire bio-cannon",
+          "Lashwhip pods",
+          "Titanic scything talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Hierophant": [
+        "Bio-plasma torrent",
+        "Dire bio-cannon",
+        "Lashwhip pods",
+        "Titanic scything talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Hierophant",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.hive-crone",
+     "name": "Hive Crone",
+     "points": 170,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 170
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Hive Crone",
+        "M": "-",
+        "T": "9",
+        "Sv": "3+",
+        "W": "12",
+        "Ld": "8+",
+        "OC": "-",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Drool cannon",
+        "range": "12\"",
+        "A": "2D6",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "torrent"
+        ],
+        "BS": "N/A"
+       },
+       {
+        "name": "Stinger salvoes",
+        "range": "24\"",
+        "A": "8",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "Tentaclids",
+        "range": "36\"",
+        "A": "4",
+        "S": "7",
+        "AP": "0",
+        "D": "2",
+        "kw": [
+         "anti-vehicle 4+",
+         "devastating wounds"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Scything wings",
+        "range": "Melee",
+        "A": "4",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "4+"
+       },
+       {
+        "name": "Thorax spur",
+        "range": "Melee",
+        "A": "1",
+        "S": "10",
+        "AP": "-3",
+        "D": "D6",
+        "kw": [
+         "anti-fly 2+",
+         "extra attacks"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Airborne Predator",
+       "Damaged: 1-4 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Hive Crone",
+       "This model is equipped with: Thorax spur; Tentaclids; Drool cannon; Scything wings; Stinger salvoes."
+      ],
+      "keywords": [
+       "MONSTER",
+       "FLY",
+       "AIRCRAFT",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "HIVE CRONE"
+      ],
+      "slots": [
+       {
+        "model": "Hive Crone",
+        "picks": 1,
+        "choices": [
+         [
+          "Drool cannon",
+          "Scything wings",
+          "Stinger salvoes",
+          "Tentaclids",
+          "Thorax spur"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Hive Crone": [
+        "Drool cannon",
+        "Scything wings",
+        "Stinger salvoes",
+        "Tentaclids",
+        "Thorax spur"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Hive Crone",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.maleceptor",
+     "name": "Maleceptor",
+     "points": 180,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 180,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 190,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Maleceptor",
+        "M": "8\"",
+        "T": "11",
+        "Sv": "3+",
+        "W": "14",
+        "Ld": "7+",
+        "OC": "4",
+        "InvSv": "4+",
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Psychic overload",
+        "range": "18\"",
+        "A": "D6+3",
+        "S": "10",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "blast",
+         "psychic"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Massive scything talons – Sweep",
+        "range": "Melee",
+        "A": "6",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "3+"
+       },
+       {
+        "name": "Massive scything talons – Strike",
+        "range": "Melee",
+        "A": "3",
+        "S": "9",
+        "AP": "-2",
+        "D": "D6+1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Encephalic Diffusion (Aura, Psychic)",
+       "Damaged: 1-5 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Maleceptor",
+       "This model is equipped with: Massive scything talons; Psychic overload."
+      ],
+      "keywords": [
+       "MONSTER",
+       "PSYKER",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "MALECEPTOR"
+      ],
+      "slots": [
+       {
+        "model": "Maleceptor",
+        "picks": 1,
+        "choices": [
+         [
+          "Massive scything talons",
+          "Psychic overload"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Maleceptor": [
+        "Massive scything talons",
+        "Psychic overload"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Maleceptor",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.mawloc",
+     "name": "Mawloc",
+     "points": 130,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 130
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Mawloc",
+        "M": "10\"",
+        "T": "10",
+        "Sv": "3+",
+        "W": "14",
+        "Ld": "8+",
+        "OC": "4",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Distensible jaw",
+        "range": "Melee",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "3",
+        "kw": [
+         "anti-infantry 4+",
+         "devastating wounds",
+         "extra attacks"
+        ],
+        "WS": "3+"
+       },
+       {
+        "name": "Mawloc scything talons",
+        "range": "Melee",
+        "A": "16",
+        "S": "8",
+        "AP": "-2",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Terror From The Deep",
+       "Damaged: 1-5 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Mawloc",
+       "This model is equipped with: Mawloc scything talons; Distensible jaw."
+      ],
+      "keywords": [
+       "MONSTER",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "MAWLOC"
+      ],
+      "slots": [
+       {
+        "model": "Mawloc",
+        "picks": 1,
+        "choices": [
+         [
+          "Distensible jaw",
+          "Mawloc scything talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Mawloc": [
+        "Distensible jaw",
+        "Mawloc scything talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Mawloc",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.norn-assimilator",
+     "name": "Norn Assimilator",
+     "points": 250,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 250,
+       "unit_count_min": 1,
+       "unit_count_max": 1
+      },
+      {
+       "models": 1,
+       "cost": 270,
+       "unit_count_min": 2,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Norn Assimilator",
+        "M": "10\"",
+        "T": "11",
+        "Sv": "2+",
+        "W": "16",
+        "Ld": "7+",
+        "OC": "5",
+        "InvSv": null,
+        "base": "⌀100mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Toxinjector Harpoon – Toxinjector Harpoon",
+        "range": "12\"",
+        "A": "2",
+        "S": "12",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "harpooned"
+        ],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Monstrous scything talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [],
+        "WS": "2+"
+       },
+       {
+        "name": "Toxinjector Harpoon – Toxinjector harpoon",
+        "range": "Melee",
+        "A": "4",
+        "S": "12",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D6"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Harpoon Barbs",
+       "Damaged: 1-5 Wounds Remaining",
+       "Singular Purpose"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Norn Assimilator",
+       "This model is equipped with: Toxinjector Harpoon; Monstrous scything talons."
+      ],
+      "keywords": [
+       "MONSTER",
+       "GREAT DEVOURER",
+       "HARVESTER",
+       "SYNAPSE",
+       "NORN ASSIMILATOR"
+      ],
+      "slots": [
+       {
+        "model": "Norn Assimilator",
+        "picks": 1,
+        "choices": [
+         [
+          "Monstrous scything talons",
+          "Toxinjector Harpoon"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Norn Assimilator": [
+        "Monstrous scything talons",
+        "Toxinjector Harpoon"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Norn Assimilator",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.norn-emissary",
+     "name": "Norn Emissary",
+     "points": 250,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 250,
+       "unit_count_min": 1,
+       "unit_count_max": 1
+      },
+      {
+       "models": 1,
+       "cost": 270,
+       "unit_count_min": 2,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Norn Emissary",
+        "M": "10\"",
+        "T": "11",
+        "Sv": "2+",
+        "W": "16",
+        "Ld": "7+",
+        "OC": "5",
+        "InvSv": "4+",
+        "base": "⌀100mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Psychic Tendril – Neuroparasite",
+        "range": "18\"",
+        "A": "2",
+        "S": "8",
+        "AP": "-2",
+        "D": "D3",
+        "kw": [
+         "precision",
+         "psychic"
+        ],
+        "BS": "2+"
+       },
+       {
+        "name": "Psychic Tendril – Neuroblast",
+        "range": "18\"",
+        "A": "2D6",
+        "S": "6",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "blast",
+         "psychic"
+        ],
+        "BS": "2+"
+       },
+       {
+        "name": "Psychic Tendril – Neurolance",
+        "range": "18\"",
+        "A": "2",
+        "S": "12",
+        "AP": "-3",
+        "D": "D6",
+        "kw": [
+         "melta 2",
+         "psychic"
+        ],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Monstrous rending claws",
+        "range": "Melee",
+        "A": "4",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "2+"
+       },
+       {
+        "name": "Monstrous scything talons",
+        "range": "Melee",
+        "A": "6",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D6"
+      ],
+      "faction": [
+       "Shadow in the Warp",
+       "Synapse"
+      ],
+      "datasheet": [
+       "Singular Purpose",
+       "Unnatural Resilience",
+       "Damaged: 1-5 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Norn Emissary",
+       "This model is equipped with: Psychic Tendril; Monstrous rending claws; Monstrous scything talons."
+      ],
+      "keywords": [
+       "MONSTER",
+       "PSYKER",
+       "GREAT DEVOURER",
+       "SYNAPSE",
+       "NORN EMISSARY"
+      ],
+      "slots": [
+       {
+        "model": "Norn Emissary",
+        "picks": 1,
+        "choices": [
+         [
+          "Monstrous rending claws",
+          "Monstrous scything talons",
+          "Psychic Tendril"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Norn Emissary": [
+        "Monstrous rending claws",
+        "Monstrous scything talons",
+        "Psychic Tendril"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Norn Emissary",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.psychophage",
+     "name": "Psychophage",
+     "points": 110,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 110
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Psychophage",
+        "M": "12\"",
+        "T": "9",
+        "Sv": "3+",
+        "W": "10",
+        "Ld": "8+",
+        "OC": "3",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Psychoclastic torrent",
+        "range": "12\"",
+        "A": "D6",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "ignores cover",
+         "torrent"
+        ],
+        "BS": "N/A"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Talons and betentacled maw",
+        "range": "Melee",
+        "A": "6",
+        "S": "6",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "anti-psyker 4+",
+         "devastating wounds"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Feel No Pain 5+",
+       "Deadly Demise 1"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Bio-stimulus (Aura)",
+       "Feeding Frenzy"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Psychophage",
+       "This model is equipped with: Psychoclastic torrent; Talons and betentacled maw."
+      ],
+      "keywords": [
+       "MONSTER",
+       "SMOKE",
+       "GREAT DEVOURER",
+       "HARVESTER",
+       "PSYCHOPHAGE"
+      ],
+      "slots": [
+       {
+        "model": "Psychophage",
+        "picks": 1,
+        "choices": [
+         [
+          "Psychoclastic torrent",
+          "Talons and betentacled maw"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Psychophage": [
+        "Psychoclastic torrent",
+        "Talons and betentacled maw"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Psychophage",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.screamer-killer",
+     "name": "Screamer-Killer",
+     "points": 125,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 125,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 135,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Screamer-Killer",
+        "M": "8\"",
+        "T": "9",
+        "Sv": "2+",
+        "W": "10",
+        "Ld": "8+",
+        "OC": "3",
+        "InvSv": null,
+        "base": "⌀90mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Bio-plasmic scream",
+        "range": "18\"",
+        "A": "D6+3",
+        "S": "8",
+        "AP": "-2",
+        "D": "1",
+        "kw": [
+         "assault",
+         "blast"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Screamer-Killer talons",
+        "range": "Melee",
+        "A": "10",
+        "S": "10",
+        "AP": "-2",
+        "D": "3",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 1"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Death Scream"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Screamer-Killer",
+       "This model is equipped with: Screamer-Killer talons; Bio-plasmic scream."
+      ],
+      "keywords": [
+       "MONSTER",
+       "GREAT DEVOURER",
+       "SCREAMER-KILLER"
+      ],
+      "slots": [
+       {
+        "model": "Screamer-Killer",
+        "picks": 1,
+        "choices": [
+         [
+          "Bio-plasmic scream",
+          "Screamer-Killer talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Screamer-Killer": [
+        "Bio-plasmic scream",
+        "Screamer-Killer talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Screamer-Killer",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.sporocyst",
+     "name": "Sporocyst",
+     "points": 145,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 145
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Sporocyst",
+        "M": "-",
+        "T": "10",
+        "Sv": "3+",
+        "W": "10",
+        "Ld": "8+",
+        "OC": "0",
+        "InvSv": null,
+        "base": "hull"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Sporocyst bio-weapons",
+        "range": "24\"",
+        "A": "10",
+        "S": "5",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Flensing whips",
+        "range": "Melee",
+        "A": "6",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Hive Defences",
+       "Seed Mucolids"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Sporocyst",
+       "This model is equipped with: Sporocyst bio-weapons; Flensing whips."
+      ],
+      "keywords": [
+       "MONSTER",
+       "GREAT DEVOURER",
+       "SPOROCYST"
+      ],
+      "slots": [
+       {
+        "model": "Sporocyst",
+        "picks": 1,
+        "choices": [
+         [
+          "Flensing whips",
+          "Sporocyst bio-weapons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Sporocyst": [
+        "Flensing whips",
+        "Sporocyst bio-weapons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Sporocyst",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.toxicrene",
+     "name": "Toxicrene",
+     "points": 120,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 120
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Toxicrene",
+        "M": "8\"",
+        "T": "11",
+        "Sv": "3+",
+        "W": "14",
+        "Ld": "8+",
+        "OC": "4",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Massive toxic lashes – Ranged",
+        "range": "9\"",
+        "A": "2D6",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "anti-infantry 2+"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Massive toxic lashes – Melee",
+        "range": "Melee",
+        "A": "12",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "anti-infantry 2+"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Grasping Tendrils",
+       "Hypertoxic Miasma (Aura)"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Toxicrene",
+       "This model is equipped with: Massive toxic lashes."
+      ],
+      "keywords": [
+       "MONSTER",
+       "GREAT DEVOURER",
+       "TOXICRENE",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Toxicrene",
+        "picks": 1,
+        "choices": [
+         [
+          "Massive toxic lashes"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Toxicrene": [
+        "Massive toxic lashes"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Toxicrene",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.trygon",
+     "name": "Trygon",
+     "points": 135,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 135
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Trygon",
+        "M": "10\"",
+        "T": "10",
+        "Sv": "3+",
+        "W": "14",
+        "Ld": "8+",
+        "OC": "4",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Bio-electric pulse",
+        "range": "12\"",
+        "A": "6",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "sustained hits 2"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Trygon scything talons",
+        "range": "Melee",
+        "A": "12",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Subterranean Tunnels",
+       "Damaged: 1-5 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Trygon",
+       "This model is equipped with: Trygon scything talons; Bio-electric pulse."
+      ],
+      "keywords": [
+       "MONSTER",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "TRYGON"
+      ],
+      "slots": [
+       {
+        "model": "Trygon",
+        "picks": 1,
+        "choices": [
+         [
+          "Bio-electric pulse",
+          "Trygon scything talons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Trygon": [
+        "Bio-electric pulse",
+        "Trygon scything talons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Trygon",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tyranids.tyrannofex",
+     "name": "Tyrannofex",
+     "points": 170,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 170,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 180,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Tyrannofex",
+        "M": "9\"",
+        "T": "12",
+        "Sv": "2+",
+        "W": "16",
+        "Ld": "8+",
+        "OC": "5",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Acid spray",
+        "range": "18\"",
+        "A": "D6+6",
+        "S": "6",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "torrent"
+        ],
+        "BS": "N/A"
+       },
+       {
+        "name": "Fleshborer hive",
+        "range": "24\"",
+        "A": "20",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "heavy",
+         "sustained hits 1",
+         "twin-linked"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Rupture cannon",
+        "range": "48\"",
+        "A": "2",
+        "S": "18",
+        "AP": "-4",
+        "D": "D6+6",
+        "kw": [
+         "heavy"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Stinger salvoes",
+        "range": "24\"",
+        "A": "8",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Powerful limbs",
+        "range": "Melee",
+        "A": "4",
+        "S": "8",
+        "AP": "0",
+        "D": "2",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D6"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Resilient Organism",
+       "Damaged: 1-5 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Fleshborer hive can be replaced with Rupture cannon or Acid spray."
+      ],
+      "composition": [
+       "1 Tyrannofex",
+       "This model is equipped with: Stinger salvoes; Powerful limbs; Fleshborer hive."
+      ],
+      "keywords": [
+       "MONSTER",
+       "GREAT DEVOURER",
+       "TYRANNOFEX",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Tyrannofex",
+        "picks": 1,
+        "choices": [
+         [
+          "Acid spray"
+         ],
+         [
+          "Fleshborer hive"
+         ],
+         [
+          "Rupture cannon"
+         ]
+        ]
+       },
+       {
+        "model": "Tyrannofex",
+        "picks": 1,
+        "choices": [
+         [
+          "Powerful limbs",
+          "Stinger salvoes"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Tyrannofex": [
+        "Fleshborer hive",
+        "Powerful limbs",
+        "Stinger salvoes"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Tyrannofex",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dedicated-transport",
+   "name": "Dedicated Transport",
+   "units": [
+    {
+     "id": "tyranids.tyrannocyte",
+     "name": "Tyrannocyte",
+     "points": 80,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 80,
+       "unit_count_min": 1,
+       "unit_count_max": 3
+      },
+      {
+       "models": 1,
+       "cost": 90,
+       "unit_count_min": 4,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      4
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Tyrannocyte",
+        "M": "8\"",
+        "T": "9",
+        "Sv": "3+",
+        "W": "10",
+        "Ld": "8+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀100mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Tyrannocyte bio-weapons",
+        "range": "24\"",
+        "A": "5",
+        "S": "5",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Flensing whips",
+        "range": "Melee",
+        "A": "6",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deep Strike",
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "Synapse"
+      ],
+      "datasheet": [
+       "Aerial Seeding"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Tyrannocyte",
+       "This model is equipped with: Flensing whips; Tyrannocyte bio-weapons."
+      ],
+      "keywords": [
+       "MONSTER",
+       "FLY",
+       "TRANSPORT",
+       "DEDICATED TRANSPORT",
+       "GREAT DEVOURER",
+       "VANGUARD INVADER",
+       "TYRANNOCYTE",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Tyrannocyte",
+        "picks": 1,
+        "choices": [
+         [
+          "Flensing whips",
+          "Tyrannocyte bio-weapons"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Tyrannocyte": [
+        "Flensing whips",
+        "Tyrannocyte bio-weapons"
+       ]
+      },
+      "factionKeywords": [
+       "TYRANIDS"
+      ],
+      "counts": [
+       {
+        "name": "Tyrannocyte",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "stratagems": [
+  {
+   "id": "tyranids.ablative-carapace-assimilation-swarm-tyranids",
+   "name": "ABLATIVE CARAPACE",
+   "cp": 2,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.assimilation-swarm",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "HARVESTER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.adaptive-optimisation-subterranean-assault-tyranids",
+   "name": "ADAPTIVE OPTIMISATION",
+   "cp": 1,
+   "phases": [
+    "command"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.subterranean-assault",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "MAWLOC",
+       "TRYGON"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.adrenal-surge-invasion-fleet-tyranids",
+   "name": "ADRENAL SURGE",
+   "cp": 2,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.invasion-fleet",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    },
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.alien-physiology-warrior-bioform-onslaught-tyranids",
+   "name": "Alien Physiology",
+   "cp": 1,
+   "phases": [
+    "shooting",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.warrior-bioform-onslaught",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANID WARRIORS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.assassin-beasts-vanguard-onslaught-tyranids",
+   "name": "ASSASSIN BEASTS",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.vanguard-onslaught",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "INFANTRY",
+      "VANGUARD INVADER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.bounding-advance-unending-swarm-tyranids",
+   "name": "BOUNDING ADVANCE",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.unending-swarm",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "ENDLESS MULTITUDE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.broodguard-impulse-assimilation-swarm-tyranids",
+   "name": "BROODGUARD IMPULSE",
+   "cp": 1,
+   "phases": [
+    "command",
+    "movement",
+    "shooting",
+    "charge",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.assimilation-swarm",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "HARVESTER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.catalytic-biofortification-talons-of-the-norn-queen-tyranids",
+   "name": "Catalytic Biofortification",
+   "cp": 1,
+   "phases": [
+    "command",
+    "movement",
+    "shooting",
+    "charge",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.talons-of-the-norn-queen",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "NORN ASSIMILATOR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.corrosive-viscera-crusher-stampede-tyranids",
+   "name": "CORROSIVE VISCERA",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.crusher-stampede",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "MONSTER",
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.counterpredation-ambush-predators-tyranids",
+   "name": "Counterpredation",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.ambush-predators",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "DEATHLEAPER",
+       "LICTOR",
+       "NEUROLICTOR",
+       "VON RYAN’S LEAPERS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.death-frenzy-invasion-fleet-tyranids",
+   "name": "DEATH FRENZY",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.invasion-fleet",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.endless-swarm-invasion-fleet-tyranids",
+   "name": "ENDLESS SWARM",
+   "cp": 1,
+   "phases": [
+    "command"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.invasion-fleet",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "ENDLESS MULTITUDE"
+     ]
+    },
+    {
+     "all": [
+      "ENDLESS MULTITUDE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.enfilading-emergence-subterranean-assault-tyranids",
+   "name": "ENFILADING EMERGENCE",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.subterranean-assault",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.hypersensory-adaptations-ambush-predators-tyranids",
+   "name": "Hypersensory Adaptations",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.ambush-predators",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "DEATHLEAPER",
+       "LICTOR",
+       "NEUROLICTOR",
+       "VON RYAN'S LEAPERS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.hypersensory-scillia-vanguard-onslaught-tyranids",
+   "name": "HYPERSENSORY SCILLIA",
+   "cp": 2,
+   "phases": [
+    "movement"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tyranids.vanguard-onslaught",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "VANGUARD INVADER"
+     ]
+    },
+    {
+     "all": [
+      "INFANTRY",
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.imperative-dominance-synaptic-nexus-tyranids",
+   "name": "IMPERATIVE DOMINANCE",
+   "cp": 1,
+   "phases": [
+    "command"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.synaptic-nexus",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.invisible-hunter-vanguard-onslaught-tyranids",
+   "name": "INVISIBLE HUNTER",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tyranids.vanguard-onslaught",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "VANGUARD INVADER"
+     ]
+    },
+    {
+     "all": [
+      "INFANTRY",
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.irresistible-will-synaptic-nexus-tyranids",
+   "name": "IRRESISTIBLE WILL",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.synaptic-nexus",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "tyranids.lesser-prey-talons-of-the-norn-queen-tyranids",
+   "name": "Lesser Prey",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.talons-of-the-norn-queen",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "NORN ASSIMILATOR",
+       "NORN EMISSARY"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.massive-impact-crusher-stampede-tyranids",
+   "name": "MASSIVE IMPACT",
+   "cp": 1,
+   "phases": [
+    "charge"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.crusher-stampede",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "MONSTER",
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.override-instincts-synaptic-nexus-tyranids",
+   "name": "OVERRIDE INSTINCTS",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.synaptic-nexus",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.overrun-invasion-fleet-tyranids",
+   "name": "OVERRUN",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.invasion-fleet",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.parasitic-payload-warrior-bioform-onslaught-tyranids",
+   "name": "PARASITIC PAYLOAD",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.warrior-bioform-onslaught",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANID WARRIORS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.predatory-imperative-invasion-fleet-tyranids",
+   "name": "PREDATORY IMPERATIVE",
+   "cp": 1,
+   "phases": [
+    "command"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.invasion-fleet",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    },
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.preservation-imperative-unending-swarm-tyranids",
+   "name": "PRESERVATION IMPERATIVE",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tyranids.unending-swarm",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "ENDLESS MULTITUDE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.rampaging-monstrosities-crusher-stampede-tyranids",
+   "name": "RAMPAGING MONSTROSITIES",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.crusher-stampede",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "MONSTER",
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.rapacious-hunger-assimilation-swarm-tyranids",
+   "name": "RAPACIOUS HUNGER",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.assimilation-swarm",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.rapid-regeneration-invasion-fleet-tyranids",
+   "name": "RAPID REGENERATION",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.invasion-fleet",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.reclaim-biomass-assimilation-swarm-tyranids",
+   "name": "RECLAIM BIOMASS",
+   "cp": 1,
+   "phases": [
+    "command",
+    "movement",
+    "shooting",
+    "charge",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.assimilation-swarm",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "HARVESTER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.reinforced-hive-node-synaptic-nexus-tyranids",
+   "name": "REINFORCED HIVE NODE",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.synaptic-nexus",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "SYNAPSE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.replenishing-swarms-subterranean-assault-tyranids",
+   "name": "REPLENISHING SWARMS",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.subterranean-assault",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "tyranids.retreat-below-subterranean-assault-tyranids",
+   "name": "RETREAT BELOW",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tyranids.subterranean-assault",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    },
+    {
+     "all": [
+      "BURROWER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.savage-roar-crusher-stampede-tyranids",
+   "name": "SAVAGE ROAR",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.crusher-stampede",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "MONSTER",
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.scanner-gheist-ambush-predators-tyranids",
+   "name": "Scanner Gheist",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tyranids.ambush-predators",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "DEATHLEAPER",
+       "LICTOR",
+       "NEUROLICTOR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.secure-biomass-assimilation-swarm-tyranids",
+   "name": "SECURE BIOMASS",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.assimilation-swarm",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.seeded-broods-vanguard-onslaught-tyranids",
+   "name": "SEEDED BROODS",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.vanguard-onslaught",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANIDS"
+     ]
+    },
+    {
+     "all": [
+      "VANGUARD INVADER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.surprise-assault-vanguard-onslaught-tyranids",
+   "name": "SURPRISE ASSAULT",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.vanguard-onslaught",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "VANGUARD INVADER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.swarm-guided-salvoes-crusher-stampede-tyranids",
+   "name": "SWARM-GUIDED SALVOES",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.crusher-stampede",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "MONSTER",
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.swarming-assault-subterranean-assault-tyranids",
+   "name": "SWARMING ASSAULT",
+   "cp": 1,
+   "phases": [
+    "charge"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.subterranean-assault",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "MONSTER",
+      "TYRANIDS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.swarming-masses-unending-swarm-tyranids",
+   "name": "SWARMING MASSES",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.unending-swarm",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "ENDLESS MULTITUDE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.synaptic-channelling-synaptic-nexus-tyranids",
+   "name": "SYNAPTIC CHANNELLING",
+   "cp": 1,
+   "phases": [
+    "command"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.synaptic-nexus",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "SYNAPSE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.synaptic-goading-unending-swarm-tyranids",
+   "name": "SYNAPTIC GOADING",
+   "cp": 1,
+   "phases": [
+    "command",
+    "movement",
+    "shooting",
+    "charge",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.unending-swarm",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "ENDLESS MULTITUDE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.synaptic-micronodes-warrior-bioform-onslaught-tyranids",
+   "name": "SYNAPTIC MICRONODES",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.warrior-bioform-onslaught",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "TYRANID WARRIORS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.tanglestrike-rounds-talons-of-the-norn-queen-tyranids",
+   "name": "Tanglestrike Rounds",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.talons-of-the-norn-queen",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "NORN ASSIMILATOR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.teeming-masses-unending-swarm-tyranids",
+   "name": "TEEMING MASSES",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.unending-swarm",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "ENDLESS MULTITUDE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.the-smothering-shadow-synaptic-nexus-tyranids",
+   "name": "THE SMOTHERING SHADOW",
+   "cp": 1,
+   "phases": [
+    "command",
+    "movement",
+    "shooting",
+    "charge",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.synaptic-nexus",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "SYNAPSE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.tunnel-network-subterranean-assault-tyranids",
+   "name": "TUNNEL NETWORK",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.subterranean-assault",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "tyranids.tyrannoformed-assimilation-swarm-tyranids",
+   "name": "TYRANNOFORMED",
+   "cp": 1,
+   "phases": [
+    "command"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.assimilation-swarm",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "HARVESTER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyranids.unending-waves-unending-swarm-tyranids",
+   "name": "UNENDING WAVES",
+   "cp": 2,
+   "phases": [
+    "command",
+    "movement",
+    "shooting",
+    "charge",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tyranids.unending-swarm",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "tyranids.unseen-lurkers-vanguard-onslaught-tyranids",
+   "name": "UNSEEN LURKERS",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tyranids.vanguard-onslaught",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "tyranids.untrammelled-ferocity-crusher-stampede-tyranids",
+   "name": "UNTRAMMELLED FEROCITY",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tyranids.crusher-stampede",
+   "timing": "once-per-phase"
+  }
+ ]
+}

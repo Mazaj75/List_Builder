@@ -1,0 +1,398 @@
+{
+ "modifiers": [
+  {
+   "rule": "Perfectionists",
+   "from": [
+    "lord-exultant"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "lethal hits"
+   ],
+   "meleeKeywords": [
+    "lethal hits"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Obsessive Annunciation",
+   "from": [
+    "lord-kakophonist"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shining Aegis",
+   "from": [
+    "keeper-of-secrets"
+   ],
+   "gear": "Shining Aegis",
+   "target": "self",
+   "set": {
+    "Sv": "3+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Entitled to Victory",
+   "detachment": "spectacle-of-slaughter",
+   "keywords": [
+    "FLAWLESS BLADES"
+   ],
+   "addRule": [
+    "Fights First"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Distortion",
+   "enhancement": "distortion-peerless-bladesmen-emperors-children",
+   "target": "self",
+   "melee": {
+    "A": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Distortion",
+   "enhancement": "distortion-peerless-bladesmen-emperors-children",
+   "target": "self",
+   "melee": {
+    "D": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Pledge of Dark Glory",
+   "enhancement": "pledge-of-dark-glory-coterie-of-the-conceited-emperors-children",
+   "when": "leading",
+   "models": {
+    "Ld": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Pledge of Dark Glory",
+   "enhancement": "pledge-of-dark-glory-coterie-of-the-conceited-emperors-children",
+   "when": "leading",
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Slayer of Champions",
+   "enhancement": "slayer-of-champions-slaaneshs-chosen-emperors-children",
+   "target": "self",
+   "meleeKeywords": [
+    "precision"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Exalted Patron",
+   "enhancement": "exalted-patron-court-of-the-phoenician-emperors-children",
+   "target": "self",
+   "models": {
+    "M": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Spiritsliver",
+   "enhancement": "spiritsliver-court-of-the-phoenician-emperors-children",
+   "target": "self",
+   "melee": {
+    "A": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Spiritsliver",
+   "enhancement": "spiritsliver-court-of-the-phoenician-emperors-children",
+   "target": "self",
+   "melee": {
+    "S": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Cacophonic Accompaniment",
+   "enhancement": "cacophonic-accompaniment-elegant-brutes-emperors-children",
+   "target": "self",
+   "addRule": [
+    "Deep Strike"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Cacophonic Accompaniment",
+   "enhancement": "cacophonic-accompaniment-elegant-brutes-emperors-children",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Frenzied Ferocity (Upgrade)",
+   "enhancement": "frenzied-ferocity-upgrade-elegant-brutes-emperors-children",
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Euphoric Crown",
+   "enhancement": "euphoric-crown-frenzied-host-emperors-children",
+   "target": "self",
+   "melee": {
+    "S": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Howling Plate",
+   "enhancement": "howling-plate-frenzied-host-emperors-children",
+   "ranged": {
+    "AP": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Eager Patrons (Upgrade)",
+   "enhancement": "eager-patrons-upgrade-spectacle-of-slaughter-emperors-children",
+   "models": {
+    "M": 2
+   },
+   "auto": true
+  }
+ ],
+ "army": {
+  "Thrill Seekers": "Units with this ability can shoot and declare a charge in a turn in which they Advanced or Fell Back, but cannot target a unit they started the phase within Engagement Range of with those shots or charges.",
+  "Pact of Excess": "Unless a rule says otherwise, you cannot select LEGIONS OF EXCESS as your Army Faction."
+ },
+ "abilities": {
+  "Steeped in Suffering": "EMPEROR'S CHILDREN model only. The bearer's unit adds 1 to the Hit roll against units below Starting Strength, and also 1 to the Wound roll against Below Half-strength units.",
+  "Intoxicating Musk": "EMPEROR'S CHILDREN model only. Subtract 1 from the Wound roll of melee attacks against the bearer's unit whose Strength is greater than its Toughness.",
+  "Tactical Perfection": "EMPEROR'S CHILDREN model only. After both armies have deployed, redeploy up to two of your units, placing them into Strategic Reserves if you wish regardless of limits.",
+  "Loathsome Dexterity": "EMPEROR'S CHILDREN model only. The bearer's unit can move through enemy models during Normal, Advance and Fall Back moves (but cannot end within Engagement Range) and automatically passes desperate escape tests.",
+  "Faultless Opportunist": "EMPEROR'S CHILDREN model only. The bearer's unit can be targeted with Heroic Intervention even if another unit was already targeted this phase; that use costs 1CP less.",
+  "Blinding Speed": "EMPEROR'S CHILDREN model only. Once per battle, at the start of the Fight phase, the bearer's unit has Fights First until the end of the phase.",
+  "Distortion": "EMPEROR'S CHILDREN model only. Add 1 to the Attacks and Damage of the bearer's melee weapons.",
+  "Rise to the Challenge": "EMPEROR'S CHILDREN INFANTRY model only. Once per battle, at the end of the Fight phase, if three or more enemy models are within Engagement Range of the bearer's unit, it can fight again, using one Exquisite Swordsmanship ability.",
+  "Sublime Prescience": "EMPEROR'S CHILDREN INFANTRY model only. Once per turn, in your Movement phase, treat the battle round as one higher when setting up a TRANSPORT from Strategic Reserves.",
+  "Spearhead Striker": "EMPEROR'S CHILDREN INFANTRY model only. After the bearer's unit disembarks, until the end of the turn it can re-roll Charge rolls and enemy units cannot use Fire Overwatch against it.",
+  "Accomplished Tactician": "EMPEROR'S CHILDREN INFANTRY model only. Once per turn, in your opponent's Shooting phase, one friendly unit within 9\" that was hit can embark in a TRANSPORT within 6\".",
+  "Heretek Adept": "EMPEROR'S CHILDREN INFANTRY model only. Once per battle round, when a saving throw is failed for a friendly VEHICLE within 6\", you can change that attack's Damage to 0.",
+  "Empyric Suffusion": "EMPEROR'S CHILDREN model only. Targeting the bearer's unit with Heroic Intervention costs 1CP less.",
+  "Dark Blessings": "EMPEROR'S CHILDREN INFANTRY model only. Once per battle, after an enemy unit selects targets, the bearer has a 3+ invulnerable save until the end of the phase.",
+  "Possessed Blade": "EMPEROR'S CHILDREN model only. At the start of the battle, add 1 to the Attacks of one of the bearer's melee weapons. Each Fight phase, it can also add 1 to that weapon's Damage and give it [DEVASTATING WOUNDS] and [HAZARDOUS].",
+  "Warp Walker": "EMPEROR'S CHILDREN or KEEPER OF SECRETS model only. When the bearer's unit Advances, add 6\" to its Move instead of rolling; it can move through enemy models and automatically passes desperate escape tests.",
+  "Pledge of Eternal Servitude": "EMPEROR'S CHILDREN model only. The first time the bearer is destroyed, take a Leadership test at the end of the phase: if passed, set it back up near where it was destroyed with D6 wounds remaining.",
+  "Pledge of Dark Glory": "EMPEROR'S CHILDREN model only. While the bearer is leading a unit, add 1 to that unit's Leadership and Objective Control.",
+  "Pledge of Mortal Pain": "EMPEROR'S CHILDREN model only. At the start of your Shooting phase, one visible enemy unit within 12\" must take a Leadership test (subtracting 2 if Battle-shocked); if failed, it suffers 3 mortal wounds.",
+  "Pledge of Unholy Fortune": "EMPEROR'S CHILDREN model only. Once per turn, while the bearer's unit is not Battle-shocked, you can change one Hit roll, Wound roll or saving throw made for it to an unmodified 6.",
+  "Eager to Prove": "EMPEROR'S CHILDREN model only. The bearer's unit can re-roll Charge rolls; while it is the Favoured Champions, add 2\" to its Move.",
+  "Repulsed by Weakness": "EMPEROR'S CHILDREN model only. When an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of the bearer's unit Falls Back, it must make desperate escape tests (subtracting 1 if your unit is the Favoured Champions).",
+  "Proud and Vainglorious": "EMPEROR'S CHILDREN model only. The bearer's unit can re-roll Battle-shock and Leadership tests; while it is the Favoured Champions, add 1 to its Objective Control.",
+  "Slayer of Champions": "EMPEROR'S CHILDREN model only. The bearer's melee weapons have [PRECISION], and its melee attacks against CHARACTER units add 1 to their Strength and Armour Penetration.",
+  "Tears of the Phoenix": "EMPEROR'S CHILDREN model only. The bearer's melee attacks can ignore modifiers to WS, the Hit roll and the Wound roll.",
+  "Exalted Patron": "LORD EXULTANT model only (FLAWLESS BLADES Leader). Add 1\" to the bearer's Move.",
+  "Soulstain Made Manifest": "EMPEROR'S CHILDREN model only. At the start of the Fight phase, one enemy unit within Engagement Range must take a Battle-shock test, subtracting 1.",
+  "Spiritsliver": "EMPEROR'S CHILDREN DAEMON PRINCE model only. Add 1 to the Strength and Attacks of the bearer's melee weapons.",
+  "Cacophonic Accompaniment": "LORD KAKOPHONIST model only. The bearer has Deep Strike, and its unit's ranged attacks have [IGNORES COVER].",
+  "Frenzied Ferocity (Upgrade)": "EMPEROR'S CHILDREN TERMINATOR SQUAD unit only. This unit's attacks have [SUSTAINED HITS 1].",
+  "Euphoric Crown": "LORD EXULTANT model only. Add 1 to the Strength of the bearer's melee attacks.",
+  "Howling Plate": "LORD EXULTANT model only. Improve the Armour Penetration of the bearer's unit's ranged attacks by 1.",
+  "Eager Patrons (Upgrade)": "FLAWLESS BLADES unit only. Add 2\" to this unit's Move.",
+  "Beguiling Grotesquerie (Upgrade)": "FLAWLESS BLADES unit only. Enemy units cannot target this unit with snap shooting attacks."
+ },
+ "detachments": {
+  "emperors-children.mercurial-host": {
+   "Quicksilver Grace": "EMPEROR'S CHILDREN units from your army can re-roll Advance rolls."
+  },
+  "emperors-children.peerless-bladesmen": {
+   "Exquisite Swordsmanship": "When a unit that made a Charge move this turn is selected to fight, its melee weapons gain your choice of [LETHAL HITS] or [SUSTAINED HITS 1] until the end of the phase."
+  },
+  "emperors-children.rapid-evisceration": {
+   "Mechanised Murder": "Attacks made by TRANSPORT models, and by models that disembarked from a TRANSPORT this turn, can re-roll Hit rolls of 1 and Wound rolls of 1."
+  },
+  "emperors-children.carnival-of-excess": {
+   "Daemonic Empowerment": "EMPEROR'S CHILDREN and LEGIONS OF EXCESS units within 6\" of each other are Empowered: their weapons have [SUSTAINED HITS 1], or score a Critical Hit on an unmodified 5+ if they already have it."
+  },
+  "emperors-children.coterie-of-the-conceited": {
+   "Pledges to the Dark Prince": "At the start of each battle round, if your Warlord is on the battlefield, pledge a number of enemy units to destroy that round. If you meet it, gain that many Pact points; otherwise your Warlord suffers D3 mortal wounds. Cumulative bonuses for EMPEROR'S CHILDREN units: 1+ re-roll Hit rolls of 1; 3+ re-roll Wound rolls of 1; 5+ melee weapons have [LETHAL HITS] and [SUSTAINED HITS 1]; 7+ Critical Hits on an unmodified 5+."
+  },
+  "emperors-children.slaaneshs-chosen": {
+   "Internal Rivalries": "CHARACTER units ignore modifiers to their Move, Advance and Charge rolls. Your Warlord's unit starts as the Favoured Champions; when another CHARACTER unit destroys an enemy unit it becomes the Favoured Champions. The Favoured Champions can re-roll Wound rolls of 1."
+  },
+  "emperors-children.court-of-the-phoenician": {
+   "Sensational Performance": "When a unit that made a Charge move this turn is selected to fight, add 1 to the Strength and Armour Penetration of its melee weapons until the end of the phase.",
+   "Master of the Pageant": "Once per battle round, Sinuous Breach or Prideful Superiority costs 1CP less when used on a FULGRIM unit."
+  },
+  "emperors-children.elegant-brutes": {
+   "Eager to Kill": "Friendly EMPEROR'S CHILDREN TERMINATOR units add 1 to their Charge rolls in the turn they are set up."
+  },
+  "emperors-children.frenzied-host": {
+   "Frantic Focus": "When a friendly BATTLELINE unit is selected to Advance or Fall Back, its BATTLELINE models' weapons have [SUSTAINED HITS 1] until the end of the turn."
+  },
+  "emperors-children.spectacle-of-slaughter": {
+   "Entitled to Victory": "Friendly FLAWLESS BLADES units have Fights First."
+  }
+ },
+ "stratagems": {
+  "violent-excess-mercurial-host-emperors-children": "Your Fight phase. Target one EMPEROR'S CHILDREN unit that has not fought: its melee weapons have [SUSTAINED HITS 1] until the end of the phase.",
+  "combat-stimms-mercurial-host-emperors-children": "2CP. Fight phase, after an enemy unit selects an EMPEROR'S CHILDREN INFANTRY unit as a target. Subtract 1 from the Wound roll of attacks against it.",
+  "honour-the-prince-mercurial-host-emperors-children": "Your Movement phase. Target one EMPEROR'S CHILDREN INFANTRY unit that has not moved: when it Advances, add 6\" to its Move instead of rolling.",
+  "dark-vigour-mercurial-host-emperors-children": "Your opponent's Movement phase, after an enemy unit ends a move within 8\" of an EMPEROR'S CHILDREN unit (excluding BEASTS and VEHICLES). Your unit can make a Normal move of up to 6\".",
+  "capricious-reactions-mercurial-host-emperors-children": "Your opponent's Shooting phase, after an enemy unit selects an EMPEROR'S CHILDREN unit as a target. Subtract 1 from the Hit roll of attacks against it.",
+  "cruel-raiders-mercurial-host-emperors-children": "End of your opponent's Fight phase. Target one EMPEROR'S CHILDREN unit wholly within 9\" of a battlefield edge and more than 3\" from enemy units: place it into Strategic Reserves.",
+  "deft-parry-peerless-bladesmen-emperors-children": "Fight phase, after an enemy unit selects an EMPEROR'S CHILDREN unit as a target. Subtract 1 from the Hit roll of attacks against it.",
+  "death-ecstasy-peerless-bladesmen-emperors-children": "2CP. Fight phase, after an enemy unit selects an EMPEROR'S CHILDREN unit as a target. Destroyed models that have not fought are not removed until they have fought.",
+  "incessant-violence-peerless-bladesmen-emperors-children": "Fight phase, just before an EMPEROR'S CHILDREN unit consolidates. It can consolidate up to 6\" if it ends within Engagement Range.",
+  "cruel-bladesman-peerless-bladesmen-emperors-children": "Fight phase. Target one EMPEROR'S CHILDREN unit that made a Charge move this turn and has not fought: improve the Armour Penetration of its melee weapons by 1.",
+  "terrifying-spectacle-peerless-bladesmen-emperors-children": "Your opponent's Command phase. Target one EMPEROR'S CHILDREN unit that charged last turn and destroyed a unit in the last Fight phase: enemy units within 6\" must take a Battle-shock test (subtracting 1 if Below Half-strength).",
+  "cut-down-the-weak-peerless-bladesmen-emperors-children": "2CP. Your opponent's Movement phase, after an enemy unit Falls Back. One EMPEROR'S CHILDREN unit within 6\" of it can declare a charge against it (no Charge bonus).",
+  "on-to-the-next-rapid-evisceration-emperors-children": "End of the Fight phase. Target one EMPEROR'S CHILDREN unit that destroyed an enemy unit: it can embark in a friendly TRANSPORT within 6\".",
+  "advance-and-claim-rapid-evisceration-emperors-children": "Your Command phase. Target one TRANSPORT with a non-Battle-shocked TORMENTORS unit embarked: an objective marker it is within range of becomes yours until your opponent's Level of Control over it is greater at the end of a phase.",
+  "dynamic-breakthrough-rapid-evisceration-emperors-children": "Your Movement phase. Target one EMPEROR'S CHILDREN VEHICLE unit that has not moved: it can move through enemy units (excluding MONSTERS and VEHICLES), cannot end within Engagement Range, and automatically passes desperate escape tests.",
+  "ceaseless-onslaught-rapid-evisceration-emperors-children": "Your Charge phase. Target one unit that disembarked from a TRANSPORT that made a Normal move: it counts as having made an assault disembark move.",
+  "reactive-disembarkation-rapid-evisceration-emperors-children": "Your opponent's Shooting phase, after an enemy unit selects a TRANSPORT as a target. One unit embarked in it can disembark within 6\" of it, not within Engagement Range.",
+  "outflanking-strike-rapid-evisceration-emperors-children": "End of your opponent's Fight phase. Target one TRANSPORT (or up to two DEDICATED TRANSPORTS) within 9\" of a battlefield edge: place it into Strategic Reserves.",
+  "sustained-by-agony-carnival-of-excess-emperors-children": "Fight phase, after an EMPEROR'S CHILDREN unit destroys an enemy unit. One LEGIONS OF EXCESS unit within 6\" regains up to 3 lost wounds, or a DAEMONETTES unit returns D3+3 destroyed models.",
+  "ecstatic-slaughter-carnival-of-excess-emperors-children": "Fight phase, after a LEGIONS OF EXCESS unit destroys an enemy unit. One EMPEROR'S CHILDREN unit within 6\" not within Engagement Range can declare a charge (it cannot fight again if it already fought).",
+  "violent-crescendo-carnival-of-excess-emperors-children": "2CP. Fight phase. Target one SLAANESH BEASTS, INFANTRY or MOUNTED unit that has not fought: it can pile in and consolidate up to 6\", without needing to end closer to the closest enemy model.",
+  "sycophantic-surge-carnival-of-excess-emperors-children": "Your Charge phase. Target one LEGIONS OF EXCESS unit: it can declare a charge after Advancing or Falling Back if its target is within Engagement Range of an EMPEROR'S CHILDREN unit.",
+  "uncanny-reactions-carnival-of-excess-emperors-children": "Your opponent's Shooting phase, after an enemy unit selects a SLAANESH unit as a target. Subtract 1 from the Hit roll of attacks against it.",
+  "dark-apparitions-carnival-of-excess-emperors-children": "2CP. End of your opponent's Fight phase. Target one DAEMONETTES unit not within Engagement Range: place it into Strategic Reserves; it can return using Deep Strike more than 6\" from enemy units if within 8\" of a friendly EMPEROR'S CHILDREN unit.",
+  "protection-of-the-dark-prince-coterie-of-the-conceited-emperors-children": "Any phase, after a mortal wound or attack is allocated to an EMPEROR'S CHILDREN unit. It has Feel No Pain 6+ (4+ against mortal wounds) until the end of the phase.",
+  "unshakeable-opponents-coterie-of-the-conceited-emperors-children": "Your Command phase. Target one EMPEROR'S CHILDREN unit: until the end of the turn, its attacks can ignore modifiers to WS, BS, the Hit roll and the Wound roll.",
+  "embrace-the-pain-coterie-of-the-conceited-emperors-children": "Start of the Fight phase. Target one EMPEROR'S CHILDREN INFANTRY unit: enemy units within Engagement Range of it must target it.",
+  "martial-perfection-coterie-of-the-conceited-emperors-children": "Fight phase. Target one EMPEROR'S CHILDREN unit that has not fought: its attacks can re-roll the Hit roll.",
+  "unbound-arrogance-coterie-of-the-conceited-emperors-children": "Your Shooting or Fight phase, after an EMPEROR'S CHILDREN unit destroys an enemy unit. Increase your pledge by 1. Once per battle round.",
+  "armour-of-abhorrence-coterie-of-the-conceited-emperors-children": "Your opponent's Shooting or Fight phase, after an enemy unit selects an EMPEROR'S CHILDREN unit as a target. Until it has attacked, worsen the Armour Penetration of its attacks by 1.",
+  "devoted-duellists-slaaneshs-chosen-emperors-children": "Fight phase. Target one CHARACTER unit that has not fought: pick one enemy unit; its melee weapons have [SUSTAINED HITS 1] against it.",
+  "beautiful-death-slaaneshs-chosen-emperors-children": "Fight phase, after an enemy unit selects a CHARACTER unit as a target. Each time a model in it that has not fought is destroyed, roll one D6 (add 1 if Favoured Champions): on a 4+ it is not removed until it has fought.",
+  "heightened-jealousy-slaaneshs-chosen-emperors-children": "After a CHARACTER unit becomes the Favoured Champions, or the Favoured Champions destroy a unit. Attacks by other CHARACTER units add 1 to their Strength until the end of the phase.",
+  "diabolic-majesty-slaaneshs-chosen-emperors-children": "After a CHARACTER unit becomes the Favoured Champions. Enemy units within 6\" of it must take a Battle-shock test, subtracting 1. Once per battle round.",
+  "refusal-to-be-outdone-slaaneshs-chosen-emperors-children": "Your Charge phase. Target one CHARACTER unit within 12\" of an enemy unit that is within Engagement Range of friendly units: it can re-roll its Charge roll, but must end within Engagement Range of those enemies.",
+  "vengeful-surge-slaaneshs-chosen-emperors-children": "Your opponent's Shooting phase, after an enemy unit has shot a CHARACTER unit not within Engagement Range. That unit can make a surge move of up to D6\" (re-rollable if it is not the Favoured Champions).",
+  "contemptuous-disregard-court-of-the-phoenician-emperors-children": "Your opponent's Shooting or Fight phase, after an enemy unit selects an EMPEROR'S CHILDREN unit as a target. Subtract 1 from the Wound roll of attacks against it whose Strength is greater than its Toughness.",
+  "prideful-superiority-court-of-the-phoenician-emperors-children": "2CP. Fight phase. Target one EMPEROR'S CHILDREN unit that has not fought: its attacks against CHARACTER units can re-roll the Hit roll and the Wound roll.",
+  "sinuous-breach-court-of-the-phoenician-emperors-children": "Your Movement or Charge phase. Target one DAEMON unit that has not moved or charged: its Normal, Advance and Charge moves can pass horizontally through terrain.",
+  "close-quarters-excruciation-court-of-the-phoenician-emperors-children": "Your Shooting phase. Target one EMPEROR'S CHILDREN unit that has not shot: its attacks against units within 12\" add 1 to their Strength and Armour Penetration.",
+  "euphoric-inspiration-court-of-the-phoenician-emperors-children": "Your Charge phase. Target one DAEMON unit: friendly EMPEROR'S CHILDREN units within 6\" of it can re-roll Charge rolls.",
+  "catalytic-stimulus-court-of-the-phoenician-emperors-children": "Your opponent's Shooting phase, after an enemy unit has shot and an EMPEROR'S CHILDREN unit lost wounds. That unit can make a surge move of up to D6\".",
+  "delight-in-agony-elegant-brutes-emperors-children": "Your opponent's Shooting or Fight phase, when a TERMINATOR unit is selected as a target. Subtract 1 from the Wound roll of attacks against it whose Strength is greater than its Toughness.",
+  "psychedelic-soulflame-elegant-brutes-emperors-children": "Your Shooting or Fight phase, when a TERMINATOR unit is selected to attack. Add 2 to the Strength of its attacks.",
+  "warp-plunge-elegant-brutes-emperors-children": "End of your opponent's Fight phase. Target one TERMINATOR unit not within Engagement Range: place it into Strategic Reserves.",
+  "possessive-mania-frenzied-host-emperors-children": "Your opponent's Shooting or Fight phase, when an enemy unit selects a BATTLELINE unit within range of an objective marker as a target. Until it has attacked, worsen the Armour Penetration of its attacks by 1.",
+  "agonised-cacophony-frenzied-host-emperors-children": "Start of your Shooting phase. Target one BATTLELINE unit: pick one visible enemy unit within 12\"; add 6\" to its detection range.",
+  "absolute-sensory-overload-frenzied-host-emperors-children": "Your Shooting phase, when a BATTLELINE unit is selected to shoot. Its ranged attacks do not stop it from being hidden.",
+  "honour-is-for-fools-spectacle-of-slaughter-emperors-children": "Fight phase, when a FLAWLESS BLADES unit is selected to fight. Its melee attacks have [PRECISION].",
+  "single-minded-strike-spectacle-of-slaughter-emperors-children": "Your Charge phase, when a FLAWLESS BLADES unit makes a Charge move. It can move through models (excluding MONSTERS and VEHICLES).",
+  "intoxicated-by-triumph-spectacle-of-slaughter-emperors-children": "Your opponent's Movement phase, after an enemy unit within Engagement Range of a FLAWLESS BLADES unit Falls Back. If your unit is no longer within Engagement Range, it can make a Normal move of up to D3+3\"."
+ },
+ "units": {
+  "lucius-the-eternal": {
+   "A Challenge Worthy of Skill": "This model's attacks against CHARACTER, MONSTER or WALKER units can re-roll the Hit roll and the Wound roll.",
+   "Duellist's Hubris": "At the start of the Fight phase, if this model is not leading a unit, it has Fights First until the end of the phase."
+  },
+  "fulgrim": {
+   "Beguiling Form": "Subtract 1 from the Hit roll of attacks that target this model.",
+   "Daemonic Speed": "This model has Fights First.",
+   "Enthralling Hypnosis (Aura)": "Enemy units within 6\" of this model that are selected to Fall Back must take a Leadership test; if failed, they must Remain Stationary instead.",
+   "Daemonic Poisons": "After this model has shot or fought, one enemy unit hit is poisoned for the rest of the battle; at the start of each Command phase, roll one D6 for each poison on each poisoned unit: on a 4+ it suffers D3 mortal wounds.",
+   "Daemon Primarch of Slaanesh": "At the start of your opponent's Command phase, pick one Daemon Primarch ability; this model has it until your opponent's next Command phase.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord."
+  },
+  "shalaxi-helbane": {
+   "No Prey Can Evade": "This model can re-roll Advance and Charge rolls.",
+   "Monarch of the Hunt": "At the start of the first battle round, pick one enemy unit as its quarry: this model's melee attacks against it can re-roll the Hit roll and the Wound roll. When the quarry is destroyed, pick a new one."
+  },
+  "lord-exultant": {
+   "Perfectionists": "While this model is leading a unit, that unit's weapons have [LETHAL HITS].",
+   "Euphoric Strikes": "Once per battle, at the start of the Fight phase, add 3 to the Attacks and improve the Armour Penetration by 1 of this model's melee weapons until the end of the phase.",
+   "Lord of the Host": "If this model is attached to an EMPEROR'S CHILDREN BATTLELINE unit in the Declare Battle Formations step, it has Infiltrators and Scouts 6\"."
+  },
+  "lord-kakophonist": {
+   "Obsessive Annunciation": "While this model is leading a unit, that unit's ranged weapons have [SUSTAINED HITS 1].",
+   "Doom Siren": "After this model's unit has shot, pick one enemy INFANTRY unit hit and roll three D6: each 4+ inflicts 1 mortal wound; if any are inflicted, that unit must take a Battle-shock test."
+  },
+  "sorcerer": {
+   "Warped Interference (Psychic)": "While this model is leading a unit, models in that unit have the Benefit of Cover against ranged attacks.",
+   "Wracking Agonies (Psychic)": "After this model shoots with Agonising Energies, pick one INFANTRY unit hit: until your next turn, subtract 2\" from its Move and 2 from its Charge rolls."
+  },
+  "daemon-prince-of-slaanesh": {
+   "Lord of Excess": "While this model is within 3\" of a friendly SLAANESH INFANTRY unit, it has Lone Operative.",
+   "Excessive Vigour (Aura)": "Friendly SLAANESH units within 6\" that made a Charge move this turn improve the Armour Penetration of their melee weapons by 1.",
+   "Ecstatic Death": "If this model is destroyed by a melee attack before it has fought this phase, roll one D6: on a 2+ it is not removed until it has fought."
+  },
+  "keeper-of-secrets": {
+   "Daemon Lord of Slaanesh (Aura)": "Friendly LEGIONS OF EXCESS units within 6\" of this model improve the Armour Penetration of their melee weapons by 1.",
+   "Mesmerising Form": "Subtract 1 from the Hit roll of attacks that target this model.",
+   "Shining Aegis": "The bearer has a Save characteristic of 3+.",
+   "Daemon Lord of Slaanesh": "Friendly LEGIONS OF EXCESS units within 6\" of this model improve the Armour Penetration of their melee weapons by 1."
+  },
+  "daemonettes": {
+   "Horrifying Beauty": "At the start of the Fight phase, each enemy unit within Engagement Range of this unit must take a Battle-shock test, subtracting 1 if it is Below Half-strength.",
+   "Daemonic Icon": "Models in the bearer's unit have Leadership 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "infractors": {
+   "Excessive Assault": "This unit's melee attacks can re-roll Wound rolls of 1; against units within range of an objective marker, they can re-roll the Wound roll instead.",
+   "Icon of Excess": "At the end of your Shooting or Fight phase, if the bearer's unit destroyed an enemy unit, it takes a Leadership test: if passed, you gain 1CP."
+  },
+  "tormentors": {
+   "Objective Defiled": "At the end of your Command phase, an objective marker this unit is within range of remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+   "Icon of Excess": "At the end of your Shooting or Fight phase, if the bearer's unit destroyed an enemy unit, it takes a Leadership test: if passed, you gain 1CP."
+  },
+  "chaos-rhino": {
+   "Assault Vehicle": "Units can disembark from this model after it Advanced, making a shock disembark move."
+  },
+  "chaos-spawn": {
+   "Scuttling Horrors": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and it is not within Engagement Range, it can make a Normal move of up to 6\"."
+  },
+  "fiends": {
+   "Soporific Musk": "When an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of this unit Falls Back, its models must take desperate escape tests, subtracting 1 if Battle-shocked."
+  },
+  "chaos-terminators": {
+   "Lethal Obsession": "After this unit has shot, pick one enemy unit hit: until the end of the turn, this unit can re-roll Charge rolls against it, but must end that charge within Engagement Range of it."
+  },
+  "flawless-blades": {
+   "Daemonic Patrons": "When this unit is selected to fight, it can invoke its patrons: until the end of the phase, unmodified Wound rolls of 3+ are Critical Wounds; if no enemy models are destroyed by its attacks that phase, one model in this unit is destroyed at the end of the phase."
+  },
+  "noise-marines": {
+   "Terrifying Crescendo": "After this unit has shot, pick one enemy unit hit: until your next Shooting phase, it subtracts 1 from Battle-shock and Leadership tests."
+  },
+  "seekers": {
+   "Unholy Speed": "This unit can re-roll Advance and Charge rolls.",
+   "Daemonic Icon": "Models in the bearer's unit have Leadership 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "chaos-land-raider": {
+   "Assault Ramp": "Units that disembark from this model after it made a Normal move can make an assault disembark move."
+  },
+  "heldrake": {
+   "Airborne Predator": "After this model makes a Normal move, pick one enemy unit it moved over and roll two D6 (add 1 to each if it has FLY): each 4+ inflicts D3 mortal wounds."
+  },
+  "defiler": {
+   "Scuttling Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain, and within Engagement Range but cannot end there; it automatically passes desperate escape tests.",
+   "Revel in Desecration": "This model's attacks against enemy units that are not Below Half-strength add 1 to the Hit roll."
+  },
+  "maulerfiend": {
+   "Glutton for Punishment": "While this model is below its Starting Strength, add 1 to its Hit rolls; while Below Half-strength, also add 1 to its Wound rolls."
+  },
+  "daemon-prince-of-slaanesh-with-wings": {
+   "Daemonic Destruction": "After this model ends a Charge move, pick one enemy unit within Engagement Range and roll one D6 per wound it has remaining: each 4+ inflicts 1 mortal wound (max 6).",
+   "Stimulated by Pain": "Subtract 1 from the Damage of attacks allocated to this model."
+  }
+ }
+}

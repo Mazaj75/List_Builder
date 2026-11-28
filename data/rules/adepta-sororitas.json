@@ -1,0 +1,386 @@
+{
+ "modifiers": [
+  {
+   "rule": "Fury of the Righteous",
+   "from": [
+    "palatine"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "lethal hits"
+   ],
+   "meleeKeywords": [
+    "lethal hits"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Ministorum Sermon",
+   "from": [
+    "sanctifiers"
+   ],
+   "keywords": [
+    "MINISTORUM PRIEST"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Stanchion of Holy Martyrs",
+   "from": [
+    "imagifier"
+   ],
+   "when": "leading",
+   "set": {
+    "Sv": "2+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Stanchion of Holy Martyrs",
+   "from": [
+    "imagifier"
+   ],
+   "when": "leading",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Unflinching Determination",
+   "from": [
+    "dogmata"
+   ],
+   "when": "leading",
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Medicus Ministorum",
+   "from": [
+    "hospitaller"
+   ],
+   "when": "leading",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Anchorite Sarcophagus",
+   "from": [
+    "mortifiers"
+   ],
+   "gear": "Anchorite Sarcophagus",
+   "target": "self",
+   "set": {
+    "M": "7\""
+   },
+   "auto": true
+  },
+  {
+   "rule": "Anchorite Sarcophagus",
+   "from": [
+    "mortifiers"
+   ],
+   "gear": "Anchorite Sarcophagus",
+   "target": "self",
+   "set": {
+    "Sv": "3+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Fervent Purgation",
+   "detachment": "bringers-of-flame",
+   "keywords": [
+    "ADEPTA SORORITAS"
+   ],
+   "rangedKeywords": [
+    "assault"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Refrain of Enduring Faith",
+   "enhancement": "refrain-of-enduring-faith-penitent-host-adepta-sororitas",
+   "when": "leading",
+   "set": {
+    "InvSv": "5+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Iron Surplice of Saint Istalela",
+   "enhancement": "iron-surplice-of-saint-istalela-bringers-of-flame-adepta-sororitas",
+   "target": "self",
+   "set": {
+    "Sv": "2+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Iron Surplice of Saint Istalela",
+   "enhancement": "iron-surplice-of-saint-istalela-bringers-of-flame-adepta-sororitas",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Writ of Compunction (Upgrade)",
+   "enhancement": "writ-of-compunction-upgrade-sacred-champions-adepta-sororitas",
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Perfervid Haste",
+   "enhancement": "perfervid-haste-sacred-champions-adepta-sororitas",
+   "models": {
+    "M": 1
+   },
+   "auto": true
+  }
+ ],
+ "army": {
+  "Acts of Faith": "Units with this ability can perform one Act of Faith per phase using Miracle dice. You gain 1 Miracle die at the start of each turn and each time an ADEPTA SORORITAS unit from your army is destroyed; roll it and keep its value (it cannot be changed or re-rolled unless a rule says so). Before an Advance, Battle-shock, Charge, Damage, Hit, saving or Wound roll, an eligible unit can replace one die of that roll with a Miracle die from your pool, which is then discarded (only one die per roll, even for multi-dice rolls). A substituted die that is later re-rolled does not return the Miracle die."
+ },
+ "abilities": {
+  "Saintly Example": "ADEPTA SORORITAS model only. When the bearer is destroyed, you gain D3 additional Miracle dice.",
+  "Through Suffering, Strength": "ADEPTA SORORITAS model only. Add 1 to the Attacks, Strength and Damage of the bearer's melee weapons (2 instead while it has lost wounds).",
+  "Chaplet of Sacrifice": "ADEPTA SORORITAS model only. At the end of your Command phase, if the bearer is on the battlefield, re-roll one Miracle die in your pool (up to 3 while its unit is below Starting Strength).",
+  "Mantle of Ophelia": "CANONESS or PALATINE model only. Change the Damage of attacks allocated to the bearer to 1.",
+  "Psalm of Righteous Judgement": "ADEPTA SORORITAS model only. While the bearer is on the battlefield, each time a PENITENT unit from your army destroys an enemy unit, discard 1 Miracle die and gain 1 Miracle die showing a 6.",
+  "Verse of Holy Piety": "PENITENT model only. Once per battle, at the start of a battle round, pick one Vow of Atonement: it is active for the bearer's unit until the next battle round, as well as your army's Vow, even if already used.",
+  "Refrain of Enduring Faith": "PENITENT model only. While the bearer is leading a unit, models in that unit have a 5+ invulnerable save.",
+  "Catechism of Divine Penitence": "CANONESS, PALATINE or MINISTORUM PRIEST model only. The bearer gains the PENITENT keyword (and can lead a REPENTIA SQUAD).",
+  "Righteous Rage": "ADEPTA SORORITAS model only. When the bearer is selected to fight, you can discard up to 3 Miracle dice: for each, add 1 to the Attacks and Strength of its melee weapons until the end of the phase.",
+  "Manual of Saint Griselda": "ADEPTA SORORITAS model only. At the start of your Command phase, you can discard up to 2 Miracle dice and gain 1 Miracle die showing their total (max 6).",
+  "Fire and Fury": "ADEPTA SORORITAS model only. While the bearer is leading a unit, add 1 to the Attacks of [TORRENT] weapons in that unit, and its other ranged weapons have [SUSTAINED HITS 1].",
+  "Iron Surplice of Saint Istalela": "CANONESS or PALATINE model only. The bearer has a Save of 2+ and Feel No Pain 5+.",
+  "Litanies of Faith": "CANONESS or PALATINE model only. At the start of your Command phase, if the bearer is on the battlefield, take a Leadership test for it: if passed, gain 1 Miracle die.",
+  "Blade of Saint Ellynor": "ADEPTA SORORITAS model only. Add 1 to the Strength and Armour Penetration of the bearer's melee weapons and they have [PRECISION]; each time its attacks destroy enemy models when it fights, gain 1 Miracle die.",
+  "Divine Aspect": "ADEPTA SORORITAS model only. In your Movement phase, pick one enemy unit within 12\": it takes a Battle-shock test; if failed, gain 1 Miracle die.",
+  "Triptych of the Macharian Crusade": "ADEPTA SORORITAS model only. When the bearer's unit substitutes a saving throw with a Miracle die, that save is passed whatever the value.",
+  "Triptych of Judgement": "ADEPTA SORORITAS model only. Models in the bearer's unit can ignore any or all modifiers to their BS or WS and to the Hit roll.",
+  "Mark of Devotion": "ADEPTA SORORITAS model only. Add 1 to the Attacks of the bearer's melee weapons (2 Attacks and 1 Damage instead while its unit is Righteous).",
+  "Eyes of the Oracle": "ADEPTA SORORITAS model only. The bearer's weapons have [PRECISION]; each time its unit destroys an enemy CHARACTER model, gain 1CP.",
+  "Sanctified Amulet": "ADEPTA SORORITAS model only. Enemy units set up from Reserves cannot be placed within 12\" of the bearer.",
+  "Clarion of Urgency": "CANONESS WITH JUMP PACK model only. At the end of your opponent's Fight phase, if the bearer's unit is not within Engagement Range, you can place it into Strategic Reserves.",
+  "Symphonic Payload (Upgrade)": "EXORCIST unit only. You can re-roll rolls to determine this unit's weapons' Attacks.",
+  "Writ of Compunction (Upgrade)": "CELESTIAN SACRESANTS unit only. Add 1 to the Objective Control of models in this unit.",
+  "Perfervid Haste": "ADEPTA SORORITAS model only. Add 1\" to the Move of the bearer's unit.",
+  "Hagiomnifex (Upgrade)": "ADEPTA SORORITAS CHARACTER model only (excluding PENITENT). Once per turn, at the start of a phase, pick one for the bearer's unit: Rite of Revelation (add 6\" to enemy detection range while it shoots), Sermon of Intolerance (it automatically passes Battle-shock tests), Catechism of Raging Fervour (add 1\" to Move), Psalm of Righteous Smiting (add 1 to the Strength of its attacks) or Chorus of Repudiation (subtract 1 from the Wound roll of attacks whose Strength exceeds its Toughness)."
+ },
+ "detachments": {
+  "adepta-sororitas.hallowed-martyrs": {
+   "The Blood of Martyrs": "ADEPTA SORORITAS models add 1 to the Hit roll while their unit is below Starting Strength, and also add 1 to the Wound roll while their unit is Below Half-strength."
+  },
+  "adepta-sororitas.penitent-host": {
+   "Desperate For Redemption": "At the start of your Command phase, pick one Vow of Atonement for your army until your next Command phase (each once per battle): Path of the Penitent (add 3\" to the Move of PENITENT models); Absolution in Battle (units that charged this turn add 1 to the Attacks and Strength of PENITENT models' melee weapons when they fight); Death Before Disgrace (a PENITENT model destroyed in melee before it has fought rolls one D6: on a 2+ it fights after the attacker, then is removed)."
+  },
+  "adepta-sororitas.bringers-of-flame": {
+   "Fervent Purgation": "Ranged weapons of ADEPTA SORORITAS models have [ASSAULT], and add 1 to the Strength of their attacks against units within 6\"."
+  },
+  "adepta-sororitas.army-of-faith": {
+   "Sacred Rites": "ADEPTA SORORITAS units can perform up to two Acts of Faith per phase instead of one."
+  },
+  "adepta-sororitas.champions-of-faith": {
+   "Righteous Purpose": "In your Command phase, up to 3 ADEPTA SORORITAS units (including embarked ones) become Righteous until your next Command phase: add 1\" to their Move and 1 to their Leadership, and BATTLE SISTERS SQUAD, CELESTIAN INSIDIANTS, CELESTIAN SACRESANTS and PARAGON WARSUITS models improve their WS and BS by 1. CELESTIAN SACRESANTS units that are not Battle-shocked add 1 to their models' Objective Control."
+  },
+  "adepta-sororitas.chorus-of-condemnation": {
+   "Angelic Judgement": "Friendly ADEPTA SORORITAS INFANTRY FLY units have Condemnatory Psalms: in your Shooting phase, the unit can condemn one visible enemy unit within 12\", adding 3\" to its detection range."
+  },
+  "adepta-sororitas.sacred-champions": {
+   "Holy Quest": "Improve the BS and WS of attacks by friendly CELESTIAN units by 1."
+  },
+  "adepta-sororitas.sanctified-orators": {
+   "Hymns of Battle": "Enhancements from this detachment do not count towards your army's Enhancement limit. Add 1 to the Leadership of friendly ADEPTA SORORITAS CHARACTER units."
+  }
+ },
+ "stratagems": {
+  "divine-intervention-hallowed-martyrs-adepta-sororitas": "Any phase, just after an ADEPTA SORORITAS CHARACTER (excluding SAINT CELESTINE) is destroyed. Discard 1-3 Miracle dice: at the end of the phase, set it back up as close as possible to where it was destroyed, not within Engagement Range, with D3 wounds plus 1 per die discarded (once per battle per character).",
+  "suffering-and-sacrifice-hallowed-martyrs-adepta-sororitas": "Start of the Fight phase. Target one ADEPTA SORORITAS INFANTRY or WALKER unit: enemy models within its Engagement Range must target it this phase.",
+  "righteous-vengeance-hallowed-martyrs-adepta-sororitas": "Fight phase. Target one ADEPTA SORORITAS unit that has not fought: it re-rolls melee Hit rolls (and Wound rolls too if Below Half-strength).",
+  "sanctified-immolation-hallowed-martyrs-adepta-sororitas": "Any phase, just after an ADEPTA SORORITAS VEHICLE with Deadly Demise is destroyed. Do not roll: its Deadly Demise mortal wounds are inflicted automatically.",
+  "spirit-of-the-martyr-hallowed-martyrs-adepta-sororitas": "2CP. Fight phase, after an enemy unit selects an ADEPTA SORORITAS unit as a target. Each model destroyed before it has fought this phase fights after the attacking unit, then is removed.",
+  "praise-the-fallen-hallowed-martyrs-adepta-sororitas": "Your opponent's Shooting phase, after an enemy unit has shot. One ADEPTA SORORITAS unit that lost models to those attacks can shoot that enemy unit as if it were your Shooting phase.",
+  "final-redemption-penitent-host-adepta-sororitas": "Any phase, when a PENITENT unit is destroyed within range of an objective marker you control. It stays yours until your opponent's Level of Control is greater at the end of a phase.",
+  "purity-of-suffering-penitent-host-adepta-sororitas": "Your opponent's Shooting or Fight phase, after an enemy unit selects a PENITENT unit as a target. Its PENITENT models have Feel No Pain 4+ until the end of the phase.",
+  "passion-of-the-penitent-penitent-host-adepta-sororitas": "Fight phase. Target one PENITENT unit that has not fought: its melee attacks score a Critical Hit on an unmodified 5+.",
+  "lash-of-guilt-penitent-host-adepta-sororitas": "Your Movement phase, just before a PENITENT unit Advances. It can declare a charge this turn; PENITENT ENGINES do not roll but add 6\" to their Move instead.",
+  "boundless-zeal-penitent-host-adepta-sororitas": "Your Movement phase, after an ADEPTA SORORITAS unit Falls Back. It can shoot or declare a charge this turn (both if PENITENT).",
+  "devout-fanaticism-penitent-host-adepta-sororitas": "Your opponent's Shooting phase, after an enemy unit has shot at a PENITENT unit. That unit can make a surge move of up to D6\".",
+  "shield-of-aversion-bringers-of-flame-adepta-sororitas": "Your opponent's Shooting or Fight phase, after an enemy unit selects an ADEPTA SORORITAS unit as a target. Worsen the Armour Penetration of its attacks by 1 until it has attacked.",
+  "righteous-blows-bringers-of-flame-adepta-sororitas": "Fight phase. Target one ADEPTA SORORITAS unit that has not fought: its melee weapons have [LETHAL HITS]; if it destroys enemy models, one of those units takes a Battle-shock test.",
+  "carry-forth-the-faithful-bringers-of-flame-adepta-sororitas": "Your Movement phase, just before an ADEPTA SORORITAS TRANSPORT Advances. Re-roll its Advance roll; units can still disembark after it Advanced, making a shock disembark move.",
+  "cleansing-flames-bringers-of-flame-adepta-sororitas": "2CP. Your Shooting phase. Target one ADEPTA SORORITAS unit that has not shot: its [TORRENT] weapons have [DEVASTATING WOUNDS] until the end of the phase.",
+  "rites-of-fire-bringers-of-flame-adepta-sororitas": "Your Shooting phase. Target one ADEPTA SORORITAS unit that disembarked this turn and has not shot: add 1 to its ranged Wound rolls against units within 6\" that are within range of an objective marker; if it destroys models, one of those units takes a Battle-shock test.",
+  "blazing-ire-bringers-of-flame-adepta-sororitas": "2CP. Your opponent's Shooting phase, after an enemy unit has shot at an ADEPTA SORORITAS TRANSPORT. One unit embarked within it can disembark and shoot that enemy unit as if it were your turn.",
+  "shield-of-faith-army-of-faith-adepta-sororitas": "Any phase, after an ADEPTA SORORITAS unit suffers a mortal wound. That unit (or a JUMP PACK unit within 3\", which extends it to units within 3\" of it) has Feel No Pain 5+ against mortal wounds until the end of the phase.",
+  "light-of-the-emperor-army-of-faith-adepta-sororitas": "2CP. Command phase. Target one ADEPTA SORORITAS unit: until the end of the turn it can ignore any or all modifiers to its characteristics, its weapons' WS or BS, and any roll or test (except saving throws). A JUMP PACK unit also blesses friendly ADEPTA SORORITAS units within 3\".",
+  "faith-and-fury-army-of-faith-adepta-sororitas": "Fight phase. Target one ADEPTA SORORITAS unit that has not fought: its melee weapons have [LANCE]; if it destroys enemy models, gain 1 Miracle die.",
+  "blinding-radiance-army-of-faith-adepta-sororitas": "Your opponent's Shooting or Fight phase, after an enemy unit selects an ADEPTA SORORITAS INFANTRY unit (or a JUMP PACK unit within 3\" of one) as a target. Subtract 1 from the Hit roll of attacks against it until the end of the phase.",
+  "divine-guidance-army-of-faith-adepta-sororitas": "Your Shooting or Fight phase. Target one ADEPTA SORORITAS unit that has not shot or fought: improve the Armour Penetration of its attacks by 1; if it destroys enemy models, gain 1 Miracle die.",
+  "angelic-descent-army-of-faith-adepta-sororitas": "End of your opponent's Fight phase. Target one ADEPTA SORORITAS JUMP PACK unit not within Engagement Range: place it into Strategic Reserves.",
+  "shield-of-denial-champions-of-faith-adepta-sororitas": "Any phase, after a mortal wound is allocated to an ADEPTA SORORITAS unit. It has Feel No Pain 6+ (5+ if Righteous) against mortal wounds until the end of the phase.",
+  "suffer-not-the-unfaithful-champions-of-faith-adepta-sororitas": "Your Shooting or Fight phase. Target one Righteous ADEPTA SORORITAS unit that has not shot or fought: its weapons have [LETHAL HITS] or [SUSTAINED HITS 1] (your choice) until the end of the phase.",
+  "to-the-heart-of-heresy-champions-of-faith-adepta-sororitas": "Fight phase. Target one ADEPTA SORORITAS unit that has not fought: add 1 to the Strength of its melee weapons (and improve Armour Penetration by 1 if Righteous).",
+  "path-of-the-righteous-champions-of-faith-adepta-sororitas": "Fight phase. Target one ADEPTA SORORITAS unit that has not fought: it can Pile In and Consolidate up to 6\"; if Righteous, it only needs to end as close as possible to the nearest enemy unit.",
+  "bastion-of-faith-champions-of-faith-adepta-sororitas": "Fight phase, after an enemy unit selects a CELESTIAN SACRESANTS unit as a target. Subtract 1 from the Hit roll of attacks against it; if Righteous, also against another non-Battle-shocked CELESTIAN SACRESANTS unit within 6\".",
+  "indefatigable-dedication-champions-of-faith-adepta-sororitas": "Your Movement phase, after an ADEPTA SORORITAS unit Falls Back. It can shoot this turn (and also declare a charge if Righteous).",
+  "inspirational-battle-canticles-chorus-of-condemnation-adepta-sororitas": "Start of the Command phase. Target one ADEPTA SORORITAS INFANTRY FLY unit or EXORCIST unit: one Battle-shocked friendly ADEPTA SORORITAS unit within 6\" is no longer Battle-shocked.",
+  "harmonised-exorcism-chorus-of-condemnation-adepta-sororitas": "Your Shooting phase, when an EXORCIST unit is selected to shoot. Pick one unit visible to and within 9\" of a friendly ADEPTA SORORITAS INFANTRY FLY unit: add 1 to the EXORCIST's ranged Hit rolls against it.",
+  "devastating-reprise-chorus-of-condemnation-adepta-sororitas": "Your Shooting phase, after an EXORCIST unit has shot. Target one ADEPTA SORORITAS INFANTRY FLY unit: pick one enemy unit (excluding MONSTERS and VEHICLES) the EXORCIST hit; your unit's ranged attacks against it have [DEVASTATING WOUNDS].",
+  "sanctified-blows-sacred-champions-adepta-sororitas": "Fight phase, when a CELESTIAN SACRESANTS unit is selected to fight. Add 1 to the Attacks and Strength of its melee attacks.",
+  "faithful-fortitude-sacred-champions-adepta-sororitas": "Any phase, when a CELESTIAN SACRESANTS unit suffers a mortal wound. It has Feel No Pain 5+ against mortal wounds until the end of the phase.",
+  "unflinching-determination-sacred-champions-adepta-sororitas": "Your Movement phase, when a CELESTIAN SACRESANTS unit Advances or Falls Back. Its ranged weapons have [ASSAULT] and it can still shoot and declare a charge this turn."
+ },
+ "units": {
+  "aestred-thurga-and-agathae-dolan": {
+   "Auto-Tapestry of the Emperor's Judgement": "While leading a unit and Aestred Thurga is alive, that unit's weapons have [DEVASTATING WOUNDS].",
+   "Recount the Deeds of the Saints": "While leading a unit and Agathae Dolan is alive, gain 1 Miracle die each time that unit destroys an enemy unit; when Dolan is destroyed, gain D3 Miracle dice."
+  },
+  "daemonifuge": {
+   "Holy Judgement": "At the start of your Shooting phase, one visible enemy unit within 12\" of Ephrael Stern takes a Battle-shock test (subtracting 2 if CHAOS); if failed, it suffers 3 mortal wounds.",
+   "Mysterious Saviours": "You can target this unit with Heroic Intervention for 1CP less, even if it was already used on another unit this phase."
+  },
+  "saint-celestine": {
+   "Healing Tears": "In your Command phase, if Celestine is alive, return 1 destroyed Geminae Superia model to the unit.",
+   "Lifewards": "While one or more Geminae Superia are in the unit, Celestine has Feel No Pain 4+.",
+   "Miraculous Intervention": "The first time Celestine is destroyed, roll one D6 at the end of the phase: on a 2+ set her back up with full wounds as close as possible to where she was destroyed, not within Engagement Range."
+  },
+  "triumph-of-saint-katherine": {
+   "Relics of the Matriarchs": "At the start of each battle round, pick up to two of these auras until the next round, each affecting friendly ADEPTA SORORITAS units within 6\": The Fiery Heart (+2\" Move, +1 to Advance and Charge rolls), Censer of the Sacred Rose (re-roll Battle-shock tests), Simulacrum of the Ebon Chalice (two Acts of Faith per phase), Simulacrum of the Argent Shroud (re-roll ranged Wound rolls of 1), Icon of the Valorous Heart (Feel No Pain 6+), Petals of the Bloody Rose (improve melee Armour Penetration by 1).",
+   "Solemn Procession": "While this model is on the battlefield, the Miracle die you gain at the start of each turn shows a 6 instead of being rolled."
+  },
+  "junith-eruita": {
+   "The Pulpit of Saint Holline's Basilica": "This model has Stealth, and melee attacks against it subtract 1 from the Hit roll.",
+   "Fiery Conviction": "At the start of your Command phase, if this model is on the battlefield, either discard 1 Miracle die to gain 1CP, or take a Leadership test and gain 1CP if it is passed."
+  },
+  "intranzia-fraye": {
+   "Righteous Denunciation": "At the start of the Fight phase, each enemy unit within 6\" takes a Battle-shock test, subtracting 1.",
+   "Judged for Execution": "At the end of your Movement phase, pick one visible enemy unit within 18\": until your next Command phase, friendly ADEPTA SORORITAS attacks against it have [LETHAL HITS]."
+  },
+  "morvenn-vahl": {
+   "Abbess Sanctorum": "While this model is leading a unit, models in that unit can re-roll Hit and Wound rolls.",
+   "Righteous Repugnance": "When this model's unit is selected to shoot or fight, you can discard 1 Miracle die: add 3 to the Attacks of Fidelis and the Lance of Illumination; gain 1 Miracle die for each enemy unit it destroys that phase.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord."
+  },
+  "canoness": {
+   "Sacred Command": "Once per battle round, when this model's unit is targeted with a Stratagem, reduce its cost by 1CP.",
+   "The Emperor's Grace": "Once per battle, at the start of any phase, this model has a 2+ invulnerable save until the end of the phase.",
+   "Null Rod": "Models in the bearer's unit have Feel No Pain 4+ against mortal wounds and Psychic Attacks.",
+   "Rod of Office": "Models in the bearer's unit re-roll Hit rolls of 1."
+  },
+  "canoness-with-jump-pack": {
+   "Sacred Command": "Once per battle round, when this model's unit is targeted with a Stratagem, reduce its cost by 1CP.",
+   "Divine Deliverance": "Once per battle, at the start of the Fight phase, add 3 to the Attacks of this model's melee weapons and they have [DEVASTATING WOUNDS] until the end of the phase."
+  },
+  "dialogus": {
+   "Laud Hailer": "Once per battle, at the start of any phase, one Battle-shocked friendly ADEPTA SORORITAS unit within 12\" is no longer Battle-shocked.",
+   "Stirring Rhetoric": "While this model is leading a unit, when that unit performs an Act of Faith, the Miracle die used counts as a 6."
+  },
+  "dogmata": {
+   "Executioner of Heretics (Aura)": "Worsen the Leadership of enemy units within 6\" by 1.",
+   "Unflinching Determination": "While this model is leading a unit, add 1 to the Objective Control of models in that unit."
+  },
+  "hospitaller": {
+   "Medicus Ministorum": "While this model is leading a unit, models in that unit have Feel No Pain 5+.",
+   "Sacred Healing": "In your Command phase, while leading a unit, return 1 destroyed non-CHARACTER model to it; discard 1 Miracle die to return up to D3+1 instead."
+  },
+  "imagifier": {
+   "Litany of Deeds": "When you gain a Miracle die because a friendly ADEPTA SORORITAS unit within 12\" was destroyed, you can re-roll that die.",
+   "Stanchion of Holy Martyrs": "While this model is leading a unit, models in that unit have a Save of 2+ and a 4+ invulnerable save."
+  },
+  "ministorum-priest": {
+   "Righteous Smiting": "While this model is leading a unit, add 1 to the Wound roll of that unit's melee attacks.",
+   "Zealot": "Once per battle, in the Fight phase, add 3 to the Strength and Attacks of this model's melee weapons until the end of the phase.",
+   "Holy Mission": "If attached to a Dominion Squad when battle formations are declared, this model gains Scouts 6\"; if attached to a Sisters Novitiate Squad, it gains Infiltrators."
+  },
+  "palatine": {
+   "Fury of the Righteous": "While this model is leading a unit, that unit's weapons have [LETHAL HITS].",
+   "Rapturous Blows": "When this model's unit is selected to fight, you can discard 1 Miracle die: each melee wound this model scores also inflicts 1 mortal wound until the end of the phase."
+  },
+  "battle-sisters-squad": {
+   "Cherub": "Once per battle, after this unit performs an Act of Faith, gain 1 Miracle die.",
+   "Defenders of the Faith": "At the end of your Command phase, if this unit is within range of an objective marker you control, it stays yours until your opponent's Level of Control is greater at the end of a phase.",
+   "Simulacrum Imperialis": "At the end of your Command phase, roll one D6 for each objective marker you control that this unit is within range of: on a 4+ gain 1 Miracle die showing that result."
+  },
+  "arco-flagellants": {
+   "Extremis Trigger Word": "When this unit is selected to fight, you can invoke it: its arco-flails have 6 Attacks and [HAZARDOUS] until the end of the phase."
+  },
+  "celestian-insidiants": {
+   "Rituale Nullificatus": "Models in this unit have Feel No Pain 4+ against Psychic Attacks and mortal wounds.",
+   "Virtue of Intolerance": "At the start of the battle, pick one enemy unit as quarry: this unit's attacks against it have [PRECISION] and can re-roll the Hit roll.",
+   "Simulacrum Imperialis": "At the end of your Command phase, roll one D6 for each objective marker you control that this unit is within range of: on a 4+ gain 1 Miracle die showing that result.",
+   "Denuncia Oratory": "When this unit's quarry is destroyed, pick a new enemy unit as its quarry.",
+   "Denuncia oratory": "When this unit's quarry is destroyed, pick a new enemy unit as its quarry."
+  },
+  "celestian-sacresants": {
+   "Sworn Protectors": "While an ADEPTA SORORITAS CHARACTER is leading this unit, subtract 1 from the Wound roll of attacks against it."
+  },
+  "dominion-squad": {
+   "Cherub": "Once per battle, after this unit performs an Act of Faith, gain 1 Miracle die.",
+   "Righteous Awareness": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and it is not within Engagement Range, it can make a Normal move of up to D6\".",
+   "Simulacrum Imperialis": "At the end of your Command phase, roll one D6 for each objective marker you control that this unit is within range of: on a 4+ gain 1 Miracle die showing that result.",
+   "Holy Vanguard": "If a Leader is attached when battle formations are declared and the unit starts embarked in a TRANSPORT, that Leader gains Scouts 6\"."
+  },
+  "repentia-squad": {
+   "Overseer of Redemption": "While a Repentia Superior is in this unit, Sisters Repentia re-roll melee Hit and Wound rolls."
+  },
+  "retributor-squad": {
+   "Cherubs": "Twice per battle, after this unit performs an Act of Faith, gain 1 Miracle die.",
+   "Storm of Retribution": "This unit re-rolls ranged Hit and Wound rolls of 1; against an enemy unit that destroyed an ADEPTA SORORITAS unit this battle, add 1 to the Hit and Wound rolls."
+  },
+  "sanctifiers": {
+   "Ministorum Sermon": "While a MINISTORUM PRIEST is in this unit, its melee weapons have [SUSTAINED HITS 1].",
+   "Cherub": "Once per battle, after this unit performs an Act of Faith, gain 1 Miracle die.",
+   "Salvationist Medikit": "In your Command phase, if the bearer is on the battlefield, return up to D3 destroyed non-CHARACTER models to its unit.",
+   "Simulacrum Imperialis": "At the end of your Command phase, roll one D6 for each objective marker you control that this unit is within range of: on a 4+ gain 1 Miracle die showing that result.",
+   "Attached Unit": "A MINISTORUM PRIEST Leader can be attached to this unit, as it could to other units it is able to lead."
+  },
+  "seraphim-squad": {
+   "Angelic Ascent": "After this unit shoots, if it is not within Engagement Range, it can make a Normal move of up to 6\"; it then cannot declare a charge that turn."
+  },
+  "sisters-novitiate-squad": {
+   "Impetuous Fervour": "This unit re-rolls Hit rolls of 1; against units within range of an objective marker it can re-roll the Hit roll instead.",
+   "Sacred Banner": "You can re-roll Advance and Charge rolls for the bearer's unit.",
+   "Simulacrum Imperialis": "At the end of your Command phase, roll one D6 for each objective marker you control that this unit is within range of: on a 4+ gain 1 Miracle die showing that result."
+  },
+  "zephyrim-squad": {
+   "Embodied Prophecy": "When this unit is selected to fight, its melee weapons have [SUSTAINED HITS 1] or [LETHAL HITS] (your choice) until the end of the phase; both if it charged this turn.",
+   "Sacred Banner": "You can re-roll Advance and Charge rolls for the bearer's unit."
+  },
+  "immolator": {
+   "Purge and Cleanse": "After this model shoots, pick one enemy unit it hit: it cannot have the Benefit of Cover until the end of the phase."
+  },
+  "sororitas-rhino": {
+   "Self Repair": "At the start of your Command phase, this model regains 1 lost wound."
+  },
+  "castigator": {
+   "Rites of Castigation": "After this model shoots, pick one enemy unit it hit: until the end of the turn, friendly ADEPTA SORORITAS ranged attacks against it improve Armour Penetration by 1 (once per turn per enemy unit)."
+  },
+  "exorcist": {
+   "Devastating Refrain": "After this model shoots, each enemy unit hit by its [INDIRECT FIRE] attacks takes a Battle-shock test; Deadly Demise of models destroyed by these attacks triggers on a 5+ instead of a 6."
+  },
+  "mortifiers": {
+   "Anguish of the Unredeemed": "Each time a model in this unit is destroyed by a melee attack before it has fought this phase, roll one D6: on a 2+ it fights after the attacking unit, then is removed.",
+   "Anchorite Sarcophagus": "The bearer has a Move of 7\" and a Save of 3+."
+  },
+  "paragon-warsuits": {
+   "Righteous Paragons": "Add 1 to the Hit and Wound rolls of this unit's attacks against MONSTER or VEHICLE units."
+  },
+  "penitent-engines": {
+   "Endless Suffering": "This unit can declare a charge in a turn in which it Advanced."
+  }
+ }
+}

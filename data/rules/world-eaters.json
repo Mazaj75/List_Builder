@@ -1,0 +1,320 @@
+{
+ "modifiers": [
+  {
+   "rule": "Collar of Khorne",
+   "from": [
+    "flesh-hounds"
+   ],
+   "gear": "Collar of Khorne",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 3+ (Psychic attacks)"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Relentless Rage",
+   "detachment": "berzerker-warband",
+   "keywords": [
+    "WORLD EATERS"
+   ],
+   "melee": {
+    "A": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Berzerker Glaive",
+   "enhancement": "berzerker-glaive-berzerker-warband-world-eaters",
+   "target": "self",
+   "melee": {
+    "A": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Berzerker Glaive",
+   "enhancement": "berzerker-glaive-berzerker-warband-world-eaters",
+   "target": "self",
+   "melee": {
+    "D": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Butcher Lord",
+   "enhancement": "butcher-lord-cult-of-blood-world-eaters",
+   "target": "self",
+   "addRule": [
+    "Infiltrators"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Brazen Form",
+   "enhancement": "brazen-form-cult-of-blood-world-eaters",
+   "target": "self",
+   "models": {
+    "T": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Brazen Form",
+   "enhancement": "brazen-form-cult-of-blood-world-eaters",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Talons of Butchery (Upgrade)",
+   "enhancement": "talons-of-butchery-upgrade-brazen-engines-world-eaters",
+   "rangedKeywords": [
+    "cleave 2"
+   ],
+   "meleeKeywords": [
+    "cleave 2"
+   ],
+   "weaponName": "maulerfiend fists",
+   "auto": true
+  },
+  {
+   "rule": "Sanctified in Slaughter (Upgrade)",
+   "enhancement": "sanctified-in-slaughter-upgrade-butchers-of-khorne-world-eaters",
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Gore-stained Veterans (Upgrade)",
+   "enhancement": "gore-stained-veterans-upgrade-butchers-of-khorne-world-eaters",
+   "melee": {
+    "WS": 1
+   },
+   "auto": true
+  }
+ ],
+ "army": {
+  "Pact of Blood": "Unless a rule says otherwise, you cannot select BLOOD LEGIONS as your Army Faction.",
+  "Blessings of Khorne": "At the start of each battle round, roll eight D6 and use the results to activate up to two Blessings of Khorne (each once per battle round). Active Blessings apply to all units with this ability until the end of the battle round; unused dice are discarded. Unbridled Bloodlust: add 1 to Charge rolls. Rage-Fuelled Invigoration: models can pile in and consolidate up to 6\". Total Carnage: when a model is destroyed by a melee attack before it has fought, roll one D6, and on a 4+ it fights before being removed. Martial Excellence: melee weapons have [SUSTAINED HITS 1]. Warp Blades: melee weapons have [LETHAL HITS]. Decapitating Strikes: melee attacks against INFANTRY units have [DEVASTATING WOUNDS]."
+ },
+ "abilities": {
+  "Berzerker Glaive": "WORLD EATERS model only. Add 1 to the Attacks and Damage of the bearer's melee weapons (excluding [EXTRA ATTACKS] weapons).",
+  "Helm of Brazen Ire": "WORLD EATERS model only. Subtract 1 from the Damage of attacks allocated to the bearer.",
+  "Favoured of Khorne": "WORLD EATERS model only. While the bearer is on the battlefield, you can re-roll up to two dice when making a Blessings of Khorne roll.",
+  "Battle-lust": "WORLD EATERS model only. The bearer's unit can re-roll Charge rolls; while Unbridled Bloodlust is active, it also adds 1 to them.",
+  "Chosen of the Blood God": "WORLD EATERS MONSTER model only. Add 3\" to the range of the bearer's Aura abilities.",
+  "Butcher Lord": "WORLD EATERS INFANTRY model only (GOREMONGERS or JAKHALS Leader). The bearer has Infiltrators.",
+  "Brazen Form": "WORLD EATERS MONSTER model only. Add 1 to the bearer's Toughness, and it has Feel No Pain 5+.",
+  "Strategic Slaughter": "WORLD EATERS model only. After both armies have deployed, redeploy up to three JAKHALS or GOREMONGERS units, placing them into Strategic Reserves if you wish regardless of limits.",
+  "Icon of War": "WORLD EATERS model only. Friendly BLOOD LEGIONS units within 6\" of the bearer have Blessings of Khorne; while Might of Khorne is active, they can also re-roll Battle-shock tests.",
+  "Blood-Forged Armour": "BLOOD LEGIONS or WORLD EATERS model only. The bearer has a Save of 2+; if it is destroyed, you gain 1 Blood Tithe point.",
+  "Disciple of Khorne": "LORD ON JUGGERNAUT model only. The bearer has Deep Strike and the BLOOD LEGIONS keyword instead of WORLD EATERS, and cannot be your Warlord.",
+  "Blade of Endless Bloodshed": "WORLD EATERS model only. Add 1 to the Attacks, Strength and Damage of the bearer's melee weapons; when its unit destroys an enemy unit with melee attacks, you gain 1 Blood Tithe point automatically.",
+  "Malicious Vigour": "SLAUGHTERBOUND model only. When the bearer's unit makes a Brazen Fury move, treat the distance rolled as 6.",
+  "Killing Clarity": "WORLD EATERS DAEMON model only. When the bearer's unit destroys an enemy unit, roll one D6: on a 4+ you gain 1CP.",
+  "Frenzied Focus": "WORLD EATERS DAEMON model only. Attacks made by the bearer's unit score a Critical Hit on an unmodified Hit roll of 5+.",
+  "Violent Demise": "WORLD EATERS DAEMON model only. The bearer has Deadly Demise D3+1, and it inflicts mortal wounds on a 2+ instead of a 6.",
+  "Murderous Onslaught": "WORLD EATERS model only. If the bearer's unit disembarked from a TRANSPORT this turn, enemy units cannot use Fire Overwatch against it until the end of the turn.",
+  "Aggressive Deployment": "WORLD EATERS model only. In the Declare Battle Formations step, if the bearer starts embarked in a DEDICATED TRANSPORT, that TRANSPORT has Scouts 9\".",
+  "Unleash Hell": "WORLD EATERS model only. At the start of your Shooting phase, pick one VEHICLE within 6\" (or the bearer's TRANSPORT): after it has shot, one enemy unit hit is suppressed until your next turn, subtracting 1 from its Hit rolls.",
+  "Infernal Infusion": "WORLD EATERS model only. Once per battle, at the start of the Fight phase, the bearer's unit has Fights First until the end of the phase.",
+  "Talons of Butchery (Upgrade)": "MAULERFIEND unit only. This unit's Maulerfiend fists have [CLEAVE 2].",
+  "Murder-forged Entity (Upgrade)": "WORLD EATERS VEHICLE unit only. This unit gains the DAEMON keyword.",
+  "Sanctified in Slaughter (Upgrade)": "TERMINATOR SQUAD unit only. Add 1 to this unit's Objective Control.",
+  "Gore-stained Veterans (Upgrade)": "TERMINATOR SQUAD unit only. Improve the WS of this unit's melee attacks by 1.",
+  "Archslaughterer": "WORLD EATERS model only. Once per battle, in your Command phase, all Blessings of Khorne are active for the bearer's unit until the start of your next turn.",
+  "Gateways to Glory": "WORLD EATERS DAEMON PRINCE model only. The bearer has MOBILE and adds 1 to its Charge rolls."
+ },
+ "detachments": {
+  "world-eaters.berzerker-warband": {
+   "Relentless Rage": "Add 1 to the Attacks of melee weapons of friendly WORLD EATERS units."
+  },
+  "world-eaters.cult-of-blood": {
+   "Idols of Khorne": "At the start of your Command phase, pick one Idol (each once per battle) until your next Command phase: Infinite Rage (add 1 to the Hit roll and the Wound roll), Burning Wrath (add 1 to Move, Advance and Charge rolls) or Blessed Blood (4+ invulnerable save). It applies to JAKHALS and GOREMONGERS units within 6\" of a friendly WORLD EATERS MONSTER (9\" for TITANIC), and to your TITANIC and MONSTER units. JAKHALS and GOREMONGERS units have BATTLELINE."
+  },
+  "world-eaters.khorne-daemonkin": {
+   "Blood Tithe": "Each time a BLOOD LEGIONS or WORLD EATERS unit destroys an enemy unit, roll one D6: on a 3+ you gain 1 Blood Tithe point. At the start of your Command phase, you can spend points on abilities that last for the battle: Enraged Abjuration (2: Feel No Pain 5+ against psychic attacks and mortal wounds), Daemonic Rage (3: BLOOD LEGIONS melee weapons have [LANCE]), Boon of Blood (4: BLOOD LEGIONS units have a 4+ invulnerable save) and Might of Khorne (5: BLOOD LEGIONS units have Blessings of Khorne). You can include BLOOD LEGIONS units up to 500 (Incursion), 1000 (Strike Force) or 1500 (Onslaught) points; none of them can be your Warlord."
+  },
+  "world-eaters.possessed-slaughterband": {
+   "Brazen Fury": "In your opponent's Shooting phase, after an enemy unit has shot, if a model in a friendly WORLD EATERS POSSESSED unit was destroyed by those attacks, that unit can make a surge move of up to D6\" (a Brazen Fury move)."
+  },
+  "world-eaters.goretrack-onslaught": {
+   "Rush to the Fray": "When a WORLD EATERS unit disembarks from a TRANSPORT, until the end of the turn add 1 to its Charge rolls and its melee weapons have [LANCE]."
+  },
+  "world-eaters.brazen-engines": {
+   "Rampaging Terrors": "Friendly DAEMON VEHICLE units have Terror of Khorne: at the start of the Fight phase, pick one enemy unit within Engagement Range of it; that unit must take a Battle-shock test, subtracting 1 (each enemy unit once per phase)."
+  },
+  "world-eaters.butchers-of-khorne": {
+   "Adamantine Avalanche": "At the start of the Fight phase, if a friendly TERMINATOR SQUAD is within Engagement Range, make a Blessings of Khorne roll and activate one Blessing; it applies to friendly TERMINATOR SQUAD units until the end of the phase."
+  },
+  "world-eaters.vessels-of-wrath": {
+   "Wrath of Khorne": "When a friendly WORLD EATERS CHARACTER unit (excluding EPIC HEROES) is selected to fight, its CHARACTER models' melee attacks gain your choice of [CLEAVE 1] or +1 Armour Penetration."
+  }
+ },
+ "stratagems": {
+  "blood-offering-berzerker-warband-world-eaters": "Any phase, just after a WORLD EATERS unit within range of objective markers you controlled at the end of the previous phase is destroyed. One of those objective markers remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+  "hack-and-slash-berzerker-warband-world-eaters": "Fight phase. Target one WORLD EATERS unit that made a Charge move this turn and has not fought: improve the Armour Penetration of its melee weapons by 1 until the end of the phase.",
+  "frenzied-resilience-berzerker-warband-world-eaters": "2CP. Fight phase, after an enemy unit selects a WORLD EATERS unit as a target. Subtract 1 from the Damage of attacks allocated to it until the end of the phase.",
+  "skulls-for-the-skull-throne-berzerker-warband-world-eaters": "Fight phase, after a WORLD EATERS unit destroys a CHARACTER or MONSTER. Make a Blessings of Khorne roll and activate one Blessing until the end of the battle round, in addition to those already active.",
+  "apoplectic-frenzy-berzerker-warband-world-eaters": "Your Movement phase, when a KHORNE BERZERKERS unit Advances. It can still declare a charge this turn.",
+  "berzerkers-wrath-berzerker-warband-world-eaters": "Your opponent's Shooting phase, after an enemy unit has shot. Target one KHORNE BERZERKERS unit that can make a surge move because of those attacks: instead of rolling, it can move up to 8\".",
+  "bloody-vengeance-cult-of-blood-world-eaters": "Any phase, just after a WORLD EATERS MONSTER or TITANIC unit is destroyed by an enemy unit. Until the end of the battle, JAKHALS and GOREMONGERS units can re-roll the Hit roll against that enemy unit.",
+  "drawn-to-the-slaughter-cult-of-blood-world-eaters": "2CP. Any phase, just after a JAKHALS unit is destroyed. Add an identical unit at Starting Strength to Strategic Reserves (destroyed CHARACTERS do not return). Once per battle.",
+  "in-the-shadow-of-brass-idols-cult-of-blood-world-eaters": "Your opponent's Shooting or Fight phase, after an enemy unit selects a JAKHALS or GOREMONGERS unit as a target. It has Feel No Pain 6+ (5+ if within 6\" of a friendly WORLD EATERS MONSTER or 9\" of a TITANIC).",
+  "bloodthirsty-horde-cult-of-blood-world-eaters": "Fight phase. Target one JAKHALS or GOREMONGERS unit within Engagement Range that has not fought: models within 3\" of enemy units can fight, targeting enemy units within 3\" that are within Engagement Range of your unit.",
+  "fail-not-the-blood-god-cult-of-blood-world-eaters": "Fight phase. Target one JAKHALS or GOREMONGERS unit: it can re-roll Hit rolls of 1, or the Hit roll if it is within 6\" of a friendly WORLD EATERS MONSTER or 9\" of a TITANIC.",
+  "brazen-idol-cult-of-blood-world-eaters": "2CP. Your Command phase. Target one WORLD EATERS MONSTER or TITANIC unit: pick Infinite Rage, Burning Wrath or Blessed Blood; it applies to that unit instead of the active Idol until your next Command phase. Once per battle.",
+  "summoned-by-slaughter-khorne-daemonkin-world-eaters": "Any phase, when the last model in a unit is destroyed. Target one BLOODLETTERS unit in Reserves: set it up within 9\" of the destroyed model and more than 6\" horizontally from all enemy units. Once per battle round.",
+  "daemonic-fury-khorne-daemonkin-world-eaters": "Start of your Fight phase. Target one BLOOD LEGIONS unit: pick a friendly WORLD EATERS unit within 6\"; its melee weapons have [LANCE] until the end of the turn (and [TWIN-LINKED] if Daemonic Rage is active).",
+  "a-worthy-skull-khorne-daemonkin-world-eaters": "Fight phase, after a BLOOD LEGIONS or WORLD EATERS unit destroys an enemy CHARACTER or MONSTER. Gain D3 Blood Tithe points, then you can spend them.",
+  "blessing-of-burning-blood-khorne-daemonkin-world-eaters": "Your opponent's Shooting or Fight phase, after an enemy unit selects targets. Target one BLOOD LEGIONS unit within 6\" of a targeted WORLD EATERS unit: that WORLD EATERS unit has a 5+ invulnerable save (4+ if Boon of Blood is active).",
+  "daemontide-khorne-daemonkin-world-eaters": "Your Command phase. Target one WORLD EATERS unit: return one destroyed MOUNTED model, up to D3 BEAST models or up to D6 INFANTRY models to a BLOOD LEGIONS unit within 6\".",
+  "murder-call-khorne-daemonkin-world-eaters": "End of your opponent's Fight phase. Target one BLOOD LEGIONS unit not within Engagement Range: place it into Strategic Reserves.",
+  "daemonic-resistance-possessed-slaughterband-world-eaters": "2CP. Your opponent's Shooting or Fight phase, after an enemy unit selects a WORLD EATERS POSSESSED unit as a target. Subtract 1 from the Wound roll of attacks against it.",
+  "daemonic-strength-possessed-slaughterband-world-eaters": "Fight phase. Target one WORLD EATERS POSSESSED unit that has not fought: EIGHTBOUND add 1 to the Damage of attacks against units other than MONSTERS and VEHICLES; EXALTED EIGHTBOUND add 1 to the Damage of attacks against MONSTERS and VEHICLES.",
+  "immortal-fury-possessed-slaughterband-world-eaters": "2CP. Fight phase, after an enemy unit selects a WORLD EATERS POSSESSED unit as a target. Destroyed models that have not fought are not removed until they have fought.",
+  "rapid-manifestation-possessed-slaughterband-world-eaters": "Your Movement phase. Target one EXALTED EIGHTBOUND unit arriving using Deep Strike: it can be set up more than 6\" horizontally from all enemy units, but cannot declare a charge this turn.",
+  "warp-stalkers-possessed-slaughterband-world-eaters": "Your Movement or Charge phase. Target one POSSESSED unit that has not moved or charged: it can move through enemy models (excluding MONSTERS and VEHICLES) and automatically passes desperate escape tests, but cannot end non-charge moves within Engagement Range.",
+  "horrifying-violence-possessed-slaughterband-world-eaters": "Your opponent's Command phase. Target one WORLD EATERS POSSESSED unit: each enemy unit within Engagement Range of it must take a Battle-shock test, subtracting 1.",
+  "endless-pursuit-of-violence-goretrack-onslaught-world-eaters": "End of the Fight phase. Target one WORLD EATERS INFANTRY unit wholly within 6\" of a friendly TRANSPORT it can embark in: it can embark.",
+  "smash-through-goretrack-onslaught-world-eaters": "Your Movement phase. Target one WORLD EATERS VEHICLE that has not moved: its Normal and Advance moves can pass horizontally through terrain features this phase.",
+  "aggressive-disembarkation-goretrack-onslaught-world-eaters": "Your Movement phase. Target one WORLD EATERS RHINO that has not moved: one unit embarked in it can disembark within 6\" of it, and can be set up within Engagement Range of enemy units.",
+  "full-throttle-assault-goretrack-onslaught-world-eaters": "Your Movement phase. Target one WORLD EATERS RHINO that has not moved: until the end of the phase, units that disembark from it after it made a Normal move can make an assault disembark move.",
+  "unrelenting-advance-goretrack-onslaught-world-eaters": "Your opponent's Shooting phase, after an enemy unit has shot. Target one WORLD EATERS VEHICLE hit by those attacks: it can make a Normal move of up to 6\".",
+  "fury-unleashed-goretrack-onslaught-world-eaters": "Your opponent's Shooting phase, after an enemy unit has shot. Target one WORLD EATERS RHINO that was hit: one KHORNE BERZERKERS unit embarked in it can disembark and then make a surge move of up to D6+2\".",
+  "apoplectic-clarity-brazen-engines-world-eaters": "Your Shooting or Fight phase, when a DAEMON VEHICLE unit is selected to attack. Its attacks ignore modifiers to BS, WS, the Hit roll and the Wound roll.",
+  "trail-of-destruction-brazen-engines-world-eaters": "Your Movement phase, when a DAEMON VEHICLE unit is selected to move. It has MOBILE until the end of the phase.",
+  "goaded-to-fury-brazen-engines-world-eaters": "Your opponent's Shooting phase, after an enemy unit that targeted a DAEMON VEHICLE unit (excluding TITANIC, not within Engagement Range) has shot. Your unit can make a surge move of up to D6\".",
+  "focused-ferocity-butchers-of-khorne-world-eaters": "Fight phase, when a TERMINATOR SQUAD is selected to fight. Add 1 to the Attacks of its melee weapons.",
+  "a-trophy-for-the-throne-butchers-of-khorne-world-eaters": "Fight phase, when a TERMINATOR SQUAD is selected to fight. Its attacks against MONSTER or VEHICLE units add 1 to the Wound roll.",
+  "wrath-beyond-reason-butchers-of-khorne-world-eaters": "2CP. Your opponent's Shooting phase, after an enemy unit selects a TERMINATOR SQUAD as a target. Subtract 1 from the Damage of its ranged attacks against that unit.",
+  "scorn-the-witch-vessels-of-wrath-world-eaters": "Any phase, when a WORLD EATERS CHARACTER unit (excluding EPIC HEROES) suffers a mortal wound. It has Feel No Pain 4+ against mortal wounds until the end of the phase.",
+  "aspire-to-infamy-vessels-of-wrath-world-eaters": "Fight phase, when a WORLD EATERS CHARACTER unit (excluding EPIC HEROES) is selected to fight. Its CHARACTER models' melee attacks add 1 to their Attacks and 2 to their Strength.",
+  "punish-the-craven-vessels-of-wrath-world-eaters": "Your opponent's Movement phase, when a unit within Engagement Range of a WORLD EATERS CHARACTER is selected to Fall Back. It must make a desperate escape, subtracting 1 if Battle-shocked."
+ },
+ "units": {
+  "kharn-the-betrayer": {
+   "Legendary Killer": "While this model is leading a unit, that unit's melee attacks can re-roll Hit rolls of 1 and Wound rolls of 1.",
+   "The Betrayer": "At the end of your Charge phase, if this model's unit is not within Engagement Range and contains a Bodyguard model, it must take a Leadership test; if failed, one Bodyguard model is destroyed.",
+   "Berzerker Frenzy": "The first time this model is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up near where it was destroyed, not within Engagement Range, with 3 wounds remaining."
+  },
+  "angron": {
+   "Reborn in Blood": "If you roll a triple 6 on a Blessings of Khorne roll while this model is destroyed, it can return to the battle using Deep Strike with 8 wounds remaining.",
+   "The Blood God's Favour": "While this model is on the battlefield, you can re-roll up to six dice when making a Blessings of Khorne roll.",
+   "Overwhelming Wrath": "Enemy units within 6\" of this model that are selected to Fall Back must pass a Leadership test or Remain Stationary instead.",
+   "Driven by Ultimate Rage": "Melee attacks made by friendly WORLD EATERS units within 6\" of this model can re-roll Hit rolls of 1 and Wound rolls of 1.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord.",
+   "Wrathful Presence": "At the start of each battle round, pick one of the following until the next battle round: you can re-roll up to six dice on Blessings of Khorne rolls; enemy units within 6\" that are selected to Fall Back must pass a Leadership test or Remain Stationary; or melee attacks by friendly WORLD EATERS units within 6\" can re-roll Hit rolls of 1 and Wound rolls of 1."
+  },
+  "skarbrand": {
+   "Rage Embodied": "Add 1 to the Attacks of melee weapons of friendly BLOOD LEGIONS units within 6\" of this model.",
+   "Murderlust": "This unit can declare a charge in a turn in which it Advanced."
+  },
+  "lord-invocatus": {
+   "Fire Riders": "While this model is leading a unit, that unit has Deep Strike and can move through models and terrain; during Normal, Advance and Fall Back moves it can move within Engagement Range but cannot end there.",
+   "Bloody Stampede": "After this model's unit ends a Charge move, pick one enemy unit within Engagement Range and roll one D6: on a 1 it suffers 1 mortal wound, on a 2-3 D3, on a 4-5 3, on a 6 D3+3 mortal wounds."
+  },
+  "master-of-executions": {
+   "Forwards, for Blood!": "While this model is leading a unit, that unit can re-roll Advance rolls and the dice for Blood Surge moves.",
+   "A Worthy Skull": "This model's melee attacks against CHARACTER units can re-roll the Hit roll and the Wound roll; each time it destroys a CHARACTER model, you gain 1CP."
+  },
+  "slaughterbound": {
+   "Lord of the Eightbound": "If this model is attached to a POSSESSED unit, it has Deep Strike and Scouts 6\".",
+   "Rage Eternal": "While this model is leading a unit, in your Command phase, return one destroyed Bodyguard model to that unit.",
+   "Possessed Lord": "Once per battle, at the start of the Fight phase, add 3 to the Attacks of this model's melee weapons and give them [DEVASTATING WOUNDS] until the end of the phase."
+  },
+  "bloodthirster": {
+   "Daemon Lord of Khorne": "Friendly BLOOD LEGIONS units within 6\" of this model add 1 to the Hit roll of their melee attacks.",
+   "Relentless Carnage": "At the end of the Fight phase, pick one enemy unit within Engagement Range and roll eight D6: each 4+ inflicts 1 mortal wound."
+  },
+  "daemon-prince-of-khorne": {
+   "Lord of Murder": "While this model is within 3\" of a friendly WORLD EATERS INFANTRY unit, it has Lone Operative.",
+   "Devastating Assault": "After this model makes a Charge move, its melee weapons have [DEVASTATING WOUNDS] until the end of the turn.",
+   "Direct the Slaughter": "Once per battle round, when a friendly WORLD EATERS unit within 12\" is targeted with a Stratagem, reduce that use's CP cost by 1CP."
+  },
+  "daemon-prince-of-khorne-with-wings": {
+   "Bloodied Terror": "At the start of the Fight phase, each enemy unit within Engagement Range must take a Battle-shock test, subtracting 1 if it is Below Half-strength.",
+   "Swooping Predator": "After this model makes a Normal move, pick one enemy unit it moved over and roll six D6: each 4+ inflicts 1 mortal wound."
+  },
+  "lord-on-juggernaut": {
+   "Aggressive Advance": "While this model is leading a unit, that unit has a Move of 10\" and can move through terrain during Normal, Advance, Fall Back and Charge moves.",
+   "Crush All Who Stand Before Us": "When this model's unit fights, models within 3\" of enemy units can fight, targeting enemy units within 3\" that are within Engagement Range of the unit."
+  },
+  "bloodletters": {
+   "Bane of Cowards": "Enemy units (excluding MONSTERS and VEHICLES) that Fall Back from within Engagement Range of this unit must make desperate escape tests, subtracting 1 if Battle-shocked.",
+   "Daemonic Icon": "Models in the bearer's unit have Leadership 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "khorne-berzerkers": {
+   "Blood Surge": "In your opponent's Shooting phase, after an enemy unit has shot, if a model in this unit was destroyed, this unit can make a surge move of up to D6+2\".",
+   "Murderous Charge": "If this unit made a Charge move this turn, add 1 to the Strength of its melee attacks.",
+   "Icon of Khorne": "While the bearer's unit contains its Icon, each enemy unit it destroys gives you 1 Bloodshed point; each point adds one D6 to your next Blessings of Khorne roll, then all points are lost."
+  },
+  "chaos-rhino": {
+   "Meet Any Challenge": "In your opponent's Movement phase, when an enemy unit is set up or ends a Normal, Advance or Fall Back move within 8\" of this model, units embarked in it can disembark."
+  },
+  "chaos-spawn": {
+   "To Slake its Rage": "This unit can declare a charge in a turn in which it Advanced."
+  },
+  "flesh-hounds": {
+   "Hunters from the Warp": "At the end of your opponent's turn, if this unit is not within Engagement Range, you can place it into Strategic Reserves.",
+   "Collar of Khorne": "The bearer has Feel No Pain 3+ against psychic attacks."
+  },
+  "chaos-terminators": {
+   "Bloody Fury": "This unit's ranged attacks against the closest eligible target can re-roll the Hit roll; when it declares a charge, it can re-roll the Charge roll but must end within Engagement Range of the closest target."
+  },
+  "eightbound": {
+   "Beacons of Rage": "Friendly WORLD EATERS units within 6\" add 1 to the Hit roll of melee attacks against units other than MONSTERS and VEHICLES, and 1 to the Wound roll against Below Half-strength units."
+  },
+  "exalted-eightbound": {
+   "Rend and Tear": "Add 1 to the Damage of this unit's melee attacks against MONSTER or VEHICLE units."
+  },
+  "goremongers": {
+   "Loping Speed": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and it is not within Engagement Range, it can make a Normal move of up to D6\"."
+  },
+  "jakhals": {
+   "Objective Ravaged": "At the end of your Command phase, an objective marker this unit is within range of remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+   "Icon of Khorne": "While the bearer's unit contains its Icon, each enemy unit it destroys gives you 1 Bloodshed point; each point adds one D6 to your next Blessings of Khorne roll, then all points are lost."
+  },
+  "bloodcrushers": {
+   "Brass Stampede": "When this unit ends a Charge move, pick one enemy unit within Engagement Range and roll one D6 per model: each 4+ inflicts D3 mortal wounds.",
+   "Daemonic Icon": "Models in the bearer's unit have Leadership 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "khorne-lord-of-skulls": {
+   "Idol of Blessed Blood": "While this model is on the battlefield, roll one additional D6 for each Blessings of Khorne roll.",
+   "Super-heavy War Engine": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain up to 4\" tall, but cannot end within Engagement Range; crossing taller terrain, roll one D6 and on a 1 it becomes Battle-shocked."
+  },
+  "chaos-land-raider": {
+   "Assault Ramp": "Units that disembark from this model after it made a Normal move can make an assault disembark move."
+  },
+  "chaos-predator-annihilator": {
+   "Blood-hungry Annihilator": "This model's ranged attacks against the closest eligible MONSTER or VEHICLE within 18\" can re-roll the Wound roll and the Damage roll."
+  },
+  "chaos-predator-destructor": {
+   "Punishing Suppression": "After this model has shot, one enemy unit hit (excluding MONSTERS and VEHICLES) is suppressed until your next turn, subtracting 1 from its Hit rolls."
+  },
+  "heldrake": {
+   "Airborne Predator": "This model's attacks against FLY units add 1 to the Hit roll."
+  },
+  "defiler": {
+   "Scuttling Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain, but cannot end within Engagement Range; it automatically passes desperate escape tests.",
+   "Unleash Wrath": "At the end of your opponent's Movement phase, pick one enemy unit set up within 12\": this model can shoot it, or declare a charge against it (no Charge bonus)."
+  },
+  "forgefiend": {
+   "Furious Onslaught": "This model's ranged attacks against the closest eligible target within 18\" can re-roll the Hit roll."
+  },
+  "helbrute": {
+   "Devoted to Destruction": "If this model is equipped with two extra melee weapons, add 2 to the Attacks of those weapons.",
+   "Frenzy": "Once per turn, after an enemy unit that targeted this model has resolved its attacks, this model can fight again and must be the next unit selected to fight."
+  },
+  "maulerfiend": {
+   "The Scent of Blood": "When this model declares a charge, add 1 to the Charge roll if an enemy unit below its Starting Strength is within 9\" (2 if it is Below Half-strength).",
+   "Savage Exaltation": "This model's melee attacks add 1 to the Hit roll against units below Starting Strength, and also 1 to the Wound roll against Below Half-strength units."
+  }
+ }
+}

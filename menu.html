@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f2937">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <title>List Builder</title>
+  <link rel="stylesheet" href="style.css?v=1795892735">
+  <script src="script.js?v=1795892735" defer></script>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="version-box">Warhammer 40K 11th edition</div>
+
+    <nav class="topbar-actions">
+      <button class="icon-btn" type="button" id="BuildButton" data-href="index.html">
+        <svg viewBox="0 0 335 345" aria-hidden="true"><path d="M77.0,5.0 C84.8,5.0 107.2,4.8 123.0,6.0 C138.8,7.2 160.0,10.0 172.0,12.0 C184.0,14.0 188.3,15.3 195.0,18.0 C201.7,20.7 198.7,15.7 212.0,28.0 C225.3,40.3 264.3,79.7 275.0,92.0 C285.7,104.3 276.7,99.0 276.0,102.0 C275.3,105.0 270.3,107.0 271.0,110.0 C271.7,113.0 277.0,117.3 280.0,120.0 C283.0,122.7 284.2,125.2 289.0,126.0 C293.8,126.8 302.5,122.0 309.0,125.0 C315.5,128.0 324.8,135.0 328.0,144.0 C331.2,153.0 333.2,167.8 328.0,179.0 C322.8,190.2 303.5,204.7 297.0,211.0 C290.5,217.3 291.7,216.0 289.0,217.0 C286.3,218.0 284.3,218.7 281.0,217.0 C277.7,215.3 274.2,211.8 269.0,207.0 C263.8,202.2 253.5,195.5 250.0,188.0 C246.5,180.5 250.7,168.7 248.0,162.0 C245.3,155.3 240.5,146.7 234.0,148.0 C227.5,149.3 220.8,174.0 209.0,170.0 C197.2,166.0 168.0,135.3 163.0,124.0 C158.0,112.7 176.3,107.7 179.0,102.0 C181.7,96.3 180.8,95.3 179.0,90.0 C177.2,84.7 175.7,78.8 168.0,70.0 C160.3,61.2 144.3,45.5 133.0,37.0 C121.7,28.5 109.3,23.3 100.0,19.0 C90.7,14.7 81.3,12.8 77.0,11.0 C72.7,9.2 74.2,8.8 74.0,8.0 C73.8,7.2 75.5,6.5 76.0,6.0 C76.5,5.5 69.2,5.0 77.0,5.0 Z M146.0,138.0 C146.7,137.8 141.7,131.2 149.0,138.0 C156.3,144.8 182.5,170.8 190.0,179.0 C197.5,187.2 216.5,162.7 194.0,187.0 C171.5,211.3 80.7,301.8 55.0,325.0 C29.3,348.2 48.2,331.5 40.0,326.0 C31.8,320.5 11.7,299.8 6.0,292.0 C0.3,284.2 -17.2,304.5 6.0,279.0 C29.2,253.5 121.7,162.5 145.0,139.0 C168.3,115.5 145.3,138.2 146.0,138.0 Z"/></svg>
+        <span>Build</span>
+      </button>
+
+      <button class="icon-btn" type="button" id="CombatSimulationButton" data-href="combatsimulation.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 3h6l11 11-3 3L6 6zM21 3h-6L4 14l3 3L18 6z"/>
+          <path d="M3 19l2 2 3-3-2-2zM21 19l-2 2-3-3 2-2z"/>
+        </svg>
+        <span>Combat Simulation</span>
+      </button>
+
+      <button class="icon-btn" type="button" id="MenuButton" data-href="menu.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v3H3zM3 10.5h18v3H3zM3 17h18v3H3z"/></svg>
+        <span>Menu</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu-list">
+      <label class="menu-row">
+        <span>Dark mode</span>
+        <input type="checkbox" id="ThemeSwitch" class="switch" role="switch">
+      </label>
+    </section>
+    <p class="data-credit">Unit data (stats, points, weapons, detachments) from
+      <a href="https://github.com/wn-mitch/40kdc-data" target="_blank" rel="noopener">40kdc-data</a>
+      by Alpaca Software and the 40kdc community, licensed under
+      <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.
+      Converted to this site's format; rule texts are written for this site.</p>
+  </main>
+</body>
+</html>

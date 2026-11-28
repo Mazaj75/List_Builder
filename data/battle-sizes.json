@@ -1,0 +1,32 @@
+{
+  "sizes": [
+    {
+      "id": "incursion",
+      "name": "Incursion (1000 Point limit)",
+      "points": 1000,
+      "detachmentPoints": 2
+    },
+    {
+      "id": "strike-force",
+      "name": "Strike Force (2000 Point limit)",
+      "points": 2000,
+      "detachmentPoints": 3,
+      "unitLimits": {
+        "1": 1,
+        "2": 3,
+        "3": 3,
+        "4": 6
+      }
+    },
+    {
+      "id": "colloseum",
+      "name": "Colloseum (600 Point limit)",
+      "points": 600,
+      "detachmentPoints": 0,
+      "colloseum": true
+    }
+  ],
+  "custom": {
+    "detachmentPoints": 2
+  }
+}

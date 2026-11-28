@@ -1,0 +1,3253 @@
+{
+ "core": [
+  {
+   "id": "command-re-roll",
+   "name": "COMMAND RE-ROLL",
+   "cp": 1,
+   "phases": [
+    "command",
+    "movement",
+    "shooting",
+    "charge",
+    "fight"
+   ],
+   "turn": "either",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "counteroffensive",
+   "name": "COUNTER-OFFENSIVE",
+   "cp": 2,
+   "phases": [
+    "fight"
+   ],
+   "turn": "opponent-turn",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "epic-challenge",
+   "name": "EPIC CHALLENGE",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "CHARACTER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "insane-bravery",
+   "name": "INSANE BRAVERY",
+   "cp": 1,
+   "phases": [
+    "command"
+   ],
+   "turn": "your-turn",
+   "timing": "once-per-battle"
+  },
+  {
+   "id": "explosives",
+   "name": "EXPLOSIVES",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "EXPLOSIVES",
+       "GRENADES"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crushing-impact",
+   "name": "CRUSHING IMPACT",
+   "cp": 1,
+   "phases": [
+    "charge"
+   ],
+   "turn": "your-turn",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "MONSTER",
+       "VEHICLE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rapid-ingress",
+   "name": "RAPID INGRESS",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "opponent-turn",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "none": [
+      "AIRCRAFT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fire-overwatch",
+   "name": "FIRE OVERWATCH",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "opponent-turn",
+   "timing": "once-per-turn",
+   "targets": [
+    {
+     "none": [
+      "TITANIC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "smokescreen",
+   "name": "SMOKESCREEN",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "SMOKE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heroic-intervention",
+   "name": "HEROIC INTERVENTION",
+   "cp": 1,
+   "phases": [
+    "charge"
+   ],
+   "turn": "opponent-turn",
+   "timing": "once-per-turn",
+   "targets": [
+    {
+     "or": [
+      [
+       {
+        "none": [
+         "VEHICLE"
+        ]
+       },
+       {
+        "all": [
+         "CHARACTER"
+        ]
+       },
+       {
+        "all": [
+         "WALKER"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": {
+  "take-and-hold": {
+   "take-and-hold": "battlefield-dominance",
+   "disruption": "determined-acquisition",
+   "purge-the-foe": "immovable-object",
+   "priority-assets": "inescapable-dominion",
+   "reconnaissance": "purge-and-secure"
+  },
+  "disruption": {
+   "take-and-hold": "death-trap",
+   "disruption": "outmanoeuvre",
+   "purge-the-foe": "delaying-action",
+   "priority-assets": "locate-and-deny",
+   "reconnaissance": "smoke-and-mirrors"
+  },
+  "purge-the-foe": {
+   "take-and-hold": "unstoppable-force",
+   "disruption": "punishment",
+   "purge-the-foe": "meatgrinder",
+   "priority-assets": "destroyers-wrath",
+   "reconnaissance": "consecrate"
+  },
+  "priority-assets": {
+   "take-and-hold": "secure-asset",
+   "disruption": "extract-relic",
+   "purge-the-foe": "vital-link",
+   "priority-assets": "sabotage",
+   "reconnaissance": "vanguard-operation"
+  },
+  "reconnaissance": {
+   "take-and-hold": "reconnaissance-sweep",
+   "disruption": "surveil-the-foe",
+   "purge-the-foe": "triangulation",
+   "priority-assets": "search-and-scour",
+   "reconnaissance": "gather-intel"
+  }
+ },
+ "cards": {
+  "battlefield-dominance": {
+   "name": "Battlefield Dominance",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "max": 2
+      }
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "compare": {
+        "owner": "enemy",
+        "comparison": "gt"
+       }
+      }
+     },
+     "vp": 2
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "vp_per": 3,
+     "per": "controlled-objective"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "home_of": "friendly"
+       }
+      }
+     },
+     "vp_per": 2,
+     "per": "controlled-non-home-objective",
+     "cumulative": true
+    }
+   ]
+  },
+  "determined-acquisition": {
+   "name": "Determined Acquisition",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp_per": 2,
+     "per": "objective-newly-controlled-this-turn"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "vp_per": 3,
+     "per": "controlled-objective"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "vp_per": 3,
+     "per": "controlled-objective-in-enemy-territory",
+     "cumulative": true
+    }
+   ]
+  },
+  "immovable-object": {
+   "name": "Immovable Object",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "central"
+       }
+      }
+     },
+     "vp": 3
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2,
+       "max": 4
+      }
+     },
+     "vp_per": 5,
+     "per": "controlled-non-home-objective"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 5,
+       "max": 5
+      }
+     },
+     "vp_per": 5,
+     "per": "controlled-non-home-objective"
+    }
+   ]
+  },
+  "inescapable-dominion": {
+   "name": "Inescapable Dominion",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "count": {
+        "min": 3
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "count": {
+        "min": 2
+       }
+      }
+     },
+     "vp": 5
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "compare": {
+        "owner": "enemy",
+        "comparison": "gt"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "home_of": "enemy"
+       }
+      }
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "purge-and-secure": {
+   "name": "Purge and Secure",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "destroyed-while-on-objective",
+      "parameters": {
+       "destroyer_on_objective": true,
+       "count": {
+        "min": 1
+       }
+      }
+     },
+     "vp": 3,
+     "exclusive_group": "purge-kill"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "destroyed-while-on-objective",
+      "parameters": {
+       "victim_started_turn_on_objective": true,
+       "count": {
+        "min": 1
+       }
+      }
+     },
+     "vp": 3,
+     "exclusive_group": "purge-kill"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "vp_per": 4,
+     "per": "controlled-non-home-objective"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "type": "happened",
+      "parameters": {
+       "event": "objective-gained",
+       "window": "turn"
+      }
+     },
+     "vp": 3
+    }
+   ]
+  },
+  "unstoppable-force": {
+   "name": "Unstoppable Force",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "happened",
+      "parameters": {
+       "event": "destroyed",
+       "object": {
+        "owner": "enemy"
+       },
+       "window": "turn"
+      }
+     },
+     "vp": 3
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "vp_per": 4,
+     "per": "controlled-non-home-objective"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "type": "happened",
+      "parameters": {
+       "event": "objective-gained",
+       "window": "turn"
+      }
+     },
+     "vp": 3
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "central"
+       }
+      }
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "punishment": {
+   "name": "Punishment",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "condemn",
+     "timing": "start-of-turn",
+     "player_turn": "your-turn",
+     "use_limit": 3,
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "condemn",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "owner": "enemy"
+       }
+      }
+     },
+     "effect": {
+      "type": "designate",
+      "target": "this-unit",
+      "modifier": {
+       "subject": "event-object",
+       "tag": "condemned",
+       "clears_on": "turn"
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "either"
+     },
+     "when": {
+      "type": "happened",
+      "parameters": {
+       "event": "destroyed",
+       "object": {
+        "owner": "enemy",
+        "designated": "condemned"
+       },
+       "window": "turn"
+      }
+     },
+     "vp": 5
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "compare": {
+        "owner": "enemy",
+        "comparison": "gt"
+       }
+      }
+     },
+     "vp": 5
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "home_of": "enemy"
+       }
+      }
+     },
+     "vp": 8
+    }
+   ]
+  },
+  "meatgrinder": {
+   "name": "Meatgrinder",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "happened",
+      "parameters": {
+       "event": "destroyed",
+       "object": {
+        "owner": "enemy"
+       },
+       "window": "turn"
+      }
+     },
+     "vp": 3
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "type": "happened-compare",
+      "parameters": {
+       "left": {
+        "event": "destroyed",
+        "object": {
+         "owner": "enemy"
+        },
+        "window": "turn"
+       },
+       "comparison": "gt",
+       "right": {
+        "event": "destroyed",
+        "object": {
+         "owner": "friendly"
+        },
+        "window": "previous-turn"
+       }
+      }
+     },
+     "vp": 5
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "home_of": "enemy"
+       }
+      }
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "destroyers-wrath": {
+   "name": "Destroyer's Wrath",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "happened",
+      "parameters": {
+       "event": "destroyed",
+       "object": {
+        "owner": "enemy"
+       },
+       "window": "turn"
+      }
+     },
+     "vp": 3
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "compare": {
+        "owner": "enemy",
+        "comparison": "gt"
+       }
+      }
+     },
+     "vp": 6
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "type": "happened-compare",
+      "parameters": {
+       "left": {
+        "event": "destroyed",
+        "object": {
+         "owner": "enemy"
+        },
+        "window": "turn"
+       },
+       "comparison": "gt",
+       "right": {
+        "event": "destroyed",
+        "object": {
+         "owner": "friendly"
+        },
+        "window": "previous-turn"
+       }
+      }
+     },
+     "vp": 4
+    }
+   ]
+  },
+  "consecrate": {
+   "name": "Consecrate",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "consecrate",
+     "timing": "end-of-turn",
+     "player_turn": "your-turn",
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "consecrate",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "objective": {
+         "role": "non-home"
+        }
+       }
+      }
+     },
+     "effect": {
+      "type": "designate",
+      "target": "this-model",
+      "modifier": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "consecrated",
+       "clears_on": "permanent"
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "designated",
+      "parameters": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "consecrated",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     },
+     "vp": 3,
+     "exclusive_group": "consecrated-tier"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "designated",
+      "parameters": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "consecrated",
+       "count": {
+        "min": 3
+       }
+      }
+     },
+     "vp": 6,
+     "exclusive_group": "consecrated-tier"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "compare": {
+        "owner": "enemy",
+        "comparison": "gt"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "designated",
+      "parameters": {
+       "subject": {
+        "objective": {
+         "home_of": "enemy"
+        }
+       },
+       "tag": "consecrated",
+       "count": {
+        "min": 1
+       }
+      }
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "death-trap": {
+   "name": "Death Trap",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "booby-trap",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "booby-trap",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "terrain_area": {}
+       }
+      }
+     },
+     "effect": {
+      "type": "designate",
+      "target": "this-model",
+      "modifier": {
+       "subject": {
+        "terrain_area": {}
+       },
+       "tag": "trapped",
+       "clears_on": "permanent"
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp_per": 2,
+     "per": "terrain-area-trapped-this-turn"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp_per": 3,
+     "per": "terrain-area-trapped-this-turn-that-is-an-objective",
+     "cumulative": true
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "destroyed-in-tagged-terrain",
+      "parameters": {
+       "tag": "trapped",
+       "at_start_of_turn": true,
+       "count": {
+        "min": 1
+       }
+      }
+     },
+     "vp": 3
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    }
+   ]
+  },
+  "outmanoeuvre": {
+   "name": "Outmanoeuvre",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "home_of": "enemy"
+       }
+      }
+     },
+     "vp": 10
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 1,
+       "max": 1
+      }
+     },
+     "vp_per": 4,
+     "per": "controlled-non-home-objective"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2,
+       "max": 3
+      }
+     },
+     "vp_per": 5,
+     "per": "controlled-non-home-objective"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 4
+      }
+     },
+     "vp_per": 6,
+     "per": "controlled-non-home-objective"
+    }
+   ]
+  },
+  "delaying-action": {
+   "name": "Delaying Action",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp_per": 2,
+     "per": "enemy-unit-destroyed-this-turn"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "operator": "and",
+      "operands": [
+       {
+        "type": "controls",
+        "parameters": {
+         "objective": {
+          "role": "central"
+         }
+        }
+       },
+       {
+        "type": "controls",
+        "parameters": {
+         "objective": {
+          "role": "expansion"
+         }
+        }
+       }
+      ]
+     },
+     "vp": 3
+    }
+   ]
+  },
+  "locate-and-deny": {
+   "name": "Locate and Deny",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "place-markers",
+     "timing": "start-of-battle",
+     "use_limit": 1,
+     "use_limit_scope": "per-game"
+    },
+    {
+     "action_id": "sensor-sweep",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "use_limit": 1,
+     "units": {
+      "type": "matches",
+      "parameters": {
+       "filter": {
+        "within": {
+         "range": "objective-control",
+         "of": {
+          "objective": {
+           "role": "central"
+          }
+         }
+        }
+       }
+      }
+     },
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "sensor-sweep",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "objective": {
+         "role": "central"
+        }
+       }
+      }
+     },
+     "restrictions": {
+      "type": "operation-markers",
+      "parameters": {
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "destroyed-while-on-objective",
+      "parameters": {
+       "victim_started_turn_on_objective": true,
+       "count": {
+        "min": 1
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "operation-markers",
+      "parameters": {
+       "side": "friendly",
+       "friendly_unit_in_same_terrain_area": true,
+       "no_enemy_in_terrain_area": true,
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "operation-markers",
+      "parameters": {
+       "side": "friendly",
+       "friendly_unit_in_same_terrain_area": true,
+       "no_enemy_in_terrain_area": true,
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "smoke-and-mirrors": {
+   "name": "Smoke and Mirrors",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "decoy",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "decoy",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "objective": {
+         "role": "non-home"
+        }
+       }
+      }
+     },
+     "effect": {
+      "type": "designate",
+      "target": "this-model",
+      "modifier": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "decoyed",
+       "clears_on": "permanent"
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp_per": 2,
+     "per": "decoyed-objective"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp_per": 2,
+     "per": "decoyed-objective-in-enemy-territory",
+     "cumulative": true
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "designated",
+      "parameters": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "decoyed",
+       "count": {
+        "min": 4
+       }
+      }
+     },
+     "vp": 10
+    }
+   ]
+  },
+  "secure-asset": {
+   "name": "Secure Asset",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "secure-asset",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "use_limit": 1,
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "secure-asset",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "objective": {
+         "role": "non-home"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "secure-asset",
+        "result": "success"
+       },
+       "window": "turn"
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "destroyed-while-on-objective",
+      "parameters": {
+       "victim_started_turn_on_objective": true,
+       "objective_role": "central",
+       "count": {
+        "min": 1
+       }
+      }
+     },
+     "vp": 2
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "count": {
+        "min": 3
+       }
+      }
+     },
+     "vp": 4
+    }
+   ]
+  },
+  "extract-relic": {
+   "name": "Extract Relic",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "sensor-sweep",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "use_limit": 1,
+     "units": {
+      "type": "matches",
+      "parameters": {
+       "filter": {
+        "within": {
+         "range": "objective-control",
+         "of": {
+          "objective": {
+           "role": "central"
+          }
+         }
+        }
+       }
+      }
+     },
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "sensor-sweep",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "objective": {
+         "role": "central"
+        }
+       }
+      }
+     },
+     "restrictions": {
+      "type": "operation-markers",
+      "parameters": {
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "sensor-sweep",
+        "result": "success"
+       },
+       "window": "turn"
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "destroyed-while-on-objective",
+      "parameters": {
+       "victim_started_turn_on_objective": true,
+       "count": {
+        "min": 1
+       }
+      }
+     },
+     "vp": 3
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "operation-markers",
+      "parameters": {
+       "side": "enemy",
+       "friendly_unit_in_same_terrain_area": true,
+       "no_enemy_in_terrain_area": true,
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "operation-markers",
+      "parameters": {
+       "side": "enemy",
+       "friendly_unit_in_same_terrain_area": true,
+       "no_enemy_in_terrain_area": true,
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "vital-link": {
+   "name": "Vital Link",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "maintain-control",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "use_limit": 1,
+     "units": {
+      "type": "matches",
+      "parameters": {
+       "filter": {
+        "within": {
+         "range": "objective-control",
+         "of": {
+          "objective": {
+           "role": "central"
+          }
+         }
+        }
+       }
+      }
+     },
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "maintain-control",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "objective": {
+         "role": "central"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "central"
+       }
+      }
+     },
+     "vp": 2
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "central"
+       }
+      }
+     },
+     "vp_per": 1,
+     "per": "operation-marker-within-range-of-a-controlled-central-objective",
+     "cumulative": true
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "central"
+       }
+      }
+     },
+     "vp": 4,
+     "cumulative": true
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "home_of": "enemy"
+       }
+      }
+     },
+     "vp": 10
+    }
+   ]
+  },
+  "sabotage": {
+   "name": "Sabotage",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "sabotage",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "sabotage",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "objective": {
+         "role": "non-home"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp_per": 3,
+     "per": "friendly-unit-that-committed-sabotage-this-turn"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp_per": 2,
+     "per": "sabotaging-unit-within-range-of-an-objective-in-enemy-territory",
+     "cumulative": true
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    }
+   ]
+  },
+  "vanguard-operation": {
+   "name": "Vanguard Operation",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "vanguard-operation",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "use_limit": 1,
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "vanguard-operation",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "terrain_area": {
+         "territory": "enemy-territory"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "vanguard-operation",
+        "result": "success"
+       },
+       "window": "turn"
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "happened",
+      "parameters": {
+       "event": "destroyed",
+       "object": {
+        "owner": "enemy"
+       },
+       "window": "turn"
+      }
+     },
+     "vp": 2
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "home_of": "enemy"
+       }
+      }
+     },
+     "vp": 10
+    }
+   ]
+  },
+  "reconnaissance-sweep": {
+   "name": "Reconnaissance Sweep",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "engagement-fronts",
+      "parameters": {
+       "count": {
+        "min": 3
+       }
+      }
+     },
+     "vp": 3,
+     "exclusive_group": "quarters-tier"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "engagement-fronts",
+      "parameters": {
+       "count": {
+        "min": 4
+       }
+      }
+     },
+     "vp": 6,
+     "exclusive_group": "quarters-tier"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp_per": 1,
+     "per": "enemy-unit-destroyed-this-turn"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 3
+    }
+   ]
+  },
+  "surveil-the-foe": {
+   "name": "Surveil the Foe",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "surveil",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "surveil",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "owner": "enemy"
+       }
+      }
+     },
+     "effect": {
+      "type": "designate",
+      "target": "this-unit",
+      "modifier": {
+       "subject": "event-object",
+       "tag": "surveilled",
+       "clears_on": "turn"
+      }
+     }
+    },
+    {
+     "action_id": "clear-markers",
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "clear-markers",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "objective": {}
+       }
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "designated",
+      "parameters": {
+       "subject": {
+        "owner": "enemy"
+       },
+       "tag": "surveilled",
+       "count": {
+        "min": 1
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "compare": {
+        "owner": "enemy",
+        "comparison": "gt"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "type": "operation-markers",
+      "parameters": {
+       "side": "enemy",
+       "count": {
+        "min": 0,
+        "max": 0
+       }
+      }
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "triangulation": {
+   "name": "Triangulation",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "triangulate",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "battle_round": {
+      "min": 2
+     },
+     "use_limit": 1,
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "triangulate",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "objective": {
+         "role": "non-home"
+        }
+       }
+      }
+     },
+     "effect": {
+      "type": "designate",
+      "target": "this-model",
+      "modifier": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "triangulated",
+       "clears_on": "permanent"
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "type": "designated",
+      "parameters": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "triangulated",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     },
+     "vp": 3,
+     "exclusive_group": "triangulated-tier"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "type": "designated",
+      "parameters": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "triangulated",
+       "count": {
+        "min": 2,
+        "max": 2
+       }
+      }
+     },
+     "vp": 6,
+     "exclusive_group": "triangulated-tier"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "type": "designated",
+      "parameters": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "triangulated",
+       "count": {
+        "min": 3
+       }
+      }
+     },
+     "vp": 10,
+     "exclusive_group": "triangulated-tier"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "count": {
+        "min": 4
+       }
+      }
+     },
+     "vp": 10
+    }
+   ]
+  },
+  "search-and-scour": {
+   "name": "Search and Scour",
+   "card_type": "primary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "central"
+       }
+      }
+     },
+     "vp": 3
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "destroyed-in-tagged-terrain",
+      "parameters": {
+       "at_start_of_turn": true,
+       "count": {
+        "min": 1
+       }
+      }
+     },
+     "vp": 2
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "vp_per": 4,
+     "per": "controlled-non-home-objective"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "operator": "not",
+      "operands": [
+       {
+        "type": "in-region",
+        "parameters": {
+         "subject": {
+          "owner": "enemy"
+         },
+         "region": {
+          "territory": "your-territory"
+         },
+         "wholly": true
+        }
+       }
+      ]
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "gather-intel": {
+   "name": "Gather Intel",
+   "card_type": "primary",
+   "actions": [
+    {
+     "action_id": "extract-intelligence",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "battle_round": {
+      "min": 2
+     },
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "extract-intelligence",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "objective": {
+         "role": "non-home"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 1,
+       "max": 1
+      }
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "central"
+       }
+      }
+     },
+     "vp": 6
+    },
+    {
+     "trigger": {
+      "timing": "end-of-phase",
+      "phase": "command",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      },
+      "final_round_timing": "end-of-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home"
+       }
+      }
+     },
+     "vp": 4
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "vp_per": 7,
+     "per": "extract-intelligence-action-completed-this-turn"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "operation-markers",
+      "parameters": {
+       "side": "friendly",
+       "count": {
+        "min": 3
+       }
+      }
+     },
+     "vp": 5
+    },
+    {
+     "trigger": {
+      "timing": "end-of-battle",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "operation-markers",
+      "parameters": {
+       "side": "friendly",
+       "count": {
+        "min": 1
+       },
+       "within": {
+        "of": {
+         "objective": {
+          "home_of": "enemy"
+         }
+        },
+        "range": "objective-control"
+       }
+      }
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "forward-position": {
+   "name": "Forward Position",
+   "card_type": "secondary",
+   "when_drawn": {
+    "operation": "redraw",
+    "battle_round": {
+     "max": 1
+    }
+   },
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "operator": "or",
+      "operands": [
+       {
+        "type": "controls",
+        "parameters": {
+         "objective": {
+          "home_of": "enemy"
+         }
+        }
+       },
+       {
+        "type": "controls",
+        "parameters": {
+         "objective": {
+          "role": "expansion"
+         }
+        }
+       }
+      ]
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "burden-of-trust": {
+   "name": "Burden of Trust",
+   "card_type": "secondary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "opponent-turn"
+     },
+     "vp_per": 2,
+     "per": "objective-guarded-by-your-army",
+     "vp_max": 5
+    }
+   ]
+  },
+  "display-of-might": {
+   "name": "Display of Might",
+   "card_type": "secondary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp": 2
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "opponent-turn"
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "assassination": {
+   "name": "Assassination",
+   "card_type": "secondary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "either"
+     },
+     "vp_per": 3,
+     "per": "enemy-character-model-destroyed-this-turn",
+     "mode": "fixed"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "either"
+     },
+     "vp_per": 1,
+     "per": "enemy-character-model-with-wounds-4-or-more-destroyed-this-turn",
+     "cumulative": true,
+     "mode": "fixed"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "either"
+     },
+     "vp": 5,
+     "mode": "tactical"
+    }
+   ]
+  },
+  "centre-ground": {
+   "name": "Centre Ground",
+   "card_type": "secondary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp": 3,
+     "exclusive_group": "centre-hold"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp": 5,
+     "exclusive_group": "centre-hold"
+    }
+   ]
+  },
+  "outflank": {
+   "name": "Outflank",
+   "card_type": "secondary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp": 3,
+     "exclusive_group": "flank"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp": 5,
+     "exclusive_group": "flank"
+    }
+   ]
+  },
+  "plunder": {
+   "name": "Plunder",
+   "card_type": "secondary",
+   "when_drawn": {
+    "operation": "redraw",
+    "card_ids": [
+     "cleanse"
+    ]
+   },
+   "actions": [
+    {
+     "action_id": "plunder",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "use_limit": 1,
+     "effect": {
+      "type": "designate",
+      "target": "this-model",
+      "modifier": {
+       "subject": {
+        "terrain_area": {}
+       },
+       "tag": "plundered",
+       "clears_on": "permanent"
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "plunder",
+        "result": "success"
+       },
+       "window": "turn"
+      }
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "engage-on-all-fronts": {
+   "name": "Engage on All Fronts",
+   "card_type": "secondary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "engagement-fronts",
+      "parameters": {
+       "count": {
+        "min": 3
+       }
+      }
+     },
+     "vp": 2,
+     "exclusive_group": "fronts-fixed",
+     "mode": "fixed"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "engagement-fronts",
+      "parameters": {
+       "count": {
+        "min": 4
+       }
+      }
+     },
+     "vp": 4,
+     "exclusive_group": "fronts-fixed",
+     "mode": "fixed"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "engagement-fronts",
+      "parameters": {
+       "count": {
+        "min": 3
+       }
+      }
+     },
+     "vp": 3,
+     "exclusive_group": "fronts-tactical",
+     "mode": "tactical"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "engagement-fronts",
+      "parameters": {
+       "count": {
+        "min": 4
+       }
+      }
+     },
+     "vp": 5,
+     "exclusive_group": "fronts-tactical",
+     "mode": "tactical"
+    }
+   ]
+  },
+  "secure-no-mans-land": {
+   "name": "Secure No Man's Land",
+   "card_type": "secondary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "role": "non-home",
+        "territory": "no-mans-land"
+       },
+       "count": {
+        "min": 2
+       }
+      }
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "no-prisoners": {
+   "name": "No Prisoners",
+   "card_type": "secondary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "either"
+     },
+     "vp_per": 2,
+     "per": "enemy-unit-destroyed-this-turn",
+     "vp_max": 5
+    }
+   ]
+  },
+  "bring-it-down": {
+   "name": "Bring It Down",
+   "card_type": "secondary",
+   "when_drawn": {
+    "operation": "replace",
+    "condition": {
+     "subject": "opponent",
+     "quantifier": "none",
+     "unit_filter": {
+      "wounds_min": 10
+     }
+    }
+   },
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "either"
+     },
+     "vp_per": 4,
+     "per": "enemy-model-with-wounds-10-or-more-destroyed-this-turn",
+     "mode": "fixed"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "either"
+     },
+     "vp_per": 5,
+     "per": "enemy-model-with-wounds-10-or-more-destroyed-this-turn",
+     "vp_max": 5,
+     "mode": "tactical"
+    }
+   ]
+  },
+  "overwhelming-force": {
+   "name": "Overwhelming Force",
+   "card_type": "secondary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "either"
+     },
+     "vp_per": 3,
+     "per": "enemy-unit-destroyed-that-started-the-turn-within-range-of-an-objective",
+     "vp_max": 5
+    }
+   ]
+  },
+  "cleanse": {
+   "name": "Cleanse",
+   "card_type": "secondary",
+   "when_drawn": {
+    "operation": "redraw",
+    "card_ids": [
+     "plunder"
+    ]
+   },
+   "actions": [
+    {
+     "action_id": "cleanse",
+     "starts": "shooting",
+     "player_turn": "your-turn",
+     "units": {
+      "type": "matches",
+      "parameters": {
+       "filter": {
+        "within": {
+         "range": "objective-control",
+         "of": {
+          "objective": {}
+         }
+        }
+       }
+      }
+     },
+     "completes": {
+      "type": "happened",
+      "parameters": {
+       "event": "used",
+       "filter": {
+        "kind": "action",
+        "id": "cleanse",
+        "result": "success"
+       },
+       "window": "turn",
+       "object": {
+        "objective": {
+         "role": "non-home"
+        }
+       }
+      }
+     },
+     "effect": {
+      "type": "designate",
+      "target": "this-model",
+      "modifier": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "cleansed",
+       "clears_on": "turn"
+      }
+     }
+    }
+   ],
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "designated",
+      "parameters": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "cleansed",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     },
+     "vp": 2,
+     "exclusive_group": "cleanse-count"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "designated",
+      "parameters": {
+       "subject": {
+        "objective": {}
+       },
+       "tag": "cleansed",
+       "count": {
+        "min": 2
+       }
+      }
+     },
+     "vp": 5,
+     "exclusive_group": "cleanse-count"
+    }
+   ]
+  },
+  "behind-enemy-lines": {
+   "name": "Behind Enemy Lines",
+   "card_type": "secondary",
+   "when_drawn": {
+    "operation": "redraw",
+    "battle_round": {
+     "max": 1
+    }
+   },
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "vp_per": 3,
+     "per": "friendly-unit-wholly-within-opponent-deployment-zone",
+     "vp_max": 5
+    }
+   ]
+  },
+  "defend-stronghold": {
+   "name": "Defend Stronghold",
+   "card_type": "secondary",
+   "when_drawn": {
+    "operation": "redraw",
+    "battle_round": {
+     "max": 1
+    }
+   },
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "opponent-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "home_of": "friendly"
+       }
+      }
+     },
+     "vp": 3
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "opponent-turn",
+      "battle_round": {
+       "min": 2
+      }
+     },
+     "when": {
+      "operator": "not",
+      "operands": [
+       {
+        "type": "in-region",
+        "parameters": {
+         "subject": {
+          "owner": "enemy"
+         },
+         "region": {
+          "territory": "your-deployment-zone"
+         }
+        }
+       }
+      ]
+     },
+     "vp": 2,
+     "cumulative": true
+    }
+   ]
+  },
+  "a-tempting-target": {
+   "name": "A Tempting Target",
+   "card_type": "secondary",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "your-turn"
+     },
+     "when": {
+      "type": "controls",
+      "parameters": {
+       "objective": {
+        "name": "tempting-target"
+       }
+      }
+     },
+     "vp": 5
+    }
+   ]
+  },
+  "a-grievous-blow": {
+   "name": "A Grievous Blow",
+   "card_type": "secondary",
+   "when_drawn": {
+    "operation": "replace",
+    "condition": {
+     "subject": "opponent",
+     "quantifier": "none",
+     "unit_filter": {
+      "model_count_min": 13
+     }
+    }
+   },
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "either"
+     },
+     "vp_per": 4,
+     "per": "enemy-unit-of-13-or-more-starting-strength-destroyed-this-turn",
+     "mode": "fixed"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "either"
+     },
+     "vp_per": 5,
+     "per": "enemy-unit-of-13-or-more-starting-strength-destroyed-this-turn",
+     "vp_max": 5,
+     "mode": "tactical"
+    }
+   ]
+  },
+  "beacon": {
+   "name": "Beacon",
+   "card_type": "secondary",
+   "subtype": "attacker",
+   "awards": [
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "opponent-turn"
+     },
+     "when": {
+      "operator": "not",
+      "operands": [
+       {
+        "type": "in-region",
+        "parameters": {
+         "subject": {
+          "owner": "friendly",
+          "designated": "beacon"
+         },
+         "region": {
+          "territory": "your-deployment-zone"
+         }
+        }
+       }
+      ]
+     },
+     "vp": 3,
+     "exclusive_group": "beacon-position"
+    },
+    {
+     "trigger": {
+      "timing": "end-of-turn",
+      "player_turn": "opponent-turn"
+     },
+     "when": {
+      "operator": "not",
+      "operands": [
+       {
+        "type": "in-region",
+        "parameters": {
+         "subject": {
+          "owner": "friendly",
+          "designated": "beacon"
+         },
+         "region": {
+          "territory": "your-territory"
+         }
+        }
+       }
+      ]
+     },
+     "vp": 5,
+     "exclusive_group": "beacon-position"
+    }
+   ]
+  }
+ },
+ "secondary": [
+  "a-grievous-blow",
+  "a-tempting-target",
+  "assassination",
+  "beacon",
+  "behind-enemy-lines",
+  "bring-it-down",
+  "burden-of-trust",
+  "centre-ground",
+  "cleanse",
+  "defend-stronghold",
+  "display-of-might",
+  "engage-on-all-fronts",
+  "forward-position",
+  "no-prisoners",
+  "outflank",
+  "overwhelming-force",
+  "plunder",
+  "secure-no-mans-land"
+ ]
+}

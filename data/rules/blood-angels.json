@@ -1,0 +1,168 @@
+{
+ "modifiers": [
+  {
+   "rule": "Blood Chalice",
+   "from": [
+    "sanguinary-priest"
+   ],
+   "models": {
+    "T": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Lost to Fury",
+   "from": [
+    "death-company-captain-with-jump-pack"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Fury Unbound",
+   "from": [
+    "lemartes"
+   ],
+   "meleeKeywords": [
+    "lethal hits"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Forlorn Hero",
+   "from": [
+    "death-company-captain"
+   ],
+   "addRule": [
+    "Scouts 6\""
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Relic Shield",
+   "from": [
+    "death-company-captain-with-jump-pack"
+   ],
+   "gear": "Relic Shield",
+   "target": "self",
+   "models": {
+    "W": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Prescient Flash",
+   "enhancement": "prescient-flash-angelic-inheritors-blood-angels",
+   "addRule": [
+    "Scouts 6\""
+   ],
+   "auto": true
+  },
+  {
+   "rule": "On the Archtraitor's Bridge",
+   "enhancement": "on-the-archtraitors-bridge-wrath-of-the-doomed-blood-angels",
+   "target": "self",
+   "melee": {
+    "A": 2
+   },
+   "auto": true
+  }
+ ],
+ "army": {},
+ "abilities": {
+  "Prescient Flash": "ADEPTUS ASTARTES model only. The bearer's unit has the Scouts 6\" ability.",
+  "Blazing Icon": "ADEPTUS ASTARTES model only. Enemy units cannot target the bearer's unit with snap shooting attacks.",
+  "Ordained Sacrifice": "ADEPTUS ASTARTES model only, once per battle per army. When the bearer is destroyed, roll one D6 at the end of that phase: on a 2+, set it back up as close as possible to where it was destroyed and not within Engagement Range, with 3 wounds remaining.",
+  "Unto Death": "ADEPTUS ASTARTES model only, once per battle per army. In your Command phase, the bearer's unit can re-roll Advance and Charge rolls until the end of the turn.",
+  "Shadow of Abomination": "ADEPTUS ASTARTES JUMP PACK model only, once per battle per army. When the bearer's unit is selected to fight, add 1 to the Damage of the bearer's melee attacks until the end of the phase.",
+  "Angelic Executioner": "ADEPTUS ASTARTES JUMP PACK model only. When the bearer's unit is selected to fight, its melee attacks have your choice of [LETHAL HITS] or [SUSTAINED HITS 1] until the end of the phase.",
+  "Instinctive Interception": "DEATH COMPANY model only. Targeting the bearer's unit with the Heroic Intervention Stratagem costs 1CP less.",
+  "On the Archtraitor's Bridge": "DEATH COMPANY model only. Add 2 to the Attacks of the bearer's melee weapons."
+ },
+ "detachments": {
+  "blood-angels.angelic-inheritors": {
+   "Legacy of the Angel": "Friendly BLOOD ANGELS CHARACTER units can re-roll Hit rolls of 1 and Wound rolls of 1."
+  },
+  "blood-angels.encarmine-speartip": {
+   "Wrath of Angels": "The tactical doctrine is active for friendly SANGUINARY GUARD units in addition to any other combat doctrine."
+  },
+  "blood-angels.wrath-of-the-doomed": {
+   "Sanguinius' Fury": "At the start of each phase, the assault doctrine is active for friendly DEATH COMPANY units, and the devastator and tactical doctrines cannot be active for them."
+  }
+ },
+ "stratagems": {
+  "focused-fury-angelic-inheritors-blood-angels": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight. Until the end of the phase, its melee attacks have [LETHAL HITS]; if it is a CHARACTER unit, they have [LETHAL HITS] and [LANCE].",
+  "strike-now-for-glory-angelic-inheritors-blood-angels": "Your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot. Until the end of the phase, its ranged attacks have [SUSTAINED HITS 1].",
+  "instant-of-grace-angelic-inheritors-blood-angels": "Your Command phase. Target one friendly ADEPTUS ASTARTES INFANTRY unit: it has the CHARACTER keyword until the start of your next Command phase.",
+  "measured-strategist-angelic-inheritors-blood-angels": "Your Command phase. Target one friendly ADEPTUS ASTARTES CHARACTER unit: pick one combat doctrine; it is active for that unit until the start of your next Command phase.",
+  "unto-the-burning-skies-angelic-inheritors-blood-angels": "End of your opponent's Fight phase. Target one friendly THE SANGUINOR or ADEPTUS ASTARTES JUMP PACK unit that is not within Engagement Range: place it into Strategic Reserves.",
+  "in-the-shadow-of-great-wings-angelic-inheritors-blood-angels": "Your opponent's Shooting phase, when an enemy unit selects a friendly ADEPTUS ASTARTES CHARACTER unit as a target. Until the end of the phase, your unit has Stealth and its detection range is reduced by 3\"",
+  "judgement-of-the-golden-host-encarmine-speartip-blood-angels": "Your Charge phase, when a friendly SANGUINARY GUARD unit ends a Charge move. Pick one enemy unit within Engagement Range of it and roll one D6 for each model in your unit within Engagement Range of it: each 3+ inflicts 1 mortal wound on that enemy unit.",
+  "inexorable-valour-encarmine-speartip-blood-angels": "Your opponent's Movement phase, when an enemy unit that was within Engagement Range of a friendly SANGUINARY GUARD unit ends a Fall Back move. If your unit is no longer within Engagement Range, it can make a Normal move of up to D3+3\"",
+  "blinding-blurs-of-vengeance-encarmine-speartip-blood-angels": "Your opponent's Shooting phase, when an enemy unit selects a friendly SANGUINARY GUARD unit as a target. Until the end of the phase, your unit has Stealth and its detection range is reduced by 3\"",
+  "death-begets-vengeance-wrath-of-the-doomed-blood-angels": "Any phase, when a friendly DEATH COMPANY unit is destroyed by an enemy unit. That enemy unit is hated until the end of the battle: attacks made by friendly DEATH COMPANY units that target it add 1 to the Wound roll.",
+  "no-barrier-to-retribution-wrath-of-the-doomed-blood-angels": "Your Movement or Charge phase, when a friendly DEATH COMPANY DREADNOUGHT unit is selected to make a Normal, Advance or Charge move. Until the end of the phase, it has MOBILE.",
+  "rage-fuelled-response-wrath-of-the-doomed-blood-angels": "Your opponent's Shooting phase, after an enemy unit that targeted a friendly DEATH COMPANY unit (not within Engagement Range) has shot. Your unit can make a surge move of up to D6\""
+ },
+ "units": {
+  "astorath": {
+   "Mass of Doom": "If this unit made a Charge move this turn, its melee attacks that target non-MONSTER, non-VEHICLE units have [DEVASTATING WOUNDS].",
+   "Redeemer of the Lost": "In the Fight phase, when a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6 (add 1 if that model was within Engagement Range of an enemy unit with Toughness 5 or more): on a 4+ it is not removed until this unit has fought or the phase ends."
+  },
+  "chief-librarian-mephiston": {
+   "Transfixing Gaze (Aura, Psychic)": "At the start of your opponent's Movement phase, if this unit is not Battle-shocked, make a psychic roll (one D6): on a 1 it becomes Battle-shocked. Until the end of the phase, when an enemy unit within 6\" of this model is selected to Fall Back, it must pass a Leadership test or it cannot move this phase.",
+   "Chief Librarian (psyker level 3)": "This model is a psyker (psyker level 3) and has the psychic abilities listed on its datasheet."
+  },
+  "commander-dante": {
+   "Death Mask of Sanguinius": "At the start of each Fight phase, each enemy unit within 6\" of this model must take a Battle-shock test, subtracting 1 from the result.",
+   "Warden of the Imperium Nihilus": "The assault and tactical doctrines are active for this unit in addition to any other active combat doctrine."
+  },
+  "lemartes": {
+   "Fury Unbound": "Melee attacks made by this unit have [LETHAL HITS].",
+   "Guardian of the Lost": "Subtract 1 from the Damage of attacks that target this unit."
+  },
+  "the-sanguinor": {
+   "Aura of Fervour (Aura)": "Friendly ADEPTUS ASTARTES units within 12\" of this model can re-roll Leadership tests.",
+   "Miraculous Saviour": "Once per battle, at the end of your opponent's Charge phase (not in the first battle round), pick one enemy unit that made a Charge move this phase: this unit can make an ingress move and must be set up within Engagement Range of that enemy unit. This does not stop it from moving later."
+  },
+  "blood-angels-captain": {
+   "Finest Hour": "Once per battle, when this unit is selected to fight, add 3 to the Attacks of this model's melee weapons and give them [DEVASTATING WOUNDS] until the end of the phase."
+  },
+  "death-company-captain": {
+   "Black Rage": "Melee attacks made by this unit can re-roll Hit rolls of 1. Unless this unit is within 6\" of a friendly BLOOD ANGELS CHARACTER unit or within 12\" of a friendly CHAPLAIN unit, it cannot Fall Back and its Objective Control is 0.",
+   "Forlorn Hero": "This unit has the Scouts 6\" ability.",
+   "Death Visions of Sanguinius": "When this model is destroyed by an enemy unit's attacks in the Fight phase, roll one D6 (add 2 if it was within Engagement Range of the enemy WARLORD): on a 2-3 that enemy unit suffers D3 mortal wounds, on a 4-5 it suffers 3 mortal wounds, and on a 6+ it suffers D3+3 mortal wounds."
+  },
+  "death-company-captain-with-jump-pack": {
+   "Black Rage": "Melee attacks made by this unit can re-roll Hit rolls of 1. Unless this unit is within 6\" of a friendly BLOOD ANGELS CHARACTER unit or within 12\" of a friendly CHAPLAIN unit, it cannot Fall Back and its Objective Control is 0.",
+   "Lost to Fury": "Melee attacks made by this unit have [SUSTAINED HITS 1].",
+   "Death Visions of Sanguinius": "When this model is destroyed by an enemy unit's attacks in the Fight phase, roll one D6 (add 2 if it was within Engagement Range of the enemy WARLORD): on a 2-3 that enemy unit suffers D3 mortal wounds, on a 4-5 it suffers 3 mortal wounds, and on a 6+ it suffers D3+3 mortal wounds.",
+   "Relic Shield": "Add 1 to the bearer's Wounds characteristic."
+  },
+  "sanguinary-priest": {
+   "Blood Chalice": "Add 1 to the Toughness of models in this unit.",
+   "Narthecium (Once per turn, per unit)": "Once per turn, in your Command phase, this unit regains up to D3+1 lost wounds."
+  },
+  "death-company-marines": {
+   "An Honourable Death in Combat": "While this unit is below its Starting Strength, its attacks have [SUSTAINED HITS 1]; while it is at Half-strength or below, they have [SUSTAINED HITS 2] instead.",
+   "Black Rage": "Melee attacks made by this unit can re-roll Hit rolls of 1. Unless this unit is within 6\" of a friendly BLOOD ANGELS CHARACTER unit or within 12\" of a friendly CHAPLAIN unit, it cannot Fall Back and its Objective Control is 0."
+  },
+  "death-company-marines-with-jump-packs": {
+   "Black Rage": "Melee attacks made by this unit can re-roll Hit rolls of 1. Unless this unit is within 6\" of a friendly BLOOD ANGELS CHARACTER unit or within 12\" of a friendly CHAPLAIN unit, it cannot Fall Back and its Objective Control is 0.",
+   "Savage Fury": "Add 1 to this unit's Charge rolls."
+  },
+  "sanguinary-guard": {
+   "Angelic Visage": "Subtract 1 from the Hit roll of melee attacks that target this unit.",
+   "Heirs of Azkaellon": "Subtract 1 from the Wound roll of attacks that target this unit whose Strength is greater than its Toughness."
+  },
+  "baal-predator": {
+   "Overcharged Engines": "This unit can re-roll Advance rolls."
+  },
+  "death-company-dreadnought": {
+   "Black Rage": "Melee attacks made by this unit can re-roll Hit rolls of 1. Unless this unit is within 6\" of a friendly BLOOD ANGELS CHARACTER unit or within 12\" of a friendly CHAPLAIN unit, it cannot Fall Back and its Objective Control is 0.",
+   "Driven by Fury": "In your opponent's Shooting phase, after an enemy unit has shot, if this unit was hit by one or more of those attacks, it can make a surge move of up to D6+1\""
+  }
+ }
+}

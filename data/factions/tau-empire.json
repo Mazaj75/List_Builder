@@ -1,0 +1,9497 @@
+{
+ "id": "xenos.tau-empire",
+ "name": "T'au Empire",
+ "source": "40kdc-data (CC BY 4.0)",
+ "detachments": [
+  {
+   "id": "tau-empire.advanced-acquisition-cadre",
+   "name": "Advanced Acquisition Cadre",
+   "points": 1,
+   "dispositions": [
+    "reconnaissance"
+   ],
+   "rules": [
+    "Expert Fieldcraft"
+   ]
+  },
+  {
+   "id": "tau-empire.auxiliary-cadre",
+   "name": "Auxiliary Cadre",
+   "points": 1,
+   "dispositions": [
+    "disruption"
+   ],
+   "rules": [
+    "Integrated Command Structure"
+   ]
+  },
+  {
+   "id": "tau-empire.experimental-prototype-cadre",
+   "name": "Experimental Prototype Cadre",
+   "points": 1,
+   "dispositions": [
+    "priority-assets"
+   ],
+   "rules": [
+    "Superior Craftsmanship"
+   ]
+  },
+  {
+   "id": "tau-empire.kauyon",
+   "name": "Kauyon",
+   "points": 2,
+   "dispositions": [
+    "reconnaissance"
+   ],
+   "rules": [
+    "Patient Hunter"
+   ]
+  },
+  {
+   "id": "tau-empire.kroot-hunting-pack",
+   "name": "Kroot Hunting Pack",
+   "points": 2,
+   "dispositions": [
+    "take-and-hold"
+   ],
+   "rules": [
+    "Hunter's Instincts",
+    "Skirmish Fighters"
+   ]
+  },
+  {
+   "id": "tau-empire.montka",
+   "name": "Mont'ka",
+   "points": 3,
+   "dispositions": [
+    "priority-assets",
+    "take-and-hold"
+   ],
+   "rules": [
+    "Killing Blow"
+   ]
+  },
+  {
+   "id": "tau-empire.retaliation-cadre",
+   "name": "Retaliation Cadre",
+   "points": 3,
+   "dispositions": [
+    "purge-the-foe",
+    "reconnaissance"
+   ],
+   "rules": [
+    "Bonded Heroes"
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "id": "tau-empire.negation-emitters-upgrade-advanced-acquisition-cadre-tau-empire",
+   "name": "Negation Emitters (Upgrade)",
+   "detachment": "tau-empire.advanced-acquisition-cadre",
+   "points": 15,
+   "units": [
+    "tau-empire.stealth-battlesuits"
+   ],
+   "nonCharacter": true
+  },
+  {
+   "id": "tau-empire.unmasking-suite-upgrade-advanced-acquisition-cadre-tau-empire",
+   "name": "Unmasking Suite (Upgrade)",
+   "detachment": "tau-empire.advanced-acquisition-cadre",
+   "points": 15,
+   "keywordGroups": [
+    [
+     "PATHFINDER TEAM"
+    ],
+    [
+     "GHOSTKEEL"
+    ]
+   ],
+   "units": [
+    "tau-empire.stealth-battlesuits"
+   ],
+   "nonCharacter": true
+  },
+  {
+   "id": "tau-empire.admired-leader-auxiliary-cadre-tau-empire",
+   "name": "Admired Leader",
+   "detachment": "tau-empire.auxiliary-cadre",
+   "points": 20,
+   "keywords": [
+    "T’AU EMPIRE"
+   ],
+   "exclude": [
+    "KROOT"
+   ]
+  },
+  {
+   "id": "tau-empire.student-of-kauyon-auxiliary-cadre-tau-empire",
+   "name": "Student of Kauyon",
+   "detachment": "tau-empire.auxiliary-cadre",
+   "points": 20,
+   "keywords": [
+    "KROOT",
+    "SHAPER"
+   ]
+  },
+  {
+   "id": "tau-empire.plasma-accelerator-rifle-experimental-prototype-cadre-tau-empire",
+   "name": "Plasma Accelerator Rifle",
+   "detachment": "tau-empire.experimental-prototype-cadre",
+   "points": 20,
+   "keywords": [
+    "BATTLESUIT"
+   ]
+  },
+  {
+   "id": "tau-empire.supernova-launcher-experimental-prototype-cadre-tau-empire",
+   "name": "Supernova Launcher",
+   "detachment": "tau-empire.experimental-prototype-cadre",
+   "points": 15,
+   "keywords": [
+    "BATTLESUIT"
+   ]
+  },
+  {
+   "id": "tau-empire.thermoneutronic-projector-experimental-prototype-cadre-tau-empire",
+   "name": "Thermoneutronic Projector",
+   "detachment": "tau-empire.experimental-prototype-cadre",
+   "points": 15,
+   "keywords": [
+    "BATTLESUIT"
+   ]
+  },
+  {
+   "id": "tau-empire.exemplar-of-the-kauyon-kauyon-tau-empire",
+   "name": "Exemplar of the Kauyon",
+   "detachment": "tau-empire.kauyon",
+   "points": 20,
+   "keywords": [
+    "T’AU EMPIRE"
+   ],
+   "exclude": [
+    "SHAPER"
+   ]
+  },
+  {
+   "id": "tau-empire.precision-of-the-patient-hunter-kauyon-tau-empire",
+   "name": "Precision of the Patient Hunter",
+   "detachment": "tau-empire.kauyon",
+   "points": 15,
+   "keywords": [
+    "T’AU EMPIRE"
+   ]
+  },
+  {
+   "id": "tau-empire.solid-image-projection-unit-kauyon-tau-empire",
+   "name": "Solid-image Projection Unit",
+   "detachment": "tau-empire.kauyon",
+   "points": 20,
+   "keywords": [
+    "T’AU EMPIRE"
+   ]
+  },
+  {
+   "id": "tau-empire.through-unity-devastation-kauyon-tau-empire",
+   "name": "Through Unity, Devastation",
+   "detachment": "tau-empire.kauyon",
+   "points": 30,
+   "keywords": [
+    "T’AU EMPIRE"
+   ],
+   "exclude": [
+    "SHAPER"
+   ]
+  },
+  {
+   "id": "tau-empire.borthrod-gland-kroot-hunting-pack-tau-empire",
+   "name": "Borthrod Gland",
+   "detachment": "tau-empire.kroot-hunting-pack",
+   "points": 15,
+   "keywords": [
+    "FLESH SHAPER"
+   ]
+  },
+  {
+   "id": "tau-empire.kroothawk-flock-kroot-hunting-pack-tau-empire",
+   "name": "Kroothawk Flock",
+   "detachment": "tau-empire.kroot-hunting-pack",
+   "points": 10,
+   "keywords": [
+    "KROOT"
+   ]
+  },
+  {
+   "id": "tau-empire.nomadic-hunter-kroot-hunting-pack-tau-empire",
+   "name": "Nomadic Hunter",
+   "detachment": "tau-empire.kroot-hunting-pack",
+   "points": 20,
+   "keywords": [
+    "TRAIL SHAPER"
+   ]
+  },
+  {
+   "id": "tau-empire.root-carved-weapons-kroot-hunting-pack-tau-empire",
+   "name": "Root-carved Weapons",
+   "detachment": "tau-empire.kroot-hunting-pack",
+   "points": 10,
+   "keywords": [
+    "WAR SHAPER"
+   ]
+  },
+  {
+   "id": "tau-empire.coordinated-exploitation-montka-tau-empire",
+   "name": "Coordinated Exploitation",
+   "detachment": "tau-empire.montka",
+   "points": 30,
+   "keywords": [
+    "T’AU EMPIRE"
+   ],
+   "exclude": [
+    "SHAPER"
+   ]
+  },
+  {
+   "id": "tau-empire.exemplar-of-the-montka-montka-tau-empire",
+   "name": "Exemplar of the Mont'ka",
+   "detachment": "tau-empire.montka",
+   "points": 10,
+   "keywords": [
+    "T’AU EMPIRE"
+   ],
+   "exclude": [
+    "SHAPER"
+   ]
+  },
+  {
+   "id": "tau-empire.strategic-conqueror-montka-tau-empire",
+   "name": "Strategic Conqueror",
+   "detachment": "tau-empire.montka",
+   "points": 15,
+   "keywords": [
+    "T’AU EMPIRE"
+   ]
+  },
+  {
+   "id": "tau-empire.strike-swiftly-montka-tau-empire",
+   "name": "Strike Swiftly",
+   "detachment": "tau-empire.montka",
+   "points": 45,
+   "keywords": [
+    "T’AU EMPIRE"
+   ]
+  },
+  {
+   "id": "tau-empire.internal-grenade-racks-retaliation-cadre-tau-empire",
+   "name": "Internal Grenade Racks",
+   "detachment": "tau-empire.retaliation-cadre",
+   "points": 20,
+   "keywords": [
+    "BATTLESUIT",
+    "T’AU EMPIRE"
+   ]
+  },
+  {
+   "id": "tau-empire.prototype-weapon-system-retaliation-cadre-tau-empire",
+   "name": "Prototype Weapon System",
+   "detachment": "tau-empire.retaliation-cadre",
+   "points": 15,
+   "keywords": [
+    "BATTLESUIT",
+    "T’AU EMPIRE"
+   ]
+  },
+  {
+   "id": "tau-empire.puretide-engram-neurochip-retaliation-cadre-tau-empire",
+   "name": "Puretide Engram Neurochip",
+   "detachment": "tau-empire.retaliation-cadre",
+   "points": 15,
+   "keywords": [
+    "BATTLESUIT",
+    "T’AU EMPIRE"
+   ]
+  },
+  {
+   "id": "tau-empire.starflare-ignition-system-retaliation-cadre-tau-empire",
+   "name": "Starflare Ignition System",
+   "detachment": "tau-empire.retaliation-cadre",
+   "points": 20,
+   "keywords": [
+    "BATTLESUIT",
+    "T’AU EMPIRE"
+   ]
+  }
+ ],
+ "dispositions": [
+  {
+   "id": "take-and-hold",
+   "name": "Take and Hold",
+   "icon": "castle"
+  },
+  {
+   "id": "disruption",
+   "name": "Disruption",
+   "icon": "bolt"
+  },
+  {
+   "id": "purge-the-foe",
+   "name": "Purge the Foe",
+   "icon": "flame"
+  },
+  {
+   "id": "priority-assets",
+   "name": "Priority Assets",
+   "icon": "star"
+  },
+  {
+   "id": "reconnaissance",
+   "name": "Reconnaissance",
+   "icon": "crosshair"
+  }
+ ],
+ "categories": [
+  {
+   "id": "epic-hero",
+   "name": "Epic Hero",
+   "units": [
+    {
+     "id": "tau-empire.commander-farsight",
+     "name": "Commander Farsight",
+     "points": 70,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 70
+      }
+     ],
+     "limits": [
+      1
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Commander Farsight",
+        "M": "10\"",
+        "T": "5",
+        "Sv": "2+",
+        "W": "8",
+        "Ld": "6+",
+        "OC": "2",
+        "InvSv": "4+",
+        "base": "⌀60mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "High-intensity plasma rifle",
+        "range": "24\"",
+        "A": "2",
+        "S": "8",
+        "AP": "-3",
+        "D": "3",
+        "kw": [],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Dawn Blade – Sweep",
+        "range": "Melee",
+        "A": "8",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "WS": "2+"
+       },
+       {
+        "name": "Dawn Blade – Strike",
+        "range": "Melee",
+        "A": "4",
+        "S": "10",
+        "AP": "-2",
+        "D": "3",
+        "kw": [],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Deep Strike"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Independent Power",
+       "Puretide's Teachings",
+       "Way of the Short Blade"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Commander Farsight",
+       "This model is equipped with: High-intensity plasma rifle; Dawn Blade."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "FLY",
+       "CHARACTER",
+       "EPIC HERO",
+       "BATTLESUIT",
+       "COMMANDER FARSIGHT"
+      ],
+      "slots": [
+       {
+        "model": "Commander Farsight",
+        "picks": 1,
+        "choices": [
+         [
+          "Dawn Blade",
+          "High-intensity plasma rifle"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Commander Farsight": [
+        "Dawn Blade",
+        "High-intensity plasma rifle"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Commander Farsight",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tau-empire.crisis-fireknife-battlesuits",
+       "tau-empire.crisis-starscythe-battlesuits",
+       "tau-empire.crisis-sunforge-battlesuits"
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.commander-shadowsun",
+     "name": "Commander Shadowsun",
+     "points": 100,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 100
+      }
+     ],
+     "limits": [
+      1
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Commander Shadowsun",
+        "M": "10\"",
+        "T": "4",
+        "Sv": "3+",
+        "W": "6",
+        "Ld": "6+",
+        "OC": "1",
+        "InvSv": "5+",
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Flechette launcher",
+        "range": "18\"",
+        "A": "5",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "2+"
+       },
+       {
+        "name": "High-energy fusion blaster",
+        "range": "18\"",
+        "A": "1",
+        "S": "10",
+        "AP": "-4",
+        "D": "D6",
+        "kw": [
+         "melta 2"
+        ],
+        "BS": "2+"
+       },
+       {
+        "name": "Light missile pod",
+        "range": "24\"",
+        "A": "2",
+        "S": "7",
+        "AP": "0",
+        "D": "2",
+        "kw": [],
+        "BS": "2+"
+       },
+       {
+        "name": "Pulse pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Battlesuit fists",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Lone Operative",
+       "Stealth",
+       "Infiltrators"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Agile Combatant",
+       "Hero of the Empire (Aura)",
+       "Supreme Commander"
+      ],
+      "wargearAb": [
+       "Advanced Guardian Drone",
+       "Command-link Drone (Aura)"
+      ],
+      "wargear": [],
+      "composition": [
+       "1 Commander Shadowsun",
+       "This model is equipped with: Flechette launcher; 2 High-energy fusion blaster; Light missile pod; Pulse pistol; Battlesuit fists; Advanced Guardian Drone; Command-link Drone (Aura)."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "FLY",
+       "CHARACTER",
+       "EPIC HERO",
+       "BATTLESUIT",
+       "COMMANDER SHADOWSUN"
+      ],
+      "slots": [
+       {
+        "model": "Commander Shadowsun",
+        "picks": 1,
+        "choices": [
+         [
+          "Advanced Guardian Drone",
+          "Battlesuit fists",
+          "Command-link Drone (Aura)",
+          "Flechette launcher",
+          "High-energy fusion blaster",
+          "Light missile pod",
+          "Pulse pistol"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Commander Shadowsun": [
+        "Advanced Guardian Drone",
+        "Battlesuit fists",
+        "Command-link Drone (Aura)",
+        "Flechette launcher",
+        "High-energy fusion blaster",
+        "Light missile pod",
+        "Pulse pistol"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Commander Shadowsun",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.darkstrider",
+     "name": "Darkstrider",
+     "points": 60,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 60
+      }
+     ],
+     "limits": [
+      1
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Darkstrider",
+        "M": "7\"",
+        "T": "3",
+        "Sv": "4+",
+        "W": "3",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀32mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Shade",
+        "range": "18\"",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "2",
+        "kw": [
+         "assault"
+        ],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "3",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Infiltrators",
+       "Scouts 7\""
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Jammer Array",
+       "Structural Analyser"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Darkstrider",
+       "This model is equipped with: Close combat weapon; Shade."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "EPIC HERO",
+       "MARKERLIGHT",
+       "DARKSTRIDER"
+      ],
+      "slots": [
+       {
+        "model": "Darkstrider",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Shade"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Darkstrider": [
+        "Close combat weapon",
+        "Shade"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Darkstrider",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tau-empire.pathfinder-team"
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.the-twin-lance",
+     "name": "The Twin Lance",
+     "points": 240,
+     "pointsOptions": [
+      {
+       "models": 2,
+       "cost": 240
+      }
+     ],
+     "limits": [
+      1
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Ri'Locai",
+        "M": "10\"",
+        "T": "6",
+        "Sv": "2+",
+        "W": "8",
+        "Ld": "6+",
+        "OC": "2",
+        "InvSv": "4+",
+        "base": "⌀60mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Fusion eliminator – Ranged",
+        "range": "18\"",
+        "A": "2",
+        "S": "10",
+        "AP": "-4",
+        "D": "D6",
+        "kw": [
+         "melta 2"
+        ],
+        "BS": "2+"
+       },
+       {
+        "name": "Ion scattercannon – Standard",
+        "range": "18\"",
+        "A": "4",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "rapid fire 2"
+        ],
+        "BS": "2+"
+       },
+       {
+        "name": "Ion scattercannon – Overcharge",
+        "range": "18\"",
+        "A": "4",
+        "S": "8",
+        "AP": "-3",
+        "D": "3",
+        "kw": [
+         "hazardous",
+         "rapid fire 2"
+        ],
+        "BS": "2+"
+       },
+       {
+        "name": "Shardstorm burst system",
+        "range": "18\"",
+        "A": "D6",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "2+"
+       },
+       {
+        "name": "XV pulse pistol – Ranged",
+        "range": "12\"",
+        "A": "2",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "rapid fire 2"
+        ],
+        "BS": "2+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Fusion eliminator – Melee",
+        "range": "Melee",
+        "A": "1",
+        "S": "10",
+        "AP": "-4",
+        "D": "D6+2",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "4+"
+       },
+       {
+        "name": "Ion scattercannon – Melee",
+        "range": "Melee",
+        "A": "3",
+        "S": "7",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "4+"
+       },
+       {
+        "name": "XV pulse pistol – Melee",
+        "range": "Melee",
+        "A": "4",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Scouts 8\"",
+       "Deep Strike"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Exemplars of Mont'ka",
+       "Neocapacitor Shields",
+       "Retro-thrusters"
+      ],
+      "wargearAb": [
+       "MV15 Gun Drone"
+      ],
+      "wargear": [],
+      "composition": [
+       "1 Ri'Lantar",
+       "1 Ri'Locai",
+       "Every Ri'Lantar is equipped with: Fusion eliminator; XV pulse pistol; Shardstorm burst system; MV15 Gun Drone.",
+       "Every Ri'Locai is equipped with: Ion scattercannon; XV pulse pistol; Shardstorm burst system; MV15 Gun Drone."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "FLY",
+       "CHARACTER",
+       "EPIC HERO",
+       "BATTLESUIT",
+       "THE TWIN LANCE"
+      ],
+      "slots": [
+       {
+        "model": "Ri'Lantar",
+        "picks": 1,
+        "choices": [
+         [
+          "Fusion eliminator",
+          "MV15 Gun Drone",
+          "Shardstorm burst system",
+          "XV pulse pistol"
+         ]
+        ]
+       },
+       {
+        "model": "Ri'Locai",
+        "picks": 1,
+        "choices": [
+         [
+          "Ion scattercannon",
+          "MV15 Gun Drone",
+          "Shardstorm burst system",
+          "XV pulse pistol"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Ri'Lantar": [
+        "Fusion eliminator",
+        "MV15 Gun Drone",
+        "Shardstorm burst system",
+        "XV pulse pistol"
+       ],
+       "Ri'Locai": [
+        "Ion scattercannon",
+        "MV15 Gun Drone",
+        "Shardstorm burst system",
+        "XV pulse pistol"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Ri'Lantar",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Ri'Locai",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "character",
+   "name": "Character",
+   "units": [
+    {
+     "id": "tau-empire.cadre-fireblade",
+     "name": "Cadre Fireblade",
+     "points": 50,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 50
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Cadre Fireblade",
+        "M": "6\"",
+        "T": "3",
+        "Sv": "4+",
+        "W": "3",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀25mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Fireblade pulse rifle",
+        "range": "30\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "2",
+        "kw": [
+         "rapid fire 1"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "3",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Leader"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Crack Shot",
+       "Volley Fire"
+      ],
+      "wargearAb": [
+       "Gun Drone",
+       "Marker Drone",
+       "Shield Drone"
+      ],
+      "wargear": [
+       "Can be equipped with gun drone or marker drone or Shield Drone."
+      ],
+      "composition": [
+       "1 Cadre Fireblade",
+       "This model is equipped with: Close combat weapon; Fireblade pulse rifle."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "GRENADES",
+       "CADRE FIREBLADE"
+      ],
+      "slots": [
+       {
+        "model": "Cadre Fireblade",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Fireblade pulse rifle"
+         ]
+        ]
+       },
+       {
+        "model": "Cadre Fireblade",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Cadre Fireblade": [
+        "Close combat weapon",
+        "Fireblade pulse rifle"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Cadre Fireblade",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tau-empire.breacher-team",
+       "tau-empire.strike-team"
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.commander-in-coldstar-battlesuit",
+     "name": "Commander in Coldstar Battlesuit",
+     "points": 95,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 95
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Commander in Coldstar Battlesuit",
+        "M": "12\"",
+        "T": "5",
+        "Sv": "3+",
+        "W": "6",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀60mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Airbursting fragmentation projector",
+        "range": "24\"",
+        "A": "D6",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "blast",
+         "indirect fire"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "Cyclic ion blaster – Standard",
+        "range": "18\"",
+        "A": "3",
+        "S": "7",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "Cyclic ion blaster – Overcharge",
+        "range": "18\"",
+        "A": "3",
+        "S": "8",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "hazardous"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Fusion blaster",
+        "range": "12\"",
+        "A": "1",
+        "S": "9",
+        "AP": "-4",
+        "D": "D6",
+        "kw": [
+         "melta 2"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "High-output burst cannon",
+        "range": "18\"",
+        "A": "8",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "Missile pod",
+        "range": "30\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "Plasma rifle",
+        "range": "18\"",
+        "A": "1",
+        "S": "8",
+        "AP": "-3",
+        "D": "3",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "T'au flamer",
+        "range": "12\"",
+        "A": "D6",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "ignores cover",
+         "torrent"
+        ],
+        "BS": "N/A"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Battlesuit fists",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Deep Strike"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Coldstar Commander"
+      ],
+      "wargearAb": [
+       "Shield Generator",
+       "Battlesuit Support System",
+       "Gun Drone",
+       "Marker Drone",
+       "Shield Drone",
+       "Weapon Support System"
+      ],
+      "wargear": [
+       "High-output burst cannon can be replaced with Burst cannon or Plasma rifle or Fusion blaster or Missile pod or T'au flamer.",
+       "High-output burst cannon can be replaced with battlesuit support system.",
+       "High-output burst cannon can be replaced with Cyclic ion blaster.",
+       "High-output burst cannon can be replaced with weapon support system.",
+       "High-output burst cannon can be replaced with shield generator.",
+       "High-output burst cannon can be replaced with Airbursting fragmentation projector.",
+       "Can be equipped with Shield Drone or gun drone or marker drone.",
+       "Can be equipped with Airbursting fragmentation projector or Fusion blaster or Cyclic ion blaster or T'au flamer or Missile pod or weapon support system or Plasma rifle or shield generator or Burst cannon or battlesuit support system."
+      ],
+      "composition": [
+       "1 Commander in Coldstar Battlesuit",
+       "This model is equipped with: Battlesuit fists; High-output burst cannon."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "FLY",
+       "CHARACTER",
+       "BATTLESUIT",
+       "COMMANDER IN COLDSTAR BATTLESUIT"
+      ],
+      "limits": [
+       {
+        "model": "Commander in Coldstar Battlesuit",
+        "items": [
+         "Airbursting fragmentation projector"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Commander in Coldstar Battlesuit",
+        "items": [
+         "battlesuit support system"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Commander in Coldstar Battlesuit",
+        "items": [
+         "Cyclic ion blaster"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Commander in Coldstar Battlesuit",
+        "items": [
+         "High-output burst cannon"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Commander in Coldstar Battlesuit",
+        "items": [
+         "shield generator"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Commander in Coldstar Battlesuit",
+        "items": [
+         "weapon support system"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Commander in Coldstar Battlesuit",
+        "picks": 1,
+        "choices": [
+         [
+          "Airbursting fragmentation projector"
+         ],
+         [
+          "battlesuit support system"
+         ],
+         [
+          "Burst cannon"
+         ],
+         [
+          "Cyclic ion blaster"
+         ],
+         [
+          "Fusion blaster"
+         ],
+         [
+          "High-output burst cannon"
+         ],
+         [
+          "Missile pod"
+         ],
+         [
+          "Plasma rifle"
+         ],
+         [
+          "shield generator"
+         ],
+         [
+          "T'au flamer"
+         ],
+         [
+          "weapon support system"
+         ]
+        ]
+       },
+       {
+        "model": "Commander in Coldstar Battlesuit",
+        "picks": 1,
+        "choices": [
+         [
+          "Battlesuit fists"
+         ]
+        ]
+       },
+       {
+        "model": "Commander in Coldstar Battlesuit",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ]
+       },
+       {
+        "model": "Commander in Coldstar Battlesuit",
+        "picks": 3,
+        "choices": [
+         [],
+         [
+          "Airbursting fragmentation projector"
+         ],
+         [
+          "battlesuit support system"
+         ],
+         [
+          "Burst cannon"
+         ],
+         [
+          "Cyclic ion blaster"
+         ],
+         [
+          "Fusion blaster"
+         ],
+         [
+          "Missile pod"
+         ],
+         [
+          "Plasma rifle"
+         ],
+         [
+          "shield generator"
+         ],
+         [
+          "T'au flamer"
+         ],
+         [
+          "weapon support system"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Commander in Coldstar Battlesuit": [
+        "Battlesuit fists",
+        "High-output burst cannon"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Commander in Coldstar Battlesuit",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tau-empire.crisis-fireknife-battlesuits",
+       "tau-empire.crisis-starscythe-battlesuits",
+       "tau-empire.crisis-sunforge-battlesuits"
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.commander-in-enforcer-battlesuit",
+     "name": "Commander in Enforcer Battlesuit",
+     "points": 80,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 80
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Commander in Enforcer Battlesuit",
+        "M": "8\"",
+        "T": "5",
+        "Sv": "2+",
+        "W": "6",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀60mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Airbursting fragmentation projector",
+        "range": "24\"",
+        "A": "D6",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "blast",
+         "indirect fire"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "Cyclic ion blaster – Standard",
+        "range": "18\"",
+        "A": "3",
+        "S": "7",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "Cyclic ion blaster – Overcharge",
+        "range": "18\"",
+        "A": "3",
+        "S": "8",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "hazardous"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Fusion blaster",
+        "range": "12\"",
+        "A": "1",
+        "S": "9",
+        "AP": "-4",
+        "D": "D6",
+        "kw": [
+         "melta 2"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Missile pod",
+        "range": "30\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "Plasma rifle",
+        "range": "18\"",
+        "A": "1",
+        "S": "8",
+        "AP": "-3",
+        "D": "3",
+        "kw": [],
+        "BS": "3+"
+       },
+       {
+        "name": "T'au flamer",
+        "range": "12\"",
+        "A": "D6",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "ignores cover",
+         "torrent"
+        ],
+        "BS": "N/A"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Battlesuit fists",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Deep Strike"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Enforcer Commander"
+      ],
+      "wargearAb": [
+       "Battlesuit Support System",
+       "Gun Drone",
+       "Marker Drone",
+       "Shield Drone",
+       "Shield Generator",
+       "Weapon Support System"
+      ],
+      "wargear": [
+       "Can be equipped with Shield Drone or marker drone or gun drone.",
+       "Can be equipped with Burst cannon or T'au flamer or Cyclic ion blaster or Airbursting fragmentation projector or weapon support system or Fusion blaster or battlesuit support system or Plasma rifle or Missile pod or shield generator.",
+       "Burst cannon can be replaced with battlesuit support system.",
+       "Burst cannon can be replaced with weapon support system.",
+       "Burst cannon can be replaced with Cyclic ion blaster.",
+       "Burst cannon can be replaced with Missile pod or Plasma rifle or Fusion blaster or T'au flamer.",
+       "Burst cannon can be replaced with Airbursting fragmentation projector.",
+       "Burst cannon can be replaced with shield generator."
+      ],
+      "composition": [
+       "1 Commander in Enforcer Battlesuit",
+       "This model is equipped with: Burst cannon; Battlesuit fists."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "FLY",
+       "CHARACTER",
+       "BATTLESUIT",
+       "COMMANDER IN ENFORCER BATTLESUIT"
+      ],
+      "limits": [
+       {
+        "model": "Commander in Enforcer Battlesuit",
+        "items": [
+         "Airbursting fragmentation projector"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Commander in Enforcer Battlesuit",
+        "items": [
+         "battlesuit support system"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Commander in Enforcer Battlesuit",
+        "items": [
+         "Cyclic ion blaster"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Commander in Enforcer Battlesuit",
+        "items": [
+         "shield generator"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Commander in Enforcer Battlesuit",
+        "items": [
+         "weapon support system"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Commander in Enforcer Battlesuit",
+        "picks": 1,
+        "choices": [
+         [
+          "Airbursting fragmentation projector"
+         ],
+         [
+          "battlesuit support system"
+         ],
+         [
+          "Burst cannon"
+         ],
+         [
+          "Cyclic ion blaster"
+         ],
+         [
+          "Fusion blaster"
+         ],
+         [
+          "Missile pod"
+         ],
+         [
+          "Plasma rifle"
+         ],
+         [
+          "shield generator"
+         ],
+         [
+          "T'au flamer"
+         ],
+         [
+          "weapon support system"
+         ]
+        ]
+       },
+       {
+        "model": "Commander in Enforcer Battlesuit",
+        "picks": 1,
+        "choices": [
+         [
+          "Battlesuit fists"
+         ]
+        ]
+       },
+       {
+        "model": "Commander in Enforcer Battlesuit",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ]
+       },
+       {
+        "model": "Commander in Enforcer Battlesuit",
+        "picks": 3,
+        "choices": [
+         [],
+         [
+          "Airbursting fragmentation projector"
+         ],
+         [
+          "battlesuit support system"
+         ],
+         [
+          "Burst cannon"
+         ],
+         [
+          "Cyclic ion blaster"
+         ],
+         [
+          "Fusion blaster"
+         ],
+         [
+          "Missile pod"
+         ],
+         [
+          "Plasma rifle"
+         ],
+         [
+          "shield generator"
+         ],
+         [
+          "T'au flamer"
+         ],
+         [
+          "weapon support system"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Commander in Enforcer Battlesuit": [
+        "Battlesuit fists",
+        "Burst cannon"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Commander in Enforcer Battlesuit",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tau-empire.crisis-fireknife-battlesuits",
+       "tau-empire.crisis-starscythe-battlesuits",
+       "tau-empire.crisis-sunforge-battlesuits"
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.ethereal",
+     "name": "Ethereal",
+     "points": 50,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 50
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Ethereal",
+        "M": "6\"",
+        "T": "3",
+        "Sv": "5+",
+        "W": "3",
+        "Ld": "6+",
+        "OC": "1",
+        "InvSv": "5+",
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Honour stave",
+        "range": "Melee",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Leader"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Coordinated Leadership",
+       "Failure Is Not an Option"
+      ],
+      "wargearAb": [
+       "Hover Drone",
+       "Gun Drone",
+       "Marker Drone",
+       "Shield Drone"
+      ],
+      "wargear": [
+       "Can be equipped with Hover Drone.",
+       "Can be equipped with Shield Drone or marker drone or gun drone."
+      ],
+      "composition": [
+       "1 Ethereal",
+       "This model is equipped with: Honour stave."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "ETHEREAL"
+      ],
+      "slots": [
+       {
+        "model": "Ethereal",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "Hover Drone"
+         ]
+        ]
+       },
+       {
+        "model": "Ethereal",
+        "picks": 1,
+        "choices": [
+         [
+          "Honour stave"
+         ]
+        ]
+       },
+       {
+        "model": "Ethereal",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Ethereal": [
+        "Honour stave"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Ethereal",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tau-empire.breacher-team",
+       "tau-empire.strike-team"
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.firesight-team",
+     "name": "Firesight Team",
+     "points": 55,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 55
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Firesight Team",
+        "M": "6\"",
+        "T": "3",
+        "Sv": "4+",
+        "W": "4",
+        "Ld": "7+",
+        "OC": "3",
+        "InvSv": null,
+        "base": "⌀40mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Longshot pulse rifles",
+        "range": "36\"",
+        "A": "3",
+        "S": "5",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "heavy",
+         "precision"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Pulse pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapons",
+        "range": "Melee",
+        "A": "4",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Stealth",
+       "Infiltrators",
+       "Lone Operative"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Precise Targeting"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Firesight Marksman",
+       "This model is equipped with: Longshot pulse rifles; Pulse pistol; Close combat weapons."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "MARKERLIGHT",
+       "FIRESIGHT TEAM"
+      ],
+      "slots": [
+       {
+        "model": "Firesight Marksman",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapons",
+          "Longshot pulse rifles",
+          "Pulse pistol"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Firesight Marksman": [
+        "Close combat weapons",
+        "Longshot pulse rifles",
+        "Pulse pistol"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Firesight Marksman",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.kroot-flesh-shaper",
+     "name": "Kroot Flesh Shaper",
+     "points": 45,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 45
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Kroot Flesh Shaper",
+        "M": "7\"",
+        "T": "3",
+        "Sv": "6+",
+        "W": "3",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀32mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Kroot scattergun",
+        "range": "12\"",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Twin ritualistic blades",
+        "range": "Melee",
+        "A": "4",
+        "S": "5",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "twin-linked"
+        ],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Stealth",
+       "Infiltrators",
+       "Scouts 7\""
+      ],
+      "faction": [],
+      "datasheet": [
+       "Rites of Feasting",
+       "Ritual Butchery"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Kroot Flesh Shaper",
+       "This model is equipped with: Twin ritualistic blades; Kroot scattergun."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "KROOT",
+       "SHAPER",
+       "FLESH SHAPER",
+       "KROOT FLESH SHAPER"
+      ],
+      "slots": [
+       {
+        "model": "Kroot Flesh Shaper",
+        "picks": 1,
+        "choices": [
+         [
+          "Kroot scattergun",
+          "Twin ritualistic blades"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Kroot Flesh Shaper": [
+        "Kroot scattergun",
+        "Twin ritualistic blades"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Kroot Flesh Shaper",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tau-empire.kroot-carnivores",
+       "tau-empire.kroot-farstalkers"
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.kroot-lone-spear",
+     "name": "Kroot Lone-spear",
+     "points": 80,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 80
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Kroot Lone-spear",
+        "M": "12\"",
+        "T": "5",
+        "Sv": "5+",
+        "W": "6",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "52.5x90mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Blast javelin",
+        "range": "18\"",
+        "A": "D6",
+        "S": "10",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "assault",
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Kroot long gun",
+        "range": "36\"",
+        "A": "1",
+        "S": "6",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "heavy",
+         "precision"
+        ],
+        "BS": "3+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "3",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       },
+       {
+        "name": "Hunting javelin",
+        "range": "Melee",
+        "A": "3",
+        "S": "4",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "lance"
+        ],
+        "WS": "3+"
+       },
+       {
+        "name": "Kalamandra's bite",
+        "range": "Melee",
+        "A": "4",
+        "S": "5",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Stealth",
+       "Lone Operative",
+       "Scouts 7\""
+      ],
+      "faction": [],
+      "datasheet": [
+       "Advanced Scouting",
+       "Fire and Fade"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Kroot long gun can be replaced with Blast javelin or Hunting javelin."
+      ],
+      "composition": [
+       "1 Kroot Lone-spear",
+       "This model is equipped with: Kalamandra's bite; Kroot long gun; Close combat weapon."
+      ],
+      "keywords": [
+       "MOUNTED",
+       "CHARACTER",
+       "KROOT",
+       "LONE-SPEAR",
+       "KROOT LONE-SPEAR"
+      ],
+      "slots": [
+       {
+        "model": "Kroot Lone-spear",
+        "picks": 1,
+        "choices": [
+         [
+          "Blast javelin",
+          "Close combat weapon",
+          "Hunting javelin",
+          "Kalamandra's bite"
+         ],
+         [
+          "Close combat weapon",
+          "Kalamandra's bite",
+          "Kroot long gun"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Kroot Lone-spear": [
+        "Close combat weapon",
+        "Kalamandra's bite",
+        "Kroot long gun"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Kroot Lone-spear",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.kroot-trail-shaper",
+     "name": "Kroot Trail Shaper",
+     "points": 50,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 50
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Kroot Trail Shaper",
+        "M": "7\"",
+        "T": "3",
+        "Sv": "6+",
+        "W": "3",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀32mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Kroot rifle",
+        "range": "24\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "rapid fire 1"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Shaper's blade",
+        "range": "Melee",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Stealth",
+       "Infiltrators",
+       "Scouts 7\""
+      ],
+      "faction": [],
+      "datasheet": [
+       "Kroot Ambush",
+       "Trail Finding"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Kroot Trail Shaper",
+       "This model is equipped with: Kroot rifle; Shaper's blade."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "KROOT",
+       "SHAPER",
+       "TRAIL SHAPER",
+       "KROOT TRAIL SHAPER"
+      ],
+      "slots": [
+       {
+        "model": "Kroot Trail Shaper",
+        "picks": 1,
+        "choices": [
+         [
+          "Kroot rifle",
+          "Shaper's blade"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Kroot Trail Shaper": [
+        "Kroot rifle",
+        "Shaper's blade"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Kroot Trail Shaper",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tau-empire.kroot-carnivores",
+       "tau-empire.kroot-farstalkers"
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.kroot-war-shaper",
+     "name": "Kroot War Shaper",
+     "points": 60,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 60
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Kroot War Shaper",
+        "M": "7\"",
+        "T": "3",
+        "Sv": "6+",
+        "W": "3",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀32mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Dart-bow and tri-blade",
+        "range": "24\"",
+        "A": "D3+1",
+        "S": "4",
+        "AP": "0",
+        "D": "2",
+        "kw": [
+         "anti-infantry 3+",
+         "assault",
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Kroot pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Bladestave and prey-hook",
+        "range": "Melee",
+        "A": "4",
+        "S": "5",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "lethal hits"
+        ],
+        "WS": "2+"
+       },
+       {
+        "name": "Shaper's blade",
+        "range": "Melee",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "2+"
+       }
+      ],
+      "core": [
+       "Leader",
+       "Stealth",
+       "Infiltrators",
+       "Scouts 7\""
+      ],
+      "faction": [],
+      "datasheet": [
+       "Root of Honour",
+       "War Leader"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Dart-bow and tri-blade can be replaced with Bladestave and prey-hook."
+      ],
+      "composition": [
+       "1 Kroot War Shaper",
+       "This model is equipped with: Kroot pistol; Shaper's blade; Dart-bow and tri-blade."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "CHARACTER",
+       "KROOT",
+       "SHAPER",
+       "WAR SHAPER",
+       "KROOT WAR SHAPER"
+      ],
+      "slots": [
+       {
+        "model": "Kroot War Shaper",
+        "picks": 1,
+        "choices": [
+         [
+          "Bladestave and prey-hook",
+          "Kroot pistol",
+          "Shaper's blade"
+         ],
+         [
+          "Dart-bow and tri-blade",
+          "Kroot pistol",
+          "Shaper's blade"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Kroot War Shaper": [
+        "Dart-bow and tri-blade",
+        "Kroot pistol",
+        "Shaper's blade"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Kroot War Shaper",
+        "min": 1,
+        "max": 1
+       }
+      ],
+      "leads": [
+       "tau-empire.kroot-carnivores",
+       "tau-empire.kroot-farstalkers"
+      ]
+     }
+    }
+   ],
+   "required": 1
+  },
+  {
+   "id": "battleline",
+   "name": "Battleline",
+   "units": [
+    {
+     "id": "tau-empire.breacher-team",
+     "name": "Breacher Team",
+     "points": 80,
+     "pointsOptions": [
+      {
+       "models": 10,
+       "cost": 80
+      }
+     ],
+     "limits": [
+      4
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Breacher Fire Warrior",
+        "M": "6\"",
+        "T": "3",
+        "Sv": "4+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀25mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Pulse blaster",
+        "range": "10\"",
+        "A": "2",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "assault"
+        ],
+        "BS": "3+"
+       },
+       {
+        "name": "Pulse pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Support turret",
+        "range": "30\"",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "indirect fire",
+         "twin-linked"
+        ],
+        "BS": "5+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "1",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Breach and Clear",
+       "DS8 Support Turret"
+      ],
+      "wargearAb": [
+       "Guardian Drone",
+       "Gun Drone",
+       "Marker Drone",
+       "Shield Drone"
+      ],
+      "wargear": [
+       "Can be equipped with Support turret.",
+       "Can be equipped with gun drone or Shield Drone or Guardian Drone or marker drone."
+      ],
+      "composition": [
+       "1 Breacher Fire Warrior Shas'ui",
+       "9 Breacher Fire Warrior",
+       "Every Breacher Fire Warrior Shas'ui is equipped with: Pulse blaster; Pulse pistol; Close combat weapon; Support turret.",
+       "Every Breacher Fire Warrior is equipped with: Pulse blaster; Pulse pistol; Close combat weapon."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "BATTLELINE",
+       "GRENADES",
+       "MARKERLIGHT",
+       "FIRE WARRIOR",
+       "BREACHER TEAM"
+      ],
+      "limits": [
+       {
+        "model": "Breacher Fire Warrior Shas'ui",
+        "items": [
+         "Guardian Drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Breacher Fire Warrior Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Pulse blaster",
+          "Pulse pistol"
+         ]
+        ]
+       },
+       {
+        "model": "Breacher Fire Warrior Shas'ui",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "Guardian Drone"
+         ],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ]
+       },
+       {
+        "model": "Breacher Fire Warrior",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Pulse blaster",
+          "Pulse pistol"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "",
+        "picks": 1,
+        "choices": [
+         [
+          "Support turret"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Breacher Fire Warrior Shas'ui": [
+        "Close combat weapon",
+        "Pulse blaster",
+        "Pulse pistol",
+        "Support turret"
+       ],
+       "Breacher Fire Warrior": [
+        "Close combat weapon",
+        "Pulse blaster",
+        "Pulse pistol"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Breacher Fire Warrior Shas'ui",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Breacher Fire Warrior",
+        "min": 9,
+        "max": 9
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.strike-team",
+     "name": "Strike Team",
+     "points": 70,
+     "pointsOptions": [
+      {
+       "models": 10,
+       "cost": 70
+      }
+     ],
+     "limits": [
+      4
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Fire Warrior",
+        "M": "6\"",
+        "T": "3",
+        "Sv": "4+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀25mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Pulse carbine",
+        "range": "20\"",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Pulse pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Pulse rifle",
+        "range": "30\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "rapid fire 1"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Support turret",
+        "range": "30\"",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "indirect fire",
+         "twin-linked"
+        ],
+        "BS": "5+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "1",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "DS8 Support Turret",
+       "Suppression Volley"
+      ],
+      "wargearAb": [
+       "Guardian Drone",
+       "Gun Drone",
+       "Marker Drone",
+       "Shield Drone"
+      ],
+      "wargear": [
+       "Can be equipped with Shield Drone or Guardian Drone or marker drone or gun drone.",
+       "Pulse rifle can be replaced with Pulse carbine.",
+       "Can be equipped with Support turret."
+      ],
+      "composition": [
+       "1 Fire Warrior Shas'ui",
+       "9 Fire Warrior",
+       "Every Fire Warrior Shas'ui is equipped with: Pulse pistol; Pulse rifle; Close combat weapon; Support turret.",
+       "Every Fire Warrior is equipped with: Pulse pistol; Pulse rifle; Close combat weapon."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "BATTLELINE",
+       "GRENADES",
+       "MARKERLIGHT",
+       "FIRE WARRIOR",
+       "STRIKE TEAM"
+      ],
+      "limits": [
+       {
+        "model": "Fire Warrior Shas'ui",
+        "items": [
+         "Guardian Drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Fire Warrior Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Pulse pistol",
+          "Pulse rifle"
+         ]
+        ]
+       },
+       {
+        "model": "Fire Warrior Shas'ui",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "Guardian Drone"
+         ],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ]
+       },
+       {
+        "model": "Fire Warrior",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Pulse pistol"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Fire Warrior",
+        "picks": 1,
+        "choices": [
+         [
+          "Pulse carbine"
+         ],
+         [
+          "Pulse rifle"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "",
+        "picks": 1,
+        "choices": [
+         [
+          "Support turret"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Fire Warrior Shas'ui": [
+        "Close combat weapon",
+        "Pulse pistol",
+        "Pulse rifle",
+        "Support turret"
+       ],
+       "Fire Warrior": [
+        "Close combat weapon",
+        "Pulse pistol",
+        "Pulse rifle"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Fire Warrior Shas'ui",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Fire Warrior",
+        "min": 9,
+        "max": 9
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "infantry",
+   "name": "Infantry",
+   "units": [
+    {
+     "id": "tau-empire.kroot-carnivores",
+     "name": "Kroot Carnivores",
+     "points": 65,
+     "pointsOptions": [
+      {
+       "models": 10,
+       "cost": 65
+      },
+      {
+       "models": 11,
+       "models_max": 20,
+       "cost": 130
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Kroot Carnivore",
+        "M": "7\"",
+        "T": "3",
+        "Sv": "6+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Kroot carbine",
+        "range": "18\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Kroot pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Kroot rifle",
+        "range": "24\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "rapid fire 1"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Tanglebomb launcher",
+        "range": "24\"",
+        "A": "D3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Stealth",
+       "Scouts 7\""
+      ],
+      "faction": [],
+      "datasheet": [
+       "Bodyguard",
+       "Fieldcraft"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Kroot rifle can be replaced with Kroot carbine.",
+       "Kroot rifle can be replaced with Tanglebomb launcher."
+      ],
+      "composition": [
+       "1 Long-quill",
+       "9-19 Kroot Carnivore",
+       "Every Long-quill is equipped with: Kroot rifle; Close combat weapon; Kroot pistol.",
+       "Every Kroot Carnivore is equipped with: Kroot rifle; Close combat weapon."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GRENADES",
+       "KROOT",
+       "CARNIVORES",
+       "KROOT CARNIVORES"
+      ],
+      "limits": [
+       {
+        "model": "Kroot Carnivore",
+        "items": [
+         "Tanglebomb launcher"
+        ],
+        "breakpoints": [
+         {
+          "models": 10,
+          "choices": 1
+         },
+         {
+          "models": 20,
+          "choices": 2
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Kroot Carnivore",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Kroot rifle"
+         ],
+         [
+          "Close combat weapon",
+          "Tanglebomb launcher"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Long-quill",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Kroot carbine",
+          "Kroot pistol"
+         ],
+         [
+          "Close combat weapon",
+          "Kroot pistol",
+          "Kroot rifle"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Long-quill": [
+        "Close combat weapon",
+        "Kroot pistol",
+        "Kroot rifle"
+       ],
+       "Kroot Carnivore": [
+        "Close combat weapon",
+        "Kroot rifle"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Long-quill",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Kroot Carnivore",
+        "min": 9,
+        "max": 19
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.kroot-farstalkers",
+     "name": "Kroot Farstalkers",
+     "points": 75,
+     "pointsOptions": [
+      {
+       "models": 12,
+       "cost": 75,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 12,
+       "cost": 85,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Kroot Farstalker",
+        "M": "7\"",
+        "T": "3",
+        "Sv": "6+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       },
+       {
+        "name": "Kroot Hound",
+        "M": "12\"",
+        "T": "3",
+        "Sv": "6+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "0",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Dvorgite skinner",
+        "range": "12\"",
+        "A": "D6",
+        "S": "4",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "ignores cover",
+         "torrent"
+        ],
+        "BS": "N/A"
+       },
+       {
+        "name": "Farstalker firearm",
+        "range": "24\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "rapid fire 1"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Kroot pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Londaxi tribalest",
+        "range": "18\"",
+        "A": "3",
+        "S": "7",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "anti-vehicle 4+",
+         "devastating wounds",
+         "heavy"
+        ],
+        "BS": "5+"
+       },
+       {
+        "name": "T'au-tech rifle",
+        "range": "30\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "rapid fire 1"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       },
+       {
+        "name": "Ripping fangs",
+        "range": "Melee",
+        "A": "3",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       },
+       {
+        "name": "Ritual blade",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Stealth",
+       "Infiltrators"
+      ],
+      "faction": [],
+      "datasheet": [
+       "Bounty Hunters"
+      ],
+      "wargearAb": [
+       "Pech'ra"
+      ],
+      "wargear": [
+       "Farstalker firearm can be replaced with Farstalker firearm or Pech'ra.",
+       "Farstalker firearm can be replaced with Dvorgite skinner or Londaxi tribalest.",
+       "Farstalker firearm can be replaced with T'au-tech rifle."
+      ],
+      "composition": [
+       "1 Kroot Kill-broker",
+       "9 Kroot Farstalker",
+       "2 Kroot Hound",
+       "Every Kroot Kill-broker is equipped with: Farstalker firearm; Kroot pistol; Ritual blade.",
+       "Every Kroot Farstalker is equipped with: Farstalker firearm; Close combat weapon; Kroot pistol.",
+       "Every Kroot Hound is equipped with: Ripping fangs."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GRENADES",
+       "KROOT",
+       "FARSTALKERS",
+       "KROOT FARSTALKERS"
+      ],
+      "limits": [
+       {
+        "model": "Kroot Farstalker",
+        "items": [
+         "Dvorgite skinner"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Kroot Farstalker",
+        "items": [
+         "Londaxi tribalest"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Kroot Farstalker",
+        "items": [
+         "Pech'ra"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Kroot Farstalker",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Kroot pistol"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Kroot Farstalker",
+        "picks": 1,
+        "choices": [
+         [
+          "Dvorgite skinner"
+         ],
+         [
+          "Farstalker firearm",
+          "Pech'ra"
+         ],
+         [
+          "Farstalker firearm"
+         ],
+         [
+          "Londaxi tribalest"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Kroot Hound",
+        "picks": 1,
+        "choices": [
+         [
+          "Ripping fangs"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Kroot Kill-broker",
+        "picks": 1,
+        "choices": [
+         [
+          "Farstalker firearm"
+         ],
+         [
+          "T'au-tech rifle"
+         ]
+        ]
+       },
+       {
+        "model": "Kroot Kill-broker",
+        "picks": 1,
+        "choices": [
+         [
+          "Kroot pistol",
+          "Ritual blade"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Kroot Kill-broker": [
+        "Farstalker firearm",
+        "Kroot pistol",
+        "Ritual blade"
+       ],
+       "Kroot Farstalker": [
+        "Close combat weapon",
+        "Farstalker firearm",
+        "Kroot pistol"
+       ],
+       "Kroot Hound": [
+        "Ripping fangs"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Kroot Kill-broker",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Kroot Farstalker",
+        "min": 9,
+        "max": 9
+       },
+       {
+        "name": "Kroot Hound",
+        "min": 2,
+        "max": 2
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.pathfinder-team",
+     "name": "Pathfinder Team",
+     "points": 85,
+     "pointsOptions": [
+      {
+       "models": 10,
+       "cost": 85,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 10,
+       "cost": 100,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Pathfinder",
+        "M": "7\"",
+        "T": "3",
+        "Sv": "4+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀25mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Ion rifle – Standard",
+        "range": "30\"",
+        "A": "3",
+        "S": "7",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "heavy"
+        ],
+        "BS": "5+"
+       },
+       {
+        "name": "Ion rifle – Overcharge",
+        "range": "30\"",
+        "A": "3",
+        "S": "8",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "hazardous",
+         "heavy"
+        ],
+        "BS": "5+"
+       },
+       {
+        "name": "Pulse carbine",
+        "range": "20\"",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Pulse pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Rail rifle",
+        "range": "30\"",
+        "A": "1",
+        "S": "10",
+        "AP": "-4",
+        "D": "3",
+        "kw": [
+         "devastating wounds",
+         "heavy"
+        ],
+        "BS": "5+"
+       },
+       {
+        "name": "Semi-automatic grenade launcher – Fusion",
+        "range": "18\"",
+        "A": "1",
+        "S": "6",
+        "AP": "-1",
+        "D": "3",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Semi-automatic grenade launcher – EMP",
+        "range": "18\"",
+        "A": "1",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "anti-vehicle 4+",
+         "devastating wounds"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "1",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Scouts 7\""
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Target Uploaded"
+      ],
+      "wargearAb": [
+       "Grav-inhibitor Drone",
+       "Pulse Accelerator Drone",
+       "Recon Drone",
+       "Gun Drone",
+       "Marker Drone",
+       "Shield Drone"
+      ],
+      "wargear": [
+       "Can be equipped with gun drone or Shield Drone or marker drone.",
+       "Pulse carbine can be replaced with Rail rifle or Pulse carbine and Semi-automatic grenade launcher or Ion rifle.",
+       "Can be equipped with Semi-automatic grenade launcher.",
+       "Can be equipped with recon drone or grav-inhibitor drone or pulse accelerator drone."
+      ],
+      "composition": [
+       "1 Pathfinder Shas'ui",
+       "9 Pathfinder",
+       "Every Pathfinder Shas'ui is equipped with: Pulse pistol; Pulse carbine; Close combat weapon.",
+       "Every Pathfinder is equipped with: Close combat weapon; Pulse carbine; Pulse pistol."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "GRENADES",
+       "MARKERLIGHT",
+       "PATHFINDER TEAM"
+      ],
+      "limits": [
+       {
+        "model": "",
+        "items": [
+         "Pulse carbine",
+         "Semi-automatic grenade launcher"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "",
+        "items": [
+         "gun drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 2
+         }
+        ]
+       },
+       {
+        "model": "",
+        "items": [
+         "marker drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 2
+         }
+        ]
+       },
+       {
+        "model": "",
+        "items": [
+         "Shield Drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 2
+         }
+        ]
+       },
+       {
+        "model": "Pathfinder",
+        "items": [
+         "Ion rifle"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 3
+         }
+        ]
+       },
+       {
+        "model": "Pathfinder",
+        "items": [
+         "Rail rifle"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 3
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Pathfinder Shas'ui",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "grav-inhibitor drone"
+         ],
+         [
+          "pulse accelerator drone"
+         ],
+         [
+          "recon drone"
+         ]
+        ]
+       },
+       {
+        "model": "Pathfinder Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Pulse pistol"
+         ]
+        ]
+       },
+       {
+        "model": "Pathfinder Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Pulse carbine",
+          "Semi-automatic grenade launcher"
+         ],
+         [
+          "Pulse carbine"
+         ]
+        ]
+       },
+       {
+        "model": "Pathfinder Shas'ui",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ]
+       },
+       {
+        "model": "Pathfinder",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Pulse pistol"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Pathfinder",
+        "picks": 1,
+        "choices": [
+         [
+          "Ion rifle"
+         ],
+         [
+          "Pulse carbine",
+          "Semi-automatic grenade launcher"
+         ],
+         [
+          "Pulse carbine"
+         ],
+         [
+          "Rail rifle"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Pathfinder Shas'ui": [
+        "Close combat weapon",
+        "Pulse carbine",
+        "Pulse pistol"
+       ],
+       "Pathfinder": [
+        "Close combat weapon",
+        "Pulse carbine",
+        "Pulse pistol"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Pathfinder Shas'ui",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Pathfinder",
+        "min": 9,
+        "max": 9
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.stealth-battlesuits",
+     "name": "Stealth Battlesuits",
+     "points": 100,
+     "pointsOptions": [
+      {
+       "models": 5,
+       "cost": 100,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 5,
+       "cost": 110,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Stealth Shas'ui",
+        "M": "8\"",
+        "T": "4",
+        "Sv": "3+",
+        "W": "2",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀32mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Fusion blaster",
+        "range": "12\"",
+        "A": "1",
+        "S": "9",
+        "AP": "-4",
+        "D": "D6",
+        "kw": [
+         "melta 2"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Pulse pistol",
+        "range": "12\"",
+        "A": "1",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "pistol"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Battlesuit fists",
+        "range": "Melee",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Infiltrators",
+       "Stealth"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Forward Observers"
+      ],
+      "wargearAb": [
+       "Homing Beacon",
+       "Gun Drone",
+       "Marker Drone"
+      ],
+      "wargear": [
+       "Can be equipped with Pulse pistol.",
+       "Can be equipped with homing beacon.",
+       "Burst cannon can be replaced with Fusion blaster.",
+       "Burst cannon can be replaced with Fusion blaster.",
+       "Can be equipped with gun drone or gun drone and marker drone or marker drone."
+      ],
+      "composition": [
+       "1 Stealth Shas'vre",
+       "4 Stealth Shas'ui",
+       "Every Stealth Shas'vre is equipped with: Battlesuit fists; Burst cannon.",
+       "Every Stealth Shas'ui is equipped with: Burst cannon; Battlesuit fists."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "FLY",
+       "BATTLESUIT",
+       "GRENADES",
+       "MARKERLIGHT",
+       "STEALTH",
+       "STEALTH BATTLESUITS"
+      ],
+      "limits": [
+       {
+        "model": "",
+        "items": [
+         "Fusion blaster"
+        ],
+        "breakpoints": [
+         {
+          "models": 0,
+          "choices": 2
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Stealth Shas'ui",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "homing beacon"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Stealth Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Battlesuit fists"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Stealth Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Burst cannon"
+         ],
+         [
+          "Fusion blaster"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Stealth Shas'vre",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "Pulse pistol"
+         ]
+        ]
+       },
+       {
+        "model": "Stealth Shas'vre",
+        "picks": 1,
+        "choices": [
+         [
+          "Battlesuit fists"
+         ]
+        ]
+       },
+       {
+        "model": "Stealth Shas'vre",
+        "picks": 1,
+        "choices": [
+         [
+          "Burst cannon"
+         ],
+         [
+          "Fusion blaster"
+         ]
+        ]
+       },
+       {
+        "model": "Stealth Shas'vre",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone",
+          "marker drone"
+         ],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Stealth Shas'vre": [
+        "Battlesuit fists",
+        "Burst cannon"
+       ],
+       "Stealth Shas'ui": [
+        "Battlesuit fists",
+        "Burst cannon"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Stealth Shas'vre",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Stealth Shas'ui",
+        "min": 4,
+        "max": 4
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.vespid-stingwings",
+     "name": "Vespid Stingwings",
+     "points": 70,
+     "pointsOptions": [
+      {
+       "models": 5,
+       "cost": 70
+      },
+      {
+       "models": 6,
+       "models_max": 10,
+       "cost": 115
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Vespid Stingwing",
+        "M": "12\"",
+        "T": "4",
+        "Sv": "4+",
+        "W": "1",
+        "Ld": "7+",
+        "OC": "1",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Neutron blaster",
+        "range": "18\"",
+        "A": "2",
+        "S": "5",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "assault"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Neutron grenade launcher",
+        "range": "18\"",
+        "A": "D6",
+        "S": "4",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "anti-infantry 3+",
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Neutron rail rifle",
+        "range": "30\"",
+        "A": "1",
+        "S": "10",
+        "AP": "-4",
+        "D": "3",
+        "kw": [
+         "devastating wounds"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "T'au flamer",
+        "range": "12\"",
+        "A": "D6",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "ignores cover",
+         "torrent"
+        ],
+        "BS": "N/A"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Stingwing claws",
+        "range": "Melee",
+        "A": "1",
+        "S": "4",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "WS": "4+"
+       }
+      ],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [],
+      "datasheet": [
+       "Airborne Agility"
+      ],
+      "wargearAb": [
+       "Oversight Drone"
+      ],
+      "wargear": [
+       "Neutron blaster can be replaced with T'au flamer.",
+       "Neutron blaster can be replaced with Neutron rail rifle.",
+       "Neutron blaster can be replaced with Neutron grenade launcher.",
+       "Can be equipped with Oversight Drone."
+      ],
+      "composition": [
+       "1 Vespid Strain Leader",
+       "4-9 Vespid Stingwing",
+       "Every Vespid Strain Leader is equipped with: Neutron blaster; Stingwing claws.",
+       "Every Vespid Stingwing is equipped with: Neutron blaster; Stingwing claws."
+      ],
+      "keywords": [
+       "INFANTRY",
+       "FLY",
+       "VESPID STINGWINGS"
+      ],
+      "limits": [
+       {
+        "model": "Vespid Stingwing",
+        "items": [
+         "Neutron grenade launcher"
+        ],
+        "breakpoints": [
+         {
+          "models": 10,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Vespid Stingwing",
+        "items": [
+         "Neutron rail rifle"
+        ],
+        "breakpoints": [
+         {
+          "models": 10,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Vespid Stingwing",
+        "items": [
+         "T'au flamer"
+        ],
+        "breakpoints": [
+         {
+          "models": 10,
+          "choices": 1
+         }
+        ]
+       },
+       {
+        "model": "Vespid Strain Leader",
+        "items": [
+         "Oversight Drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 10,
+          "choices": 1
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Vespid Stingwing",
+        "picks": 1,
+        "choices": [
+         [
+          "Neutron blaster"
+         ],
+         [
+          "Neutron grenade launcher"
+         ],
+         [
+          "Neutron rail rifle"
+         ],
+         [
+          "T'au flamer"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Vespid Stingwing",
+        "picks": 1,
+        "choices": [
+         [
+          "Stingwing claws"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Vespid Strain Leader",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "Oversight Drone"
+         ]
+        ]
+       },
+       {
+        "model": "Vespid Strain Leader",
+        "picks": 1,
+        "choices": [
+         [
+          "Neutron blaster",
+          "Stingwing claws"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Vespid Strain Leader": [
+        "Neutron blaster",
+        "Stingwing claws"
+       ],
+       "Vespid Stingwing": [
+        "Neutron blaster",
+        "Stingwing claws"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Vespid Strain Leader",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Vespid Stingwing",
+        "min": 4,
+        "max": 9
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "mounted",
+   "name": "Mounted",
+   "units": [
+    {
+     "id": "tau-empire.krootox-rampagers",
+     "name": "Krootox Rampagers",
+     "points": 85,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 85,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 170,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 95,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 4,
+       "models_max": 6,
+       "cost": 180,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Krootox Rampagers",
+        "M": "7\"",
+        "T": "6",
+        "Sv": "5+",
+        "W": "5",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Kroot pistol and hunting javelins",
+        "range": "12\"",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault",
+         "pistol"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Hunting blades",
+        "range": "Melee",
+        "A": "3",
+        "S": "4",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "lance"
+        ],
+        "WS": "3+"
+       },
+       {
+        "name": "Rampager fists",
+        "range": "Melee",
+        "A": "4",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "extra attacks",
+         "sustained hits 1"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Scouts 7\""
+      ],
+      "faction": [],
+      "datasheet": [
+       "Kroot Linebreakers"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "3-6 Krootox Rampagers",
+       "Every model is equipped with: Hunting blades; Kroot pistol and hunting javelins; Rampager fists."
+      ],
+      "keywords": [
+       "MOUNTED",
+       "GRENADES",
+       "KROOT",
+       "KROOTOX RAMPAGERS"
+      ],
+      "slots": [
+       {
+        "model": "Krootox Rampagers",
+        "picks": 1,
+        "choices": [
+         [
+          "Hunting blades",
+          "Kroot pistol and hunting javelins",
+          "Rampager fists"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Krootox Rampagers": [
+        "Hunting blades",
+        "Kroot pistol and hunting javelins",
+        "Rampager fists"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Krootox Rampagers",
+        "min": 3,
+        "max": 6
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.krootox-riders",
+     "name": "Krootox Riders",
+     "points": 45,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 45
+      },
+      {
+       "models": 2,
+       "cost": 60
+      },
+      {
+       "models": 3,
+       "cost": 90
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Krootox Riders",
+        "M": "7\"",
+        "T": "6",
+        "Sv": "5+",
+        "W": "5",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Repeater cannon",
+        "range": "36\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "rapid fire 2"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Tanglecannon",
+        "range": "36\"",
+        "A": "D6+1",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "blast",
+         "heavy"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Close combat weapon",
+        "range": "Melee",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       },
+       {
+        "name": "Krootox fists",
+        "range": "Melee",
+        "A": "4",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "extra attacks"
+        ],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Scouts 7\""
+      ],
+      "faction": [],
+      "datasheet": [
+       "Kroot Packmates"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Repeater cannon can be replaced with Tanglecannon."
+      ],
+      "composition": [
+       "1-3 Krootox Rider",
+       "Every model is equipped with: Close combat weapon; Krootox fists; Repeater cannon."
+      ],
+      "keywords": [
+       "MOUNTED",
+       "GRENADES",
+       "KROOT",
+       "KROOTOX RIDERS"
+      ],
+      "slots": [
+       {
+        "model": "Krootox Rider",
+        "picks": 1,
+        "choices": [
+         [
+          "Close combat weapon",
+          "Krootox fists",
+          "Repeater cannon"
+         ],
+         [
+          "Close combat weapon",
+          "Krootox fists",
+          "Tanglecannon"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Krootox Rider": [
+        "Close combat weapon",
+        "Krootox fists",
+        "Repeater cannon"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Krootox Rider",
+        "min": 1,
+        "max": 3
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "beast",
+   "name": "Beast",
+   "units": [
+    {
+     "id": "tau-empire.kroot-hounds",
+     "name": "Kroot Hounds",
+     "points": 45,
+     "pointsOptions": [
+      {
+       "models": 5,
+       "cost": 45
+      },
+      {
+       "models": 6,
+       "models_max": 10,
+       "cost": 65
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Kroot Hounds",
+        "M": "12\"",
+        "T": "3",
+        "Sv": "6+",
+        "W": "1",
+        "Ld": "8+",
+        "OC": "0",
+        "InvSv": null,
+        "base": "⌀28.5mm"
+       }
+      ],
+      "ranged": [],
+      "melee": [
+       {
+        "name": "Ripping fangs",
+        "range": "Melee",
+        "A": "3",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "3+"
+       }
+      ],
+      "core": [
+       "Stealth",
+       "Scouts 7\""
+      ],
+      "faction": [],
+      "datasheet": [
+       "Hunting Hounds",
+       "Loping Pounce"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "5-10 Kroot Hound",
+       "Every model is equipped with: Ripping fangs."
+      ],
+      "keywords": [
+       "BEASTS",
+       "KROOT",
+       "HOUNDS",
+       "KROOT HOUNDS"
+      ],
+      "slots": [
+       {
+        "model": "Kroot Hound",
+        "picks": 1,
+        "choices": [
+         [
+          "Ripping fangs"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Kroot Hound": [
+        "Ripping fangs"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Kroot Hound",
+        "min": 5,
+        "max": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "vehicle",
+   "name": "Vehicle",
+   "units": [
+    {
+     "id": "tau-empire.ax-1-0-tiger-shark",
+     "name": "AX-1-0 Tiger Shark",
+     "points": 315,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 315,
+       "unit_count_min": 1,
+       "unit_count_max": 1
+      },
+      {
+       "models": 1,
+       "cost": 375,
+       "unit_count_min": 2,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "AX-1-0 Tiger Shark",
+        "M": "-",
+        "T": "11",
+        "Sv": "3+",
+        "W": "18",
+        "Ld": "7+",
+        "OC": "-",
+        "InvSv": "5+",
+        "base": "⌀160mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Cyclic ion blaster – Standard",
+        "range": "18\"",
+        "A": "3",
+        "S": "7",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Cyclic ion blaster – Overcharge",
+        "range": "18\"",
+        "A": "3",
+        "S": "8",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "hazardous"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Missile pod",
+        "range": "30\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Seeker missile",
+        "range": "48\"",
+        "A": "1",
+        "S": "14",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "one shot"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin heavy rail cannon",
+        "range": "120\"",
+        "A": "1",
+        "S": "26",
+        "AP": "-5",
+        "D": "12",
+        "kw": [
+         "devastating wounds",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured hull",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D6+2"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Titan Hunter",
+       "Damaged: 1-6 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Burst cannon can be replaced with Cyclic ion blaster.",
+       "Can be equipped with Seeker missile."
+      ],
+      "composition": [
+       "1 AX-1-0 Tiger Shark",
+       "This model is equipped with: Twin heavy rail cannon; 2 Burst cannon; Armoured hull; 2 Missile pod."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "AIRCRAFT",
+       "FLY",
+       "AX-1-0 TIGER SHARK"
+      ],
+      "slots": [
+       {
+        "model": "AX-1-0 Tiger Shark",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured hull",
+          "Missile pod",
+          "Twin heavy rail cannon"
+         ]
+        ]
+       },
+       {
+        "model": "AX-1-0 Tiger Shark",
+        "picks": 1,
+        "choices": [
+         [
+          "Burst cannon"
+         ],
+         [
+          "Cyclic ion blaster"
+         ]
+        ]
+       },
+       {
+        "model": "AX-1-0 Tiger Shark",
+        "picks": 6,
+        "choices": [
+         [],
+         [
+          "Seeker missile"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "AX-1-0 Tiger Shark": [
+        "Armoured hull",
+        "Burst cannon",
+        "Missile pod",
+        "Twin heavy rail cannon"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "AX-1-0 Tiger Shark",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.broadside-battlesuits",
+     "name": "Broadside Battlesuits",
+     "points": 75,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 75,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 2,
+       "cost": 150,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 255,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 95,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 2,
+       "cost": 170,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 3,
+       "cost": 275,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Broadside Shas'vre",
+        "M": "5\"",
+        "T": "6",
+        "Sv": "2+",
+        "W": "8",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀60mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Heavy rail rifle",
+        "range": "60\"",
+        "A": "2",
+        "S": "12",
+        "AP": "-4",
+        "D": "D6+1",
+        "kw": [
+         "devastating wounds",
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "High-yield missile pods",
+        "range": "30\"",
+        "A": "6",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Seeker missile",
+        "range": "48\"",
+        "A": "1",
+        "S": "14",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "one shot"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin plasma rifle",
+        "range": "18\"",
+        "A": "1",
+        "S": "8",
+        "AP": "-3",
+        "D": "3",
+        "kw": [
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin smart missile system",
+        "range": "30\"",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "indirect fire",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Crushing bulk",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Advanced Armour"
+      ],
+      "wargearAb": [
+       "Gun Drone",
+       "Marker Drone",
+       "Missile Drone",
+       "Shield Drone",
+       "Weapon Support System"
+      ],
+      "wargear": [
+       "Heavy rail rifle can be replaced with High-yield missile pods.",
+       "Can be equipped with Missile Drone or Shield Drone or gun drone or marker drone.",
+       "Heavy rail rifle can be replaced with High-yield missile pods.",
+       "Can be equipped with marker drone or gun drone or Missile Drone or Shield Drone.",
+       "Can be equipped with Seeker missile and Twin plasma rifle or Twin smart missile system and weapon support system or Seeker missile and weapon support system or Seeker missile or Twin plasma rifle and weapon support system or Twin smart missile system or weapon support system or Twin plasma rifle or Seeker missile and Twin smart missile system.",
+       "Can be equipped with Twin smart missile system or weapon support system or Seeker missile and Twin smart missile system or Twin smart missile system and weapon support system or Twin plasma rifle or Twin plasma rifle and weapon support system or Seeker missile and weapon support system or Seeker missile and Twin plasma rifle or Seeker missile."
+      ],
+      "composition": [
+       "1 Broadside Shas'vre",
+       "0-2 Broadside Shas'ui",
+       "Every Broadside Shas'vre is equipped with: Crushing bulk; Heavy rail rifle.",
+       "Every Broadside Shas'ui is equipped with: Crushing bulk; Heavy rail rifle."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "BATTLESUIT",
+       "BROADSIDE",
+       "BROADSIDE BATTLESUITS"
+      ],
+      "slots": [
+       {
+        "model": "Broadside Shas'ui",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "Seeker missile",
+          "Twin plasma rifle"
+         ],
+         [
+          "Seeker missile",
+          "Twin smart missile system"
+         ],
+         [
+          "Seeker missile",
+          "weapon support system"
+         ],
+         [
+          "Seeker missile"
+         ],
+         [
+          "Twin plasma rifle",
+          "weapon support system"
+         ],
+         [
+          "Twin plasma rifle"
+         ],
+         [
+          "Twin smart missile system",
+          "weapon support system"
+         ],
+         [
+          "Twin smart missile system"
+         ],
+         [
+          "weapon support system"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Broadside Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Crushing bulk"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Broadside Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Heavy rail rifle"
+         ],
+         [
+          "High-yield missile pods"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Broadside Shas'ui",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Missile Drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Broadside Shas'vre",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "Seeker missile",
+          "Twin plasma rifle"
+         ],
+         [
+          "Seeker missile",
+          "Twin smart missile system"
+         ],
+         [
+          "Seeker missile",
+          "weapon support system"
+         ],
+         [
+          "Seeker missile"
+         ],
+         [
+          "Twin plasma rifle",
+          "weapon support system"
+         ],
+         [
+          "Twin plasma rifle"
+         ],
+         [
+          "Twin smart missile system",
+          "weapon support system"
+         ],
+         [
+          "Twin smart missile system"
+         ],
+         [
+          "weapon support system"
+         ]
+        ]
+       },
+       {
+        "model": "Broadside Shas'vre",
+        "picks": 1,
+        "choices": [
+         [
+          "Crushing bulk"
+         ]
+        ]
+       },
+       {
+        "model": "Broadside Shas'vre",
+        "picks": 1,
+        "choices": [
+         [
+          "Heavy rail rifle"
+         ],
+         [
+          "High-yield missile pods"
+         ]
+        ]
+       },
+       {
+        "model": "Broadside Shas'vre",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Missile Drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Broadside Shas'vre": [
+        "Crushing bulk",
+        "Heavy rail rifle"
+       ],
+       "Broadside Shas'ui": [
+        "Crushing bulk",
+        "Heavy rail rifle"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Broadside Shas'vre",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Broadside Shas'ui",
+        "min": 0,
+        "max": 2
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.crisis-fireknife-battlesuits",
+     "name": "Crisis Fireknife Battlesuits",
+     "points": 100,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 100,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 110,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Crisis Fireknife Shas'ui",
+        "M": "10\"",
+        "T": "5",
+        "Sv": "3+",
+        "W": "4",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Missile pod",
+        "range": "30\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Plasma rifle",
+        "range": "18\"",
+        "A": "1",
+        "S": "8",
+        "AP": "-3",
+        "D": "3",
+        "kw": [],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Battlesuit fists",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Fireknife",
+       "Weapon Support Systems"
+      ],
+      "wargearAb": [
+       "Gun Drone",
+       "Marker Drone",
+       "Shield Drone"
+      ],
+      "wargear": [
+       "Plasma rifle can be replaced with Missile pod.",
+       "Missile pod can be replaced with Plasma rifle.",
+       "Can be equipped with Shield Drone.",
+       "Can be equipped with gun drone.",
+       "Can be equipped with marker drone.",
+       "Can be equipped with gun drone.",
+       "Can be equipped with Shield Drone.",
+       "Can be equipped with marker drone.",
+       "Plasma rifle can be replaced with Missile pod.",
+       "Missile pod can be replaced with Plasma rifle."
+      ],
+      "composition": [
+       "1 Crisis Fireknife Shas'vre",
+       "2 Crisis Fireknife Shas'ui",
+       "Every Crisis Fireknife Shas'vre is equipped with: Plasma rifle; Missile pod; Battlesuit fists.",
+       "Every Crisis Fireknife Shas'ui is equipped with: Battlesuit fists; Missile pod; Plasma rifle."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "FLY",
+       "BATTLESUIT",
+       "CRISIS",
+       "FIREKNIFE",
+       "CRISIS FIREKNIFE BATTLESUITS"
+      ],
+      "limits": [
+       {
+        "model": "",
+        "items": [
+         "gun drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 3
+         }
+        ]
+       },
+       {
+        "model": "",
+        "items": [
+         "marker drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 3
+         }
+        ]
+       },
+       {
+        "model": "",
+        "items": [
+         "Shield Drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 3
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Crisis Fireknife Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Battlesuit fists"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Crisis Fireknife Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Missile pod",
+          "Plasma rifle"
+         ],
+         [
+          "Missile pod"
+         ],
+         [
+          "Plasma rifle"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Crisis Fireknife Shas'ui",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Crisis Fireknife Shas'vre",
+        "picks": 1,
+        "choices": [
+         [
+          "Battlesuit fists"
+         ]
+        ]
+       },
+       {
+        "model": "Crisis Fireknife Shas'vre",
+        "picks": 1,
+        "choices": [
+         [
+          "Missile pod",
+          "Plasma rifle"
+         ],
+         [
+          "Missile pod"
+         ],
+         [
+          "Plasma rifle"
+         ]
+        ]
+       },
+       {
+        "model": "Crisis Fireknife Shas'vre",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Crisis Fireknife Shas'vre": [
+        "Battlesuit fists",
+        "Missile pod",
+        "Plasma rifle"
+       ],
+       "Crisis Fireknife Shas'ui": [
+        "Battlesuit fists",
+        "Missile pod",
+        "Plasma rifle"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Crisis Fireknife Shas'vre",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Crisis Fireknife Shas'ui",
+        "min": 2,
+        "max": 2
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.crisis-starscythe-battlesuits",
+     "name": "Crisis Starscythe Battlesuits",
+     "points": 100,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 100,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 110,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Crisis Starscythe Shas'ui",
+        "M": "10\"",
+        "T": "5",
+        "Sv": "3+",
+        "W": "4",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "T'au flamer",
+        "range": "12\"",
+        "A": "D6",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "ignores cover",
+         "torrent"
+        ],
+        "BS": "N/A"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Battlesuit fists",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Battlesuit Support Systems",
+       "Starscythe"
+      ],
+      "wargearAb": [
+       "Gun Drone",
+       "Marker Drone",
+       "Shield Drone"
+      ],
+      "wargear": [
+       "Can be equipped with gun drone.",
+       "Can be equipped with marker drone.",
+       "Can be equipped with Shield Drone.",
+       "Burst cannon can be replaced with T'au flamer.",
+       "T'au flamer can be replaced with Burst cannon.",
+       "Burst cannon can be replaced with T'au flamer.",
+       "T'au flamer can be replaced with Burst cannon.",
+       "Can be equipped with gun drone.",
+       "Can be equipped with Shield Drone.",
+       "Can be equipped with marker drone."
+      ],
+      "composition": [
+       "1 Crisis Starscythe Shas'vre",
+       "2 Crisis Starscythe Shas'ui",
+       "Every Crisis Starscythe Shas'vre is equipped with: Burst cannon; T'au flamer; Battlesuit fists.",
+       "Every Crisis Starscythe Shas'ui is equipped with: Burst cannon; T'au flamer; Battlesuit fists."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "FLY",
+       "BATTLESUIT",
+       "CRISIS",
+       "STARSCYTHE",
+       "CRISIS STARSCYTHE BATTLESUITS"
+      ],
+      "limits": [
+       {
+        "model": "",
+        "items": [
+         "gun drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 3
+         }
+        ]
+       },
+       {
+        "model": "",
+        "items": [
+         "marker drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 3
+         }
+        ]
+       },
+       {
+        "model": "",
+        "items": [
+         "Shield Drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 3
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Crisis Starscythe Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Battlesuit fists"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Crisis Starscythe Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Burst cannon",
+          "T'au flamer"
+         ],
+         [
+          "Burst cannon"
+         ],
+         [
+          "T'au flamer"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Crisis Starscythe Shas'ui",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Crisis Starscythe Shas'vre",
+        "picks": 1,
+        "choices": [
+         [
+          "Battlesuit fists"
+         ]
+        ]
+       },
+       {
+        "model": "Crisis Starscythe Shas'vre",
+        "picks": 1,
+        "choices": [
+         [
+          "Burst cannon",
+          "T'au flamer"
+         ],
+         [
+          "Burst cannon"
+         ],
+         [
+          "T'au flamer"
+         ]
+        ]
+       },
+       {
+        "model": "Crisis Starscythe Shas'vre",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Crisis Starscythe Shas'vre": [
+        "Battlesuit fists",
+        "Burst cannon",
+        "T'au flamer"
+       ],
+       "Crisis Starscythe Shas'ui": [
+        "Battlesuit fists",
+        "Burst cannon",
+        "T'au flamer"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Crisis Starscythe Shas'vre",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Crisis Starscythe Shas'ui",
+        "min": 2,
+        "max": 2
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.crisis-sunforge-battlesuits",
+     "name": "Crisis Sunforge Battlesuits",
+     "points": 125,
+     "pointsOptions": [
+      {
+       "models": 3,
+       "cost": 125,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 135,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Crisis Sunforge Shas'ui",
+        "M": "10\"",
+        "T": "5",
+        "Sv": "3+",
+        "W": "4",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": "4+",
+        "base": "⌀50mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Fusion blaster",
+        "range": "12\"",
+        "A": "1",
+        "S": "9",
+        "AP": "-4",
+        "D": "D6",
+        "kw": [
+         "melta 2"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Battlesuit fists",
+        "range": "Melee",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deep Strike"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Sunforge"
+      ],
+      "wargearAb": [
+       "Gun Drone",
+       "Marker Drone",
+       "Shield Drone"
+      ],
+      "wargear": [
+       "Can be equipped with Shield Drone.",
+       "Can be equipped with gun drone.",
+       "Can be equipped with marker drone.",
+       "Can be equipped with marker drone.",
+       "Can be equipped with Shield Drone.",
+       "Can be equipped with gun drone."
+      ],
+      "composition": [
+       "1 Crisis Sunforge Shas'vre",
+       "2 Crisis Sunforge Shas'ui",
+       "Every Crisis Sunforge Shas'vre is equipped with: 2 Fusion blaster; Battlesuit fists.",
+       "Every Crisis Sunforge Shas'ui is equipped with: Battlesuit fists; 2 Fusion blaster."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "FLY",
+       "BATTLESUIT",
+       "CRISIS",
+       "SUNFORGE",
+       "CRISIS SUNFORGE BATTLESUITS"
+      ],
+      "limits": [
+       {
+        "model": "",
+        "items": [
+         "gun drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 3
+         }
+        ]
+       },
+       {
+        "model": "",
+        "items": [
+         "marker drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 3
+         }
+        ]
+       },
+       {
+        "model": "",
+        "items": [
+         "Shield Drone"
+        ],
+        "breakpoints": [
+         {
+          "models": 3,
+          "choices": 3
+         }
+        ]
+       }
+      ],
+      "slots": [
+       {
+        "model": "Crisis Sunforge Shas'ui",
+        "picks": 1,
+        "choices": [
+         [
+          "Battlesuit fists",
+          "Fusion blaster"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Crisis Sunforge Shas'ui",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Crisis Sunforge Shas'vre",
+        "picks": 1,
+        "choices": [
+         [
+          "Battlesuit fists",
+          "Fusion blaster"
+         ]
+        ]
+       },
+       {
+        "model": "Crisis Sunforge Shas'vre",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "gun drone"
+         ],
+         [
+          "marker drone"
+         ],
+         [
+          "Shield Drone"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Crisis Sunforge Shas'vre": [
+        "Battlesuit fists",
+        "Fusion blaster"
+       ],
+       "Crisis Sunforge Shas'ui": [
+        "Battlesuit fists",
+        "Fusion blaster"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Crisis Sunforge Shas'vre",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Crisis Sunforge Shas'ui",
+        "min": 2,
+        "max": 2
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.ghostkeel-battlesuit",
+     "name": "Ghostkeel Battlesuit",
+     "points": 150,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 150,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 165,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Ghostkeel Battlesuit",
+        "M": "10\"",
+        "T": "8",
+        "Sv": "2+",
+        "W": "12",
+        "Ld": "7+",
+        "OC": "3",
+        "InvSv": null,
+        "base": "70x105mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Cyclic ion raker – Standard",
+        "range": "36\"",
+        "A": "6",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Cyclic ion raker – Overcharge",
+        "range": "36\"",
+        "A": "6",
+        "S": "8",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "hazardous"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Fusion collider",
+        "range": "18\"",
+        "A": "2",
+        "S": "12",
+        "AP": "-4",
+        "D": "D6",
+        "kw": [
+         "melta 2"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin fusion blaster",
+        "range": "12\"",
+        "A": "1",
+        "S": "9",
+        "AP": "-4",
+        "D": "D6",
+        "kw": [
+         "melta 2",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin T'au flamer",
+        "range": "12\"",
+        "A": "D6",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "ignores cover",
+         "torrent",
+         "twin-linked"
+        ],
+        "BS": "N/A"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Ghostkeel fists",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "2",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Stealth",
+       "Infiltrators",
+       "Deadly Demise D3",
+       "Lone Operative"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Stealth Drones",
+       "Damaged: 1-4 Wounds Remaining"
+      ],
+      "wargearAb": [
+       "Battlesuit Support System"
+      ],
+      "wargear": [
+       "Can be equipped with battlesuit support system.",
+       "Fusion collider can be replaced with Cyclic ion raker.",
+       "Twin T'au flamer can be replaced with Twin burst cannon or Twin fusion blaster."
+      ],
+      "composition": [
+       "1 Ghostkeel Battlesuit",
+       "This model is equipped with: Fusion collider; Twin T'au flamer; Ghostkeel fists."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "FLY",
+       "SMOKE",
+       "BATTLESUIT",
+       "GHOSTKEEL",
+       "GHOSTKEEL BATTLESUIT"
+      ],
+      "slots": [
+       {
+        "model": "Ghostkeel Battlesuit",
+        "picks": 1,
+        "choices": [
+         [],
+         [
+          "battlesuit support system"
+         ]
+        ]
+       },
+       {
+        "model": "Ghostkeel Battlesuit",
+        "picks": 1,
+        "choices": [
+         [
+          "Cyclic ion raker"
+         ],
+         [
+          "Fusion collider"
+         ]
+        ]
+       },
+       {
+        "model": "Ghostkeel Battlesuit",
+        "picks": 1,
+        "choices": [
+         [
+          "Ghostkeel fists"
+         ]
+        ]
+       },
+       {
+        "model": "Ghostkeel Battlesuit",
+        "picks": 1,
+        "choices": [
+         [
+          "Twin burst cannon"
+         ],
+         [
+          "Twin fusion blaster"
+         ],
+         [
+          "Twin T'au flamer"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Ghostkeel Battlesuit": [
+        "Fusion collider",
+        "Ghostkeel fists",
+        "Twin T'au flamer"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Ghostkeel Battlesuit",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.hammerhead-gunship",
+     "name": "Hammerhead Gunship",
+     "points": 150,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 150,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 160,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Hammerhead Gunship",
+        "M": "10\"",
+        "T": "10",
+        "Sv": "3+",
+        "W": "14",
+        "Ld": "7+",
+        "OC": "3",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Accelerator burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Ion cannon – Standard",
+        "range": "60\"",
+        "A": "D6+3",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Ion cannon – Overcharge",
+        "range": "60\"",
+        "A": "D6+3",
+        "S": "8",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "blast",
+         "hazardous"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Railgun",
+        "range": "72\"",
+        "A": "1",
+        "S": "20",
+        "AP": "-5",
+        "D": "D6+6",
+        "kw": [
+         "devastating wounds",
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Seeker missile",
+        "range": "48\"",
+        "A": "1",
+        "S": "14",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "one shot"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Smart missile system",
+        "range": "30\"",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "indirect fire"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin pulse carbine",
+        "range": "20\"",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured hull",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Armour Hunter",
+       "Damaged: 1-5 Wounds Remaining",
+       "Targeting Array"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Railgun can be replaced with Ion cannon.",
+       "Twin pulse carbine can be replaced with Smart missile system or Accelerator burst cannon.",
+       "Can be equipped with Seeker missile."
+      ],
+      "composition": [
+       "1 Hammerhead Gunship",
+       "This model is equipped with: Railgun; Armoured hull; 2 Twin pulse carbine."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "FLY",
+       "HAMMERHEAD GUNSHIP",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Hammerhead Gunship",
+        "picks": 1,
+        "choices": [
+         [
+          "Accelerator burst cannon"
+         ],
+         [
+          "Smart missile system"
+         ],
+         [
+          "Twin pulse carbine"
+         ]
+        ]
+       },
+       {
+        "model": "Hammerhead Gunship",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured hull"
+         ]
+        ]
+       },
+       {
+        "model": "Hammerhead Gunship",
+        "picks": 1,
+        "choices": [
+         [
+          "Ion cannon"
+         ],
+         [
+          "Railgun"
+         ]
+        ]
+       },
+       {
+        "model": "Hammerhead Gunship",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "Seeker missile"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Hammerhead Gunship": [
+        "Armoured hull",
+        "Railgun",
+        "Twin pulse carbine"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Hammerhead Gunship",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.manta",
+     "name": "Manta",
+     "points": 2100,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 2100
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Manta",
+        "M": "40\"",
+        "T": "14",
+        "Sv": "2+",
+        "W": "60",
+        "Ld": "7+",
+        "OC": "-",
+        "InvSv": "5+",
+        "base": "unique"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Heavy rail cannon",
+        "range": "120\"",
+        "A": "1",
+        "S": "26",
+        "AP": "-5",
+        "D": "12",
+        "kw": [
+         "devastating wounds"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Ion cannon – Standard",
+        "range": "60\"",
+        "A": "D6+3",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Ion cannon – Overcharge",
+        "range": "60\"",
+        "A": "D6+3",
+        "S": "8",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "blast",
+         "hazardous"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Long-barrelled burst cannon array",
+        "range": "24\"",
+        "A": "32",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Missile pod",
+        "range": "30\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Seeker missile",
+        "range": "48\"",
+        "A": "1",
+        "S": "14",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "one shot"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured hull",
+        "range": "Melee",
+        "A": "8",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 3D6",
+       "Hover"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Aggressive Deployment",
+       "Air Caste Colossus",
+       "Damaged: 1-20 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Manta",
+       "This model is equipped with: Armoured hull; 10 Seeker missile; 2 Missile pod; 2 Long-barrelled burst cannon array; 2 Heavy rail cannon; 6 Ion cannon."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "AIRCRAFT",
+       "FLY",
+       "TITANIC",
+       "TRANSPORT",
+       "MARKERLIGHT",
+       "MANTA",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Manta",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured hull",
+          "Heavy rail cannon",
+          "Ion cannon",
+          "Long-barrelled burst cannon array",
+          "Missile pod",
+          "Seeker missile"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Manta": [
+        "Armoured hull",
+        "Heavy rail cannon",
+        "Ion cannon",
+        "Long-barrelled burst cannon array",
+        "Missile pod",
+        "Seeker missile"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Manta",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.piranhas",
+     "name": "Piranhas",
+     "points": 65,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 65,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 2,
+       "cost": 110,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 3,
+       "cost": 165,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 75,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 2,
+       "cost": 120,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      },
+      {
+       "models": 3,
+       "cost": 175,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Piranhas",
+        "M": "14\"",
+        "T": "7",
+        "Sv": "4+",
+        "W": "7",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Piranha burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Piranha fusion blaster",
+        "range": "12\"",
+        "A": "1",
+        "S": "9",
+        "AP": "-4",
+        "D": "D6",
+        "kw": [
+         "melta 4"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Seeker missile",
+        "range": "48\"",
+        "A": "1",
+        "S": "14",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "one shot"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin pulse carbine",
+        "range": "20\"",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured hull",
+        "range": "Melee",
+        "A": "2",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise 1",
+       "Scouts 9\""
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Drone Harassment Tactics"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Can be equipped with Seeker missile.",
+       "Piranha burst cannon can be replaced with Piranha fusion blaster."
+      ],
+      "composition": [
+       "1-3 Piranha",
+       "Every model is equipped with: Piranha burst cannon; 2 Twin pulse carbine; Armoured hull."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "FLY",
+       "PIRANHAS",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Piranha",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured hull",
+          "Twin pulse carbine"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Piranha",
+        "picks": 1,
+        "choices": [
+         [
+          "Piranha burst cannon"
+         ],
+         [
+          "Piranha fusion blaster"
+         ]
+        ],
+        "many": true
+       },
+       {
+        "model": "Piranha",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "Seeker missile"
+         ]
+        ],
+        "many": true
+       }
+      ],
+      "defaults": {
+       "Piranha": [
+        "Armoured hull",
+        "Piranha burst cannon",
+        "Twin pulse carbine"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Piranha",
+        "min": 1,
+        "max": 3
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.razorshark-strike-fighter",
+     "name": "Razorshark Strike Fighter",
+     "points": 160,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 160
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Razorshark Strike Fighter",
+        "M": "-",
+        "T": "10",
+        "Sv": "3+",
+        "W": "12",
+        "Ld": "7+",
+        "OC": "-",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Accelerator burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Missile pod",
+        "range": "30\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Quad ion turret – Standard",
+        "range": "30\"",
+        "A": "8",
+        "S": "7",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Quad ion turret – Overcharge",
+        "range": "30\"",
+        "A": "8",
+        "S": "8",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "hazardous",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Seeker missile",
+        "range": "48\"",
+        "A": "1",
+        "S": "14",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "one shot"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured hull",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Ground Strike Fighter",
+       "Damaged: 1-4 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Accelerator burst cannon can be replaced with Missile pod."
+      ],
+      "composition": [
+       "1 Razorshark Strike Fighter",
+       "This model is equipped with: Accelerator burst cannon; 2 Seeker missile; Quad ion turret; Armoured hull."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "AIRCRAFT",
+       "FLY",
+       "RAZORSHARK STRIKE FIGHTER"
+      ],
+      "slots": [
+       {
+        "model": "Razorshark Strike Fighter",
+        "picks": 1,
+        "choices": [
+         [
+          "Accelerator burst cannon"
+         ],
+         [
+          "Missile pod"
+         ]
+        ]
+       },
+       {
+        "model": "Razorshark Strike Fighter",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured hull",
+          "Quad ion turret",
+          "Seeker missile"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Razorshark Strike Fighter": [
+        "Accelerator burst cannon",
+        "Armoured hull",
+        "Quad ion turret",
+        "Seeker missile"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Razorshark Strike Fighter",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.riptide-battlesuit",
+     "name": "Riptide Battlesuit",
+     "points": 190,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 190,
+       "unit_count_min": 1,
+       "unit_count_max": 2
+      },
+      {
+       "models": 1,
+       "cost": 220,
+       "unit_count_min": 3,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Riptide Battlesuit",
+        "M": "10\"",
+        "T": "9",
+        "Sv": "2+",
+        "W": "14",
+        "Ld": "7+",
+        "OC": "4",
+        "InvSv": "4+",
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Heavy burst cannon",
+        "range": "36\"",
+        "A": "12",
+        "S": "6",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Ion accelerator – Standard",
+        "range": "72\"",
+        "A": "6",
+        "S": "9",
+        "AP": "-2",
+        "D": "3",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Ion accelerator – Overcharge",
+        "range": "72\"",
+        "A": "6",
+        "S": "10",
+        "AP": "-3",
+        "D": "4",
+        "kw": [
+         "hazardous"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin fusion blaster",
+        "range": "12\"",
+        "A": "1",
+        "S": "9",
+        "AP": "-4",
+        "D": "D6",
+        "kw": [
+         "melta 2",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin plasma rifle",
+        "range": "18\"",
+        "A": "1",
+        "S": "8",
+        "AP": "-3",
+        "D": "3",
+        "kw": [
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin smart missile system",
+        "range": "30\"",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "indirect fire",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Riptide fists",
+        "range": "Melee",
+        "A": "6",
+        "S": "6",
+        "AP": "0",
+        "D": "2",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D6"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Battlesuit Support System",
+       "Nova Charge",
+       "Weapon Support System",
+       "Damaged: 1-4 Wounds Remaining"
+      ],
+      "wargearAb": [
+       "Missile Drone"
+      ],
+      "wargear": [
+       "Can be equipped with Missile Drone.",
+       "Heavy burst cannon can be replaced with Ion accelerator.",
+       "Twin plasma rifle can be replaced with Twin smart missile system or Twin fusion blaster."
+      ],
+      "composition": [
+       "1 Riptide Battlesuit",
+       "This model is equipped with: Twin plasma rifle; Riptide fists; Heavy burst cannon."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "FLY",
+       "BATTLESUIT",
+       "RIPTIDE",
+       "RIPTIDE BATTLESUIT"
+      ],
+      "slots": [
+       {
+        "model": "Riptide Battlesuit",
+        "picks": 1,
+        "choices": [
+         [
+          "Heavy burst cannon"
+         ],
+         [
+          "Ion accelerator"
+         ]
+        ]
+       },
+       {
+        "model": "Riptide Battlesuit",
+        "picks": 1,
+        "choices": [
+         [
+          "Riptide fists"
+         ]
+        ]
+       },
+       {
+        "model": "Riptide Battlesuit",
+        "picks": 1,
+        "choices": [
+         [
+          "Twin fusion blaster"
+         ],
+         [
+          "Twin plasma rifle"
+         ],
+         [
+          "Twin smart missile system"
+         ]
+        ]
+       },
+       {
+        "model": "Riptide Battlesuit",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "Missile Drone"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Riptide Battlesuit": [
+        "Heavy burst cannon",
+        "Riptide fists",
+        "Twin plasma rifle"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Riptide Battlesuit",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.sky-ray-gunship",
+     "name": "Sky Ray Gunship",
+     "points": 140,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 140
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Sky Ray Gunship",
+        "M": "10\"",
+        "T": "10",
+        "Sv": "3+",
+        "W": "14",
+        "Ld": "7+",
+        "OC": "3",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Accelerator burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Seeker missile rack",
+        "range": "48\"",
+        "A": "3",
+        "S": "14",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Smart missile system",
+        "range": "30\"",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "indirect fire"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin pulse carbine",
+        "range": "20\"",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured hull",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Targeting Array",
+       "Velocity Tracker",
+       "Damaged: 1-5 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Twin pulse carbine can be replaced with Smart missile system or Accelerator burst cannon."
+      ],
+      "composition": [
+       "1 Sky Ray Gunship",
+       "This model is equipped with: Armoured hull; 2 Twin pulse carbine; Seeker missile rack."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "FLY",
+       "MARKERLIGHT",
+       "SKY RAY GUNSHIP",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Sky Ray Gunship",
+        "picks": 1,
+        "choices": [
+         [
+          "Accelerator burst cannon"
+         ],
+         [
+          "Smart missile system"
+         ],
+         [
+          "Twin pulse carbine"
+         ]
+        ]
+       },
+       {
+        "model": "Sky Ray Gunship",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured hull",
+          "Seeker missile rack"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Sky Ray Gunship": [
+        "Armoured hull",
+        "Seeker missile rack",
+        "Twin pulse carbine"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Sky Ray Gunship",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.stormsurge",
+     "name": "Stormsurge",
+     "points": 375,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 375,
+       "unit_count_min": 1,
+       "unit_count_max": 1
+      },
+      {
+       "models": 1,
+       "cost": 400,
+       "unit_count_min": 2,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Stormsurge",
+        "M": "8\"",
+        "T": "11",
+        "Sv": "2+",
+        "W": "20",
+        "Ld": "7+",
+        "OC": "6",
+        "InvSv": "4+",
+        "base": "109x170mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Cluster rocket system",
+        "range": "48\"",
+        "A": "4D6",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "blast",
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Destroyer missiles",
+        "range": "72\"",
+        "A": "1",
+        "S": "16",
+        "AP": "-4",
+        "D": "D6+2",
+        "kw": [
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Pulse blast cannon – Dispersed",
+        "range": "48\"",
+        "A": "6",
+        "S": "10",
+        "AP": "-2",
+        "D": "4",
+        "kw": [
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Pulse blast cannon – Focused",
+        "range": "24\"",
+        "A": "2",
+        "S": "24",
+        "AP": "-6",
+        "D": "12",
+        "kw": [
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Pulse driver cannon",
+        "range": "72\"",
+        "A": "D6+3",
+        "S": "12",
+        "AP": "-3",
+        "D": "3",
+        "kw": [
+         "blast",
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin airbursting fragmentation projector",
+        "range": "24\"",
+        "A": "D6",
+        "S": "3",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "blast",
+         "heavy",
+         "indirect fire",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "heavy",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin smart missile system",
+        "range": "30\"",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "heavy",
+         "indirect fire",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin T'au flamer",
+        "range": "12\"",
+        "A": "D6",
+        "S": "4",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "ignores cover",
+         "torrent",
+         "twin-linked"
+        ],
+        "BS": "N/A"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Thunderous footfalls",
+        "range": "Melee",
+        "A": "3",
+        "S": "8",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D6+2"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Heavy Walker",
+       "Support System",
+       "Titan-killer",
+       "Damaged: 1-5 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Twin T'au flamer can be replaced with Twin burst cannon or Twin airbursting fragmentation projector.",
+       "Pulse driver cannon can be replaced with Pulse blast cannon."
+      ],
+      "composition": [
+       "1 Stormsurge",
+       "This model is equipped with: Twin T'au flamer; Pulse driver cannon; Destroyer missiles; Cluster rocket system; Thunderous footfalls; 2 Twin smart missile system."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "TITANIC",
+       "TOWERING",
+       "STORMSURGE"
+      ],
+      "slots": [
+       {
+        "model": "Stormsurge",
+        "picks": 1,
+        "choices": [
+         [
+          "Cluster rocket system",
+          "Destroyer missiles",
+          "Thunderous footfalls",
+          "Twin smart missile system"
+         ]
+        ]
+       },
+       {
+        "model": "Stormsurge",
+        "picks": 1,
+        "choices": [
+         [
+          "Pulse blast cannon"
+         ],
+         [
+          "Pulse driver cannon"
+         ]
+        ]
+       },
+       {
+        "model": "Stormsurge",
+        "picks": 1,
+        "choices": [
+         [
+          "Twin airbursting fragmentation projector"
+         ],
+         [
+          "Twin burst cannon"
+         ],
+         [
+          "Twin T'au flamer"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Stormsurge": [
+        "Cluster rocket system",
+        "Destroyer missiles",
+        "Pulse driver cannon",
+        "Thunderous footfalls",
+        "Twin T'au flamer",
+        "Twin smart missile system"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Stormsurge",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.sun-shark-bomber",
+     "name": "Sun Shark Bomber",
+     "points": 150,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 150
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Sun Shark Bomber",
+        "M": "-",
+        "T": "9",
+        "Sv": "3+",
+        "W": "12",
+        "Ld": "7+",
+        "OC": "-",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Missile pod",
+        "range": "30\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Seeker missile",
+        "range": "48\"",
+        "A": "1",
+        "S": "14",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "one shot"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin ion rifle – Standard",
+        "range": "30\"",
+        "A": "3",
+        "S": "7",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin ion rifle – Overcharge",
+        "range": "30\"",
+        "A": "3",
+        "S": "8",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "hazardous",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin missile pod",
+        "range": "30\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured hull",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Pulse Bombs",
+       "Damaged: 1-4 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Missile pod can be replaced with Twin missile pod."
+      ],
+      "composition": [
+       "1 Sun Shark Bomber",
+       "This model is equipped with: 2 Seeker missile; Armoured hull; Missile pod; 2 Twin ion rifle."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "AIRCRAFT",
+       "FLY",
+       "SUN SHARK BOMBER"
+      ],
+      "slots": [
+       {
+        "model": "Sun Shark Bomber",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured hull",
+          "Seeker missile",
+          "Twin ion rifle"
+         ]
+        ]
+       },
+       {
+        "model": "Sun Shark Bomber",
+        "picks": 1,
+        "choices": [
+         [
+          "Missile pod"
+         ],
+         [
+          "Twin missile pod"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Sun Shark Bomber": [
+        "Armoured hull",
+        "Missile pod",
+        "Seeker missile",
+        "Twin ion rifle"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Sun Shark Bomber",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.taunar-supremacy-armour",
+     "name": "Ta'unar Supremacy Armour",
+     "points": 790,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 790,
+       "unit_count_min": 1,
+       "unit_count_max": 1
+      },
+      {
+       "models": 1,
+       "cost": 890,
+       "unit_count_min": 2,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Ta'unar Supremacy Armour",
+        "M": "8\"",
+        "T": "13",
+        "Sv": "2+",
+        "W": "30",
+        "Ld": "7+",
+        "OC": "10",
+        "InvSv": "5+",
+        "base": "⌀160mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Fragmentation cluster shell launcher",
+        "range": "24\"",
+        "A": "2D6+6",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Fusion eradicator",
+        "range": "24\"",
+        "A": "5",
+        "S": "10",
+        "AP": "-4",
+        "D": "D6",
+        "kw": [
+         "melta 3"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Heavy rail cannon array",
+        "range": "120\"",
+        "A": "2",
+        "S": "26",
+        "AP": "-5",
+        "D": "16",
+        "kw": [
+         "devastating wounds",
+         "heavy"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Nexus missile launcher",
+        "range": "36\"",
+        "A": "8",
+        "S": "8",
+        "AP": "-3",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Pulse ordnance driver",
+        "range": "60\"",
+        "A": "8",
+        "S": "5",
+        "AP": "-1",
+        "D": "3",
+        "kw": [
+         "anti-infantry 2+"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Smart missile system",
+        "range": "30\"",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "indirect fire"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Tri-axis ion cannon – Standard",
+        "range": "36\"",
+        "A": "D6+3",
+        "S": "8",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Tri-axis ion cannon – Supercharge",
+        "range": "36\"",
+        "A": "D6+3",
+        "S": "9",
+        "AP": "-3",
+        "D": "3",
+        "kw": [
+         "blast",
+         "hazardous"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Crushing feet",
+        "range": "Melee",
+        "A": "6",
+        "S": "8",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D6+3",
+       "Super-heavy Walker"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Coordinated Strike",
+       "Damaged: 1-10 Wounds Remaining"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Pulse ordnance driver can be replaced with Fragmentation cluster shell launcher and Heavy rail cannon array or Nexus missile launcher.",
+       "Can be equipped with Tri-axis ion cannon or Fusion eradicator."
+      ],
+      "composition": [
+       "1 Ta'unar Supremacy Armour",
+       "This model is equipped with: 3 Pulse ordnance driver; 4 Smart missile system; Fusion eradicator; Tri-axis ion cannon; 4 Burst cannon; Crushing feet."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "WALKER",
+       "TITANIC",
+       "TOWERING",
+       "TA’UNAR SUPREMACY ARMOUR",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Ta'unar Supremacy Armour",
+        "picks": 1,
+        "choices": [
+         [
+          "Burst cannon",
+          "Crushing feet",
+          "Smart missile system"
+         ]
+        ]
+       },
+       {
+        "model": "Ta'unar Supremacy Armour",
+        "picks": 1,
+        "choices": [
+         [
+          "Fragmentation cluster shell launcher",
+          "Heavy rail cannon array"
+         ],
+         [
+          "Nexus missile launcher"
+         ],
+         [
+          "Pulse ordnance driver"
+         ]
+        ]
+       },
+       {
+        "model": "Ta'unar Supremacy Armour",
+        "picks": 2,
+        "choices": [
+         [
+          "Fusion eradicator"
+         ],
+         [
+          "Tri-axis ion cannon"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Ta'unar Supremacy Armour": [
+        "Burst cannon",
+        "Crushing feet",
+        "Fusion eradicator",
+        "Pulse ordnance driver",
+        "Smart missile system",
+        "Tri-axis ion cannon"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Ta'unar Supremacy Armour",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.tiger-shark",
+     "name": "Tiger Shark",
+     "points": 395,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 395,
+       "unit_count_min": 1,
+       "unit_count_max": 1
+      },
+      {
+       "models": 1,
+       "cost": 445,
+       "unit_count_min": 2,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Tiger Shark",
+        "M": "-",
+        "T": "11",
+        "Sv": "3+",
+        "W": "18",
+        "Ld": "7+",
+        "OC": "-",
+        "InvSv": "5+",
+        "base": "⌀160mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Cyclic ion blaster – Standard",
+        "range": "18\"",
+        "A": "3",
+        "S": "7",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Cyclic ion blaster – Overcharge",
+        "range": "18\"",
+        "A": "3",
+        "S": "8",
+        "AP": "-2",
+        "D": "2",
+        "kw": [
+         "hazardous"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Ion cannon – Standard",
+        "range": "60\"",
+        "A": "D6+3",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Ion cannon – Overcharge",
+        "range": "60\"",
+        "A": "D6+3",
+        "S": "8",
+        "AP": "-2",
+        "D": "3",
+        "kw": [
+         "blast",
+         "hazardous"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Missile pod",
+        "range": "30\"",
+        "A": "2",
+        "S": "7",
+        "AP": "-1",
+        "D": "2",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Seeker missile",
+        "range": "48\"",
+        "A": "1",
+        "S": "14",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "one shot"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Skyspear missile rack",
+        "range": "72\"",
+        "A": "D6+1",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [
+         "anti-fly 3+",
+         "blast"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Swiftstrike burst cannon",
+        "range": "36\"",
+        "A": "16",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Swiftstrike railgun",
+        "range": "72\"",
+        "A": "1",
+        "S": "20",
+        "AP": "-5",
+        "D": "D6+6",
+        "kw": [
+         "devastating wounds"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured hull",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D6+2"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Strafing Run",
+       "Damaged: 1-6 Wounds Remaining"
+      ],
+      "wargearAb": [
+       "Transport Bay"
+      ],
+      "wargear": [
+       "Ion cannon can be replaced with Swiftstrike railgun or Swiftstrike burst cannon.",
+       "Can be equipped with Seeker missile.",
+       "Burst cannon can be replaced with Cyclic ion blaster.",
+       "Transport bay can be replaced with Skyspear missile rack."
+      ],
+      "composition": [
+       "1 Tiger Shark",
+       "This model is equipped with: Transport bay; 2 Ion cannon; 2 Burst cannon; 2 Missile pod; Armoured hull."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "AIRCRAFT",
+       "FLY",
+       "TIGER SHARK"
+      ],
+      "slots": [
+       {
+        "model": "Tiger Shark",
+        "picks": 1,
+        "choices": [
+         [
+          "Armoured hull",
+          "Missile pod"
+         ]
+        ]
+       },
+       {
+        "model": "Tiger Shark",
+        "picks": 1,
+        "choices": [
+         [
+          "Burst cannon"
+         ],
+         [
+          "Cyclic ion blaster"
+         ]
+        ]
+       },
+       {
+        "model": "Tiger Shark",
+        "picks": 1,
+        "choices": [
+         [
+          "Ion cannon"
+         ],
+         [
+          "Swiftstrike burst cannon"
+         ],
+         [
+          "Swiftstrike railgun"
+         ]
+        ]
+       },
+       {
+        "model": "Tiger Shark",
+        "picks": 1,
+        "choices": [
+         [
+          "Skyspear missile rack"
+         ],
+         [
+          "Transport bay"
+         ]
+        ]
+       },
+       {
+        "model": "Tiger Shark",
+        "picks": 6,
+        "choices": [
+         [],
+         [
+          "Seeker missile"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Tiger Shark": [
+        "Armoured hull",
+        "Burst cannon",
+        "Ion cannon",
+        "Missile pod",
+        "Transport bay"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Tiger Shark",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dedicated-transport",
+   "name": "Dedicated Transport",
+   "units": [
+    {
+     "id": "tau-empire.devilfish",
+     "name": "Devilfish",
+     "points": 75,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 75,
+       "unit_count_min": 1,
+       "unit_count_max": 3
+      },
+      {
+       "models": 1,
+       "cost": 85,
+       "unit_count_min": 4,
+       "unit_count_max": null
+      }
+     ],
+     "limits": [
+      4
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Devilfish",
+        "M": "12\"",
+        "T": "9",
+        "Sv": "3+",
+        "W": "13",
+        "Ld": "7+",
+        "OC": "2",
+        "InvSv": null,
+        "base": "92x120mm"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Accelerator burst cannon",
+        "range": "18\"",
+        "A": "4",
+        "S": "6",
+        "AP": "-1",
+        "D": "1",
+        "kw": [],
+        "BS": "4+"
+       },
+       {
+        "name": "Seeker missile",
+        "range": "48\"",
+        "A": "1",
+        "S": "14",
+        "AP": "-3",
+        "D": "D6+1",
+        "kw": [
+         "one shot"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Smart missile system",
+        "range": "30\"",
+        "A": "3",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "indirect fire"
+        ],
+        "BS": "4+"
+       },
+       {
+        "name": "Twin pulse carbine",
+        "range": "20\"",
+        "A": "2",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault",
+         "twin-linked"
+        ],
+        "BS": "4+"
+       }
+      ],
+      "melee": [
+       {
+        "name": "Armoured hull",
+        "range": "Melee",
+        "A": "3",
+        "S": "6",
+        "AP": "0",
+        "D": "1",
+        "kw": [],
+        "WS": "5+"
+       }
+      ],
+      "core": [
+       "Deadly Demise D3"
+      ],
+      "faction": [
+       "For the Greater Good"
+      ],
+      "datasheet": [
+       "Rapid Deployment"
+      ],
+      "wargearAb": [],
+      "wargear": [
+       "Can be equipped with Seeker missile.",
+       "Twin pulse carbine can be replaced with Smart missile system."
+      ],
+      "composition": [
+       "1 Devilfish",
+       "This model is equipped with: 2 Twin pulse carbine; Accelerator burst cannon; Armoured hull."
+      ],
+      "keywords": [
+       "VEHICLE",
+       "FLY",
+       "TRANSPORT",
+       "DEDICATED TRANSPORT",
+       "DEVILFISH",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Devilfish",
+        "picks": 1,
+        "choices": [
+         [
+          "Accelerator burst cannon",
+          "Armoured hull"
+         ]
+        ]
+       },
+       {
+        "model": "Devilfish",
+        "picks": 1,
+        "choices": [
+         [
+          "Smart missile system"
+         ],
+         [
+          "Twin pulse carbine"
+         ]
+        ]
+       },
+       {
+        "model": "Devilfish",
+        "picks": 2,
+        "choices": [
+         [],
+         [
+          "Seeker missile"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Devilfish": [
+        "Accelerator burst cannon",
+        "Armoured hull",
+        "Twin pulse carbine"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Devilfish",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "fortification",
+   "name": "Fortification",
+   "units": [
+    {
+     "id": "tau-empire.tidewall-droneport",
+     "name": "Tidewall Droneport",
+     "points": 85,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 85
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Tidewall Droneport",
+        "M": "4\"",
+        "T": "8",
+        "Sv": "3+",
+        "W": "10",
+        "Ld": "7+",
+        "OC": "0",
+        "InvSv": null,
+        "base": "hull"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Drone defenders",
+        "range": "20\"",
+        "A": "8",
+        "S": "5",
+        "AP": "0",
+        "D": "1",
+        "kw": [
+         "assault",
+         "twin-linked"
+        ],
+        "BS": "5+"
+       }
+      ],
+      "melee": [],
+      "core": [
+       "Deadly Demise D3",
+       "Firing Deck 11"
+      ],
+      "faction": [],
+      "datasheet": [
+       "Droneport",
+       "Fortification",
+       "Tidewall Cover"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Tidewall Droneport",
+       "This model is equipped with: Drone defenders."
+      ],
+      "keywords": [
+       "FORTIFICATION",
+       "VEHICLE",
+       "TRANSPORT",
+       "FLY",
+       "TIDEWALL DRONEPORT",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Tidewall Droneport",
+        "picks": 1,
+        "choices": [
+         [
+          "Drone defenders"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Tidewall Droneport": [
+        "Drone defenders"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Tidewall Droneport",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.tidewall-gunrig",
+     "name": "Tidewall Gunrig",
+     "points": 90,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 90
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Tidewall Gunrig",
+        "M": "4\"",
+        "T": "8",
+        "Sv": "3+",
+        "W": "14",
+        "Ld": "7+",
+        "OC": "0",
+        "InvSv": null,
+        "base": "hull"
+       }
+      ],
+      "ranged": [
+       {
+        "name": "Supremacy railgun",
+        "range": "72\"",
+        "A": "1",
+        "S": "20",
+        "AP": "-5",
+        "D": "D6+6",
+        "kw": [
+         "devastating wounds",
+         "twin-linked"
+        ],
+        "BS": "5+"
+       }
+      ],
+      "melee": [],
+      "core": [
+       "Firing Deck 11",
+       "Deadly Demise D3"
+      ],
+      "faction": [],
+      "datasheet": [
+       "Fortification",
+       "Tidewall Cover"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Tidewall Gunrig",
+       "This model is equipped with: Supremacy railgun."
+      ],
+      "keywords": [
+       "FORTIFICATION",
+       "VEHICLE",
+       "TRANSPORT",
+       "FLY",
+       "TIDEWALL GUNRIG",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Tidewall Gunrig",
+        "picks": 1,
+        "choices": [
+         [
+          "Supremacy railgun"
+         ]
+        ]
+       }
+      ],
+      "defaults": {
+       "Tidewall Gunrig": [
+        "Supremacy railgun"
+       ]
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Tidewall Gunrig",
+        "min": 1,
+        "max": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "tau-empire.tidewall-shieldline",
+     "name": "Tidewall Shieldline",
+     "points": 85,
+     "pointsOptions": [
+      {
+       "models": 1,
+       "cost": 85
+      },
+      {
+       "models": 2,
+       "cost": 105
+      }
+     ],
+     "limits": [
+      2
+     ],
+     "profile": {
+      "models": [
+       {
+        "name": "Tidewall Shieldline",
+        "M": "4\"",
+        "T": "8",
+        "Sv": "3+",
+        "W": "10",
+        "Ld": "7+",
+        "OC": "0",
+        "InvSv": "5+",
+        "base": "hull"
+       }
+      ],
+      "ranged": [],
+      "melee": [],
+      "core": [
+       "Firing Deck 20",
+       "Deadly Demise D3"
+      ],
+      "faction": [],
+      "datasheet": [
+       "Tidewall Defence Platform",
+       "Fortification",
+       "Tidewall Cover"
+      ],
+      "wargearAb": [],
+      "wargear": [],
+      "composition": [
+       "1 Tidewall Shieldline",
+       "0-1 Tidewall Defence Platform"
+      ],
+      "keywords": [
+       "FORTIFICATION",
+       "VEHICLE",
+       "TRANSPORT",
+       "FLY",
+       "TIDEWALL SHIELDLINE",
+       "FRAME"
+      ],
+      "slots": [
+       {
+        "model": "Tidewall Defence Platform",
+        "picks": 1,
+        "choices": [
+         []
+        ]
+       },
+       {
+        "model": "Tidewall Shieldline",
+        "picks": 1,
+        "choices": [
+         []
+        ]
+       }
+      ],
+      "defaults": {
+       "Tidewall Shieldline": [],
+       "Tidewall Defence Platform": []
+      },
+      "factionKeywords": [
+       "T’AU EMPIRE"
+      ],
+      "counts": [
+       {
+        "name": "Tidewall Shieldline",
+        "min": 1,
+        "max": 1
+       },
+       {
+        "name": "Tidewall Defence Platform",
+        "min": 0,
+        "max": 1
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "stratagems": [
+  {
+   "id": "tau-empire.a-tempting-trap-kauyon-tau-empire",
+   "name": "A TEMPTING TRAP",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.kauyon",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.a-trap-well-laid-kroot-hunting-pack-tau-empire",
+   "name": "A TRAP WELL LAID",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tau-empire.kroot-hunting-pack",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "KROOT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.aggressive-mobility-montka-tau-empire",
+   "name": "AGGRESSIVE MOBILITY",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.montka",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.alien-expertise-auxiliary-cadre-tau-empire",
+   "name": "ALIEN EXPERTISE",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.auxiliary-cadre",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "KROOT",
+       "VESPID STINGWINGS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.autoreactive-camouflage-advanced-acquisition-cadre-tau-empire",
+   "name": "Autoreactive Camouflage",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tau-empire.advanced-acquisition-cadre",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "tau-empire.combat-debarkation-montka-tau-empire",
+   "name": "COMBAT DEBARKATION",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.montka",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "tau-empire.combat-embarkation-kauyon-tau-empire",
+   "name": "COMBAT EMBARKATION",
+   "cp": 1,
+   "phases": [
+    "charge"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tau-empire.kauyon",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "tau-empire.coordinate-to-engage-kauyon-tau-empire",
+   "name": "COORDINATE TO ENGAGE",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.kauyon",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.counterfire-defence-systems-montka-tau-empire",
+   "name": "COUNTERFIRE DEFENCE SYSTEMS",
+   "cp": 2,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tau-empire.montka",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.emp-grenades-kroot-hunting-pack-tau-empire",
+   "name": "EMP GRENADES",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tau-empire.kroot-hunting-pack",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "GRENADES",
+      "KROOT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.experimental-ammunition-experimental-prototype-cadre-tau-empire",
+   "name": "EXPERIMENTAL AMMUNITION",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.experimental-prototype-cadre",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "BATTLESUIT",
+      "CHARACTER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.experimental-modifications-auxiliary-cadre-tau-empire",
+   "name": "EXPERIMENTAL MODIFICATIONS",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tau-empire.auxiliary-cadre",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "KROOT",
+       "VESPID STINGWINGS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.fail-safe-detonator-retaliation-cadre-tau-empire",
+   "name": "FAIL-SAFE DETONATOR",
+   "cp": 2,
+   "phases": [
+    "command",
+    "movement",
+    "shooting",
+    "charge",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tau-empire.retaliation-cadre",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "tau-empire.focused-fire-montka-tau-empire",
+   "name": "FOCUSED FIRE",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.montka",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "T’AU EMPIRE"
+     ]
+    },
+    {
+     "all": [
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.grav-inhibitor-field-retaliation-cadre-tau-empire",
+   "name": "GRAV-INHIBITOR FIELD",
+   "cp": 1,
+   "phases": [
+    "charge"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tau-empire.retaliation-cadre",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "BATTLESUIT",
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.guerrilla-warriors-kroot-hunting-pack-tau-empire",
+   "name": "GUERRILLA WARRIORS",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.kroot-hunting-pack",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "KROOT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.guided-by-unity-auxiliary-cadre-tau-empire",
+   "name": "Guided By Unity",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.auxiliary-cadre",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.hidden-hunters-kroot-hunting-pack-tau-empire",
+   "name": "HIDDEN HUNTERS",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tau-empire.kroot-hunting-pack",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "KROOT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.join-the-hunt-kroot-hunting-pack-tau-empire",
+   "name": "JOIN THE HUNT",
+   "cp": 2,
+   "phases": [
+    "command",
+    "movement",
+    "shooting",
+    "charge",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tau-empire.kroot-hunting-pack",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "tau-empire.marker-beacon-advanced-acquisition-cadre-tau-empire",
+   "name": "Marker Beacon",
+   "cp": 1,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.advanced-acquisition-cadre",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "PATHFINDER TEAM",
+       "STEALTH BATTLESUITS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.microdrone-support-advanced-acquisition-cadre-tau-empire",
+   "name": "Microdrone Support",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.advanced-acquisition-cadre",
+   "timing": "once-per-phase"
+  },
+  {
+   "id": "tau-empire.photon-grenades-kauyon-tau-empire",
+   "name": "PHOTON GRENADES",
+   "cp": 1,
+   "phases": [
+    "charge"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tau-empire.kauyon",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "GRENADES",
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.pinpoint-counter-offensive-montka-tau-empire",
+   "name": "PINPOINT COUNTER-OFFENSIVE",
+   "cp": 1,
+   "phases": [
+    "command",
+    "movement",
+    "shooting",
+    "charge",
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tau-empire.montka",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "T’AU EMPIRE"
+     ],
+     "none": [
+      "KROOT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.point-blank-ambush-kauyon-tau-empire",
+   "name": "POINT-BLANK AMBUSH",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.kauyon",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.pulse-onslaught-montka-tau-empire",
+   "name": "PULSE ONSLAUGHT",
+   "cp": 2,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.montka",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "INFANTRY",
+      "T’AU EMPIRE"
+     ],
+     "none": [
+      "KROOT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.stimm-injectors-retaliation-cadre-tau-empire",
+   "name": "STIMM INJECTORS",
+   "cp": 1,
+   "phases": [
+    "fight",
+    "shooting"
+   ],
+   "turn": "either",
+   "detachment": "tau-empire.retaliation-cadre",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "BATTLESUIT",
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.the-arrokon-protocol-retaliation-cadre-tau-empire",
+   "name": "THE ARRO'KON PROTOCOL",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.retaliation-cadre",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "BATTLESUIT",
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.the-grisly-feast-kroot-hunting-pack-tau-empire",
+   "name": "THE GRISLY FEAST",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "either",
+   "detachment": "tau-empire.kroot-hunting-pack",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "KROOT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.the-shortened-blade-retaliation-cadre-tau-empire",
+   "name": "THE SHORTENED BLADE",
+   "cp": 2,
+   "phases": [
+    "movement"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.retaliation-cadre",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "BATTLESUIT",
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.the-torchstar-gambit-retaliation-cadre-tau-empire",
+   "name": "THE TORCHSTAR GAMBIT",
+   "cp": 1,
+   "phases": [
+    "shooting"
+   ],
+   "turn": "your-turn",
+   "detachment": "tau-empire.retaliation-cadre",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "all": [
+      "BATTLESUIT",
+      "FLY",
+      "T’AU EMPIRE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tau-empire.wall-of-mirrors-kauyon-tau-empire",
+   "name": "WALL OF MIRRORS",
+   "cp": 1,
+   "phases": [
+    "fight"
+   ],
+   "turn": "opponent-turn",
+   "detachment": "tau-empire.kauyon",
+   "timing": "once-per-phase",
+   "targets": [
+    {
+     "any": [
+      [
+       "COMMANDER SHADOWSUN",
+       "GHOSTKEEL",
+       "STEALTH"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

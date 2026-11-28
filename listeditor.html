@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f2937">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <title>List Builder</title>
+  <link rel="stylesheet" href="style.css?v=1795892735">
+  <script src="script.js?v=1795892735" defer></script>
+</head>
+<body class="editor-page">
+  <!-- icon sprite for the list editor -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 3h12l4 4v14H3V5a2 2 0 0 1 2-2zM7 3v6h9V3M7 21v-7h10v7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13.5" r="3.8"/></g></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 12h10M7 15h10"/></g></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-helmet" viewBox="0 0 24 24"><path fill="currentColor" d="M3.7 6.1C5.5 3.1 8.5 1.4 12 1.4S18.5 3.1 20.3 6.1C20.6 6.6 20.1 7 19.6 6.8C17.2 5.6 14.6 5 12 5S6.8 5.6 4.4 6.8C3.9 7 3.4 6.6 3.7 6.1Z"/><path fill="currentColor" d="M12 7.1C15.3 7.1 17.4 9.4 17.4 12.4V17.6C18.6 18.2 19.4 19 19.4 20C19.4 21 18.5 21.6 17.4 22C16.6 22.3 15.6 22.4 15 22.1C14.4 21.8 14.2 21 14.2 20V17.6C14.2 15.6 15.2 14 16.2 13.2H13V16.9C13 17.4 12.6 17.7 12 17.7C11.4 17.7 11 17.4 11 16.9V13.2H7.8C8.8 14 9.8 15.6 9.8 17.6V20C9.8 21 9.6 21.8 9 22.1C8.4 22.4 7.4 22.3 6.6 22C5.5 21.6 4.6 21 4.6 20C4.6 19 5.4 18.2 6.6 17.6V12.4C6.6 9.4 8.7 7.1 12 7.1Z"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-unlink" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="3 2.2"><path d="M9.5 14.5l-2 2a3 3 0 0 1-4.2-4.2l3-3a3 3 0 0 1 4.2 0M14.5 9.5l2-2a3 3 0 0 1 4.2 4.2l-3 3a3 3 0 0 1-4.2 0"/></g></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 3h2.2v19H4zM7 4h14l-3.5 4.7L21 13H7z" fill="currentColor"/></symbol>
+    <symbol id="i-banner" viewBox="0 0 24 24"><path fill="currentColor" d="M3 2.8h18v1.1H3zM3.6 1.9h1v2.9h-1zM19.4 1.9h1v2.9h-1zM7.6 3.9h8.8v16.9L12 17.4l-4.4 3.4zM11.45 18.1h1.1v4.4h-1.1z"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#e53935"/><path d="M12 6v7" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.6" fill="#fff"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#1a73e8"/><path d="M8.5 9.5a3.5 3.5 0 1 1 5 3.1c-1 .6-1.5 1.1-1.5 2.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="18.4" r="1.5" fill="#fff"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M3 21l1.6-5.6L16.4 3.6l4 4L8.6 19.4zM15 5l4 4" fill="currentColor" stroke="var(--surface)" stroke-width="1"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1.6 12.2C4.3 8 7.9 5.8 12 5.8s7.7 2.2 10.4 6.4C19.7 16.4 16.1 18.6 12 18.6s-7.7-2.2-10.4-6.4z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="12" cy="12.2" r="5.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="M10.909 10.24A2.6 2.6 0 1 0 13.091 10.24A1.1 1.1 0 0 1 10.909 10.24z"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M10.3 2h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6L2 13.7v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7zM12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="8" y="7" width="12" height="15" rx="2"/><path d="M5 17V4a2 2 0 0 1 2-2h8M11 12h6M11 16h6"/></g></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v8M14 10v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-kebab" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="12" cy="4.5" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="19.5" r="2.2"/></g></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 17v4h14v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3m0 0L8 7m4-4 4 4M5 11v10h14V11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bug" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><ellipse cx="12" cy="14" rx="5" ry="6.5"/><path d="M9 7.5a3 3 0 0 1 6 0M12 8v12M3 8l4 2.5M21 8l-4 2.5M2 14h5M22 14h-5M4 21l3.5-3M20 21l-3.5-3"/></g></symbol>
+    <symbol id="i-pawn" viewBox="0 0 24 24"><path d="M12 2.5a3.4 3.4 0 0 1 1.9 6.2c1.2.9 1.9 2.4 1.9 4.3h-7.6c0-1.9.7-3.4 1.9-4.3A3.4 3.4 0 0 1 12 2.5zM8.5 14h7l1.1 4H7.4zM5.5 19h13v3h-13z" fill="currentColor"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10l3.5-8L9 10M3.4 7h4.2M2 14h7l-7 8h7M18 3v17m0 0l-3-3m3 3l3-3"/></g></symbol>
+    <symbol id="i-filters" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2 6h20M2 12h20M2 18h20"/><circle cx="16" cy="6" r="2.4" fill="var(--surface)"/><circle cx="8" cy="12" r="2.4" fill="var(--surface)"/><circle cx="14" cy="18" r="2.4" fill="var(--surface)"/></g></symbol>
+    <symbol id="i-tri-r" viewBox="0 0 24 24"><path d="M7 4l12 8-12 8z" fill="currentColor"/></symbol>
+    <symbol id="i-tri-d" viewBox="0 0 24 24"><path d="M3 7h18l-9 12z" fill="currentColor"/></symbol>
+    <symbol id="i-tri-l" viewBox="0 0 24 24"><path d="M17 4L5 12l12 8z" fill="currentColor"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="version-box">Warhammer 40K 11th edition</div>
+
+    <nav class="topbar-actions">
+      <button class="icon-btn" type="button" id="BuildButton" data-href="index.html">
+        <svg viewBox="0 0 335 345" aria-hidden="true"><path d="M77.0,5.0 C84.8,5.0 107.2,4.8 123.0,6.0 C138.8,7.2 160.0,10.0 172.0,12.0 C184.0,14.0 188.3,15.3 195.0,18.0 C201.7,20.7 198.7,15.7 212.0,28.0 C225.3,40.3 264.3,79.7 275.0,92.0 C285.7,104.3 276.7,99.0 276.0,102.0 C275.3,105.0 270.3,107.0 271.0,110.0 C271.7,113.0 277.0,117.3 280.0,120.0 C283.0,122.7 284.2,125.2 289.0,126.0 C293.8,126.8 302.5,122.0 309.0,125.0 C315.5,128.0 324.8,135.0 328.0,144.0 C331.2,153.0 333.2,167.8 328.0,179.0 C322.8,190.2 303.5,204.7 297.0,211.0 C290.5,217.3 291.7,216.0 289.0,217.0 C286.3,218.0 284.3,218.7 281.0,217.0 C277.7,215.3 274.2,211.8 269.0,207.0 C263.8,202.2 253.5,195.5 250.0,188.0 C246.5,180.5 250.7,168.7 248.0,162.0 C245.3,155.3 240.5,146.7 234.0,148.0 C227.5,149.3 220.8,174.0 209.0,170.0 C197.2,166.0 168.0,135.3 163.0,124.0 C158.0,112.7 176.3,107.7 179.0,102.0 C181.7,96.3 180.8,95.3 179.0,90.0 C177.2,84.7 175.7,78.8 168.0,70.0 C160.3,61.2 144.3,45.5 133.0,37.0 C121.7,28.5 109.3,23.3 100.0,19.0 C90.7,14.7 81.3,12.8 77.0,11.0 C72.7,9.2 74.2,8.8 74.0,8.0 C73.8,7.2 75.5,6.5 76.0,6.0 C76.5,5.5 69.2,5.0 77.0,5.0 Z M146.0,138.0 C146.7,137.8 141.7,131.2 149.0,138.0 C156.3,144.8 182.5,170.8 190.0,179.0 C197.5,187.2 216.5,162.7 194.0,187.0 C171.5,211.3 80.7,301.8 55.0,325.0 C29.3,348.2 48.2,331.5 40.0,326.0 C31.8,320.5 11.7,299.8 6.0,292.0 C0.3,284.2 -17.2,304.5 6.0,279.0 C29.2,253.5 121.7,162.5 145.0,139.0 C168.3,115.5 145.3,138.2 146.0,138.0 Z"/></svg>
+        <span>Build</span>
+      </button>
+
+      <button class="icon-btn" type="button" id="CombatSimulationButton" data-href="combatsimulation.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 3h6l11 11-3 3L6 6zM21 3h-6L4 14l3 3L18 6z"/>
+          <path d="M3 19l2 2 3-3-2-2zM21 19l-2 2-3-3 2-2z"/>
+        </svg>
+        <span>Combat Simulation</span>
+      </button>
+
+      <button class="icon-btn" type="button" id="MenuButton" data-href="menu.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v3H3zM3 10.5h18v3H3zM3 17h18v3H3z"/></svg>
+        <span>Menu</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="editor" id="ListEditor">
+    <header class="list-bar">
+
+      <strong class="list-name" id="EditorListName">Unnamed list</strong>
+      <button class="pen-btn" type="button" id="EditNameBtn" data-tip="Edit Name" aria-label="Edit Name"><svg class="i edit" aria-hidden="true"><use href="#i-pencil"/></svg></button><span class="pts-pill list-pts" id="ListPts">0 pts</span><span class="pts-diff" id="ListDiff" hidden></span><button class="pen-btn" type="button" id="ErrorsBtn" data-errors="list" aria-label="Show errors"><svg class="i alert" aria-hidden="true"><use href="#i-alert"/></svg></button>
+      <button class="save-list-btn" type="button" id="SaveListBtn"><svg class="i" aria-hidden="true"><use href="#i-save"/></svg><span>Save List</span></button>
+      <span class="bar-actions">
+        <button class="text-btn" type="button" id="ExportBtn">Export <svg class="i" aria-hidden="true"><use href="#i-share"/></svg></button>
+        <button class="text-btn" type="button">List Options <svg class="i" aria-hidden="true"><use href="#i-kebab"/></svg></button>
+      </span>
+    </header>
+
+    <div class="editor-body">
+      <button class="side-strip" type="button" id="ExpandSidebar" aria-label="Show sidebar" hidden>
+        <svg class="i" aria-hidden="true"><use href="#i-tri-r"/></svg>
+      </button>
+
+      <aside class="roster-panel">
+        <div class="panel-head">
+          <div class="title-line"><svg class="i" aria-hidden="true"><use href="#i-flag"/></svg><button class="pen-btn force-errors-btn" type="button" data-errors="force" aria-label="Show errors"><svg class="i alert" aria-hidden="true"><use href="#i-alert"/></svg></button><strong class="faction-title"></strong><button class="pen-btn collapse-btn" type="button" id="CollapseSidebar" aria-label="Hide sidebar"><svg class="i collapse" aria-hidden="true"><use href="#i-tri-l"/></svg></button></div>
+          <div class="pts-line"><span class="pts-pill force-pts" hidden></span><span class="pts-diff" hidden></span><span class="pts-pill panel-pill" hidden></span></div>
+          <div class="mode-line"><span class="mode-name"></span></div>
+        </div>
+        <ul class="cat-list" id="CategoryList"></ul>
+        <div class="search-row">
+          <input type="search" placeholder="Search Units, Categories, Costs, Keywords..." aria-label="Search units">
+          <button class="text-btn" type="button" aria-label="Sort"><svg class="i" aria-hidden="true"><use href="#i-sort"/></svg></button>
+          <button class="text-btn" type="button" aria-label="Filters"><svg class="i" aria-hidden="true"><use href="#i-filters"/></svg></button>
+        </div>
+      </aside>
+
+      <section class="force-panel">
+        <div class="panel-head force-head">
+          <div>
+            <div class="title-line"><svg class="i" aria-hidden="true"><use href="#i-flag"/></svg><button class="pen-btn force-errors-btn" type="button" data-errors="force" aria-label="Show errors"><svg class="i alert" aria-hidden="true"><use href="#i-alert"/></svg></button><strong class="faction-title"></strong><span class="pts-pill force-pts" hidden></span><span class="pts-diff" hidden></span><span class="pts-pill" id="ForcePill" hidden></span></div>
+            <div class="mode-line"><span class="mode-name"></span></div>
+          </div>
+          <button class="text-btn" type="button">Force Options <svg class="i" aria-hidden="true"><use href="#i-kebab"/></svg></button>
+        </div>
+
+        <details class="card" open>
+          <summary>Configuration <button class="pen-btn" type="button" data-errors="config" aria-label="Show errors"><svg class="i alert" aria-hidden="true"><use href="#i-alert"/></svg></button><svg class="i tri-end" aria-hidden="true"><use href="#i-tri-d"/></svg></summary>
+          <div id="ConfigRows"></div>
+        </details>
+
+        <div id="UnitCards"></div>
+      </section>
+
+      <aside class="details-panel" id="DetailsPanel" hidden>
+        <header class="details-head">
+          <h2 id="DetailsTitle"></h2>
+          <span class="pts-pill small" id="DetailsPill" hidden></span>
+          <button class="opt-eyewrap head-eye" type="button" id="PanelEye" aria-label="Show full profile" hidden><svg class="i opt-eye" aria-hidden="true"><use href="#i-eye"/></svg></button>
+          <span class="spacer"></span>
+          <button class="text-btn icon-only" type="button" aria-label="Options"><svg class="i" aria-hidden="true"><use href="#i-kebab"/></svg></button>
+          <button class="text-btn icon-only" type="button" id="CloseDetails" aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
+        </header>
+        <div class="details-body" id="DetailsBody"></div>
+      </aside>
+    </div>
+  </main>
+
+  <dialog id="EditNameDialog" class="modal small" aria-labelledby="EditNameTitle">
+    <header class="modal-header">
+      <h2 id="EditNameTitle">Edit name</h2>
+      <button class="modal-close" type="button" id="CloseEditName" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg>
+      </button>
+    </header>
+
+    <div class="modal-body">
+      <label class="field-label plain" for="EditName">Name</label>
+      <input class="field name" type="text" id="EditName" autocomplete="off">
+
+      <button class="save-btn" type="button" id="SaveEditName">Save and Close</button>
+    </div>
+  </dialog>
+
+
+
+  <dialog id="ErrorsDialog" class="modal small" aria-labelledby="ErrorsTitle">
+    <header class="modal-header">
+      <h2 id="ErrorsTitle">Errors <span class="err-count" id="ErrorsCount"></span></h2>
+      <button class="modal-close" type="button" id="CloseErrors" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg>
+      </button>
+    </header>
+
+    <div class="modal-body">
+      <ul class="error-list" id="ErrorList"></ul>
+    </div>
+  </dialog>
+
+</body>
+</html>

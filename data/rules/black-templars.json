@@ -1,0 +1,129 @@
+{
+ "modifiers": [
+  {
+   "rule": "Shield Dome",
+   "from": [
+    "impulsor-black-templars"
+   ],
+   "gear": "Shield Dome",
+   "target": "self",
+   "set": {
+    "InvSv": "5+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Fervent Exemplars (Upgrade)",
+   "enhancement": "fervent-exemplars-upgrade-marshals-household-black-templars",
+   "addRule": [
+    "+1 to Charge rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Inheritors of Sigismund (Upgrade)",
+   "enhancement": "inheritors-of-sigismund-upgrade-marshals-household-black-templars",
+   "addRule": [
+    "Fights First"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Incendiary Animus",
+   "enhancement": "incendiary-animus-vow-sworn-crusaders-black-templars",
+   "melee": {
+    "S": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Consecrating Aura",
+   "enhancement": "consecrating-aura-vow-sworn-crusaders-black-templars",
+   "set": {
+    "InvSv": "5+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Zealous Vanguard",
+   "enhancement": "zealous-vanguard-vow-sworn-crusaders-black-templars",
+   "addRule": [
+    "Scouts 6\""
+   ],
+   "auto": true
+  }
+ ],
+ "army": {},
+ "abilities": {
+  "Righteous Fervour (Upgrade)": "CRUSADER SQUAD only. This unit can re-roll Advance rolls.",
+  "Oathbound Exemplar": "ADEPTUS ASTARTES INFANTRY model only. When the bearer's unit Advances or Falls Back, it is still eligible to start an action.",
+  "Fervent Exemplars (Upgrade)": "SWORD BRETHREN SQUAD only. Add 1 to this unit's Charge rolls.",
+  "Inheritors of Sigismund (Upgrade)": "SWORD BRETHREN SQUAD only. This unit has the Fights First ability.",
+  "Augury Servo-host": "ADEPTUS ASTARTES model only. In your Shooting phase, pick one enemy unit within 18\" of and visible to the bearer: until the end of the phase, that unit cannot have the Benefit of Cover.",
+  "Consecrating Aura": "ADEPTUS ASTARTES model only. The bearer's unit has a 5+ invulnerable save.",
+  "Incendiary Animus": "CHAPLAIN or JUDICIAR model only. Add 1 to the Strength characteristic of melee weapons equipped by models in the bearer's unit.",
+  "Zealous Vanguard": "ADEPTUS ASTARTES model only. The bearer's unit has the Scouts 6\" ability."
+ },
+ "detachments": {
+  "black-templars.fist-of-the-god-emperor": {
+   "Purge and Sanctify": "When a friendly CRUSADER SQUAD makes a surge move, you can have it move towards the closest objective marker instead of the usual surge target; each model must end that move as close as possible to that objective marker."
+  },
+  "black-templars.marshals-household": {
+   "Faith-fuelled Resolve": "In the Fight phase, add 1 to the Attacks characteristic of melee weapons equipped by friendly SWORD BRETHREN SQUAD units that are within range of an objective marker."
+  },
+  "black-templars.vow-sworn-crusaders": {
+   "Templar Vows": "At the start of the first battle round, pick one Vow; it is active for friendly ADEPTUS ASTARTES units until the end of the battle. Abhor the Witch: melee attacks that target PSYKER units have [PRECISION] and [LANCE]. Accept Any Challenge: melee attacks that target a unit whose Toughness is greater than the attack's Strength add 1 to the Wound roll. Uphold the Honour: at the end of your Movement phase, objective markers controlled by friendly INFANTRY units become secured for you, and Advancing does not stop those units from being eligible to start an action."
+  }
+ },
+ "stratagems": {
+  "doctrinal-flexibility-fist-of-the-god-emperor-black-templars": "Your Command phase. Target one friendly CRUSADER SQUAD unit: pick one combat doctrine; it is active for that unit until the start of your next Command phase.",
+  "angels-defiant-fist-of-the-god-emperor-black-templars": "Your opponent's Shooting or Fight phase, when an enemy unit selects a friendly CRUSADER SQUAD unit as a target. Until the end of the phase, subtract 1 from the Wound roll of attacks that target that unit whose Strength is greater than its Toughness.",
+  "avowed-destruction-fist-of-the-god-emperor-black-templars": "Fight phase, when a friendly CRUSADER SQUAD unit is selected to fight. Until the end of the phase, its melee attacks have your choice of [LETHAL HITS] or [SUSTAINED HITS 1].",
+  "slayers-of-abominations-marshals-household-black-templars": "Fight phase, when a friendly SWORD BRETHREN SQUAD unit is selected to fight. Until the end of the phase, add 2 to the Strength of its melee attacks that target MONSTER or VEHICLE units.",
+  "unsparing-execution-marshals-household-black-templars": "Your opponent's Movement phase, when an enemy unit within Engagement Range of a friendly SWORD BRETHREN SQUAD unit is selected to Fall Back. That enemy unit must make a desperate escape, and if it is Battle-shocked, subtract 1 from its hazard rolls.",
+  "blade-of-detestation-marshals-household-black-templars": "Charge phase, when a friendly SWORD BRETHREN SQUAD unit ends a Charge move. Pick one enemy unit within Engagement Range of it and roll one D6 for each model in your unit within Engagement Range of it: each 4+ inflicts 1 mortal wound on that enemy unit (max 6)",
+  "dread-crusaders-vow-sworn-crusaders-black-templars": "Your opponent's Charge phase, when an enemy unit selects targets for a charge. Pick one friendly ADEPTUS ASTARTES INFANTRY unit it targeted: that enemy unit must take a Battle-shock test, subtracting 1 from the result.",
+  "for-the-emperors-honour-vow-sworn-crusaders-black-templars": "Fight phase, when a friendly ADEPTUS ASTARTES INFANTRY unit is selected to fight. Until the end of the phase, its melee attacks have [PRECISION].",
+  "heresy-begets-retribution-vow-sworn-crusaders-black-templars": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a friendly ADEPTUS ASTARTES INFANTRY unit. Your unit can make a surge move of up to D6\"",
+  "spoor-of-the-unholy-vow-sworn-crusaders-black-templars": "Shooting or Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot or fight. Until the end of the phase, its attacks ignore modifiers to BS, WS and the Hit roll.",
+  "pious-enmity-vow-sworn-crusaders-black-templars": "Fight phase, when a friendly CHAPLAIN or JUDICIAR unit is selected to fight. Until the end of the phase, pick one: its melee attacks can re-roll Hit rolls of 1; or its melee attacks that target MONSTER or VEHICLE units can re-roll Hit rolls of 1 and Wound rolls of 1.",
+  "devout-push-vow-sworn-crusaders-black-templars": "Fight phase, when a friendly ADEPTUS ASTARTES INFANTRY unit is selected to pile in or consolidate. That move can be up to D3+3\" instead."
+ },
+ "units": {
+  "chaplain-grimaldus": {
+   "Temple Relics": "At the start of your Command phase, if this unit contains one or more Cenobyte Servitors, pick one Temple Relic; this unit has it until your next Command phase. Banner of the Emperor Victorious: add 1 to this unit's Advance and Charge rolls. Column from the Major Altar: add 1 to the Toughness of models in this unit. Water from the Stoup of Elucidation: improve the Armour Penetration of this unit's melee attacks by 1.",
+   "Faithful Cenobytes": "If Chaplain Grimaldus is destroyed, any Cenobyte Servitors left in the unit are destroyed too. Cenobyte Servitors take up no transport capacity.",
+   "Litanies of the Devout": "Melee attacks made by this unit can re-roll the Hit roll."
+  },
+  "high-marshal-helbrecht": {
+   "High Marshal": "At the start of the Fight phase, pick one enemy unit within Engagement Range of this unit and roll one D6: on a 2-3 it suffers D3 mortal wounds, on a 4-5 it suffers 3 mortal wounds, and on a 6 it suffers D3+3 mortal wounds.",
+   "Crusade of Wrath": "Add 1 to the Attacks and Strength of melee attacks made by this unit."
+  },
+  "castellan": {
+   "Vehement Aggression": "When this unit is selected to fight, you can make a Leadership roll for it: until the end of the phase its melee attacks can re-roll Hit rolls of 1, and if the roll is passed they can also re-roll Wound rolls of 1."
+  },
+  "crusade-ancient": {
+   "Martial Honour": "Once per battle, if this unit's melee attacks destroyed an enemy unit this phase, add 5 to this model's Objective Control until the end of the battle.",
+   "Vengeful Exhortation": "In the Fight phase, each time a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6: on a 4+ it is not removed until this unit has fought or the phase ends."
+  },
+  "emperors-champion": {
+   "Armour of Faith": "Subtract 1 from the Damage of attacks allocated to this model.",
+   "Chosen of the Emperor": "Your army can include only one EMPEROR'S CHAMPION unit.",
+   "Sigismund's Heir": "Add 1 to this unit's Charge rolls."
+  },
+  "execrator": {
+   "Remorseless Persecution": "In your Movement phase, Advancing does not stop this unit from being eligible to declare a charge.",
+   "Condemnatory Annihilation": "After this unit has fought, if it destroyed one or more enemy models this phase, each enemy unit within Engagement Range of it must take a Battle-shock test, subtracting 1 from the result."
+  },
+  "marshal": {
+   "Inspirational Exemplar": "Add 1 to the Hit roll of melee attacks made by this unit.",
+   "Pious Fervour": "When this unit is selected to fight, add 1 to the Attacks of this model's melee weapons for each enemy unit within 6\" of it (max +3) until the end of the phase."
+  },
+  "crusader-squad": {
+   "Righteous Zeal": "In your opponent's Shooting phase, after an enemy unit has shot, if those attacks destroyed one or more models in this unit, it can make a surge move of up to D6+1\""
+  },
+  "sword-brethren-squad": {
+   "Exploit Their Cowardice": "In your opponent's Movement phase, after an enemy unit that was within Engagement Range of this unit ends a Fall Back move, if this unit is no longer within Engagement Range, it can make a Normal move of up to 6\""
+  }
+ }
+}

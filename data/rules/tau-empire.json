@@ -1,0 +1,455 @@
+{
+ "modifiers": [
+  {
+   "rule": "Failure Is Not an Option",
+   "from": [
+    "ethereal"
+   ],
+   "when": "leading",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Coldstar Commander",
+   "from": [
+    "commander-in-coldstar-battlesuit"
+   ],
+   "when": "leading",
+   "set": {
+    "M": "12\""
+   },
+   "auto": true
+  },
+  {
+   "rule": "Coldstar Commander",
+   "from": [
+    "commander-in-coldstar-battlesuit"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "assault"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Advanced Armour",
+   "from": [
+    "broadside-battlesuits"
+   ],
+   "addRule": [
+    "Feel No Pain 4+ (mortal wounds)"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Volley Fire",
+   "from": [
+    "cadre-fireblade"
+   ],
+   "when": "leading",
+   "ranged": {
+    "A": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Ritual Butchery",
+   "from": [
+    "kroot-flesh-shaper"
+   ],
+   "when": "leading",
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shield Drone",
+   "from": [
+    "breacher-team",
+    "broadside-battlesuits",
+    "cadre-fireblade",
+    "commander-in-coldstar-battlesuit",
+    "commander-in-enforcer-battlesuit",
+    "crisis-fireknife-battlesuits",
+    "crisis-starscythe-battlesuits",
+    "crisis-sunforge-battlesuits",
+    "ethereal",
+    "pathfinder-team",
+    "strike-team"
+   ],
+   "gear": "Shield Drone",
+   "target": "self",
+   "models": {
+    "W": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Pech'ra",
+   "from": [
+    "kroot-farstalkers"
+   ],
+   "gear": "Pech'ra",
+   "target": "self",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shield Generator",
+   "from": [
+    "commander-in-coldstar-battlesuit",
+    "commander-in-enforcer-battlesuit"
+   ],
+   "gear": "Shield Generator",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Nomadic Hunter",
+   "enhancement": "nomadic-hunter-kroot-hunting-pack-tau-empire",
+   "when": "leading",
+   "models": {
+    "M": 3
+   },
+   "auto": true
+  },
+  {
+   "rule": "Nomadic Hunter",
+   "enhancement": "nomadic-hunter-kroot-hunting-pack-tau-empire",
+   "when": "leading",
+   "rangedKeywords": [
+    "assault"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Root-carved Weapons",
+   "enhancement": "root-carved-weapons-kroot-hunting-pack-tau-empire",
+   "target": "self",
+   "rangedKeywords": [
+    "precision",
+    "devastating wounds"
+   ],
+   "meleeKeywords": [
+    "precision",
+    "devastating wounds"
+   ],
+   "auto": true
+  }
+ ],
+ "army": {
+  "For the Greater Good": "At the start of your Shooting phase, eligible T'AU EMPIRE units can become Observers; each Observer marks one visible enemy unit as Spotted for the phase (each enemy unit can only be marked once). Friendly units that are not Observers are Guided while targeting Spotted units: their attacks against those units improve their Ballistic Skill by 1, and gain [IGNORES COVER] if the Spotted unit was marked by a MARKERLIGHT Observer."
+ },
+ "abilities": {
+  "Exemplar of the Kauyon": "T'AU EMPIRE model only (excluding KROOT SHAPER). While the bearer is leading a unit, that unit benefits from Patient Hunter from the second battle round instead of the third.",
+  "Precision of the Patient Hunter": "T'AU EMPIRE model only. The bearer's ranged attacks add 1 to the Hit roll, and from the third battle round also add 1 to the Wound roll.",
+  "Solid-image Projection Unit": "T'AU EMPIRE model only. After both armies have deployed, redeploy up to three friendly T'AU EMPIRE units, placing them into Strategic Reserves if you wish regardless of limits.",
+  "Through Unity, Devastation": "T'AU EMPIRE model only (excluding KROOT SHAPER). While the bearer is leading a unit that is an Observer, ranged weapons of Guided units have [LETHAL HITS] against its Spotted unit until the end of the phase.",
+  "Coordinated Exploitation": "T'AU EMPIRE model only (excluding KROOT SHAPER). While the bearer is leading a unit that is an Observer, ranged weapons of Guided units have [SUSTAINED HITS 1] against its Spotted unit until the end of the phase.",
+  "Exemplar of the Mont'ka": "T'AU EMPIRE model only (excluding KROOT SHAPER). While the bearer is leading a unit, Killing Blow also applies to that unit in the fourth battle round.",
+  "Strategic Conqueror": "T'AU EMPIRE model only. At the start of the first battle round, pick one objective marker: while the bearer is on the battlefield, add 1 to the Objective Control of friendly T'AU EMPIRE models within range of it.",
+  "Strike Swiftly": "T'AU EMPIRE model only. When resolving pre-battle abilities, pick up to two friendly T'AU EMPIRE units within 6\" of the bearer without Scouts: they have Scouts 6\" for the battle.",
+  "Internal Grenade Racks": "T'AU EMPIRE BATTLESUIT model only. The bearer has GRENADES; when it ends a Normal move, pick one enemy unit it moved over and roll six D6: each 4+ inflicts 1 mortal wound.",
+  "Prototype Weapon System": "T'AU EMPIRE BATTLESUIT model only. Each time the bearer is selected to shoot, its ranged weapons gain your choice of [LETHAL HITS] or [SUSTAINED HITS 1] until those attacks are resolved.",
+  "Puretide Engram Neurochip": "T'AU EMPIRE BATTLESUIT model only. Each time you target the bearer's unit with a Stratagem, roll one D6: on a 4+ you gain 1CP.",
+  "Starflare Ignition System": "T'AU EMPIRE BATTLESUIT model only. At the end of your opponent's turn, if the bearer's unit is not within Engagement Range, you can place it into Strategic Reserves.",
+  "Borthrod Gland": "KROOT FLESH SHAPER model only. While the bearer is leading a unit, that unit's melee attacks score a Critical Hit on an unmodified Hit roll of 5+.",
+  "Kroothawk Flock": "KROOT model only. Ranged weapons in the bearer's unit have [IGNORES COVER], and enemy units cannot be set up as Reinforcements within 12\" horizontally of the bearer.",
+  "Nomadic Hunter": "KROOT TRAIL SHAPER model only. While the bearer is leading a unit, add 3\" to the Move of its models and its ranged weapons have [ASSAULT].",
+  "Root-carved Weapons": "KROOT WAR SHAPER model only. All of the bearer's weapons have [PRECISION] and [DEVASTATING WOUNDS].",
+  "Negation Emitters (Upgrade)": "STEALTH BATTLESUITS unit only. Subtract 3\" from this unit's detection range.",
+  "Unmasking Suite (Upgrade)": "GHOSTKEEL BATTLESUIT, PATHFINDER TEAM or STEALTH BATTLESUITS unit only. When this unit is selected to shoot, pick one enemy unit within 24\": add 9\" to its detection range until this unit has shot.",
+  "Student of Kauyon": "KROOT SHAPER model only. In the Declare Battle Formations step, pick up to three friendly KROOT CARNIVORES or KROOT FARSTALKERS units: they have Deep Strike.",
+  "Admired Leader": "T'AU EMPIRE model only (excluding KROOT). In your Command phase, pick one KROOT or VESPID STINGWINGS unit within 12\": add 1 to its Leadership and Objective Control until the start of your next Command phase.",
+  "Thermoneutronic Projector": "BATTLESUIT model only. In the Declare Battle Formations step, pick one of the bearer's T'au flamer weapons: add 2 to its Strength, and improve its Armour Penetration and Damage by 1.",
+  "Plasma Accelerator Rifle": "BATTLESUIT model only. In the Declare Battle Formations step, pick one of the bearer's plasma rifle weapons: add 2 to its Strength, and 1 to its Attacks, Armour Penetration and Damage.",
+  "Supernova Launcher": "BATTLESUIT model only. In the Declare Battle Formations step, pick one of the bearer's airbursting fragmentation projector weapons: add 3 to its Strength, and improve its Armour Penetration and Damage by 1."
+ },
+ "detachments": {
+  "tau-empire.kauyon": {
+   "Patient Hunter": "From the third battle round onwards, ranged weapons of T'AU EMPIRE units have [SUSTAINED HITS 1], and while a unit is Guided, its ranged attacks against Spotted units can ignore modifiers to BS and the Hit roll."
+  },
+  "tau-empire.montka": {
+   "Killing Blow": "In the first, second and third battle rounds, ranged weapons of T'AU EMPIRE units have [ASSAULT], and while a unit is Guided, its ranged weapons have [LETHAL HITS]."
+  },
+  "tau-empire.retaliation-cadre": {
+   "Bonded Heroes": "Ranged attacks made by T'AU EMPIRE BATTLESUIT models against units within 12\" add 1 to their Strength, and against units within 8\" also improve their Armour Penetration by 1."
+  },
+  "tau-empire.kroot-hunting-pack": {
+   "Hunter's Instincts": "KROOT attacks add 1 to the Hit roll against units below Starting Strength, and also 1 to the Wound roll against Below Half-strength units. KROOT models have a 6+ invulnerable save against melee attacks and a 5+ invulnerable save against ranged attacks. KROOT CARNIVORE units gain the BATTLELINE keyword.",
+   "Skirmish Fighters": "KROOT models have a 6+ invulnerable save against melee attacks and a 5+ invulnerable save against ranged attacks."
+  },
+  "tau-empire.advanced-acquisition-cadre": {
+   "Expert Fieldcraft": "In your Shooting phase, ranged attacks made by a friendly PATHFINDER TEAM or STEALTH BATTLESUITS unit do not stop it from being hidden."
+  },
+  "tau-empire.auxiliary-cadre": {
+   "Integrated Command Structure": "Friendly KROOT and VESPID STINGWINGS units gain Harnessed Alien Instincts: in your Shooting phase, they can mark one visible enemy unit within 12\" as prey-marked, adding 3\" to its detection range. Friendly GHOSTKEEL and STEALTH BATTLESUITS units gain Localised Stealth Projectors: when a KROOT or VESPID STINGWINGS unit within 6\" shoots, those attacks do not stop it from being hidden."
+  },
+  "tau-empire.experimental-prototype-cadre": {
+   "Superior Craftsmanship": "Add 6\" to the Range of ranged attacks made by friendly BATTLESUIT CHARACTER units."
+  }
+ },
+ "stratagems": {
+  "a-tempting-trap-kauyon-tau-empire": "Your Shooting phase. Target one T'AU EMPIRE unit that has not shot: its ranged attacks against enemy units within range of your Trap objective add 1 to the Wound roll. The first time you use this, pick an objective marker outside the enemy deployment zone as your Trap. Cannot be used in the first or second battle round.",
+  "point-blank-ambush-kauyon-tau-empire": "Your Shooting phase. Target one T'AU EMPIRE unit that has not shot: its ranged attacks against enemy units within 9\" improve their Armour Penetration by 1. Cannot be used in the first or second battle round.",
+  "coordinate-to-engage-kauyon-tau-empire": "Your Shooting phase, just after a T'AU EMPIRE unit is selected as an Observer. Its attacks against its Spotted unit improve their BS by 1, and gain [IGNORES COVER] if it has MARKERLIGHT.",
+  "combat-embarkation-kauyon-tau-empire": "Your opponent's Charge phase, after an enemy unit declares a charge. Target one T'AU EMPIRE INFANTRY unit that was targeted and is within 3\" of a friendly TRANSPORT with enough capacity: it can embark, and your opponent must pick new charge targets.",
+  "photon-grenades-kauyon-tau-empire": "Your opponent's Charge phase, after an enemy unit selects its charge targets. Target one T'AU EMPIRE GRENADES unit that was targeted and is not within Engagement Range: that enemy unit must take a Battle-shock test, and subtracts 2 from its Charge rolls this phase.",
+  "wall-of-mirrors-kauyon-tau-empire": "End of your opponent's Fight phase. Target one STEALTH, GHOSTKEEL or COMMANDER SHADOWSUN unit not within Engagement Range: place it into Strategic Reserves.",
+  "pinpoint-counter-offensive-montka-tau-empire": "Any phase, just after a T'AU EMPIRE unit (excluding KROOT) is destroyed. Until the end of the battle, attacks by your non-KROOT T'AU EMPIRE units against the enemy unit that destroyed it can re-roll the Hit roll.",
+  "aggressive-mobility-montka-tau-empire": "Your Movement phase. Target one T'AU EMPIRE unit that has not moved: if it Advances, do not make an Advance roll; add 6\" to its Move until the end of the phase.",
+  "focused-fire-montka-tau-empire": "Start of your Shooting phase. Target two T'AU EMPIRE units that have not shot and one enemy unit: this phase they can only target that enemy unit, and their attacks improve their Armour Penetration by 1. Cannot be used in the fourth or fifth battle round.",
+  "combat-debarkation-montka-tau-empire": "Your Shooting phase. Target one T'AU EMPIRE INFANTRY unit that disembarked from a TRANSPORT this turn: its attacks against the closest enemy unit can re-roll the Wound roll this phase.",
+  "pulse-onslaught-montka-tau-empire": "2CP. Your Shooting phase, after a non-KROOT T'AU EMPIRE INFANTRY unit has shot. Pick one enemy unit (excluding MONSTERS and VEHICLES) hit: it is shaken until the end of your opponent's next turn, subtracting 2\" from its Move and 2 from its Advance and Charge rolls.",
+  "counterfire-defence-systems-montka-tau-empire": "2CP. Your opponent's Shooting phase, after an enemy unit selects a T'AU EMPIRE unit as a target. Subtract 1 from the Damage of attacks allocated to it this phase.",
+  "fail-safe-detonator-retaliation-cadre-tau-empire": "2CP. Any phase, just after a T'AU EMPIRE BATTLESUIT model is destroyed. You can pick the result of its Deadly Demise; if it has none, roll one D6 for each unit within 6\": on a 4+ it suffers D3 mortal wounds.",
+  "stimm-injectors-retaliation-cadre-tau-empire": "Your opponent's Shooting or Fight phase, after an enemy unit selects a T'AU EMPIRE BATTLESUIT unit as a target. It has Feel No Pain 6+ until the end of the phase.",
+  "the-shortened-blade-retaliation-cadre-tau-empire": "2CP. Your Movement phase. Target one T'AU EMPIRE BATTLESUIT unit arriving using Deep Strike: it can be set up anywhere more than 6\" horizontally from all enemy models, but cannot declare a charge that turn.",
+  "the-arrokon-protocol-retaliation-cadre-tau-empire": "Your Shooting phase. Target one T'AU EMPIRE BATTLESUIT unit that has not shot: its attacks against enemy units of 6+ models have [SUSTAINED HITS 1], or [SUSTAINED HITS 2] against units of 11+ models.",
+  "the-torchstar-gambit-retaliation-cadre-tau-empire": "Your Shooting phase, after a T'AU EMPIRE BATTLESUIT unit with FLY has shot. If it is not within Engagement Range, it can make a Normal move, but cannot declare a charge this turn.",
+  "grav-inhibitor-field-retaliation-cadre-tau-empire": "Your opponent's Charge phase, after an enemy unit declares a charge against a T'AU EMPIRE BATTLESUIT unit. That enemy unit must take a Battle-shock test; roll one D6 per model in it, and it suffers 1 mortal wound for each 6.",
+  "join-the-hunt-kroot-hunting-pack-tau-empire": "2CP. Any phase, just after a KROOT INFANTRY or KROOT HOUNDS unit is destroyed. Add an identical unit at Starting Strength to Strategic Reserves (destroyed CHARACTERS do not return). Once per battle.",
+  "a-trap-well-laid-kroot-hunting-pack-tau-empire": "Your Shooting or Fight phase. Target one KROOT unit that has not shot or fought: after it has attacked, pick one enemy unit it hit; until the end of the phase, attacks against that unit improve their Armour Penetration by 1 (unless the attacker is Battle-shocked).",
+  "emp-grenades-kroot-hunting-pack-tau-empire": "Your opponent's Shooting or Fight phase, after an enemy VEHICLE unit is selected to attack. Target one KROOT GRENADES unit within 8\" of it: worsen that VEHICLE's WS and BS by 1 until the end of the phase.",
+  "the-grisly-feast-kroot-hunting-pack-tau-empire": "Fight phase. Target one KROOT unit that destroyed an enemy unit this phase: in your opponent's next Command phase, enemy units within 6\" of it must take a Battle-shock test, subtracting 1 if they are Below Half-strength.",
+  "guerrilla-warriors-kroot-hunting-pack-tau-empire": "Your Movement phase, just after a KROOT unit Falls Back. It can still shoot and declare a charge this turn.",
+  "hidden-hunters-kroot-hunting-pack-tau-empire": "Your opponent's Shooting phase, after an enemy unit selects a KROOT unit as a target. Until the end of the phase, it can only be targeted by ranged attacks from within 18\".",
+  "marker-beacon-advanced-acquisition-cadre-tau-empire": "End of your Movement phase. Target one PATHFINDER TEAM or STEALTH BATTLESUITS unit: pick one objective marker it controls; it becomes secured for you.",
+  "microdrone-support-advanced-acquisition-cadre-tau-empire": "Your Shooting phase, when a PATHFINDER TEAM or STEALTH BATTLESUITS unit starts an action. That action does not stop it from shooting.",
+  "autoreactive-camouflage-advanced-acquisition-cadre-tau-empire": "Your opponent's Shooting phase, when an enemy unit selects a hidden PATHFINDER TEAM or STEALTH BATTLESUITS unit as a target. Improve that unit's Save by 1 until the end of the phase.",
+  "experimental-modifications-auxiliary-cadre-tau-empire": "Your Shooting or Fight phase, when a KROOT or VESPID STINGWINGS unit is selected to attack. Its attacks improve their Armour Penetration by 1.",
+  "alien-expertise-auxiliary-cadre-tau-empire": "Your Movement phase, when a KROOT or VESPID STINGWINGS unit Advances. It can still declare a charge this turn.",
+  "guided-by-unity-auxiliary-cadre-tau-empire": "Your Shooting phase, when a T'AU EMPIRE unit (excluding KROOT and VESPID STINGWINGS) is selected to shoot. Its ranged attacks against units within 9\" of a friendly KROOT or VESPID STINGWINGS unit have [LETHAL HITS].",
+  "experimental-ammunition-experimental-prototype-cadre-tau-empire": "Your Shooting phase, when a BATTLESUIT CHARACTER unit is selected to shoot. Add 1 to the Strength of its ranged attacks, or instead add 1 to their Strength and Armour Penetration and give them [HAZARDOUS]."
+ },
+ "units": {
+  "commander-shadowsun": {
+   "Hero of the Empire": "Ranged attacks made by friendly T'AU EMPIRE units within 6\" of this model can re-roll Hit rolls of 1.",
+   "Agile Combatant": "This model can shoot in a turn in which it Fell Back.",
+   "Advanced Guardian Drone": "Subtract 1 from the Wound roll of ranged attacks that target the bearer.",
+   "Command-link Drone": "Each time a friendly T'AU EMPIRE unit within 6\" of the bearer is targeted with a Stratagem, roll one D6: on a 5+ you gain 1CP.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord."
+  },
+  "darkstrider": {
+   "Structural Analyser": "While this model is leading a unit, that unit's ranged attacks add 1 to the Wound roll.",
+   "Jammer Array": "Enemy units arriving from Reserves cannot be set up within 12\" of this model."
+  },
+  "commander-farsight": {
+   "Way of the Short Blade": "While this model is leading a unit, that unit's attacks against enemy units within 9\" add 1 to the Wound roll.",
+   "Puretide's Teachings": "Once per battle round, when this unit is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
+   "Independent Power": "Your army cannot include both COMMANDER FARSIGHT and any ETHEREAL units."
+  },
+  "the-twin-lance": {
+   "Exemplars of Mont'ka": "Ranged attacks made by this unit against the closest eligible target have [SUSTAINED HITS 1] and [IGNORES COVER].",
+   "Neocapacitor Shields": "At the start of your opponent's Charge phase, pick one enemy unit (excluding MONSTER and VEHICLE units) within 12\" of and visible to this unit: it must take a Battle-shock test, and subtracts 1 from its Charge rolls this turn.",
+   "Retro-thrusters": "At the end of the Fight phase, if this unit was eligible to fight, it can make a Normal move of up to 6\" or a Fall Back move.",
+   "MV15 Gun Drone": "The bearer is equipped with 1 twin pulse blaster."
+  },
+  "cadre-fireblade": {
+   "Volley Fire": "While this model is leading a unit, add 1 to the Attacks of ranged weapons in that unit.",
+   "Crack Shot": "Critical Wounds scored by this model's ranged attacks have an Armour Penetration of -3.",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword.",
+   "Shield Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules."
+  },
+  "ethereal": {
+   "Failure Is Not an Option": "While this model is leading a unit, models in that unit have Feel No Pain 5+.",
+   "Coordinated Leadership": "At the end of your Command phase, roll one D6: on a 4+ you gain 1CP.",
+   "Hover Drone": "The bearer has FLY and a Move characteristic of 10\".",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword.",
+   "Shield Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules."
+  },
+  "firesight-team": {
+   "Precise Targeting": "This unit's attacks against a Spotted unit can re-roll the Hit roll."
+  },
+  "kroot-flesh-shaper": {
+   "Ritual Butchery": "While this model is leading a unit, melee weapons in that unit have [SUSTAINED HITS 1].",
+   "Rites of Feasting": "While this model is leading a unit, models in it have Feel No Pain 6+, improving to 5+ for the rest of the battle once that unit destroys an enemy unit in the Fight phase."
+  },
+  "kroot-trail-shaper": {
+   "Trail Finding": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and it is not within Engagement Range, it can make a Normal move of up to D6\".",
+   "Kroot Ambush": "After both armies have deployed, redeploy this unit and one other friendly KROOT unit, placing either into Strategic Reserves if you wish regardless of limits."
+  },
+  "kroot-war-shaper": {
+   "War Leader": "Once per battle round, when this unit is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
+   "Root of Honour": "Once per battle, at the start of any phase, pick one friendly KROOT unit within 12\": it is no longer Battle-shocked."
+  },
+  "kroot-lone-spear": {
+   "Advanced Scouting": "After this model hits an enemy unit, other friendly KROOT models can re-roll the Hit roll against that unit until the end of the turn.",
+   "Fire and Fade": "After this model has shot, if it is not within Engagement Range, it can make a Normal move of up to 6\", but cannot declare a charge this turn."
+  },
+  "commander-in-coldstar-battlesuit": {
+   "Coldstar Commander": "While this model is leading a unit, models in that unit have a Move of 12\" and their ranged weapons have [ASSAULT].",
+   "Battlesuit Support System": "This unit can shoot in a turn in which it Fell Back (only models with this wargear can make ranged attacks).",
+   "Shield Generator": "The bearer has a 4+ invulnerable save.",
+   "Weapon Support System": "The bearer's ranged attacks can ignore modifiers to the Hit roll.",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword.",
+   "Shield Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules."
+  },
+  "commander-in-enforcer-battlesuit": {
+   "Enforcer Commander": "While this model is leading a unit, worsen the Armour Penetration of ranged attacks that target that unit by 1.",
+   "Battlesuit Support System": "This unit can shoot in a turn in which it Fell Back (only models with this wargear can make ranged attacks).",
+   "Shield Generator": "The bearer has a 4+ invulnerable save.",
+   "Weapon Support System": "The bearer's ranged attacks can ignore modifiers to the Hit roll.",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword.",
+   "Shield Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules."
+  },
+  "breacher-team": {
+   "Breach and Clear": "This unit's ranged attacks against enemy units within range of an objective marker can re-roll the Wound roll.",
+   "DS8 Support Turret": "If this unit Remains Stationary in your Movement phase, its Shas'ui is equipped with its support turret until your next turn.",
+   "Guardian Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules.",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword.",
+   "Shield Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules."
+  },
+  "strike-team": {
+   "Suppression Volley": "After this unit has shot, pick one enemy INFANTRY unit hit: it is suppressed until your next turn, subtracting 1 from the Hit roll of its attacks.",
+   "DS8 Support Turret": "If this unit Remains Stationary in your Movement phase, its Shas'ui is equipped with its support turret until your next turn.",
+   "Guardian Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules.",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword.",
+   "Shield Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules."
+  },
+  "devilfish": {
+   "Rapid Deployment": "Units can disembark from this TRANSPORT after it Advanced, using a shock disembark move."
+  },
+  "razorshark-strike-fighter": {
+   "Ground Strike Fighter": "This model's ranged attacks against units without FLY add 1 to the Hit roll."
+  },
+  "sun-shark-bomber": {
+   "Pulse Bombs": "At the end of your opponent's Fight phase, pick one enemy unit (excluding units with Lone Operative) within 24\" of and visible to this model and roll six D6: each 4+ inflicts 1 mortal wound."
+  },
+  "kroot-hounds": {
+   "Loping Pounce": "At the start of your Command phase, if this unit is within 6\" of a friendly KROOT INFANTRY unit, it can declare a charge after Advancing this turn.",
+   "Hunting Hounds": "While this unit is within 12\" of a friendly KROOT CHARACTER model, its models have an Objective Control of 1."
+  },
+  "kroot-carnivores": {
+   "Fieldcraft": "At the end of your Command phase, an objective marker this unit is within range of remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+   "Bodyguard": "If this unit has a Starting Strength of 20, it can have up to two different Leaders attached instead of one; if it is destroyed, those Leaders become separate units."
+  },
+  "kroot-farstalkers": {
+   "Bounty Hunters": "At the start of the battle, pick one enemy unit: this unit's attacks against it have [LETHAL HITS] and [PRECISION].",
+   "Pech'ra": "Ranged weapons in the bearer's unit have [IGNORES COVER]."
+  },
+  "pathfinder-team": {
+   "Target Uploaded": "This unit's attacks against its Spotted unit improve their BS by 1 and have [IGNORES COVER].",
+   "Grav-inhibitor Drone": "Subtract 2 from Charge rolls made for enemy units that declare a charge against the bearer's unit.",
+   "Pulse Accelerator Drone": "Add 6\" to the Range of pulse carbines in the bearer's unit.",
+   "Recon Drone": "The bearer is equipped with a drone burst cannon, and its unit has Infiltrators.",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword.",
+   "Shield Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules."
+  },
+  "stealth-battlesuits": {
+   "Forward Observers": "While this unit is an Observer, ranged attacks by its Guided units against its Spotted unit can re-roll Hit rolls of 1 and Wound rolls of 1.",
+   "Homing Beacon": "Once per battle, you can target a unit with Rapid Ingress for 0CP, setting it up within 3\" of this unit and more than 8\" from all enemy units.",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword."
+  },
+  "vespid-stingwings": {
+   "Airborne Agility": "At the end of your opponent's turn, if this unit is not within Engagement Range, you can place it into Strategic Reserves.",
+   "Oversight Drone": "Once per battle, when this unit is selected to shoot, its ranged weapons have [IGNORES COVER] until the end of the phase."
+  },
+  "krootox-rampagers": {
+   "Kroot Linebreakers": "After this unit ends a Charge move, pick one enemy unit within Engagement Range and roll one D6 for each model in this unit within Engagement Range of it: each 4+ inflicts D3 mortal wounds."
+  },
+  "krootox-riders": {
+   "Kroot Packmates": "Once per turn, when a friendly KROOT INFANTRY unit within 6\" is targeted, this unit can shoot at the attacking unit after it has resolved its attacks."
+  },
+  "stormsurge": {
+   "Heavy Walker": "When this model makes a Normal, Advance or Fall Back move, it can move over models (excluding TITANIC) and terrain up to 4\" tall.",
+   "Support System": "This model's ranged attacks can ignore modifiers to the Hit roll.",
+   "Titan-killer": "This model's ranged attacks against TITANIC or TOWERING units can re-roll the Hit roll."
+  },
+  "taunar-supremacy-armour": {
+   "Coordinated Strike": "While this model is Guided, its attacks against its Spotted unit can re-roll Hit rolls of 1."
+  },
+  "hammerhead-gunship": {
+   "Armour Hunter": "This model's attacks against MONSTER or VEHICLE units add 1 to the Hit roll.",
+   "Targeting Array": "Each time this model is selected to shoot, you can re-roll one Hit roll or one Wound roll."
+  },
+  "piranhas": {
+   "Drone Harassment Tactics": "At the end of your Movement phase, pick one enemy unit within 12\" of this unit: it must take a Battle-shock test."
+  },
+  "sky-ray-gunship": {
+   "Velocity Tracker": "This model's ranged attacks against FLY units can re-roll the Hit roll.",
+   "Targeting Array": "Each time this model is selected to shoot, you can re-roll one Hit roll or one Wound roll."
+  },
+  "broadside-battlesuits": {
+   "Advanced Armour": "Models in this unit have Feel No Pain 4+ against mortal wounds.",
+   "Weapon Support System": "The bearer's ranged attacks can ignore modifiers to the Hit roll.",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword.",
+   "Missile Drone": "The bearer is equipped with a missile pod.",
+   "Shield Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules."
+  },
+  "crisis-fireknife-battlesuits": {
+   "Fireknife": "This unit's ranged attacks can re-roll Hit rolls of 1; if the target is at its Starting Strength, they can re-roll the Hit roll instead.",
+   "Weapon Support System": "The bearer's ranged attacks can ignore modifiers to the Hit roll.",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword.",
+   "Shield Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules.",
+   "Weapon Support Systems": "The bearer's ranged attacks can ignore modifiers to the Hit roll."
+  },
+  "crisis-starscythe-battlesuits": {
+   "Starscythe": "This unit's ranged attacks that target units other than MONSTERS and VEHICLES improve their Armour Penetration by 1.",
+   "Battlesuit Support System": "This unit can shoot in a turn in which it Fell Back.",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword.",
+   "Shield Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules.",
+   "Battlesuit Support Systems": "This unit can shoot in a turn in which it Fell Back."
+  },
+  "crisis-sunforge-battlesuits": {
+   "Sunforge": "This unit's ranged attacks against MONSTER or VEHICLE units can re-roll the Wound roll and the Damage roll.",
+   "Gun Drone": "The bearer is equipped with a twin pulse carbine.",
+   "Marker Drone": "The bearer's unit has the MARKERLIGHT keyword.",
+   "Shield Drone": "Drone wargear that protects the bearer's unit; the current datasheet lists it as an option without printing its rules."
+  },
+  "ghostkeel-battlesuit": {
+   "Stealth Drones": "Twice per battle, after an attack is allocated to this model, you can change its Damage to 0.",
+   "Battlesuit Support System": "The bearer can shoot after Falling Back, but loses the SMOKE keyword."
+  },
+  "riptide-battlesuit": {
+   "Battlesuit Support System": "This unit can shoot in a turn in which it Fell Back.",
+   "Nova Charge": "Once per battle, when this model is selected to shoot, one of its ranged weapons has [DEVASTATING WOUNDS] until the end of the phase.",
+   "Weapon Support System": "The bearer's ranged attacks can ignore modifiers to the Hit roll.",
+   "Missile Drone": "The bearer is equipped with a missile pod."
+  },
+  "tidewall-droneport": {
+   "Droneport": "When this model is selected to shoot, its drone defender attacks every eligible enemy unit in range.",
+   "Fortification": "While an enemy unit is only within Engagement Range of FORTIFICATION units, it can still be targeted by ranged attacks, but those subtract 1 from the Hit roll (not [PISTOL] attacks); if it Falls Back while only within Engagement Range of FORTIFICATION units, it does not need to make desperate escape tests unless it moves over enemy models.",
+   "Tidewall Cover": "Ranged attacks allocated to models that are not fully visible to the attacker because of this FORTIFICATION give the target the Benefit of Cover."
+  },
+  "tidewall-gunrig": {
+   "Fortification": "While an enemy unit is only within Engagement Range of FORTIFICATION units, it can still be targeted by ranged attacks, but those subtract 1 from the Hit roll (not [PISTOL] attacks); if it Falls Back while only within Engagement Range of FORTIFICATION units, it does not need to make desperate escape tests unless it moves over enemy models.",
+   "Tidewall Cover": "Ranged attacks allocated to models that are not fully visible to the attacker because of this FORTIFICATION give the target the Benefit of Cover."
+  },
+  "tidewall-shieldline": {
+   "Fortification": "While an enemy unit is only within Engagement Range of FORTIFICATION units, it can still be targeted by ranged attacks, but those subtract 1 from the Hit roll (not [PISTOL] attacks); if it Falls Back while only within Engagement Range of FORTIFICATION units, it does not need to make desperate escape tests unless it moves over enemy models.",
+   "Tidewall Cover": "Ranged attacks allocated to models that are not fully visible to the attacker because of this FORTIFICATION give the target the Benefit of Cover.",
+   "Tidewall Defence Platform": "If this model is equipped with its defence platform, it has a Wounds characteristic of 15."
+  },
+  "ax-1-0-tiger-shark": {
+   "Titan Hunter": "Its twin heavy rail cannon and seeker missiles have [ANTI-TITANIC 3+] when targeting a unit within half range."
+  },
+  "manta": {
+   "Aggressive Deployment": "After this model has shot, pick one enemy unit hit: until the end of the phase, units that disembarked from it this turn can re-roll the Wound roll against that unit.",
+   "Air Caste Colossus": "Stratagems that target this model cost three times their usual CP."
+  },
+  "tiger-shark": {
+   "Strafing Run": "After this model has shot, pick one enemy unit without FLY hit: it must take a Battle-shock test.",
+   "Transport Bay": "This model has a transport capacity of 12 TACTICAL DRONES models."
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "modifiers": [
+  {
+   "rule": "Immolator",
+   "enhancement": "immolator-forgefathers-seekers-salamanders",
+   "ranged": {
+    "A": 1
+   },
+   "weaponKw": "torrent",
+   "auto": true
+  },
+  {
+   "rule": "War Tempered Artifice",
+   "enhancement": "war-tempered-artifice-forgefathers-seekers-salamanders",
+   "target": "self",
+   "melee": {
+    "S": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "War Tempered Artifice",
+   "enhancement": "war-tempered-artifice-forgefathers-seekers-salamanders",
+   "target": "self",
+   "melee": {
+    "D": 1
+   },
+   "auto": true
+  }
+ ],
+ "army": {},
+ "abilities": {
+  "Forged in Battle": "ADEPTUS ASTARTES model only. Attacks made by the bearer's unit ignore modifiers to BS, WS and the Hit roll.",
+  "Adamantine Mantle": "ADEPTUS ASTARTES model only. Subtract 1 from the Damage of attacks allocated to the bearer.",
+  "War Tempered Artifice": "ADEPTUS ASTARTES model only. Add 1 to the Strength and Damage of the bearer's melee weapons.",
+  "Immolator": "ADEPTUS ASTARTES model only. Add 1 to the Attacks of [TORRENT] weapons equipped by models in the bearer's unit."
+ },
+ "detachments": {
+  "salamanders.forgefathers-seekers": {
+   "Vulkan's Quest": "You can select the devastator doctrine one additional time per battle. Ranged attacks made by friendly ADEPTUS ASTARTES units that target a unit within 12\" add 1 to their Strength. If VULKAN HE'STAN is in your army, friendly INFERNUS SQUAD units can Advance or Fall Back and still start an action, and starting an action does not stop them from shooting."
+  }
+ },
+ "stratagems": {
+  "blazing-earth-forgefathers-seekers-salamanders": "Start of your opponent's Charge phase. Target one friendly ADEPTUS ASTARTES unit not within Engagement Range that is equipped with [TORRENT] or [MELTA] weapons: pick one enemy unit within 12\" of and visible to it; subtract 1 from that unit's Charge rolls until the end of the phase.",
+  "wrath-and-ruin-forgefathers-seekers-salamanders": "Your Command phase. Target one friendly ADEPTUS ASTARTES INFANTRY unit: the assault or tactical doctrine (your choice) is active for it until the start of your next Command phase.",
+  "forged-in-fire-forgefathers-seekers-salamanders": "Your Shooting phase, when a friendly ADEPTUS ASTARTES unit within Engagement Range is selected to shoot. Until the end of the phase, its [TORRENT] weapons lose [BLAST], gain [CLOSE-QUARTERS] and add 1 to their Attacks.",
+  "immolation-protocols-forgefathers-seekers-salamanders": "Your Shooting phase, when a friendly ADEPTUS ASTARTES INFANTRY unit is selected to shoot. Until the end of the phase, improve the Armour Penetration of its [TORRENT] ranged attacks by 1.",
+  "crucible-of-battle-forgefathers-seekers-salamanders": "Your Shooting or Fight phase, when a friendly ADEPTUS ASTARTES INFANTRY unit is selected to shoot or fight. Until the end of the phase, its attacks that target an enemy unit within 6\" can re-roll Hit rolls of 1 and Wound rolls of 1.",
+  "burning-vengeance-forgefathers-seekers-salamanders": "Your opponent's Shooting phase, after an enemy unit has shot at a friendly ADEPTUS ASTARTES TRANSPORT. Target one friendly ADEPTUS ASTARTES unit embarked in it: it can disembark, or shoot with normal shooting but only at that enemy unit."
+ },
+ "units": {
+  "adrax-agatone": {
+   "Lord of the Pyroclasts": "While an enemy unit is within Engagement Range of this unit, subtract 1 from that unit's Objective Control.",
+   "Unto the Anvil": "Melee attacks made by this unit can re-roll Wound rolls of 1; while the assault doctrine is active for it, they can re-roll the Wound roll instead."
+  },
+  "vulkan-hestan": {
+   "Seeker of the Unfound": "When this model is first set up, pick one objective marker: while it is within range of that objective marker, it has OC 10, Leadership 5+ and Feel No Pain 4+.",
+   "Forgefather": "In your Shooting phase, pick one enemy unit within 24\" of and visible to this model: until the end of the phase, add 2 to the Strength of [MELTA] and [TORRENT] attacks made by friendly ADEPTUS ASTARTES units that target it."
+  }
+ }
+}

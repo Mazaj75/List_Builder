@@ -1,0 +1,436 @@
+{
+ "modifiers": [
+  {
+   "rule": "Might From Beyond",
+   "from": [
+    "patriarch"
+   ],
+   "when": "leading",
+   "meleeKeywords": [
+    "devastating wounds"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Twisted Science",
+   "from": [
+    "biophagus"
+   ],
+   "when": "leading",
+   "meleeKeywords": [
+    "lethal hits"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Nexus of Devotion",
+   "from": [
+    "acolyte-iconward"
+   ],
+   "when": "leading",
+   "notKeywords": [
+    "HYBRID METAMORPHS"
+   ],
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Nexus of Devotion",
+   "from": [
+    "acolyte-iconward"
+   ],
+   "when": "leading",
+   "keywords": [
+    "HYBRID METAMORPHS"
+   ],
+   "addRule": [
+    "Feel No Pain 4+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Cult Demagogue",
+   "from": [
+    "primus"
+   ],
+   "when": "leading",
+   "ranged": {
+    "BS": 1
+   },
+   "melee": {
+    "WS": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Bodyguard",
+   "from": [
+    "locus"
+   ],
+   "when": "leading",
+   "addRule": [
+    "Feel No Pain 4+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Sudden Assault",
+   "from": [
+    "locus"
+   ],
+   "when": "leading",
+   "addRule": [
+    "Fights First"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Bio‐horror Disruption (Psychic)",
+   "from": [
+    "benefictus"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "lethal hits"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Unquestioning Fanaticism",
+   "detachment": "xenocreed-congregation",
+   "when": "leading",
+   "anyKeywords": [
+    [
+     "MAGUS"
+    ],
+    [
+     "PRIMUS"
+    ],
+    [
+     "ACOLYTE ICONWARD"
+    ]
+   ],
+   "addRule": [
+    "Feel No Pain 3+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Biomorph Adaptation",
+   "enhancement": "biomorph-adaptation-biosanctic-broodsurge-genestealer-cults",
+   "target": "self",
+   "melee": {
+    "AP": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Biomorph Adaptation",
+   "enhancement": "biomorph-adaptation-biosanctic-broodsurge-genestealer-cults",
+   "target": "self",
+   "melee": {
+    "D": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "The Hero Returned",
+   "enhancement": "the-hero-returned-brood-brothers-auxilia-genestealer-cults",
+   "models": {
+    "Ld": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "The Hero Returned",
+   "enhancement": "the-hero-returned-brood-brothers-auxilia-genestealer-cults",
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Vanguard Tyrant",
+   "enhancement": "vanguard-tyrant-final-day-genestealer-cults",
+   "target": "self",
+   "melee": {
+    "S": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Vanguard Tyrant",
+   "enhancement": "vanguard-tyrant-final-day-genestealer-cults",
+   "target": "self",
+   "melee": {
+    "AP": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Gene-tailored Toxins",
+   "enhancement": "gene-tailored-toxins-heroes-of-the-uprising-genestealer-cults",
+   "target": "self",
+   "ranged": {
+    "D": 1
+   },
+   "melee": {
+    "D": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Contraband Munitions",
+   "enhancement": "contraband-munitions-heroes-of-the-uprising-genestealer-cults",
+   "ranged": {
+    "S": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Mark of the Star Children (Upgrade)",
+   "enhancement": "mark-of-the-star-children-upgrade-purestrain-broodswarm-genestealer-cults",
+   "models": {
+    "T": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Mark of the Star Children (Upgrade)",
+   "enhancement": "mark-of-the-star-children-upgrade-purestrain-broodswarm-genestealer-cults",
+   "set": {
+    "Sv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Mark of the Star Children (Upgrade)",
+   "enhancement": "mark-of-the-star-children-upgrade-purestrain-broodswarm-genestealer-cults",
+   "melee": {
+    "S": 1
+   },
+   "auto": true
+  }
+ ],
+ "army": {
+  "Cult Ambush": "You start with 6 (Incursion), 10 (Strike Force) or 14 (Onslaught) Resurgence points. When a non-CHARACTER unit whose models all have this ability is destroyed, you can spend Resurgence points to add an identical unit to Cult Ambush at Starting Strength (cost by unit size: Aberrants 5/10 models = 4/8; Acolyte Hybrids and Hybrid Metamorphs 5/10 = 2/4; Atalan Jackals 5/10 = 2/6; Neophyte Hybrids 10/20 = 3/6; Purestrain Genestealers 5/10 = 2/6) and place a Cult Ambush marker more than 8\" from all enemy models. Enemy models ending a move within 8\" of a marker remove it. At the end of your opponent's Movement phase, each marker can bring in one Cult Ambush unit, set up within 3\" of it. Cult Ambush counts as Strategic Reserves but cannot use Rapid Ingress and its units are not destroyed at the end of battle round 3."
+ },
+ "abilities": {
+  "Prowling Agitant": "GENESTEALER CULTS model only. In your opponent's Movement phase, when an enemy unit ends a move within 8\" of the bearer's unit and it is not within Engagement Range, it can make a Normal move of up to D6\".",
+  "A Chink In Their Armour": "GENESTEALER CULTS model only. When the bearer's unit is set up as Reinforcements, its ranged weapons have [LETHAL HITS] until the end of your next Fight phase.",
+  "Our Time is Nigh": "GENESTEALER CULTS model only. Once per battle, when the bearer's unit declares a charge, add 2 to its Charge roll.",
+  "Assassination Edict": "GENESTEALER CULTS model only. Add 1 to the Hit roll of the bearer's unit's attacks against CHARACTER units.",
+  "Gene-sire's Reliquant": "MAGUS, PRIMUS or ACOLYTE ICONWARD model only. You can re-roll Battle-shock tests for the bearer's unit.",
+  "Denunciator of Tyrants": "MAGUS, PRIMUS or ACOLYTE ICONWARD model only. Add 1 to the Hit and Wound rolls of the bearer's unit's attacks against CHARACTER units.",
+  "Deeds that Speak to the Masses": "MAGUS, PRIMUS or ACOLYTE ICONWARD model only. You start the battle with 2 additional Resurgence points.",
+  "Incendiary Inspiration": "MAGUS, PRIMUS or ACOLYTE ICONWARD model only. The bearer's unit can declare a charge in a turn in which it Advanced.",
+  "Predatory Instincts": "ABOMINANT, BIOPHAGUS or PATRIARCH model only. The bearer's unit has Infiltrators, and can be targeted with Heroic Intervention for 1CP less even if it was already used this phase.",
+  "Biomorph Adaptation": "ABOMINANT or PATRIARCH model only. Add 1 to the Armour Penetration and Damage of the bearer's melee weapons.",
+  "Mutagenic Regeneration": "ABOMINANT, BIOPHAGUS or PATRIARCH model only. In each Command phase, one model in the bearer's unit regains 1 lost wound.",
+  "Alien Majesty": "ABOMINANT, BIOPHAGUS or PATRIARCH model only. Subtract 1 from the Objective Control of enemy models within Engagement Range of the bearer's unit (to a minimum of 1).",
+  "Serpentine Tactics": "GENESTEALER CULTS MOUNTED model only. The bearer's unit can shoot in a turn in which it Fell Back.",
+  "Cartographic Data-leech": "GENESTEALER CULTS model only. While the bearer is embarked in a TRANSPORT that shoots, improve the BS of its ranged weapons (Firing Deck) by 1 until the end of the phase.",
+  "Starfall Shells": "GENESTEALER CULTS MOUNTED model only. After the bearer shoots, one enemy unit hit by its cult sniper rifle subtracts 1 from its Hit rolls until your next Shooting phase.",
+  "Assault Commando": "GENESTEALER CULTS model only. The bearer's unit re-rolls ranged Hit rolls in a turn in which it disembarked from a TRANSPORT.",
+  "Martial Espionage": "GENESTEALER CULTS INFANTRY model only. Once per turn, when an ASTRA MILITARUM INFANTRY or MOUNTED unit within 9\" is selected to shoot, improve the Armour Penetration of its ranged weapons by 1 until the end of the phase.",
+  "Adaptive Reprisal": "GENESTEALER CULTS INFANTRY model only. Targeting the bearer's unit with Heroic Intervention costs 1CP less.",
+  "The Hero Returned": "GENESTEALER CULTS INFANTRY model only. Add 1 to the Leadership and Objective Control of models in the bearer's unit.",
+  "Fire-point Commander": "GENESTEALER CULTS INFANTRY model only. When the bearer's unit uses Fire Overwatch, it hits on an unmodified 5+.",
+  "Vanguard Tyrant": "WINGED HIVE TYRANT model only. Add 1 to the Strength and Armour Penetration of the bearer's melee weapons.",
+  "Synaptic Auger": "TYRANIDS model only. When the bearer regains wounds from Psionic Parasitism, it regains up to twice as many.",
+  "Enraptured Damnation": "GENESTEALER CULTS model only. Enemy units cannot use Fire Overwatch against the bearer's unit.",
+  "Inhuman Integration": "GENESTEALER CULTS model only. Weapons in the bearer's unit have [SUSTAINED HITS 1] against enemy units within 6\" of a friendly TYRANIDS unit.",
+  "Gene-tailored Toxins": "LOCUS or SANCTUS model only. Add 1 to the Damage of the bearer's attacks.",
+  "Contraband Munitions": "KELERMORPH or REDUCTUS SABOTEUR model only. Add 2 to the Strength of the bearer's unit's ranged attacks.",
+  "Mark of the Star Children (Upgrade)": "PURESTRAIN GENESTEALERS unit only. Add 1 to this unit's Toughness, it has a Save of 4+, and add 1 to the Strength of its melee attacks.",
+  "Talons of the Sire": "PATRIARCH model only. The bearer's unit re-rolls Wound rolls of 1.",
+  "Inspired to Greatness": "MAGUS or PRIMUS model only. The bearer's unit can re-roll Damage rolls.",
+  "Devious Disguises (Upgrade)": "NEOPHYTE HYBRIDS unit only. Subtract 3\" from this unit's detection range."
+ },
+ "detachments": {
+  "genestealer-cults.host-of-ascension": {
+   "A Perfect Ambush": "When a GENESTEALER CULTS unit is set up as Reinforcements, its weapons have [SUSTAINED HITS 1] and [IGNORES COVER] until the end of your next Fight phase."
+  },
+  "genestealer-cults.xenocreed-congregation": {
+   "Unquestioning Fanaticism": "Acolyte Hybrids, Hybrid Metamorphs and Neophyte Hybrids units led by a CHARACTER re-roll Advance and Charge rolls; a Magus, Primus or Acolyte Iconward leading such a unit has Feel No Pain 3+."
+  },
+  "genestealer-cults.biosanctic-broodsurge": {
+   "Hypermorphic Fury": "Add 1 to Charge rolls for Aberrants, Biophagus and Purestrain Genestealers units; when such a unit that charged this turn is selected to fight, add 1 to the Attacks of its melee weapons until the end of the phase."
+  },
+  "genestealer-cults.outlander-claw": {
+   "Rapid Takeover": "Add 1 to the Objective Control of GENESTEALER CULTS MOUNTED and VEHICLE models that are not Battle-shocked. At the end of your Command phase, if Atalan Jackals are within range of an objective marker you control, it stays yours until your opponent's Level of Control is greater at the end of a phase."
+  },
+  "genestealer-cults.final-day": {
+   "Psionic Parasitism": "At the end of your Movement phase, for each TYRANIDS SYNAPSE unit, pick one GENESTEALER CULTS unit (excluding Purestrain Genestealers and the Patriarch) and a visible TYRANIDS unit within 9\": the cult unit suffers D3+1 mortal wounds, one TYRANIDS model regains that many lost wounds and adds 1 to its Hit rolls until your next Movement phase. TYRANIDS units have Catalyst (Aura): friendly GENESTEALER CULTS attacks against enemies within 6\" add 1 to the Hit roll.",
+   "Star Children's Blessings": "You can include TYRANIDS VANGUARD INVADER units (excluding AIRCRAFT, BROODLORD and GENESTEALERS) up to 500/1000/1500 points by battle size; no TYRANIDS model can be your Warlord."
+  },
+  "genestealer-cults.heroes-of-the-uprising": {
+   "Killer Reputation": "Friendly KELERMORPH, LOCUS, REDUCTUS SABOTEUR and SANCTUS models gain KILLER; attacks by KILLER models re-roll Hit rolls of 1 and Wound rolls of 1."
+  },
+  "genestealer-cults.purestrain-broodswarm": {
+   "Enemy Within": "At the end of your opponent's Fight phase, friendly PURESTRAIN GENESTEALERS units not within Engagement Range can be placed into Strategic Reserves."
+  },
+  "genestealer-cults.xenocult-masses": {
+   "Hordes of the Faithful": "In your Command phase, one friendly NEOPHYTE HYBRIDS unit within a terrain area regains up to 3 lost wounds."
+  },
+  "genestealer-cults.brood-brothers-auxilia": {
+   "Integrated Tactics": "When an ASTRA MILITARUM unit is selected to shoot, pick one visible enemy unit within 18\": that unit can only target it this phase, and GENESTEALER CULTS ranged attacks against it add 1 to the Hit roll until the end of the phase.",
+   "Brood Brothers": "You can include ASTRA MILITARUM units in your army (subject to this detachment's points limits); they cannot be your Warlord."
+  }
+ },
+ "stratagems": {
+  "coordinated-trap-host-of-ascension-genestealer-cults": "2CP. Start of your Shooting or Fight phase. Target two GENESTEALER CULTS units that have not shot or fought and pick one enemy unit (within Engagement Range of both in the Fight phase): they can only target it and add 1 to the Wound roll.",
+  "primed-and-readied-host-of-ascension-genestealer-cults": "2CP. Your Shooting or Fight phase. Target one GENESTEALER CULTS unit that has not shot or fought: its attacks score a Critical Hit on an unmodified 5+.",
+  "tunnel-crawlers-host-of-ascension-genestealer-cults": "Your Movement phase. Target one GENESTEALER CULTS unit arriving by Deep Strike: set it up more than 6\" from all enemy models; it cannot charge that turn.",
+  "lying-in-wait-host-of-ascension-genestealer-cults": "Your opponent's Movement phase. Target one GENESTEALER CULTS BATTLELINE unit in Cult Ambush: when it arrives from a marker, set it up within 6\" of the marker and not within Engagement Range.",
+  "return-to-the-shadows-host-of-ascension-genestealer-cults": "End of your opponent's Fight phase. Target one GENESTEALER CULTS INFANTRY unit not within Engagement Range: place it into Strategic Reserves.",
+  "a-deadly-snare-host-of-ascension-genestealer-cults": "Your opponent's Charge phase, after an enemy unit declares a charge against a GENESTEALER CULTS INFANTRY unit. Roll one D6: on 2-4 the charging unit suffers D3 mortal wounds, on a 5+ 3 mortal wounds.",
+  "vengeance-for-the-martyr-xenocreed-congregation-genestealer-cults": "After an enemy unit destroys a GENESTEALER CULTS CHARACTER. For the rest of the battle, Acolyte Hybrids, Hybrid Metamorphs and Neophyte Hybrids re-roll Hit rolls of 1 against that enemy unit (the Hit roll if the destroyed model was a Magus, Primus or Acolyte Iconward).",
+  "frenzied-devotion-xenocreed-congregation-genestealer-cults": "Fight phase. Target one Acolyte Hybrids, Hybrid Metamorphs or Neophyte Hybrids unit that has not fought: add 1 to the Attacks and WS of its non-CHARACTER melee weapons, which gain [HAZARDOUS].",
+  "tireless-fervour-xenocreed-congregation-genestealer-cults": "Your Charge phase. Target one Hybrid unit: it can charge even if it Advanced or Fell Back and re-rolls the Charge roll, but must end engaged with an enemy unit that is engaged with a friendly CHARACTER unit.",
+  "transcendent-celerity-xenocreed-congregation-genestealer-cults": "Your Shooting phase. Target one Hybrid unit that has not shot: its ranged weapons have [ASSAULT].",
+  "the-downtrodden-rise-xenocreed-congregation-genestealer-cults": "2CP. End of your opponent's Movement phase. Target one Hybrid unit in Cult Ambush: set it up anywhere more than 6\" from all enemy models, without a marker.",
+  "the-path-of-anguish-xenocreed-congregation-genestealer-cults": "Your opponent's Shooting phase, after an enemy unit has shot. One Acolyte Hybrids or Neophyte Hybrids unit that lost models moves up to D6\" towards the nearest enemy unit (excluding AIRCRAFT), and can end within Engagement Range.",
+  "evasive-vanguard-biosanctic-broodsurge-genestealer-cults": "Any phase, after an enemy unit ends a move within 8\" of one of your Cult Ambush markers. Move that marker anywhere more than 8\" from all enemy models instead of removing it.",
+  "saintly-paroxysm-biosanctic-broodsurge-genestealer-cults": "Fight phase, after an enemy unit destroys a GENESTEALER CULTS CHARACTER. Roll one D6: on a 2+ that enemy unit suffers D3 mortal wounds (2D3 for an Abominant or Patriarch).",
+  "gene-twisted-muscle-biosanctic-broodsurge-genestealer-cults": "Fight phase. Target one Aberrants, Biophagus or Purestrain Genestealers unit that has not fought: add 1 to the Wound roll against MONSTER and VEHICLE units.",
+  "hyper-metabolic-vigour-biosanctic-broodsurge-genestealer-cults": "Fight phase. Target one Aberrants, Biophagus or Purestrain Genestealers unit that has not fought: it can Pile In and Consolidate up to 6\" and only needs to end as close as possible to the nearest enemy unit.",
+  "stimulated-bio-surge-biosanctic-broodsurge-genestealer-cults": "Your Charge phase. Target one Aberrants, Biophagus or Purestrain Genestealers unit that has not declared a charge: add 2 to its Charge roll.",
+  "bio-horror-revelation-biosanctic-broodsurge-genestealer-cults": "Start of your opponent's Shooting phase. Target one Aberrants, Biophagus or Purestrain Genestealers unit: enemy units within 9\" selected to shoot take a Leadership test (subtracting 1); if failed, they subtract 1 from Hit rolls against your unit this phase.",
+  "along-shadowed-trails-outlander-claw-genestealer-cults": "Any phase, after an enemy unit ends a move within 8\" of one of your Cult Ambush markers. Move that marker anywhere more than 8\" from all enemy models instead of removing it.",
+  "devoted-crew-outlander-claw-genestealer-cults": "Your opponent's Shooting or Fight phase, after an enemy unit selects a Goliath Rockgrinder or Goliath Truck as a target. Subtract 1 from the Damage of attacks against it until the end of the phase.",
+  "close-range-shoot-out-outlander-claw-genestealer-cults": "Your Shooting phase. Target one GENESTEALER CULTS MOUNTED or VEHICLE unit that has not shot: its ranged weapons have [LETHAL HITS] against targets within 18\".",
+  "rapid-feint-outlander-claw-genestealer-cults": "Your opponent's Movement phase, after an enemy unit ends a move. One Achilles Ridgerunners or Atalan Jackals unit within 8\" of it can make a Normal move of up to 6\".",
+  "deft-manoeuvring-outlander-claw-genestealer-cults": "Your opponent's Shooting phase, after an enemy unit selects an Achilles Ridgerunners or Atalan Jackals unit as a target. Its models have a 4+ invulnerable save until the end of the phase.",
+  "encircling-the-prey-outlander-claw-genestealer-cults": "End of your opponent's Fight phase. Target one GENESTEALER CULTS MOUNTED or VEHICLE unit wholly within 9\" of a battlefield edge and not within Engagement Range: place it into Strategic Reserves.",
+  "in-the-shadow-of-iron-brood-brothers-auxilia-genestealer-cults": "Any phase, after an enemy unit ends a move within 8\" of one of your Cult Ambush markers. Move that marker more than 8\" from all enemy models and wholly within 6\" of a friendly ASTRA MILITARUM VEHICLE.",
+  "regimental-reinforcements-brood-brothers-auxilia-genestealer-cults": "Your opponent's Shooting or Fight phase, after an ASTRA MILITARUM INFANTRY REGIMENT unit (excluding ARTILLERY and CHARACTERS) is destroyed. Roll one D6: on a 3+ place a Cult Ambush marker and add an identical unit to Cult Ambush (once per battle).",
+  "suppress-and-overwhelm-brood-brothers-auxilia-genestealer-cults": "Your Shooting phase, after an ASTRA MILITARUM unit has shot. One enemy unit it hit cannot use Fire Overwatch this turn, and GENESTEALER CULTS units charging it can re-roll the Charge roll.",
+  "acceptable-losses-brood-brothers-auxilia-genestealer-cults": "2CP. Your Shooting phase. Target one ASTRA MILITARUM unit: it can shoot an enemy unit within Engagement Range of GENESTEALER CULTS units; afterwards each of those cult units rolls one D6 and on a 5+ suffers D3+1 mortal wounds.",
+  "symbiotic-destruction-brood-brothers-auxilia-genestealer-cults": "Your Shooting phase. Target one ASTRA MILITARUM and one GENESTEALER CULTS unit that have not shot: pick one enemy unit visible and in range of both; they can only target it and re-roll Wound rolls of 1.",
+  "a-dark-network-brood-brothers-auxilia-genestealer-cults": "Your opponent's Reinforcements step, after an enemy unit arrives. One ASTRA MILITARUM or GENESTEALER CULTS unit (excluding MONSTERS and VEHICLES) within 12\" of it can make a Normal move of up to 6\".",
+  "hyperferocity-final-day-genestealer-cults": "Fight phase. Target one GENESTEALER CULTS unit that has not fought: it re-rolls Wound rolls of 1 (the Wound roll while within 6\" of a friendly TYRANIDS unit).",
+  "psi-surge-final-day-genestealer-cults": "Start of any phase. Target one TYRANIDS unit: add 3\" to its Catalyst range until your next Command phase (cannot be used again until after your next Command phase).",
+  "avenge-the-star-children-final-day-genestealer-cults": "Your opponent's Shooting or Fight phase, after an enemy unit destroys a TYRANIDS CHARACTER unit. For the rest of the battle, GENESTEALER CULTS attacks against that enemy unit add 1 to the Hit and Wound rolls.",
+  "divine-imperative-final-day-genestealer-cults": "Your Charge phase, when a GENESTEALER CULTS unit within 12\" of an engaged friendly TYRANIDS unit declares a charge. Add 1 to its Charge roll; you can re-roll it, but it must then end engaged with an enemy unit engaged with that TYRANIDS unit.",
+  "darting-attacks-final-day-genestealer-cults": "Your Shooting or Charge phase. Target one TYRANIDS unit: it can shoot and declare a charge in a turn in which it Fell Back.",
+  "resistance-tunnels-final-day-genestealer-cults": "End of your opponent's Fight phase. Target one GENESTEALER CULTS or TYRANIDS unit not within Engagement Range: place it into Strategic Reserves.",
+  "lurk-and-strike-purestrain-broodswarm-genestealer-cults": "Your Movement phase, when a PURESTRAIN GENESTEALERS unit Falls Back. It can still declare a charge this turn.",
+  "crawling-horror-purestrain-broodswarm-genestealer-cults": "Start of your opponent's Movement phase. Target one PURESTRAIN GENESTEALERS unit: subtract 6\" from its detection range until the end of the turn.",
+  "inhuman-reactions-purestrain-broodswarm-genestealer-cults": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a PURESTRAIN GENESTEALERS unit not within Engagement Range. It can make a Normal move of up to D3+3\".",
+  "living-up-to-legend-heroes-of-the-uprising-genestealer-cults": "Your Shooting or Fight phase, after a KILLER unit destroys an enemy unit or CHARACTER model. Each visible Battle-shocked friendly GENESTEALER CULTS unit within 12\" is no longer Battle-shocked.",
+  "surging-broodworship-heroes-of-the-uprising-genestealer-cults": "Your Shooting or Fight phase, when a KILLER unit is selected to attack. Attacks by its KILLER models have [DEVASTATING WOUNDS].",
+  "loyal-to-the-end-heroes-of-the-uprising-genestealer-cults": "Fight phase, when an enemy unit targets a KILLER unit that has not fought. Each time a KILLER model is destroyed, roll one D6: on a 1 the enemy unit suffers 1 mortal wound; on a 2+ the model stays until its unit has fought or the phase ends.",
+  "eyes-of-the-cult-xenocult-masses-genestealer-cults": "Start of your Shooting phase. Target one NEOPHYTE HYBRIDS unit within a terrain area: add 6\" to the detection range of enemy units within that terrain area.",
+  "fanatical-hail-xenocult-masses-genestealer-cults": "Your Shooting phase, when a NEOPHYTE HYBRIDS unit is selected to shoot. Pick one enemy unit: its ranged attacks against it can re-roll the Hit roll.",
+  "slunk-from-the-underbelly-xenocult-masses-genestealer-cults": "Your opponent's Shooting phase, when an enemy unit targets a NEOPHYTE HYBRIDS unit whose models are all within a terrain area. Worsen the Armour Penetration of attacks against it by 1 until that unit has attacked."
+ },
+ "units": {
+  "abominant": {
+   "Chosen One": "While this model is leading a unit, each model in that unit destroyed by a melee attack before it has fought rolls one D6: on a 4+ it fights after the attacking unit, then is removed.",
+   "Regenerating Gene-mass": "The first time this model is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up with full wounds near where it was destroyed, not within Engagement Range.",
+   "The Chosen One": "While this model is leading a unit, each model in that unit destroyed by a melee attack before it has fought rolls one D6: on a 4+ it fights after the attacking unit, then is removed."
+  },
+  "acolyte-iconward": {
+   "Nexus of Devotion": "While this model is leading a unit, models in that unit have Feel No Pain 5+ (4+ for HYBRID METAMORPHS).",
+   "Summon the Cult": "Once per battle, when one of your Cult Ambush markers would be removed because of enemy models, place it within 12\" of this model and more than 8\" from all enemy models instead."
+  },
+  "benefictus": {
+   "Bio-horror Disruption": "While this model is leading a unit, ranged weapons in that unit have [LETHAL HITS].",
+   "Psionic Shield": "Once per battle, at the start of any phase, this model has a 4+ invulnerable save until the end of the phase.",
+   "Bio‐horror Disruption (Psychic)": "While this model is leading a unit, ranged weapons in that unit have [LETHAL HITS].",
+   "Psionic Shield (Psychic)": "Once per battle, at the start of any phase, this model has a 4+ invulnerable save until the end of the phase."
+  },
+  "biophagus": {
+   "Twisted Science": "While this model is leading a unit, melee weapons in that unit have [LETHAL HITS].",
+   "Biological Warfare": "Once per battle, when this model's unit is selected to fight, add 3 to the Attacks and Damage of its injector goad until the end of the phase.",
+   "Alchemicus Familiar": "Once per battle, when the bearer's unit is selected to fight, add 1 to the Wound roll of its attacks against INFANTRY until the end of the phase."
+  },
+  "clamavus": {
+   "Voice of New Truths": "In your Command phase, one enemy unit within 18\" must take a Battle-shock test.",
+   "Scrambler Array": "Enemy Reinforcements cannot be set up within 12\" of this model."
+  },
+  "kelermorph": {
+   "Heroic Fusillade": "Once per turn, after this model shoots, one INFANTRY unit it hit takes a Battle-shock test.",
+   "Hypersensory Abilities": "Once per turn, when an enemy unit ends a Normal, Advance or Fall Back move within 8\" and this model is not within Engagement Range, it can shoot that unit as if it were your Shooting phase, then make a Normal move of up to D6\" (it cannot embark)."
+  },
+  "locus": {
+   "Sudden Assault": "While this model is leading a unit, models in that unit have Fights First.",
+   "Bodyguard": "While this model is leading a unit, other CHARACTER models attached to it have Feel No Pain 4+."
+  },
+  "magus": {
+   "Spiritual Leader": "Once per battle, at the start of any phase, one Battle-shocked GENESTEALER CULTS unit within 12\" is no longer Battle-shocked.",
+   "Mind Control (Psychic)": "At the start of your opponent's Shooting phase, pick one enemy unit within 18\" and roll one D6: on a 1 this model suffers D3 mortal wounds; on 2-5 subtract 1 from that unit's Hit rolls; on a 6 subtract 1 from its Hit and Wound rolls, until the end of the phase.",
+   "Psychic Familiar": "Once per battle, at the start of your opponent's Shooting phase, add 6\" to the range of Mind Control until the end of the phase."
+  },
+  "nexos": {
+   "Battlefield Analysis": "Once per battle round, when this model's unit is targeted with a Stratagem, reduce its cost by 1CP.",
+   "Cult Infiltration": "At the start of each player's Command phase, while this model is on the battlefield, move one of your Cult Ambush markers up to 6\"."
+  },
+  "patriarch": {
+   "Might From Beyond": "While this model is leading a unit, melee weapons in that unit have [DEVASTATING WOUNDS].",
+   "Cosmic Horror": "At the start of the Fight phase, each enemy unit within 6\" takes a Battle-shock test.",
+   "Psychic Familiar": "Once per battle, at the start of the Fight phase, add 6\" to the range of Cosmic Horror until the end of the phase.",
+   "Cosmic Horror (Psychic)": "At the start of the Fight phase, each enemy unit within 6\" takes a Battle-shock test.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord."
+  },
+  "primus": {
+   "Cult Demagogue": "While this model is leading a unit, add 1 to the Hit roll of that unit's attacks.",
+   "Decoys and Misdirection": "After both armies have deployed, redeploy up to three GENESTEALER CULTS units; they can be placed into Strategic Reserves regardless of the usual limits."
+  },
+  "reductus-saboteur": {
+   "Primed and Ready": "In your Shooting phase, you can target this model with the Explosives Stratagem for 0CP.",
+   "Planted Explosives": "Once per battle, when an enemy unit ends a Normal, Advance or Fall Back move within 8\", roll one D6: on a 2+ it suffers D3+3 mortal wounds (only one model per battle round can do this)."
+  },
+  "sanctus": {
+   "Creeping Shadow": "If armed with a cult sniper rifle, in your opponent's Movement phase, when an enemy unit ends a move within 8\" and this unit is not within Engagement Range, it can make a Normal move of up to 6\".",
+   "Cloaked Assassin": "Enemy units cannot target this unit with snap shooting attacks.",
+   "Psychic Spoor": "At the start of the first battle round, pick one enemy unit as prey: this unit's attacks against it can re-roll Hit and Wound rolls."
+  },
+  "acolyte-hybrids-with-autopistols": {
+   "Claimed for the Cult": "At the start of your Command phase, roll one D6 for each objective marker you control that a unit from this datasheet is within range of: on a 4+ gain 1CP.",
+   "Cult Icon": "In your Command phase, return up to D3 destroyed models to the bearer's unit (up to 3 if within range of an objective marker you control); attached CHARACTERS cannot be returned."
+  },
+  "acolyte-hybrids-with-hand-flamers": {
+   "Industrialised Destruction": "This unit re-rolls Wound rolls of 1; against units within range of an objective marker it can re-roll the Wound roll instead.",
+   "Cult Icon": "In your Command phase, return up to D3 destroyed models to the bearer's unit (up to 3 if within range of an objective marker you control); attached CHARACTERS cannot be returned."
+  },
+  "jackal-alphus": {
+   "Priority Target": "After this model's unit shoots, pick one enemy unit hit by its cult sniper rifle: friendly GENESTEALER CULTS models re-roll Hit rolls of 1 against it until the end of the phase.",
+   "Master Outrider": "After this model's unit shoots, if it is not within Engagement Range, it can make a Normal move of up to 6\"; it then cannot declare a charge that turn."
+  },
+  "neophyte-hybrids": {
+   "A Plan Generations in the Making": "At the end of your Command phase, if this unit is within range of an objective marker you control, it stays yours until your opponent's Level of Control is greater at the end of a phase.",
+   "Cult Icon": "In your Command phase, return up to 3 destroyed models to the bearer's unit (up to D3+3 if within range of an objective marker you control); attached CHARACTERS cannot be returned."
+  },
+  "hybrid-metamorphs": {
+   "Brood Surge": "In your opponent's Shooting phase, after an enemy unit has shot and destroyed a model in this unit, it can make a surge move of up to D6\".",
+   "Cult Icon": "In your Command phase, return up to D3 destroyed models to the bearer's unit (up to 3 if within range of an objective marker you control); attached CHARACTERS cannot be returned."
+  },
+  "aberrants": {
+   "Hulking Bodyguards": "While a CHARACTER is leading this unit, subtract 1 from the Wound roll of attacks against it whose Strength exceeds its Toughness."
+  },
+  "purestrain-genestealers": {
+   "Swift and Deadly": "This unit can declare a charge in a turn in which it Advanced."
+  },
+  "goliath-truck": {
+   "Fire Support": "After this model shoots, pick one enemy unit it hit: until the end of the phase, models that disembarked from it this turn re-roll Wound rolls against that unit."
+  },
+  "atalan-jackals": {
+   "Outrider Gangs": "When this unit is set up from Cult Ambush, every model must be within 9\" of a battlefield edge and one must touch one of your Cult Ambush markers (which is then removed); otherwise it cannot be set up.",
+   "Demolition Run": "Once per turn, after this unit ends a Normal, Advance or Fall Back move, pick one visible enemy unit within 6\" and roll one D6 per Atalan Jackal: each 4+ inflicts 1 mortal wound (max 6)."
+  },
+  "achilles-ridgerunners": {
+   "Crossfire": "After this unit shoots, pick one enemy unit it hit: friendly GENESTEALER CULTS attacks against it improve Armour Penetration by 1 until the end of the turn (once per turn per enemy unit).",
+   "Flare Launcher": "The bearer's unit has the SMOKE keyword and can be targeted with Smokescreen for 0CP.",
+   "Spotter": "The bearer's ranged weapons have a BS of 3+.",
+   "Survey Augur": "After the bearer's unit shoots, pick one enemy unit the bearer hit: friendly GENESTEALER CULTS attacks against it have [IGNORES COVER] until the end of the phase.",
+   "Flare launcher": "The bearer's unit has the SMOKE keyword and can be targeted with Smokescreen for 0CP."
+  },
+  "goliath-rockgrinder": {
+   "Grinding Line-breaker": "When an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of this model Falls Back, its models take Desperate Escape tests, subtracting 1 if it is Battle-shocked."
+  }
+ }
+}

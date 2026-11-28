@@ -1,0 +1,619 @@
+{
+ "about": "Space Marine rules, written in our own words.",
+ "army": {
+  "Combat Doctrines": "At the start of your Command phase, select one combat doctrine. Until the start of your next Command phase it is active for friendly ADEPTUS ASTARTES units with this ability. Assault Doctrine: an Advance move does not stop the unit from being eligible to declare a charge. Devastator Doctrine: the unit's ranged attacks have [ASSAULT]. Tactical Doctrine: a Fall Back move does not stop the unit from being eligible to shoot or declare a charge. Each doctrine can be selected only once per battle unless a rule says otherwise, and a unit can only have one doctrine active: a newly activated one replaces the old one.",
+  "Transhuman Strategist": "At the start of each battle round, if a model with this ability is your WARLORD, you gain 1CP.",
+  "Librarius": "PSYKER units with this ability have a psyker level, and each of their psychic abilities has a psychic level. In each battle round, a PSYKER unit can use psychic abilities whose psychic levels add up to no more than its psyker level."
+ },
+ "abilities": {
+  "Litany of Hate": "This unit's melee attacks have [LANCE].",
+  "Strategic Acumen": "In your Command phase, you can use this ability to select one combat doctrine. It is active for this unit until the start of your next Command phase.",
+  "Raise the Banner": "At the end of your Movement phase, if this unit is controlling an objective marker, that objective marker becomes secured.",
+  "Psychic Hood": "This unit has Feel No Pain 4+ against Psychic Attacks.",
+  "Librarian (psyker level 1)": "This model is a PSYKER with a psyker level of 1. It has the psychic abilities of its datasheet (each psychic level 1).",
+  "Catechism of Fire": "In your Shooting phase, when this unit is selected to shoot, pick one enemy unit visible to it. Until it has finished shooting, its ranged attacks against that unit have [DEVASTATING WOUNDS].",
+  "Evade and Survive": "Once per phase. In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of enemy models, it can make a Normal move of up to D3+3\".",
+  "Priority Target Identified (Once per battle, per unit)": "Once per battle, in your Command phase, pick one terrain feature visible to this unit. Until the end of the turn, enemy units within that terrain feature have their detection range increased by 3\".",
+  "Chameleoline Cloaks": "While this unit is on the battlefield, enemy units have to be 3\" closer than normal to detect it (its detection range is reduced by 3\").",
+  "Special-issue Optics and Ammunition": "In your Shooting phase, when this unit is selected to shoot, pick one: its ranged attacks have [IGNORES COVER]; or pick one enemy unit within 24\" of it, whose detection range is increased by 6\" until this unit has shot.",
+  "Overlapping Destruction": "In your Shooting phase, pick one enemy unit. Heavy bolters of models in this unit that target that unit have [BLAST].",
+  "Total Obliteration": "Each time a model in this unit makes a ranged attack, you can re-roll the Damage roll.",
+  "Haywire Mine": "Once per battle, in your Shooting phase, pick one enemy unit within 6\" of and visible to this unit and roll one D6: on a 2+, it suffers D3 mortal wounds (2D3 mortal wounds if it is a VEHICLE unit).",
+  "Divinator-class Auspexes (Once per phase, per unit)": "Once per phase, in your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot, pick one enemy unit within 18\" of and visible to that unit: it is scanned. Ranged attacks that target a scanned unit can re-roll Hit rolls of 1.",
+  "Omni-scramblers": "In your Shooting phase, pick one enemy unit within 18\" of and visible to this unit: it is detected, and its detection range is increased by 3\".",
+  "Helix Gauntlet": "Only one model in the unit can take this. In your Command phase, this unit regains D3 lost wounds.",
+  "Fearsome Assault": "At the start of the Fight phase, each enemy unit within Engagement Range of this unit must take a Battle-shock test, subtracting 1 from the result.",
+  "Terror Troops (Aura)": "While an enemy model is within 3\" of this unit, subtract 1 from its Objective Control characteristic.",
+  "Grapnel Launchers": "Only one model in the unit can take this. Each time this unit makes a move, it can move through models and ignores vertical distance when working out how far it has moved.",
+  "Grav-chutes": "Only one model in the unit can take this. This unit has the Deep Strike ability.",
+  "Fury of the First": "Improve the Armour Penetration of attacks made by models in this unit by 1 while the target is within 9\" of this unit.",
+  "Brutalis Charge": "Once per phase, this unit can be targeted with the Crushing Impact Stratagem even if another unit has already been targeted with it this phase; when used this way, it costs 1CP less.",
+  "Aquilon Optics": "Each time this unit shoots at a MONSTER or VEHICLE unit, you can re-roll one Hit roll, one Wound roll and one Damage roll.",
+  "Reaping Tally": "Improve the Armour Penetration of ranged attacks made by this unit by 1 when they target a unit that is not a MONSTER or VEHICLE.",
+  "Priority Target Acquisition": "Add 1 to the Strength of ranged attacks made by this unit against enemy units within 12\" of it.",
+  "Forward Assault Warsuit": "At the start of the first battle round, pick one enemy unit as this unit's mark. Its attacks against the mark can re-roll Wound rolls of 1. When the mark is destroyed, pick a new enemy unit as the mark.",
+  "Fury of the Machine Spirit": "Ranged attacks made by this unit have [LETHAL HITS] while the target is within 12\" of it.",
+  "Wrath of the Machine Spirit": "Ranged attacks made by this unit against units that are not MONSTER or VEHICLE units have [DEVASTATING WOUNDS] while the target is within 12\" of it.",
+  "Combat Embarkation": "In your opponent's Charge phase, after an enemy unit has picked its charge targets, pick one friendly ADEPTUS ASTARTES unit that is one of those targets, is not within Engagement Range of enemy models and could embark in this model. If every model in it is within 3\" of this model, it embarks, and the enemy unit then picks new charge targets.",
+  "Executioner": "Add 1 to the Hit roll of ranged attacks made by this unit against enemy units that are at Half-strength or more.",
+  "Rapid Disembarkation": "In your Movement phase, after this model has Advanced, units embarked in it can make a shock disembark move.",
+  "Shield Dome": "Wargear. This model has a 5+ invulnerable save.",
+  "Veiling Smoke (Once per phase, per unit)": "Once per phase, this unit can be targeted with the Smokescreen Stratagem even if another unit has already been targeted with it this phase; when used this way, it costs 1CP less.",
+  "Hammerstrike": "Ranged attacks made by this model against an enemy unit that is within a terrain area have [SUSTAINED HITS 1].",
+  "Thunderstrike": "Add 1 to the Wound roll of ranged attacks made by this model against MONSTER or VEHICLE units.",
+  "Shattered Defences": "In your Shooting phase, after this model has shot, pick one enemy MONSTER or VEHICLE unit hit by those attacks. Ranged attacks made by friendly ADEPTUS ASTARTES units against that unit improve their Armour Penetration by 1.",
+  "Standard of the Emperor Ascendant": "ANCIENT model only. Add 1 to the bearer's Objective Control and Leadership characteristics, and it has Feel No Pain 5+. Once per battle, when the bearer's unit is selected to fight, add 1 to the Attacks characteristic of its melee weapons until the end of the phase.",
+  "Laurels of Triumph": "ADEPTUS ASTARTES model only. Add 1 to the Strength and improve the Armour Penetration by 1 of the bearer's melee attacks; while the Assault Doctrine is active for its unit, add 2 to both instead.",
+  "Adept of the Codex": "CAPTAIN model only. The Tactical Doctrine is active for the bearer's unit as well as any other Combat Doctrine.",
+  "Artificer Armour": "ADEPTUS ASTARTES model only. The bearer has a Save characteristic of 2+ and Feel No Pain 5+.",
+  "Imperium's Sword": "ADEPTUS ASTARTES model only. The bearer gains a melee weapon with these characteristics: A 6, WS 2+, S 7, AP -3, D 3.",
+  "Furious Assault (Upgrade)": "ADEPTUS ASTARTES INFANTRY unit only. Melee attacks made by models in this unit against units that are not MONSTER or VEHICLE units have [SUSTAINED HITS 1].",
+  "Laurels of Vigilance": "ADEPTUS ASTARTES model only. Once per battle round, when you target a friendly BATTLELINE unit within 12\" of the bearer with the Fire Overwatch or Heroic Intervention Stratagem, it costs 1CP less.",
+  "Tactical Insight": "CAPTAIN model only. The Tactical Doctrine is active for the bearer's unit as well as any other Combat Doctrine.",
+  "Master-forged Firearms": "ADEPTUS ASTARTES INFANTRY or MOUNTED model only. Add 1 to the Attacks, Strength and Damage of the bearer's ranged weapons (excluding Psychic weapons) and improve their Armour Penetration by 1.",
+  "Honour of Vigilance": "ADEPTUS ASTARTES model only. The bearer's ranged weapons have [LETHAL HITS]. While the Devastator Doctrine is active for its unit, the unit can re-roll Advance rolls.",
+  "Champion of the First Company": "ADEPTUS ASTARTES TERMINATOR model only. The bearer's melee weapons have [LETHAL HITS].",
+  "Corporeum Reliquary": "ADEPTUS ASTARTES TERMINATOR model only. In your first Movement phase, the bearer's unit can make an ingress move.",
+  "Martial Paragon": "TACTICUS model only. Each time the bearer makes an attack, you can re-roll one Hit roll and one Wound roll.",
+  "Spearpoint War Leader": "TACTICUS model only. The bearer's unit has the Scouts 6\" ability.",
+  "Cyber-familiar": "TACTICUS model only. After both armies have deployed, you can place up to three friendly ADEPTUS ASTARTES INFANTRY units into Strategic Reserves, however many units are already there.",
+  "Tempered in Battle (Aura)": "TACTICUS model only. Friendly ADEPTUS ASTARTES units within 6\" of the bearer can re-roll Leadership tests.",
+  "Venator Omni-auspex": "PHOBOS model only. Attacks made by the bearer's unit against a hidden unit can re-roll Wound rolls of 1 (Wound rolls of 1 and 2 while the Assault Doctrine is active).",
+  "Execute and Redeploy": "PHOBOS model only. In your Shooting phase, after the bearer's unit has shot, if it is not within Engagement Range of enemy models, it can make a Normal move of up to 6\". If it does, it cannot declare a charge this turn.",
+  "Seal of Shrouding": "PHOBOS model only. Enemy units cannot use snap shooting against the bearer's unit.",
+  "Indefatigable Fortitude": "GRAVIS model only. Subtract 1 from the Wound roll of attacks against the bearer's unit whose Strength is greater than its Toughness.",
+  "Relentless Advance": "GRAVIS model only. The bearer's unit has the Scouts 5\" ability.",
+  "Immovable Conquerors (Upgrade)": "GRAVIS unit only. Add 1 to the Objective Control characteristic of models in this unit.",
+  "Narthecis Gauntlet": "APOTHECARY BIOLOGIS model only. In your Command phase, the bearer's unit regains D3+1 lost wounds.",
+  "Supercharged Engines (Upgrade)": "ADEPTUS ASTARTES MOUNTED unit only. This unit can re-roll Advance rolls.",
+  "Auspex Triangulation Shrines (Upgrade)": "ADEPTUS ASTARTES SPEEDER unit only. At the start of your Shooting phase, pick one enemy unit within 12\" of and visible to this unit: it is spotted, and its detection range is increased by 3\" while spotted.",
+  "Artificer Sarcophagus (Upgrade)": "DREADNOUGHT unit only. Subtract 1 from the Damage of attacks that target this unit.",
+  "Venerable Champion (Aura) (Upgrade)": "DREADNOUGHT unit only. While a friendly ADEPTUS ASTARTES INFANTRY or MOUNTED unit is within 6\" of this unit, it can re-roll Hit rolls of 1.",
+  "Linebreaker Onslaught": "ADEPTUS ASTARTES INFANTRY model only. If the bearer's unit disembarked this turn, it can re-roll Charge rolls and enemy units cannot use snap shooting against it.",
+  "Damocles-class Uplink": "CAPTAIN model only. In your Movement phase, while the bearer is embarked in a TRANSPORT, pick one friendly INFANTRY unit within 6\" of that TRANSPORT and one Combat Doctrine: that Doctrine is active for that unit.",
+  "Redoubtable Machine Spirit (Upgrade)": "ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT, FLY and WALKER). This unit has a 5+ invulnerable save, and at the end of your Command phase it regains 1 lost wound.",
+  "Gunnery Honours (Upgrade)": "ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT, FLY and WALKER). Ranged weapons of models in this unit have [HEAVY].",
+  "Preyslayer": "ADEPTUS ASTARTES INFANTRY model only. The bearer's unit can re-roll Charge rolls.",
+  "A Giant Amongst Giants": "ADEPTUS ASTARTES INFANTRY model only. Add 2 to the bearer's Wounds characteristic and add 1 to the Strength of its melee attacks.",
+  "Hunter's Guile": "ADEPTUS ASTARTES model only. After both armies have deployed, you can place up to three friendly BLOOD CLAWS, THUNDERWOLF CAVALRY or WULFEN units into Strategic Reserves, however many units are already there.",
+  "Wolf-Touched": "ADEPTUS ASTARTES model only, leading WULFEN or WULFEN WITH STORM SHIELDS. The bearer's unit gains the WULFEN keyword and adds 2\" to its Move characteristic.",
+  "Howlmaw": "WOLF PRIEST model only. Once per turn, at the start of the Fight phase, pick one enemy unit within 6\" of the bearer. It must take a Battle-shock test, subtracting 1 from the result.",
+  "Grimnar's Mark": "ADEPTUS ASTARTES TERMINATOR CAPTAIN model only. Once per battle round, the bearer's unit can be targeted with the Rapid Ingress or Heroic Intervention Stratagem even if another unit has already been targeted with it this phase; when used this way, it costs 1CP less.",
+  "Chariots of the Storm": "ADEPTUS ASTARTES model only. After both armies have deployed, you can place up to three friendly ADEPTUS ASTARTES units into Strategic Reserves, however many units are already there.",
+  "Skjald's Foretelling": "WOLF GUARD BATTLE LEADER model only. Melee weapons of models in the bearer's unit have [LANCE].",
+  "Orbital Comms Array": "Wargear (10 pts). This model has the Scouts 6\" ability.",
+  "Narthecium": "In your Command phase, this model's unit regains D3+1 lost wounds."
+ },
+ "units": {
+  "assault-intercessor-squad": {
+   "Targeted Intercession": "If this unit made a Charge move this turn, add 1 to the Strength and Armour Penetration of its melee attacks."
+  },
+  "assault-intercessors-with-jump-packs": {
+   "Hammer of Wrath": "Each time this unit ends a Charge move, select one enemy unit it is engaged with and roll one D6 for each model in this unit engaged with that unit: for each 4+, that enemy unit suffers 1 mortal wound."
+  },
+  "astraeus": {
+   "Suppression Fire": "In your Shooting phase, after this unit has shot, select one enemy unit hit by its twin macro-accelerator cannon. That unit is suppressed until the start of your next turn: its attacks get -1 to the Hit roll."
+  },
+  "ballistus-dreadnought": {
+   "Ballistus Strike": "This unit's ranged attacks that target an enemy unit within 24\" have [SUSTAINED HITS 1]."
+  },
+  "captain": {
+   "Finest Hour": "Once per battle, when this unit is selected to fight, you can use this ability: until it has finished fighting, this model's melee attacks get +3 Attacks and [DEVASTATING WOUNDS].",
+   "Relic Shield": "This model has +1 Wounds."
+  },
+  "captain-with-jump-pack": {
+   "Relic Shield": "This model has +1 Wounds.",
+   "Angel's Wrath": "Add 1 to Advance and Charge rolls made for this unit."
+  },
+  "chaplain-in-terminator-armour": {
+   "Relic Shield": "This model has +1 Wounds.",
+   "Zealous Fortitude": "This unit has Feel No Pain 4+ against mortal wounds."
+  },
+  "chaplain": {
+   "Spiritual Leader": "Once per battle round, at the start of any phase, you can select one friendly Battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer Battle-shocked."
+  },
+  "company-heroes": {
+   "Command Squad": "Subtract 1 from the Wound roll of attacks that target this unit."
+  },
+  "desolation-squad": {
+   "Targeter Optics": "This unit's ranged attacks that target a visible enemy unit have [IGNORES COVER]."
+  },
+  "drop-pod": {
+   "Drop Pod Assault": "This unit must start the battle in Strategic Reserves. It can make an ingress move in your first Movement phase. When it is set up, every unit embarked within it must make a disembark or assault disembark move, ending more than 8\" from all enemy units.",
+   "Deployment Complete": "Once this unit has been set up and all units embarked within it have disembarked, no units can embark within it."
+  },
+  "firestrike-servo-turrets": {
+   "Sentinel Protocols": "Once per phase, this unit can be targeted with the Fire Overwatch Stratagem even if that Stratagem was already used on another unit this phase. If it is, its snap shooting attacks hit on unmodified Hit rolls of 4+ until the Stratagem is resolved."
+  },
+  "inceptor-squad": {
+   "Meteoric Descent": "If this unit made an ingress move this turn, add 1 to the Hit roll of its ranged attacks.",
+   "Parabolic Jetleap": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place it into Strategic Reserves."
+  },
+  "intercessor-squad": {
+   "Bolter Discipline": "In your Shooting phase, add 1 to the Hit roll of this unit's ranged attacks if this unit, or the target of the attack, is within range of an objective marker.",
+   "Tactical Mainstay": "Being engaged or Battle-shocked does not stop this unit from being eligible to start an action, and starting an action does not stop it from being eligible to shoot."
+  },
+  "invader-atvs": {
+   "Aggressive Reconnaissance": "In your Shooting phase, add 1 to the Wound roll of this unit's ranged attacks that target an enemy unit that is not within 6\" of any other enemy unit."
+  },
+  "land-raider": {
+   "Assault Ramp": "In your Movement phase, when this unit ends a Normal move, units embarked within it can make an assault disembark move.",
+   "Power Of The Machine Spirit": "When this unit makes ranged attacks, you can re-roll one Hit roll and one Wound roll."
+  },
+  "land-raider-crusader": {
+   "Assault Ramp": "In your Movement phase, when this unit ends a Normal move, units embarked within it can make an assault disembark move."
+  },
+  "land-raider-redeemer": {
+   "Assault Ramp": "In your Movement phase, when this unit ends a Normal move, units embarked within it can make an assault disembark move."
+  },
+  "land-speeder": {
+   "Purgation Run": "In your Shooting phase, after this unit has shot, it can make a Normal move of up to D6\". If it does, it cannot declare a charge that turn."
+  },
+  "lieutenant": {
+   "Demi-company Commander (Once per turn, per unit)": "Once per turn, when a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability: the combat doctrine selected is also active for this unit until the start of your next Command phase.",
+   "Tactical Precision": "This unit's attacks have [LETHAL HITS] against targets that are not MONSTER or VEHICLE units.",
+   "Storm Shield": "This model has a 4+ invulnerable save."
+  },
+  "lieutenant-in-phobos-armour": {
+   "Demi-company Commander (Once per turn, per unit)": "Once per turn, when a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability: the combat doctrine selected is also active for this unit until the start of your next Command phase.",
+   "Tactical Precision": "This unit's attacks have [LETHAL HITS] against targets that are not MONSTER or VEHICLE units."
+  },
+  "outrider-squad": {
+   "Full-throttle Assault": "If this unit made a Charge move this turn, until the end of the turn its thunder hammers get +1 to the Hit roll and [SUSTAINED HITS 1], and its other melee weapons get +1 Damage and [SUSTAINED HITS 1]."
+  },
+  "redemptor-dreadnought": {
+   "Duty Eternal": "Subtract 1 from the Wound roll of attacks that target this unit if the attack's Strength is greater than this unit's Toughness."
+  },
+  "scout-squad": {
+   "Flexible Asset": "When this unit Advances or Falls Back, that move does not stop it from being eligible to start an action."
+  },
+  "sternguard-veteran-squad": {
+   "Veteran Marksmen": "This unit's ranged attacks can re-roll Hit rolls of 1."
+  },
+  "terminator-assault-squad": {
+   "Teleport Homer": "Once per battle. At the start of the battle you can set up a Teleport Homer token for this unit on the battlefield. When you target this unit with the Rapid Ingress Stratagem you can use the token: that use costs 1CP less, and the unit must be set up within 3\" of the token and not within 8\" of an enemy unit; then remove the token. The token is also removed if an enemy unit ends a move within 1\" of it.",
+   "Terminatus Assault": "If this unit made a Charge move this turn, its lightning claws have [SUSTAINED HITS 1] against targets that are not MONSTER or VEHICLE units, and its thunder hammers have [SUSTAINED HITS 1] against MONSTER and VEHICLE units.",
+   "Storm Shield": "This model has +1 Wounds."
+  },
+  "terminator-squad": {
+   "Teleport Homer": "Once per battle. At the start of the battle you can set up a Teleport Homer token for this unit on the battlefield. When you target this unit with the Rapid Ingress Stratagem you can use the token: that use costs 1CP less, and the unit must be set up within 3\" of the token and not within 8\" of an enemy unit; then remove the token. The token is also removed if an enemy unit ends a move within 1\" of it."
+  },
+  "thunderhawk-gunship": {
+   "Aerial Assault": "In your Movement phase, when this unit ends a Normal move, units embarked within it can make an assault disembark move if every model in that unit has the Deep Strike ability.",
+   "Thunderhawk Cluster Bombs": "In your Movement phase, when this unit ends a Normal or Advance move, select one enemy unit it moved over during that move and roll six D6: for each 3+, that unit suffers 1 mortal wound."
+  },
+  "heavy-intercessor-squad": {
+   "Unyielding in the Face of the Foe": "While this unit is controlling an objective marker, add 1 to its saving throws."
+  },
+  "aggressor-squad": {
+   "Close-quarters Firestorm": "This unit's attacks that target an enemy unit within 9\" get +1 Strength."
+  },
+  "bladeguard-veteran-squad": {
+   "Bladeguard": "Once per turn, in the Fight phase, when this unit is selected to fight or is targeted by an enemy unit, choose one: its melee attacks get +1 to the Hit roll, or attacks that target it get -1 to the Hit roll."
+  },
+  "infernus-squad": {
+   "Driven from Cover": "In your Shooting phase, after this unit has shot, select one enemy unit hit by its attacks. Friendly ADEPTUS ASTARTES units' ranged attacks that target that unit have [IGNORES COVER]."
+  },
+  "hellblaster-squad": {
+   "Rites of Thermal Appeasement": "Add 1 to hazard rolls made for this unit's plasma incinerators and plasma pistols."
+  },
+  "vanguard-veteran-squad-with-jump-packs": {
+   "Vanguard Assault": "If this unit made a Charge move this turn, its melee attacks get +1 Attacks.",
+   "Combat Shield": "This model has a 5+ invulnerable save."
+  },
+  "chaplain-with-jump-pack": {
+   "Exhortation of Rage": "While this unit is at or below half-strength, its melee attacks can re-roll Wound rolls."
+  },
+  "apothecary-biologis": {
+   "Vivispectral Analysis Targeting": "This unit's attacks have [LETHAL HITS] against targets that are not VEHICLE units."
+  },
+  "captain-in-phobos-armour": {
+   "Tactical Fluidity (Once per battle round, per unit)": "Once per battle round, use one of these: in your Shooting phase, after this unit has shot, if it is unengaged it can make a Normal move of up to D6\"; or at the end of your opponent's Fight phase, if it is engaged it can make a Fall Back move of up to 6\"."
+  },
+  "storm-speeder-hailstrike": {
+   "Hailstrike": "After this unit has shot in your Shooting phase, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units' ranged attacks that target that unit have [IGNORES COVER]."
+  },
+  "captain-in-gravis-armour": {
+   "Refuse to Yield": "Each attack allocated to this model has its Damage reduced by 1."
+  },
+  "captain-in-terminator-armour": {
+   "Unstoppable Valour": "You can re-roll Charge rolls made for this unit."
+  },
+  "captain-on-bike": {
+   "Into the Fray": "If this unit made a Charge move this turn, its melee attacks have [CLEAVE 1]."
+  },
+  "librarian": {
+   "Librarian (psyker level 1)": "This model is a PSYKER with a psyker level of 1. It has the psychic abilities of its datasheet (each psychic level 1). Veil of Time: when this unit is selected to Advance, if it is not Battle-shocked, you can make a psychic roll (one D6; on a 1 the unit becomes Battle-shocked); either way you can change its Advance roll to a 6. Force Dome: in your Movement phase, if this unit is not Battle-shocked, you can make a psychic roll (on a 1 it becomes Battle-shocked); otherwise it has a 4+ invulnerable save until the start of your next turn."
+  },
+  "librarian-in-terminator-armour": {
+   "Librarian (psyker level 1)": "This model is a PSYKER with a psyker level of 1. It has the psychic abilities of its datasheet (each psychic level 1). Might of Heroes: in the Fight phase, if this unit is not Battle-shocked, make a psychic roll (one D6; on a 1 it becomes Battle-shocked); its melee attacks get +2 Strength. Thunderous Force: in your Shooting phase, if this unit is not Battle-shocked, make a psychic roll (on a 1 it becomes Battle-shocked); its ranged attacks get +6\" range."
+  },
+  "ancient": {
+   "Honour of the Company": "This unit has +1 Objective Control."
+  },
+  "ancient-in-terminator-armour": {
+   "Never Shall the Standard Fall": "While this unit is within range of an objective marker, subtract 1 from the Wound roll of attacks that target it if the attack's Strength is greater than its Toughness."
+  },
+  "bladeguard-ancient": {
+   "Deeds of Legend": "While this unit is within range of an objective marker, its melee attacks get +1 Attacks."
+  },
+  "judiciar": {
+   "Tempormortis": "This unit has the Fights First ability."
+  },
+  "techmarine": {
+   "Techmarine": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, it has the Lone Operative ability.",
+   "Blessings of the Omnissiah": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\". It heals D3 wounds, and until the start of your next Movement phase its attacks can ignore any or all modifiers to the Hit roll and the Wound roll."
+  },
+  "librarian-in-phobos-armour": {
+   "Librarian (psyker level 1)": "This model is a PSYKER with a psyker level of 1. It has the psychic abilities of its datasheet (each psychic level 1). Shrouding: when an enemy unit targets this unit, if it is not Battle-shocked, make a psychic roll (one D6; on a 1 it becomes Battle-shocked); until the end of the phase, attacks that target this unit get -1 to the Hit roll. Soul Sight: in your Shooting phase, if this unit is not Battle-shocked, make a psychic roll (on a 1 it becomes Battle-shocked) and select one visible enemy unit; ranged attacks that target it have [IGNORES COVER].",
+   "Shrouding (Psychic)": "Psychic level 1. When an enemy unit targets this unit, if it is not Battle-shocked, make a psychic roll (one D6; on a 1 this unit becomes Battle-shocked). Until the end of the phase, attacks that target this unit get -1 to the Hit roll."
+  }
+ },
+ "detachments": {
+  "space-marines.gladius-task-force": {
+   "Codex Discipline": "You can select one combat doctrine one more time per battle than normal."
+  },
+  "space-marines.assault-brethren": {
+   "Assault Mastery": "You can select the Assault Doctrine one more time per battle than normal."
+  },
+  "space-marines.tactical-brethren": {
+   "Tactical Mastery": "You can select the Tactical Doctrine one more time per battle than normal."
+  },
+  "space-marines.devastator-brethren": {
+   "Devastator Mastery": "You can select the Devastator Doctrine one more time per battle than normal."
+  },
+  "space-marines.terminator-storm-force": {
+   "Death Blow": "Add 1 to Charge rolls made for friendly ADEPTUS ASTARTES TERMINATOR units."
+  },
+  "space-marines.tacticus-attack-force": {
+   "Wrath of the Chapter": "Friendly TACTICUS units can re-roll Advance rolls."
+  },
+  "space-marines.phobos-shadow-force": {
+   "Shadow Masters": "After a friendly PHOBOS or SCOUT SQUAD unit has shot, either its attacks do not stop it from being hidden, or it can make a Normal move of up to D6\" (and then cannot declare a charge that turn)."
+  },
+  "space-marines.phobos-shock-force": {
+   "Vanguard Ambushers": "At the end of your Movement phase, if a friendly PHOBOS unit is hidden, its attacks can re-roll Wound rolls of 1 until the end of the turn."
+  },
+  "space-marines.gravis-linebreaker-force": {
+   "Walking Fortress": "In a turn in which a friendly GRAVIS unit made a Normal move, its ranged weapons lose [HEAVY] and its ranged attacks get +1 to the Hit roll."
+  },
+  "space-marines.gravis-siege-force": {
+   "Indomitable Defence": "While a friendly GRAVIS unit is within range of an objective marker, subtract 1 from the Wound roll of attacks that target it if the attack's Strength is greater than its Toughness."
+  },
+  "space-marines.stormlance-task-force": {
+   "Lightning-fast Strike": "Add 2\" to the Move characteristic of friendly ADEPTUS ASTARTES MOUNTED and SPEEDER units."
+  },
+  "space-marines.ironclad-champions": {
+   "Enduring Vengeance": "Friendly ADEPTUS ASTARTES DREADNOUGHT units can re-roll Hit rolls of 1."
+  },
+  "space-marines.gauntlet-task-force": {
+   "Combined Deployment": "After a friendly TRANSPORT has shot, you can select one enemy unit it hit. Until the end of the turn that unit is assailed: ADEPTUS ASTARTES units that disembarked this turn have [SUSTAINED HITS 1] against it."
+  },
+  "space-marines.ironstorm-spearhead": {
+   "Ironstorm Auto-targeters": "When a friendly ADEPTUS ASTARTES VEHICLE unit (excluding WALKER units) makes ranged attacks, you can re-roll one Hit roll and one Wound roll."
+  },
+  "space-marines.deathwatch-support": {
+   "Mission Tactics Deathwatch Support Deathwatch": "Applies to friendly KILL TEAM units. Furor Tactics: while the Devastator Doctrine is active, their attacks have [SUSTAINED HITS 1]. Malleus Tactics: while the Tactical Doctrine is active, their attacks have [LETHAL HITS]. Purgatus Tactics: while the Assault Doctrine is active, their attacks that target enemy units within 9\" have [PRECISION]. You can include DEATHWATCH units up to 500 points in total; they cannot be your WARLORD, and KILL TEAM units can only take Enhancements from this detachment."
+  },
+  "space-marines.tacticus-firestorm-force": {
+   "Codex Fire-patterns": "Ranged attacks made with [RAPID FIRE] weapons by friendly TACTICUS units get the Rapid Fire bonus whenever the target is within the weapon's range, not only within half range."
+  }
+ },
+ "modifiers": [
+  {
+   "rule": "Psychic Hood",
+   "from": [
+    "librarian",
+    "librarian-in-phobos-armour",
+    "librarian-in-terminator-armour"
+   ],
+   "addRule": [
+    "Feel No Pain 4+ (Psychic attacks)"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Tempormortis",
+   "from": [
+    "judiciar"
+   ],
+   "addRule": [
+    "Fights First"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Honour of the Company",
+   "from": [
+    "ancient"
+   ],
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Litany of Hate",
+   "from": [
+    "chaplain",
+    "chaplain-in-terminator-armour",
+    "chaplain-on-bike",
+    "chaplain-with-jump-pack"
+   ],
+   "meleeKeywords": [
+    "lance"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Zealous Fortitude",
+   "from": [
+    "chaplain-in-terminator-armour"
+   ],
+   "addRule": [
+    "Feel No Pain 4+ (mortal wounds)"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shield Dome",
+   "from": [
+    "impulsor"
+   ],
+   "gear": "Shield Dome",
+   "target": "self",
+   "set": {
+    "InvSv": "5+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Storm Shield",
+   "from": [
+    "terminator-assault-squad"
+   ],
+   "gear": "Storm Shield",
+   "target": "self",
+   "models": {
+    "W": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Relic Shield",
+   "from": [
+    "captain",
+    "captain-with-jump-pack",
+    "chaplain-in-terminator-armour"
+   ],
+   "gear": "Relic Shield",
+   "target": "self",
+   "models": {
+    "W": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Storm Shield",
+   "from": [
+    "lieutenant"
+   ],
+   "gear": "Storm Shield",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Combat Shield",
+   "from": [
+    "vanguard-veteran-squad-with-jump-packs"
+   ],
+   "gear": "Combat Shield",
+   "target": "self",
+   "set": {
+    "InvSv": "5+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Grav-chutes",
+   "from": [
+    "reiver-squad"
+   ],
+   "gear": "Grav-chutes",
+   "target": "self",
+   "addRule": [
+    "Deep Strike"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Lightning-fast Strike",
+   "detachment": "stormlance-task-force",
+   "keywords": [
+    "ADEPTUS ASTARTES"
+   ],
+   "anyKeywords": [
+    [
+     "MOUNTED"
+    ],
+    [
+     "SPEEDER"
+    ]
+   ],
+   "models": {
+    "M": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Death Blow",
+   "detachment": "terminator-storm-force",
+   "keywords": [
+    "ADEPTUS ASTARTES",
+    "TERMINATOR"
+   ],
+   "addRule": [
+    "+1 to Charge rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Orbital Comms Array",
+   "from": [
+    "impulsor"
+   ],
+   "gear": "Orbital Comms Array",
+   "target": "self",
+   "addRule": [
+    "Scouts 6\""
+   ]
+  },
+  {
+   "rule": "Standard of the Emperor Ascendant",
+   "enhancement": "standard-of-the-emperor-ascendant-gladius-task-force-adeptus-astartes",
+   "target": "self",
+   "models": {
+    "OC": 1,
+    "Ld": 1
+   },
+   "addRule": [
+    "Feel No Pain 5+"
+   ]
+  },
+  {
+   "rule": "Laurels of Triumph",
+   "enhancement": "laurels-of-triumph-gladius-task-force-adeptus-astartes",
+   "target": "self",
+   "melee": {
+    "S": 1,
+    "AP": 1
+   }
+  },
+  {
+   "rule": "Artificer Armour",
+   "enhancement": "artificer-armour-gladius-task-force-adeptus-astartes",
+   "target": "self",
+   "set": {
+    "Sv": "2+"
+   },
+   "addRule": [
+    "Feel No Pain 5+"
+   ]
+  },
+  {
+   "rule": "Master-forged Firearms",
+   "enhancement": "master-forged-firearms-devastator-brethren-adeptus-astartes",
+   "target": "self",
+   "ranged": {
+    "A": 1,
+    "S": 1,
+    "AP": 1,
+    "D": 1
+   }
+  },
+  {
+   "rule": "Honour of Vigilance",
+   "enhancement": "honour-of-vigilance-devastator-brethren-adeptus-astartes",
+   "target": "self",
+   "rangedKeywords": [
+    "lethal hits"
+   ]
+  },
+  {
+   "rule": "Champion of the First Company",
+   "enhancement": "champion-of-the-first-company-terminator-storm-force-adeptus-astartes",
+   "target": "self",
+   "meleeKeywords": [
+    "lethal hits"
+   ]
+  },
+  {
+   "rule": "Spearpoint War Leader",
+   "enhancement": "spearpoint-war-leader-tacticus-attack-force-adeptus-astartes",
+   "addRule": [
+    "Scouts 6\""
+   ]
+  },
+  {
+   "rule": "Relentless Advance",
+   "enhancement": "relentless-advance-gravis-linebreaker-force-adeptus-astartes",
+   "addRule": [
+    "Scouts 5\""
+   ]
+  },
+  {
+   "rule": "Immovable Conquerors (Upgrade)",
+   "enhancement": "immovable-conquerors-upgrade-gravis-siege-force-adeptus-astartes",
+   "models": {
+    "OC": 1
+   }
+  },
+  {
+   "rule": "Redoubtable Machine Spirit (Upgrade)",
+   "enhancement": "redoubtable-machine-spirit-upgrade-ironstorm-spearhead-adeptus-astartes",
+   "set": {
+    "InvSv": "5+"
+   }
+  },
+  {
+   "rule": "Gunnery Honours (Upgrade)",
+   "enhancement": "gunnery-honours-upgrade-ironstorm-spearhead-adeptus-astartes",
+   "rangedKeywords": [
+    "heavy"
+   ]
+  }
+ ],
+ "stratagems": {
+  "a-worthy-death-gladius-task-force-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit picked as the target of melee attacks in the Fight phase. Each time one of its models is destroyed, if the unit has not fought this phase, roll a D6: on a 4+ the model is not removed until the unit has fought or the phase ends.",
+  "adamantine-terror-ironclad-champions-adeptus-astartes": "Target: a DREADNOUGHT unit, at the start of the Fight phase. Each enemy unit within Engagement Range of it must take a Battle-shock test, subtracting 1 from the result.",
+  "adaptive-strategy-gladius-task-force-adeptus-astartes": "Target: one friendly ADEPTUS ASTARTES unit, in your Command phase. Pick one Combat Doctrine: it is active for that unit until the start of your next Command phase.",
+  "aggressive-disembarkation-gauntlet-task-force-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit embarked in a TRANSPORT, when it is selected to disembark. Each of its models can be set up within the set-up distance of the TRANSPORT instead of wholly within it.",
+  "annihilating-force-gravis-linebreaker-force-adeptus-astartes": "Target: a GRAVIS unit selected to shoot or fight. Its attacks have [LETHAL HITS].",
+  "annihilating-force-gravis-siege-force-adeptus-astartes": "Target: a GRAVIS unit selected to shoot or fight. Its attacks have [LETHAL HITS].",
+  "armour-of-contempt-assault-brethren-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit picked as the target of an attack in your opponent's Shooting or Fight phase. Worsen the Armour Penetration of attacks against it by 1 until that enemy unit has finished its attacks.",
+  "armour-of-contempt-devastator-brethren-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit picked as the target of an attack in your opponent's Shooting or Fight phase. Worsen the Armour Penetration of attacks against it by 1 until that enemy unit has finished its attacks.",
+  "armour-of-contempt-gladius-task-force-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit picked as the target of an attack in your opponent's Shooting or Fight phase. Worsen the Armour Penetration of attacks against it by 1 until that enemy unit has finished its attacks.",
+  "armour-of-contempt-tactical-brethren-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit picked as the target of an attack in your opponent's Shooting or Fight phase. Worsen the Armour Penetration of attacks against it by 1 until that enemy unit has finished its attacks.",
+  "armoured-impact-gravis-linebreaker-force-adeptus-astartes": "Target: a GRAVIS unit that has just ended a Charge move. Pick one enemy unit within Engagement Range of it and roll a D6 for each of your models within Engagement Range of that unit: each 3+ inflicts 1 mortal wound on it.",
+  "domination-fire-tactical-brethren-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit that has just shot in your Shooting phase. Pick one enemy unit hit by those attacks: it is suppressed until your next turn, subtracting 1 from its Hit rolls.",
+  "duty-in-death-assault-brethren-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit picked as the target of melee attacks. Each time one of its models is destroyed, if the unit has not fought this phase, roll a D6 (add 1 while the Assault Doctrine is active): on a 4+ the model is not removed until the unit has fought or the phase ends.",
+  "duty-is-never-done-gauntlet-task-force-adeptus-astartes": "Target: an ADEPTUS ASTARTES INFANTRY unit not within Engagement Range that was eligible to fight, wholly within 6\" of a friendly TRANSPORT it can embark in, at the end of the Fight phase. It embarks in that TRANSPORT.",
+  "for-the-emperor-tacticus-firestorm-force-adeptus-astartes": "Target: a TACTICUS unit within range of an objective marker, in your Command phase. Until the end of the turn, add 1 to the Objective Control of its models.",
+  "gene-wrought-might-assault-brethren-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit selected to fight. Its melee attacks have [LANCE]; while the Assault Doctrine is active for it, they also improve their Armour Penetration by 1.",
+  "gunship-extraction-terminator-storm-force-adeptus-astartes": "Target: an ADEPTUS ASTARTES TERMINATOR unit not within Engagement Range, at the end of your opponent's Fight phase. Place it into Strategic Reserves.",
+  "hail-of-vengeance-devastator-brethren-adeptus-astartes": "2CP. Target: an ADEPTUS ASTARTES unit, in your opponent's Shooting phase after an enemy unit that destroyed one of your models has shot. Your unit shoots, but can only target that enemy unit.",
+  "headhunter-doctrine-ironstorm-spearhead-adeptus-astartes": "Target: an ADEPTUS ASTARTES VEHICLE unit (excluding DEDICATED TRANSPORT, FLY and WALKER) selected to shoot. Its ranged attacks against MONSTER and VEHICLE units have [LETHAL HITS].",
+  "hurtling-targets-stormlance-task-force-adeptus-astartes": "Target: a MOUNTED or SPEEDER unit picked as the target of ranged attacks. Subtract 1 from the Hit roll of ranged attacks against it.",
+  "layered-ceramite-ironstorm-spearhead-adeptus-astartes": "Target: an ADEPTUS ASTARTES VEHICLE unit that would lose a wound to a mortal wound. It has Feel No Pain 5+ against mortal wounds.",
+  "masterful-tactics-tactical-brethren-adeptus-astartes": "Target: an ADEPTUS ASTARTES INFANTRY or MOUNTED unit not within Engagement Range, when an enemy unit ends a move within 8\" of it in your opponent's Movement phase. It makes a Normal move of up to D6\" (up to 6\" while the Tactical Doctrine is active).",
+  "merciless-veterans-terminator-storm-force-adeptus-astartes": "Target: an ADEPTUS ASTARTES TERMINATOR unit selected to shoot. Its ranged attacks have [LETHAL HITS] and [SUSTAINED HITS 1].",
+  "mercy-is-weakness-ironclad-champions-adeptus-astartes": "Target: a DREADNOUGHT unit selected to shoot or fight. Pick one: its attacks have [LETHAL HITS], or they have [SUSTAINED HITS 1].",
+  "might-of-angels-gladius-task-force-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit selected to fight. Its melee attacks have [LANCE].",
+  "might-of-the-machine-spirit-ironstorm-spearhead-adeptus-astartes": "Target: an ADEPTUS ASTARTES VEHICLE unit (excluding DEDICATED TRANSPORT, FLY and WALKER), in your Command phase. Until the start of your next Command phase, it ignores modifiers to its Move, BS, Hit rolls and Wound rolls.",
+  "mortis-snares-phobos-shadow-force-adeptus-astartes": "Target: a PHOBOS or SCOUT SQUAD unit not within Engagement Range, at the end of your Movement phase. One objective marker it controls becomes snared: the next time an enemy unit ends a move within range of it, roll a D6, and on a 2+ that unit suffers D6 mortal wounds; then it is no longer snared.",
+  "point-blank-brutality-tacticus-firestorm-force-adeptus-astartes": "Target: a TACTICUS unit within Engagement Range, selected to shoot. Its ranged attacks (excluding [BLAST] weapons) have [CLOSE-QUARTERS] and [IGNORES COVER].",
+  "purgation-push-gravis-linebreaker-force-adeptus-astartes": "Target: a GRAVIS unit that has just shot in your Shooting phase. If it is not within Engagement Range, it makes a Normal move of up to 5\" that must end within range of an objective marker; it cannot declare a charge or embark until the end of the turn.",
+  "relentless-assault-tacticus-attack-force-adeptus-astartes": "Target: a TACTICUS unit selected to shoot or fight. Its attacks have [SUSTAINED HITS 1] against units that are not MONSTER or VEHICLE units, and [LETHAL HITS] against MONSTER and VEHICLE units.",
+  "relentless-assault-tacticus-firestorm-force-adeptus-astartes": "Target: a TACTICUS unit selected to shoot or fight. Its attacks have [SUSTAINED HITS 1] against units that are not MONSTER or VEHICLE units, and [LETHAL HITS] against MONSTER and VEHICLE units.",
+  "responsive-tactics-gladius-task-force-adeptus-astartes": "Target: an ADEPTUS ASTARTES INFANTRY or MOUNTED unit not within Engagement Range, when an enemy unit ends a move within 8\" of it in your opponent's Movement phase. It makes a Normal move of up to D6\".",
+  "stand-unyielding-gravis-siege-force-adeptus-astartes": "Target: a GRAVIS unit, at the end of your Movement phase. One objective marker it controls becomes secured for you.",
+  "storm-and-secure-gauntlet-task-force-adeptus-astartes": "Target: a TRANSPORT with an ADEPTUS ASTARTES BATTLELINE unit embarked, at the end of your Movement phase. One objective marker the TRANSPORT controls becomes secured for you.",
+  "storm-of-devastation-gladius-task-force-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit selected to shoot. Its ranged attacks have [IGNORES COVER].",
+  "storm-of-fire-devastator-brethren-adeptus-astartes": "Target: an ADEPTUS ASTARTES unit selected to shoot. Its ranged attacks have [IGNORES COVER]; while the Devastator Doctrine is active for it, they also improve their Armour Penetration by 1.",
+  "strike-from-the-shadows-phobos-shadow-force-adeptus-astartes": "Target: a hidden PHOBOS unit selected to shoot or fight. Add 1 to the Strength of its attacks, and they have [LETHAL HITS].",
+  "strike-from-the-shadows-phobos-shock-force-adeptus-astartes": "Target: a hidden PHOBOS unit selected to shoot or fight. Add 1 to the Strength of its attacks, and they have [LETHAL HITS].",
+  "sudden-onslaught-stormlance-task-force-adeptus-astartes": "Target: a MOUNTED or SPEEDER unit selected to Advance in your Movement phase. You can change its Advance roll to 6.",
+  "suppression-volleys-gravis-siege-force-adeptus-astartes": "Target: a GRAVIS unit that has just shot in your Shooting phase. Pick one enemy unit hit by those attacks: it must take a Battle-shock test, subtracting 1 from the result.",
+  "tactical-dreadnought-fortitude-terminator-storm-force-adeptus-astartes": "2CP. Target: an ADEPTUS ASTARTES TERMINATOR unit picked as the target of an attack in your opponent's Shooting or Fight phase. Subtract 1 from the Damage of attacks against it until that enemy unit has finished its attacks.",
+  "tactical-focus-tacticus-attack-force-adeptus-astartes": "Target: a TACTICUS unit about to make its Consolidation move. It can move up to D3+3\" instead.",
+  "tactical-withdrawal-phobos-shadow-force-adeptus-astartes": "Target: a PHOBOS or SCOUT SQUAD unit not within Engagement Range, at the end of your opponent's Fight phase. Place it into Strategic Reserves.",
+  "transhuman-reactions-phobos-shock-force-adeptus-astartes": "Target: a PHOBOS unit not within Engagement Range, when an enemy unit ends a move within 8\" of it in your opponent's Movement phase. It makes a Normal move of up to D6\" (up to 6\" while the Tactical Doctrine is active).",
+  "transhuman-swiftness-tacticus-attack-force-adeptus-astartes": "Target: a TACTICUS unit within range of an objective marker that is eligible to fight, after an enemy unit has fought. It has Fights First and must be the next unit you pick to fight.",
+  "umbral-evasion-phobos-shock-force-adeptus-astartes": "Target: a PHOBOS unit picked as the target of ranged attacks. Subtract 1 from the Hit roll of ranged attacks against it.",
+  "upstoppable-advance-ironclad-champions-adeptus-astartes": "Target: a DREADNOUGHT unit selected to move or declaring a charge in your Movement or Charge phase. It has MOBILE.",
+  "wind-swift-evasion-stormlance-task-force-adeptus-astartes": "Target: a MOUNTED unit that was eligible to fight this phase, at the end of the Fight phase. If it is not within Engagement Range it makes a Normal move; if it is, it makes a Fall Back move."
+ }
+}

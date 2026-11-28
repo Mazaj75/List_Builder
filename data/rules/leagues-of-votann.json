@@ -1,0 +1,388 @@
+{
+ "modifiers": [
+  {
+   "rule": "Fortify (Psychic)",
+   "from": [
+    "grimnyr"
+   ],
+   "when": "leading",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Break the Foe",
+   "from": [
+    "berehk-stornbrow"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Exemplar of the Einhyr",
+   "from": [
+    "einhyr-champion"
+   ],
+   "when": "leading",
+   "addRule": [
+    "+1 to Advance rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Exemplar of the Einhyr",
+   "from": [
+    "einhyr-champion"
+   ],
+   "when": "leading",
+   "addRule": [
+    "+1 to Charge rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Kindred Hero",
+   "from": [
+    "kahl"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "lethal hits"
+   ],
+   "meleeKeywords": [
+    "lethal hits"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Teleport Crest",
+   "from": [
+    "einhyr-hearthguard"
+   ],
+   "gear": "Teleport Crest",
+   "target": "self",
+   "addRule": [
+    "Deep Strike"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Weavefield crest",
+   "from": [
+    "einhyr-hearthguard",
+    "hearthkyn-warriors"
+   ],
+   "gear": "Weavefield crest",
+   "target": "self",
+   "set": {
+    "InvSv": "5+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Weavefield Crest",
+   "from": [
+    "einhyr-champion"
+   ],
+   "gear": "Weavefield Crest",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Fury From The Dêlve",
+   "detachment": "delve-assault-shift",
+   "keywords": [
+    "BESERKS",
+    "CTHONIAN"
+   ],
+   "addRule": [
+    "Deep Strike"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Sagitaur Spearhead",
+   "detachment": "armoured-trailblazers",
+   "keywords": [
+    "SAGITAUR"
+   ],
+   "addRule": [
+    "Scouts 6\""
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Ironskein",
+   "enhancement": "ironskein-hearthband-leagues-of-votann",
+   "target": "self",
+   "models": {
+    "W": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Calculated Tenacity",
+   "enhancement": "calculated-tenacity-hearthfyre-arsenal-leagues-of-votann",
+   "when": "leading",
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Saturation Rounds (Upgrade)",
+   "enhancement": "saturation-rounds-upgrade-armoured-trailblazers-leagues-of-votann",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Ironskein",
+   "enhancement": "ironskein-hearthguard-covenant-leagues-of-votann",
+   "target": "self",
+   "models": {
+    "W": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Fârstrydr Node",
+   "enhancement": "farstrydr-node-hearthfyre-arsenal-leagues-of-votann",
+   "addRule": [
+    "Deep Strike"
+   ],
+   "auto": true
+  }
+ ],
+ "army": {
+  "Prioritised Efficiency": "Each unit has either Hostile Acquisition (add 1 to the Hit roll against targets within range of an objective marker, and re-roll Advance and Charge rolls) or Fortify Takeover (add 1 to the Hit roll while within range of an objective marker you control, and subtract 1 from the Wound roll of attacks against non-VEHICLE units whose Strength exceeds their Toughness). Your army starts with Hostile Acquisition; at the end of your Command phase it has Hostile Acquisition if you have fewer than 7 Yield Points (YP), otherwise Fortify Takeover. At the end of your Command phase gain 1YP if you control an objective in your deployment zone and, from battle round 2, 1YP each for controlling an objective outside it, two or more outside it, and more objectives than your opponent."
+ },
+ "abilities": {
+  "Oathbound Speculator": "LEAGUES OF VOTANN model only. The bearer's unit re-rolls Wound rolls of 1; when it is selected to shoot or fight, you can spend 3YP to add 1 to its Wound rolls until the end of the phase.",
+  "Dead Reckoning": "LEAGUES OF VOTANN model only. At the end of each turn, if the bearer is on the battlefield and you spent no YP that turn, gain 1YP.",
+  "Iron Ambassador": "LEAGUES OF VOTANN model with Autoch-pattern combi-bolter only. Once per battle, when the bearer's unit is selected to shoot, spend up to 3YP: add that much to the Damage of its ranged weapons until the end of the phase.",
+  "Ancestral Crest": "LEAGUES OF VOTANN model only. Once per turn, when you use Command Re-roll on the bearer's unit, you can spend 1YP to reduce its cost by 1CP.",
+  "Eye for Weakness": "LEAGUES OF VOTANN model only. Add 1 to the Wound roll of the bearer's unit's attacks against assailed units.",
+  "Writ of Acquisition": "LEAGUES OF VOTANN model only. After the bearer's unit shoots, gain 1YP for each assailed enemy unit it hit (max 3YP).",
+  "Surgical Saboteur": "LEAGUES OF VOTANN model only. After the bearer's unit shoots, one MONSTER or VEHICLE unit it hit is pinned until the start of your next Shooting phase.",
+  "Nomad Strategist": "LEAGUES OF VOTANN model only. Once per battle, at the end of your opponent's Fight phase, spend up to 4YP to place HERNKYN units not within Engagement Range into Strategic Reserves: 1 unit, plus 1 per 2YP spent.",
+  "Multiwave System Jammer": "LEAGUES OF VOTANN model only. Once per battle, in your Movement phase, a friendly CTHONIAN unit in Reserves can arrive as if the battle round were one higher.",
+  "Quake Supervisor": "LEAGUES OF VOTANN model only. While within 3\" of a friendly LEAGUES OF VOTANN ARTILLERY unit, the bearer has Lone Operative, and those ARTILLERY units add 1 to the Hit roll against enemy units visible to the bearer.",
+  "Piledriver": "LEAGUES OF VOTANN model only. When the bearer's unit is selected to fight, spend up to 2YP: add that much to the Damage of its melee weapons until the end of the phase.",
+  "Fârstrydr Node": "IRON-MASTER or MEMNYR STRATEGIST model only. Models in the bearer's unit have Deep Strike.",
+  "Calculated Tenacity": "IRON-MASTER or MEMNYR STRATEGIST model only. While the bearer is leading a unit, add 1 to the Objective Control of models in that unit.",
+  "Mantle of Elders": "MEMNYR STRATEGIST model only. When the bearer's unit is selected to shoot and you spend YP for Optimal Application, roll one D6: on a 2+ gain 1YP.",
+  "Graviton Vault": "IRON-MASTER model only. After the bearer shoots or fights, one MONSTER or VEHICLE unit it hit is suppressed until the start of your next turn, subtracting 1 from its Hit rolls.",
+  "Bastion Shield": "LEAGUES OF VOTANN model only. Worsen the Armour Penetration of ranged attacks against the bearer's unit from within 12\" by 1 (18\" if you spend 1YP).",
+  "Quake Multigenerator": "KÂHL model only. After the bearer shoots, one non-TITANIC enemy unit it hit is suppressed until the start of your next turn, subtracting 1 from its Hit rolls.",
+  "Ironskein": "LEAGUES OF VOTANN model only. Add 2 to the bearer's Wounds.",
+  "High Kâhl": "KÂHL model only. Each model in the bearer's unit destroyed by a melee attack before it has fought rolls one D6: on a 4+ it fights after the attacking unit, then is removed.",
+  "Mercenary Prospector": "KÂHL model only. Each time the bearer's unit destroys an enemy unit, gain 2YP.",
+  "Metaphysical Brokerage": "MEMNYR STRATEGIST model only. At the end of your turn, if the bearer is on the battlefield and you gained fewer than 3YP that turn, gain the difference.",
+  "Etacarn SB9 Targeting Implant": "LEAGUES OF VOTANN model only. The bearer's unit re-rolls Hit rolls of 1; when it is selected to shoot or fight, you can spend 3YP for its attacks to have [SUSTAINED HITS 1] until the end of the phase.",
+  "Asset Manipulator": "LEAGUES OF VOTANN model only. At the start of your Command phase, you can spend 3YP: subtract 1 from the Objective Control of enemy units within 3\" of the bearer until the end of the turn.",
+  "Tactical Alchemy": "KÂHL model only. In your Command phase, if the bearer's unit is within range of an objective marker you control outside your deployment zone, spend 1YP and roll one D6: on a 4+ gain 1CP.",
+  "Trivärg Cyber Implant": "LEAGUES OF VOTANN model only. When the bearer's unit is selected to shoot, if it disembarked this turn or you spend 2YP, its ranged weapons have [SUSTAINED HITS 2].",
+  "Precursive Judgement": "KÂHL model only. While the bearer's unit is wholly within 6\" of a friendly LEAGUES OF VOTANN TRANSPORT, you can target it with Fire Overwatch for 0CP, and it hits on an unmodified 5+.",
+  "Signature Restoration": "IRON-MASTER model only. Models repaired by the bearer's Forgewrought Expertise regain 1 additional lost wound.",
+  "Saturation Rounds (Upgrade)": "SAGITAUR unit only. This unit's ranged attacks have [IGNORES COVER].",
+  "Optimised Attack Lines (Upgrade)": "SAGITAUR unit only. This unit has MOBILE.",
+  "Pan-spectral Lockons (Upgrade)": "PIONEERS unit only. In your Shooting phase, pick one visible enemy unit within 12\": it is spotted, adding 3\" to its detection range.",
+  "Shroudwërke Talismans (Upgrade)": "YAEGIRS unit only. Subtract 3\" from this unit's detection range.",
+  "Dêlvewerke Navigator": "LEAGUES OF VOTANN model only. In your Reinforcements step, pick one visible friendly CTHONIAN BERSERKS unit and spend any YP: return 1 destroyed non-CHARACTER model to it, plus 1 per 2YP spent."
+ },
+ "detachments": {
+  "leagues-of-votann.needgaard-oathband": {
+   "Martial Leverage": "Gain 1YP each time an enemy unit is destroyed."
+  },
+  "leagues-of-votann.persecution-prospect": {
+   "Assailed From Every Angle": "Units have Guerrilla Adepts: when selected to shoot, pick one enemy unit (excluding MONSTERS and VEHICLES); the unit can only target it, and if it is hit it becomes assailed until the start of your next Shooting phase (if already assailed, it is also pinned: subtract 2\" from its Move and 2 from its Charge rolls)."
+  },
+  "leagues-of-votann.delve-assault-shift": {
+   "Fury From The Dêlve": "CTHONIAN BESERKS units have Deep Strike and the BATTLELINE keyword."
+  },
+  "leagues-of-votann.brandfast-oathband": {
+   "Mobile Sensor Relays": "LEAGUES OF VOTANN TRANSPORT units have an aura: ranged weapons of friendly INFANTRY wholly within 6\" have [SUSTAINED HITS 1]."
+  },
+  "leagues-of-votann.hearthfyre-arsenal": {
+   "Optimal Application": "At the end of your Command phase, gain 1YP for each objective marker outside your deployment zone with an IRON-MASTER or MEMNYR STRATEGIST within range (max 2YP per turn). When a BRÔKHYR, IRONKIN STEELJACKS or ARKANYST EVALUATOR unit is selected to shoot, you can spend 1YP for it to re-roll Hit rolls of 1 this phase."
+  },
+  "leagues-of-votann.hearthband": {
+   "Methodical Annihilation": "LEAGUES OF VOTANN attacks against the closest eligible target or a unit within Engagement Range re-roll Wound rolls of 1; KÂHL, EINHYR HEARTHGUARD and ÛTHAR THE DESTINED also improve Armour Penetration by 1."
+  },
+  "leagues-of-votann.mercenary-oathband": {
+   "Ruthless Reinvestment": "Your army starts with Hostile Acquisition and does not change automatically; at the end of your Command phase you can spend 3YP to switch your whole army between Hostile Acquisition and Fortify Takeover."
+  },
+  "leagues-of-votann.armoured-trailblazers": {
+   "Sagitaur Spearhead": "Friendly SAGITAUR units have Scouts 6\"."
+  },
+  "leagues-of-votann.farseekers": {
+   "Eye of the Hunt": "Add 1 to the Hit roll of friendly HERNKYN ranged attacks against units within 12\"."
+  },
+  "leagues-of-votann.hearthguard-covenant": {
+   "Avatars of the Ancestors": "Ranged attacks by KÂHL, EINHYR CHAMPION, EINHYR HEARTHGUARD and ÛTHAR THE DESTINED against units within 9\" re-roll Wound rolls of 1."
+  }
+ },
+ "stratagems": {
+  "void-hardened-needgaard-oathband-leagues-of-votann": "Your opponent's Shooting or Fight phase, after an enemy unit selects one of your units as a target while Fortify Takeover applies. Worsen the Armour Penetration of its attacks by 1 until it has attacked.",
+  "honour-of-the-hold-needgaard-oathband-leagues-of-votann": "Fight phase. Target one unit that has not fought: pick one enemy unit within Engagement Range; improve the Armour Penetration of melee attacks against it by 1 (2 if you spend 3YP).",
+  "ordered-retreat-needgaard-oathband-leagues-of-votann": "Your Movement phase, after a unit Falls Back. It can still shoot and declare a charge this turn.",
+  "ancestral-sentence-needgaard-oathband-leagues-of-votann": "Your Shooting phase. Target one unit that has not shot: its ranged weapons have [SUSTAINED HITS 1] ([SUSTAINED HITS 2] if you spend 3YP).",
+  "huntrs-mark-needgaard-oathband-leagues-of-votann": "Your Shooting phase. Target one unit that has not shot: it re-rolls Hit and Wound rolls of 1.",
+  "reactive-reprisal-needgaard-oathband-leagues-of-votann": "2CP. Your opponent's Shooting phase, after an enemy unit has shot while Fortify Takeover applies. One unit it targeted can shoot that enemy unit as if it were your Shooting phase.",
+  "adaptable-avarice-persecution-prospect-leagues-of-votann": "Start of any phase while Fortify Takeover applies. Target one CHARACTER unit: spend YP so you have 6 or fewer, and your army has Hostile Acquisition until the start of your next turn.",
+  "frontier-momentum-persecution-prospect-leagues-of-votann": "Your Movement phase. Target one HERNKYN unit that has not moved: if it Advances, do not roll; add 6\" to its Move instead.",
+  "exposed-flaws-persecution-prospect-leagues-of-votann": "Your Shooting phase. Target one HERNKYN unit that has not shot: it re-rolls Wound rolls against assailed units (against any target if you spend 2YP).",
+  "ranger-tactics-persecution-prospect-leagues-of-votann": "Your Shooting phase. Target one unit that has not shot: it re-rolls Hit rolls against assailed units (all Hit rolls if it is HERNKYN).",
+  "claimstaker-reflex-persecution-prospect-leagues-of-votann": "Your opponent's Movement phase, after an enemy unit ends a move. One unit (excluding ARTILLERY and VEHICLES) within 8\" can make a Normal move of up to D6\" (6\" if you spend 2YP); it cannot embark.",
+  "dispersed-formation-persecution-prospect-leagues-of-votann": "Your opponent's Shooting phase, after an enemy unit selects an INFANTRY or MOUNTED unit as a target. It has Stealth and the Benefit of Cover until the end of the phase.",
+  "cyberstimm-infusion-delve-assault-shift-leagues-of-votann": "Fight phase. Target one CTHONIAN BESERKS unit that has not fought: it re-rolls Wound rolls of 1 (the Wound roll if you spend 2YP).",
+  "unstoppable-force-delve-assault-shift-leagues-of-votann": "Fight phase. Target one unit that has not fought: it can Pile In and Consolidate up to 6\".",
+  "augmented-assault-delve-assault-shift-leagues-of-votann": "Your Movement phase. Target one CTHONIAN BESERKS unit that has not moved: spend up to 2YP to add that many inches to its Move; it can charge even if it Advanced.",
+  "tectonic-fracture-delve-assault-shift-leagues-of-votann": "After a CTHONIAN EARTHSHAKERS unit shoots. One enemy unit it hit subtracts 2\" from its Move until your next Shooting phase (and 2 from its Charge rolls if you spend 2YP).",
+  "weavewerke-buttress-delve-assault-shift-leagues-of-votann": "Your opponent's Shooting phase, after an enemy unit selects an INFANTRY unit as a target while Hostile Acquisition applies. Subtract 1 from the Wound roll of attacks against it.",
+  "hidden-accessways-delve-assault-shift-leagues-of-votann": "End of your opponent's Fight phase. Target one CTHONIAN BESERKS, HEARTHKYN WARRIORS or HERNKYN YAEGIRS unit not within Engagement Range: place it into Strategic Reserves.",
+  "secure-positions-brandfast-oathband-leagues-of-votann": "End of any of your phases. Target one TRANSPORT: one unit embarked within it can disembark within 6\"; it cannot charge this turn.",
+  "bastion-running-brandfast-oathband-leagues-of-votann": "Your Movement phase. Target one HEKATON LAND FORTRESS that has not moved: it can move through terrain when making Normal or Advance moves.",
+  "illuminated-priority-brandfast-oathband-leagues-of-votann": "After a VEHICLE unit shoots. Pick one enemy unit it hit: INFANTRY attacks against it re-roll Hit rolls of 1 until the end of the phase.",
+  "inexorable-efficiency-brandfast-oathband-leagues-of-votann": "Your Shooting phase. Target one unit: it can shoot this turn even if it Fell Back.",
+  "opportunistic-escalation-brandfast-oathband-leagues-of-votann": "Your opponent's Shooting phase, after an enemy unit has shot while Hostile Acquisition applies. One VEHICLE it hit (excluding HEKATON LAND FORTRESS) can make a Normal move of up to D6\".",
+  "vengeance-flare-brandfast-oathband-leagues-of-votann": "2CP. Your opponent's Shooting phase, after an enemy unit has shot at an INFANTRY unit. One KAPRICUS or SAGITAUR unit within 6\" (or a HEKATON LAND FORTRESS if you spend 2YP) can shoot that enemy unit as if it were your Shooting phase.",
+  "unwavering-accuracy-hearthfyre-arsenal-leagues-of-votann": "2CP. Your Shooting phase. Target one BRÔKHYR THUNDERKYN unit that has not shot: ignore modifiers to its BS, Hit and Wound rolls and Armour Penetration.",
+  "first-concern-hearthfyre-arsenal-leagues-of-votann": "After a BRÔKHYR, IRONKIN STEELJACKS or ARKANYST EVALUATOR unit shoots. If it Remained Stationary this turn, it can make a Normal move.",
+  "delayed-fire-rounds-hearthfyre-arsenal-leagues-of-votann": "After such a unit shoots. One enemy unit it hit (excluding MONSTERS and VEHICLES): until your next Shooting phase, each time it moves roll one D6 per model; each 1 inflicts 1 mortal wound (max 6).",
+  "wall-of-steel-hearthfyre-arsenal-leagues-of-votann": "After an IRONKIN STEELJACKS unit ends a Charge move. Pick one enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range and roll one D6 per model (+2 if you spend 2YP): each 4+ inflicts 1 mortal wound (max 6).",
+  "preventative-purge-hearthfyre-arsenal-leagues-of-votann": "Your opponent's Movement phase, after an enemy unit Falls Back. One THUNDERKYN or IRONKIN STEELJACKS unit can shoot it as if it were your Shooting phase, subtracting 1 from its Hit rolls.",
+  "cogitated-need-hearthfyre-arsenal-leagues-of-votann": "End of your opponent's Movement phase. Target one IRONKIN STEELJACKS unit: it makes a Normal move towards the nearest objective marker.",
+  "brekkeknots-hearthband-leagues-of-votann": "Your opponent's Shooting or Fight phase, after an enemy unit selects a KÂHL, ÛTHAR THE DESTINED or EINHYR HEARTHGUARD unit as a target. It has a 4+ invulnerable save until the end of the phase.",
+  "sure-of-purpose-hearthband-leagues-of-votann": "Fight phase. Target one LEAGUES OF VOTANN unit that has not fought: it can Pile In and Consolidate up to 6\".",
+  "superior-craftsmanship-hearthband-leagues-of-votann": "2CP. Fight phase. Target one unit that has not fought: add 1 to the Damage of its attacks against MONSTERS and VEHICLES.",
+  "unyielding-aggression-hearthband-leagues-of-votann": "Your Movement phase, after an INFANTRY unit Falls Back. It can still shoot and declare a charge this turn.",
+  "materialisation-matrices-hearthband-leagues-of-votann": "Your Reinforcements step. Target one unit with Deep Strike: set it up more than 6\" from all enemy models; it cannot declare a charge this turn.",
+  "fury-of-the-hearth-hearthband-leagues-of-votann": "Your Shooting phase. Target one EINHYR HEARTHGUARD unit that has not shot: add 1 to the Strength of its ranged weapons (and [SUSTAINED HITS 1] if you spend 1YP).",
+  "auxiliary-contract-mercenary-oathband-leagues-of-votann": "Your Shooting or Fight phase. Target one INFANTRY or MOUNTED unit that has not shot or fought: its weapons have [PRECISION].",
+  "optimal-expenditure-mercenary-oathband-leagues-of-votann": "Fight phase. Target one INFANTRY unit that has not fought: it re-rolls Hit rolls of 1 (and Wound rolls of 1 too if you spend 3YP).",
+  "grand-artifice-mercenary-oathband-leagues-of-votann": "Your Movement phase, after a unit Falls Back. It can still shoot and declare a charge this turn.",
+  "privateer-arsenal-mercenary-oathband-leagues-of-votann": "Your Shooting phase. Target one INFANTRY unit that has not shot: it re-rolls Hit rolls of 1 (and Wound rolls of 1 too if you spend 3YP).",
+  "new-horizons-mercenary-oathband-leagues-of-votann": "End of your opponent's Fight phase. Target one INFANTRY unit not within Engagement Range and wholly within 6\" of a friendly TRANSPORT it can embark in: it embarks.",
+  "mobile-exploitation-mercenary-oathband-leagues-of-votann": "End of your opponent's Fight phase. Target one HERNKYN unit (two if you spend 2YP) not within Engagement Range: place it into Strategic Reserves.",
+  "coordinated-crossfire-armoured-trailblazers-leagues-of-votann": "Start of your Shooting phase. Target up to two SAGITAUR units and pick one enemy unit: their ranged attacks against it re-roll Hit and Wound rolls of 1.",
+  "outflanking-armour-armoured-trailblazers-leagues-of-votann": "End of your opponent's Movement phase, from the second battle round. Target up to two SAGITAUR units in Strategic Reserves: each makes an ingress move.",
+  "built-to-last-armoured-trailblazers-leagues-of-votann": "Your opponent's Shooting phase, when an enemy unit targets a SAGITAUR unit. Subtract 1 from the Wound roll of ranged attacks against it whose Strength exceeds its Toughness.",
+  "scornful-analysis-farseekers-leagues-of-votann": "Start of your Shooting phase. Target one HERNKYN unit: pick one visible enemy unit within 12\"; friendly LEAGUES OF VOTANN attacks against it have [IGNORES COVER].",
+  "no-shot-wasted-farseekers-leagues-of-votann": "Your Shooting phase, when a HERNKYN unit is selected to shoot. Its ranged attacks have [LETHAL HITS].",
+  "economy-of-motion-farseekers-leagues-of-votann": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a PIONEERS unit not within Engagement Range. It can make a Normal move of up to D3+3\".",
+  "brekkeknots-hearthguard-covenant-leagues-of-votann": "Your opponent's Shooting or Fight phase, when an enemy unit targets an EINHYR HEARTHGUARD unit. It has a 4+ invulnerable save until the end of the phase.",
+  "fury-of-the-hearth-hearthguard-covenant-leagues-of-votann": "Your Shooting phase, when an EINHYR HEARTHGUARD unit is selected to shoot. Add 1 to the Strength of its ranged attacks (and [SUSTAINED HITS 1] if you spend 1YP).",
+  "materialisation-matrices-hearthguard-covenant-leagues-of-votann": "Your Movement phase, when an EINHYR HEARTHGUARD unit with Deep Strike makes an ingress move. Set it up more than 6\" from all enemy models; it cannot declare a charge this turn."
+ },
+ "units": {
+  "berehk-stornbrow": {
+   "Break the Foe": "Melee weapons of models in this model's unit have [SUSTAINED HITS 1].",
+   "Relentless Avalanche": "You can target this model's unit with Heroic Intervention for 1CP less, even if it was already used on another unit this phase."
+  },
+  "buri-aegnirssen": {
+   "Grudge-fuelled Fortitude": "The first time this model is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up with full wounds near where it was destroyed, not within Engagement Range.",
+   "Unhinged Vengeance": "In your opponent's Shooting phase, after an enemy unit has shot, if this model lost wounds from those attacks it can make a surge move of up to D6+2\"."
+  },
+  "uthar-the-destined": {
+   "Ancestral Fortune": "Once per turn, you can spend 1YP to change one Hit roll, Wound roll or saving throw made for this model to an unmodified 6.",
+   "Grim Efficiency": "Once per battle round, when a friendly LEAGUES OF VOTANN unit within 12\" is targeted with a Stratagem, reduce its cost by 1CP.",
+   "Rampart Crest": "While this model is leading a unit, models in that unit have a 5+ invulnerable save."
+  },
+  "arkanyst-evaluator": {
+   "Science Guild Support": "While within 3\" of other friendly LEAGUES OF VOTANN INFANTRY units (excluding Lone Operatives), this model has Lone Operative.",
+   "Resource Transmutation": "Once per turn, when this model is selected to shoot, spend 1YP: its ranged weapons have [SUSTAINED HITS 1] this phase, and if enemy units are destroyed you gain up to 2YP.",
+   "Overcharge": "Subtract 2 from each Hazardous test for the overcharge profile."
+  },
+  "brokhyr-iron-master": {
+   "Brôkhyr Guild Support": "While within 3\" of a friendly LEAGUES OF VOTANN VEHICLE or IRONKIN STEELJACKS unit and not attached, this model has Lone Operative.",
+   "Multispectral Visor": "This model's unit re-rolls ranged Wound rolls of 1.",
+   "Forgewrought Expertise": "At the end of your Movement phase, one model in a friendly VEHICLE, EXOFRAME or IRONKIN STEELJACKS unit within 3\" regains up to D3 lost wounds (up to 3 with an Ironkin Assistant); each unit once per turn."
+  },
+  "einhyr-champion": {
+   "Exemplar of the Einhyr": "While this model is leading a unit, add 1 to that unit's Advance and Charge rolls.",
+   "Mass Driver Accelerators": "After this model ends a Charge move, pick one enemy unit within Engagement Range and roll one D6: on 2-5 it suffers D3 mortal wounds, on a 6 D3+3.",
+   "Teleport Crest": "While this model is leading a unit, models in that unit have Deep Strike.",
+   "Weavefield Crest": "The bearer has a 4+ invulnerable save."
+  },
+  "grimnyr": {
+   "Fortify (Psychic)": "While this model is leading a unit, models in that unit have Feel No Pain 5+.",
+   "Grimnyr's Regard": "Once per battle, at the start of any phase, one Battle-shocked friendly LEAGUES OF VOTANN unit within 12\" is no longer Battle-shocked."
+  },
+  "kahl": {
+   "Kindred Hero": "While this model is leading a unit, weapons in that unit have [LETHAL HITS].",
+   "Seized Opportunity": "Once per phase, when this model's unit destroys an enemy unit, gain 1YP.",
+   "Rampart Crest": "While this model is leading a unit, models in that unit have a 5+ invulnerable save.",
+   "Teleport Crest": "While this model is leading a unit, models in that unit have Deep Strike."
+  },
+  "memnyr-strategist": {
+   "Computational Mastermind": "At the end of your Command phase, before checking Hostile Acquisition or Fortify Takeover, you can gain or spend 1YP for each objective marker you control within range of this model.",
+   "Predictive Guidance": "Once per battle round, targeting this model's unit with Fire Overwatch or Heroic Intervention costs 1CP less."
+  },
+  "hearthkyn-warriors": {
+   "Luck Has. Need Keeps. Toil Earns": "At the end of your Command phase, if this unit is within range of an objective marker you control, it stays yours until your opponent's Level of Control is greater at the end of a phase.",
+   "Panspectral Scanning": "This unit re-rolls ranged Hit rolls of 1.",
+   "Weavefield Crest": "Models in the bearer's unit have a 5+ invulnerable save.",
+   "Luck Has. Need Keeps. Toil Earns.": "At the end of your Command phase, if this unit is within range of an objective marker you control, it stays yours until your opponent's Level of Control is greater at the end of a phase.",
+   "Weavefield crest": "Models in the bearer's unit have a 5+ invulnerable save."
+  },
+  "kapricus-carrier": {
+   "Scanner Uplinks": "After this model shoots, one enemy unit it hit (excluding MONSTERS and VEHICLES) is suppressed until your next turn, subtracting 1 from its Hit rolls.",
+   "Smoke Launcher": "The bearer has the SMOKE keyword."
+  },
+  "sagitaur": {
+   "Blistering Advance": "Units can disembark from this model after it Advances, making a shock disembark move."
+  },
+  "brokhyr-thunderkyn": {
+   "Breaching Fire": "After this unit shoots, one enemy unit it hit cannot have the Benefit of Cover until your next Shooting phase."
+  },
+  "cthonian-beserks": {
+   "Cyberstimms": "Each model destroyed by a melee attack before it has fought rolls one D6 (+1 if your army has Fortify Takeover): on a 4+ it fights after the attacking unit, then is removed.",
+   "Subterranean Explosives": "After this unit shoots with mole grenade launchers, one enemy unit it hit (excluding MONSTERS and VEHICLES) cannot use Fire Overwatch until your next Shooting phase."
+  },
+  "cthonian-earthshakers": {
+   "Destabilising Quakes": "After this unit shoots, one enemy unit hit by its tremor shells takes a Battle-shock test, subtracting 1.",
+   "Geomantic Hunters": "Twice per battle, when this unit is selected to shoot, its breacher ordnance attacks can re-roll Wound rolls until the end of the phase."
+  },
+  "einhyr-hearthguard": {
+   "Decisive Destruction": "This unit re-rolls ranged Hit rolls of 1 against the closest eligible target.",
+   "Teleport Crest": "Models in the bearer's unit have Deep Strike.",
+   "Weavefield Crest": "Models in the bearer's unit have a 5+ invulnerable save.",
+   "Weavefield crest": "Models in the bearer's unit have a 5+ invulnerable save."
+  },
+  "hernkyn-yaegirs": {
+   "Pragmatic Hunters": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" and this unit is not within Engagement Range, it can make a Normal move of up to D6\"."
+  },
+  "ironkin-steeljacks-with-heavy-volkanite-disintegrators": {
+   "Purge Response": "When this unit uses Fire Overwatch, it hits on an unmodified 5+ (4+ if your army has Fortify Takeover).",
+   "Preymark Crest": "Critical Wounds scored by the bearer's unit against units within range of an objective marker have [PRECISION]."
+  },
+  "ironkin-steeljacks-with-melee-weapons": {
+   "Merciless Eradication": "When an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range Falls Back, its models take Desperate Escape tests, subtracting 1 if it is Battle-shocked.",
+   "Preymark Crest": "Critical Wounds scored by the bearer's unit against units within range of an objective marker have [PRECISION]."
+  },
+  "hernkyn-pioneers": {
+   "Outflanking Mag-riders": "At the end of your opponent's turn, if this unit is wholly within 9\" of a battlefield edge and not within Engagement Range, you can place it into Strategic Reserves.",
+   "Multiwave Comms Array": "Each time the bearer's unit is targeted with a Stratagem, roll one D6: on a 5+ gain 1CP.",
+   "Panspectral Scanner": "The bearer's unit re-rolls ranged Hit rolls of 1.",
+   "Rollbar Searchlight": "The bearer's unit can ignore any or all modifiers to its ranged Hit rolls.",
+   "Outflanking Mag-Riders": "At the end of your opponent's turn, if this unit is wholly within 9\" of a battlefield edge and not within Engagement Range, you can place it into Strategic Reserves."
+  },
+  "kapricus-defenders": {
+   "Opportunistic Manoeuvre": "After this unit shoots, it can make a Normal move of up to D6\"; it then cannot declare a charge that turn.",
+   "Smoke Launcher": "The bearer has the SMOKE keyword."
+  },
+  "hekaton-land-fortress": {
+   "MultiCOG Targeting": "This model can ignore any or all modifiers to its BS and ranged Hit rolls.",
+   "Panspectral Scanner": "The bearer's unit re-rolls ranged Hit rolls of 1."
+  }
+ }
+}

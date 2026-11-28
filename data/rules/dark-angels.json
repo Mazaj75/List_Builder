@@ -1,0 +1,173 @@
+{
+ "modifiers": [
+  {
+   "rule": "Braziers of Judgement",
+   "from": [
+    "inner-circle-companions"
+   ],
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Supreme Grand Master",
+   "from": [
+    "azrael"
+   ],
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Grand Master of the Ravenwing",
+   "from": [
+    "sammael"
+   ],
+   "when": "leading",
+   "addRule": [
+    "+1 to Charge rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "The Lion Helm",
+   "from": [
+    "azrael"
+   ],
+   "gear": "The Lion Helm",
+   "target": "self",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Ancient Weapons",
+   "enhancement": "ancient-weapons-wrath-of-the-rock-dark-angels",
+   "target": "self",
+   "melee": {
+    "S": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Ancient Weapons",
+   "enhancement": "ancient-weapons-wrath-of-the-rock-dark-angels",
+   "target": "self",
+   "melee": {
+    "AP": 1
+   },
+   "auto": true
+  }
+ ],
+ "army": {},
+ "abilities": {
+  "Thundercowl Turbines (Upgrade)": "RAVENWING FLY or RAVENWING MOUNTED unit only. In your first Movement phase, this unit can make an ingress move.",
+  "Nightforged Battery (Upgrade)": "LAND SPEEDER VENGEANCE unit only. This unit can re-roll rolls to determine a weapon's Attacks, and can re-roll hazard rolls.",
+  "Singular Will": "DEATHWING model only. When the bearer's unit makes a consolidation move, it can move up to D3+3\"",
+  "Champion of the Deathwing": "DEATHWING model only. Attacks made by the bearer's unit that target enemy units within range of your vowed objective have [SUSTAINED HITS 1].",
+  "Tempered in Battle (Aura)": "ADEPTUS ASTARTES model only. Aura: friendly ADEPTUS ASTARTES units within 6\" of the bearer can re-roll Leadership rolls.",
+  "Lord of the Ravenwing": "RAVENWING model only. The bearer's unit can re-roll Charge rolls.",
+  "Deathwing Assault": "DEATHWING model with Deep Strike only. In your first Movement phase, the bearer's unit can make an ingress move.",
+  "Ancient Weapons": "ADEPTUS ASTARTES model only. Add 2 to the Strength and improve the Armour Penetration by 1 of the bearer's melee weapons."
+ },
+ "detachments": {
+  "dark-angels.darkflight-pursuit": {
+   "Black-winged Vigilance": "Ranged attacks made by friendly RAVENWING FLY units have [IGNORES COVER], and friendly OUTRIDER SQUAD units have the BATTLELINE keyword."
+  },
+  "dark-angels.inner-circle-task-force": {
+   "Vowed Target": "In your Command phase, you can pick one objective marker to be your vowed objective until your next Command phase. Attacks made by friendly DEATHWING INFANTRY units that target enemy units within range of it add 1 to the Wound roll."
+  },
+  "dark-angels.wrath-of-the-rock": {
+   "Dutiful Tenacity": "Subtract 1 from the Wound roll of attacks that target friendly ADEPTUS ASTARTES INFANTRY or MOUNTED units whose Strength is greater than the target's Toughness."
+  }
+ },
+ "stratagems": {
+  "skyborne-surveillance-darkflight-pursuit-dark-angels": "Your Shooting phase, after a friendly RAVENWING FLY unit has shot. Until the end of the turn, add 3\" to the detection range of visible enemy units within 6\" of it.",
+  "we-are-vengeance-darkflight-pursuit-dark-angels": "Your opponent's Shooting phase, after an enemy unit that targeted a friendly RAVENWING FLY unit (not within Engagement Range) has shot. Your unit can make a Normal move of up to D3+3\"",
+  "wings-of-shadow-darkflight-pursuit-dark-angels": "Your opponent's Shooting phase, when an enemy unit selects a friendly RAVENWING FLY or MOUNTED unit as a target. Until the end of the phase, your unit has Stealth.",
+  "duty-unto-death-inner-circle-task-force-dark-angels": "Fight phase, when an enemy unit selects a friendly DEATHWING unit as a target. Until the end of the phase, when a model in your unit is destroyed, if your unit has not fought this phase, roll one D6 (add 1 if the attacker is within range of your vowed objective): on a 4+ it is not removed until your unit has fought or the phase ends.",
+  "relic-teleportarium-inner-circle-task-force-dark-angels": "Movement phase, when a friendly DEATHWING unit with Deep Strike makes an ingress move. It can be set up more than 6\" horizontally away from all enemy units instead of 8\", but cannot declare a charge this turn.",
+  "wrath-of-the-lion-inner-circle-task-force-dark-angels": "Charge phase, when a friendly DEATHWING unit ends a Charge move. Pick one enemy unit within Engagement Range of it and roll one D6 for each model in your unit within Engagement Range of it: each 3+ inflicts 1 mortal wound (max 6)",
+  "in-sacrifice-victory-wrath-of-the-rock-dark-angels": "Any phase, when a friendly DEATHWING or RAVENWING unit within range of an objective marker is destroyed. That objective marker becomes secured for you if no enemy units (excluding AIRCRAFT) are within range of it, or if your unit controlled it at the end of the previous phase.",
+  "lions-will-wrath-of-the-rock-dark-angels": "Command phase. Target one friendly ADEPTUS ASTARTES unit within range of an objective marker: add 1 to its Objective Control until the end of the turn.",
+  "inescapable-justice-wrath-of-the-rock-dark-angels": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight. Until the end of the phase, its melee attacks have [PRECISION].",
+  "tactical-mastery-wrath-of-the-rock-dark-angels": "Command phase. Target one friendly DEATHWING or RAVENWING unit: pick one combat doctrine; it is active for that unit until the start of your next Command phase.",
+  "knights-of-iron-wrath-of-the-rock-dark-angels": "Movement or Charge phase, when a friendly RAVENWING unit is selected to move or declare a charge. Until the end of the phase, it has MOBILE.",
+  "relics-of-the-dark-age-wrath-of-the-rock-dark-angels": "Shooting phase, when a friendly ADEPTUS ASTARTES INFANTRY or MOUNTED unit is selected to shoot. Until the end of the phase, add 2 to the Strength of its ranged attacks."
+ },
+ "units": {
+  "asmodai": {
+   "Exemplar of Hate": "Melee attacks made by this unit can re-roll the Hit roll.",
+   "Feared Interrogator": "At the start of the Fight phase, each enemy CHARACTER unit within 6\" of this model must take a Battle-shock test, subtracting 1 from the result."
+  },
+  "azrael": {
+   "Masterful Tactician": "In your Movement phase, pick one friendly ADEPTUS ASTARTES unit within 9\" of and visible to this model and one combat doctrine: that doctrine is active for that unit until the start of your next Command phase.",
+   "Supreme Grand Master": "Attacks made by this unit have [SUSTAINED HITS 1].",
+   "Watcher in the Dark (Once per battle, per unit)": "Once per battle, in any phase, just after a mortal wound is allocated to a model in this unit, you can summon the Watcher in the Dark: until the end of the phase, models in this unit have Feel No Pain 4+ against mortal wounds.",
+   "The Lion Helm": "Models in this unit have a 4+ invulnerable save."
+  },
+  "belial": {
+   "Grand Master of the Deathwing": "Attacks made by this unit that target a CHARACTER unit add 1 to the Wound roll.",
+   "Strikes of Retribution": "In the Fight phase, when this model is destroyed, if its unit has not been selected to fight this phase, roll one D6: on a 2+ it is not removed until its unit has fought or the phase ends."
+  },
+  "ezekiel": {
+   "Book of Salvation": "Add 1 to the Attacks of melee weapons equipped by models in this unit.",
+   "Engulfing Fear (Psychic)": "Psychic level 1. In your Shooting phase, if this unit is not Battle-shocked, make a psychic roll (one D6): on a 1 it becomes Battle-shocked; otherwise pick one enemy unit within 12\": it must take a Battle-shock test, subtracting 1 from the result.",
+   "Chief Librarian (psyker level 3)": "This model is a psyker (psyker level 3) and has the psychic abilities listed on its datasheet."
+  },
+  "lazarus": {
+   "Intractable Will": "In the Fight phase, when a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6: on a 4+ it is not removed until this unit has fought or the phase ends.",
+   "The Spiritshield Helm": "This unit has Feel No Pain 3+ against psychic attacks and mortal wounds."
+  },
+  "lion-eljonson": {
+   "Dark Angels Bodyguard": "While this model is within 3\" of a friendly DARK ANGELS INFANTRY unit, it has Lone Operative.",
+   "The Emperor's Shield": "Subtract 1 from the Wound roll of attacks that target this model whose Strength is greater than its Toughness.",
+   "Primarch of the First Legion": "In each Command phase, pick up to two of the following; they last until your next Command phase. Mist-wreathed Shadow Realms: when not within Engagement Range, this model can be placed into Strategic Reserves and make an ingress move in your next turn. Martial Exemplar (aura): melee attacks made by nearby friendly DARK ANGELS units can re-roll Hit rolls of 1 and Wound rolls of 1. No Hiding from the Watchers (aura): nearby friendly DARK ANGELS units have Feel No Pain 5+ against psychic attacks and mortal wounds.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord.",
+   "Master Strategist": "In your Command phase, pick one combat doctrine: it is active for this model, in addition to any others, until your next Command phase.",
+   "The Watchers": "This model has Feel No Pain 4+ against psychic attacks and mortal wounds."
+  },
+  "sammael": {
+   "Cut Off Their Escape": "When an enemy unit (excluding MONSTER and VEHICLE units) within Engagement Range of this unit Falls Back, it must make a desperate escape; if it is Battle-shocked, subtract 1 from those hazard rolls.",
+   "Grand Master of the Ravenwing": "This unit has MOBILE. In your Command phase, you can pick one combat doctrine: it is active for this unit until the start of your next Command phase."
+  },
+  "ravenwing-command-squad": {
+   "Astartes Banner": "While this unit contains a Ravenwing Ancient, add 1 to the Objective Control of models in it.",
+   "Honour or Death": "While this unit contains a Ravenwing Champion, add 1 to its Advance and Charge rolls, and targeting it with the Heroic Intervention Stratagem costs 1CP less."
+  },
+  "deathwing-knights": {
+   "Inner Circle": "Subtract 1 from the Damage of attacks that target this unit. This unit cannot be targeted with the Tactical Dreadnought Fortitude Stratagem.",
+   "Teleport Homer": "Once per battle, at the start of the battle, you can set up one Teleport Homer token on the battlefield. When this unit is targeted with the Rapid Ingress Stratagem, you can use the token: that use costs 1CP less, and the unit must be set up within 3\" of the token and more than 8\" horizontally from all enemy units; then remove the token. The token is also removed if an enemy unit ends a move within 1\" of it.",
+   "Watcher in the Dark": "Once per battle, in any phase, just after a mortal wound is allocated to a model in this unit, you can summon the Watcher in the Dark: until the end of the phase, models in this unit have Feel No Pain 4+ against mortal wounds."
+  },
+  "deathwing-terminator-squad": {
+   "Deathwing": "Attacks made by this unit ignore modifiers to BS, WS and the Hit roll.",
+   "Watcher in the Dark": "Once per battle, in any phase, just after a mortal wound is allocated to a model in this unit, you can summon the Watcher in the Dark: until the end of the phase, models in this unit have Feel No Pain 4+ against mortal wounds."
+  },
+  "inner-circle-companions": {
+   "Braziers of Judgement": "This unit has Stealth, and subtract 1 from the Hit roll of melee attacks that target it.",
+   "Emnity for the Unworthy": "Attacks made by this unit that target a CHARACTER unit add 1 to the Hit roll."
+  },
+  "ravenwing-black-knights": {
+   "Knights of Caliban": "If this unit made a Charge move this turn, its melee attacks have [ANTI-MONSTER 4+] and [ANTI-VEHICLE 4+]."
+  },
+  "land-speeder-vengeance": {
+   "Storm of Vengeance": "Once per turn, in your opponent's Shooting phase, after an enemy unit has shot and destroyed a friendly DARK ANGELS unit within 6\" of this unit, this unit can shoot with normal shooting, but only at that enemy unit."
+  },
+  "nephilim-jetfighter": {
+   "Lightning-fast Manoeuvres": "Subtract 1 from the Wound roll of ranged attacks that target this unit."
+  },
+  "ravenwing-dark-talon": {
+   "Stasis Bomb": "At the end of your opponent's Fight phase, pick one enemy unit (excluding AIRCRAFT and units with Lone Operative) within 24\" of and visible to this model: it is slowed until the end of its next Movement phase. When a slowed unit is selected to move (unless it remains stationary), roll one D6: on a 1-4 it suffers D3 mortal wounds and subtract 2\" from its Move; on a 5-6 it suffers 2D3 mortal wounds and subtract 3\" from its Move."
+  },
+  "ravenwing-darkshroud": {
+   "Icon of Old Caliban (Aura)": "Friendly DARK ANGELS units within 6\" of this model have Stealth."
+  }
+ }
+}

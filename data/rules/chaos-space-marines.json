@@ -1,0 +1,647 @@
+{
+ "modifiers": [
+  {
+   "rule": "Daemonkin (Psychic)",
+   "from": [
+    "master-of-possession"
+   ],
+   "when": "leading",
+   "addRule": [
+    "+1 to Advance rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Daemonkin (Psychic)",
+   "from": [
+    "master-of-possession"
+   ],
+   "when": "leading",
+   "addRule": [
+    "+1 to Charge rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Raiders and Reavers",
+   "detachment": "renegade-raiders",
+   "keywords": [
+    "HERETIC ASTARTES"
+   ],
+   "rangedKeywords": [
+    "assault"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Rain of Ruin",
+   "detachment": "devotees-of-destruction",
+   "anyKeywords": [
+    [
+     "HAVOCS"
+    ],
+    [
+     "OBLITERATORS"
+    ]
+   ],
+   "rangedKeywords": [
+    "heavy"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Cursed Fang",
+   "enhancement": "cursed-fang-deceptors-chaos-space-marines",
+   "target": "self",
+   "melee": {
+    "AP": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Cursed Fang",
+   "enhancement": "cursed-fang-deceptors-chaos-space-marines",
+   "target": "self",
+   "meleeKeywords": [
+    "precision"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shroud of Obfuscation",
+   "enhancement": "shroud-of-obfuscation-deceptors-chaos-space-marines",
+   "target": "self",
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shroud of Obfuscation",
+   "enhancement": "shroud-of-obfuscation-deceptors-chaos-space-marines",
+   "target": "self",
+   "addRule": [
+    "Lone Operative"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Mark of the Hound",
+   "enhancement": "mark-of-the-hound-renegade-raiders-chaos-space-marines",
+   "addRule": [
+    "Scouts 6\""
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Night's Shroud",
+   "enhancement": "nights-shroud-dread-talons-chaos-space-marines",
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Iron Artifice",
+   "enhancement": "iron-artifice-fellhammer-siege-host-chaos-space-marines",
+   "target": "self",
+   "rangedKeywords": [
+    "anti-vehicle 4+",
+    "anti-fortification 4+"
+   ],
+   "meleeKeywords": [
+    "anti-vehicle 4+",
+    "anti-fortification 4+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Invigorated Mechatendrils",
+   "enhancement": "invigorated-mechatendrils-soulforged-warpack-chaos-space-marines",
+   "target": "self",
+   "models": {
+    "M": 4
+   },
+   "auto": true
+  },
+  {
+   "rule": "Surgical Precision",
+   "enhancement": "surgical-precision-creations-of-bile-chaos-space-marines",
+   "target": "self",
+   "meleeKeywords": [
+    "precision"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Living Carapace",
+   "enhancement": "living-carapace-creations-of-bile-chaos-space-marines",
+   "target": "self",
+   "models": {
+    "W": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Living Carapace",
+   "enhancement": "living-carapace-creations-of-bile-chaos-space-marines",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Prime Test Subject",
+   "enhancement": "prime-test-subject-creations-of-bile-chaos-space-marines",
+   "target": "self",
+   "melee": {
+    "D": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Greyveil Hex",
+   "enhancement": "greyveil-hex-nightmare-hunt-chaos-space-marines",
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Eager for Bloodshed",
+   "enhancement": "eager-for-bloodshed-hurons-marauders-chaos-space-marines",
+   "target": "self",
+   "addRule": [
+    "Infiltrators"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Eyes of the Hunter",
+   "enhancement": "eyes-of-the-hunter-renegade-warband-chaos-space-marines",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Empyric Symbiote",
+   "enhancement": "empyric-symbiote-renegade-warband-chaos-space-marines",
+   "addRule": [
+    "+1 to Advance rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Empyric Symbiote",
+   "enhancement": "empyric-symbiote-renegade-warband-chaos-space-marines",
+   "addRule": [
+    "+1 to Charge rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Conduit of Chaos",
+   "enhancement": "conduit-of-chaos-cabal-of-chaos-chaos-space-marines",
+   "target": "self",
+   "meleeKeywords": [
+    "lance"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shadowcowl Talisman",
+   "enhancement": "shadowcowl-talisman-murdertalon-raiders-chaos-space-marines",
+   "set": {
+    "InvSv": "5+"
+   },
+   "auto": true
+  }
+ ],
+ "army": {
+  "Dark Pacts": "When a unit with this ability is selected to shoot or fight, it can make a Dark Pact: it first takes a Leadership test, and if that is failed it suffers D3 mortal wounds. Then its weapons have your choice of [LETHAL HITS] or [SUSTAINED HITS 1] until the end of the phase.",
+  "Cult of the Dark Gods": "KHORNE BERZERKERS, RUBRIC MARINES, PLAGUE MARINES and NOISE MARINES units can be included in a HERETIC ASTARTES army, up to 250 points (Incursion), 500 points (Strike Force) or 750 points (Onslaught)"
+ },
+ "abilities": {
+  "Eager for Vengeance": "HERETIC ASTARTES model only (excluding DAMNED). The bearer's unit can shoot and declare a charge in a turn in which it Fell Back. Its attacks that target your focus of hatred add 1 to the Hit roll, and add 1 to its Charge rolls when it declares a charge against that unit.",
+  "Eye of Abaddon": "HERETIC ASTARTES model only (excluding DAMNED). While the bearer is on the battlefield, each time your focus of hatred is destroyed, roll one D6: on a 4+ you gain 1CP.",
+  "Mark of Legend": "HERETIC ASTARTES model only (excluding DAMNED). Once per turn, you can re-roll one Hit roll, Wound roll or saving throw made for the bearer.",
+  "Warmaster's Gift": "CHAOS LORD model only. The bearer's attacks that target your focus of hatred score a Critical Wound on an unmodified Wound roll of 5+.",
+  "Cursed Fang": "HERETIC ASTARTES INFANTRY model only. Improve the Armour Penetration of the bearer's melee weapons by 1, and they have [PRECISION].",
+  "Falsehood": "CHAOS LORD model only (excluding TERMINATOR and JUMP PACK). The bearer can start the battle in Reserves. In a Movement phase, you can destroy one model in a friendly LEGIONARIES or CHOSEN unit (with 2+ models and no Leader attached) and set the bearer up near it, attached as that unit's Leader.",
+  "Shroud of Obfuscation": "HERETIC ASTARTES INFANTRY model only. The bearer has Stealth and Lone Operative.",
+  "Soul Link": "HERETIC ASTARTES INFANTRY model only. At the start of your Command phase, pick another friendly HERETIC ASTARTES INFANTRY CHARACTER model (excluding EPIC HEROES): until your next Command phase, the bearer gains the PSYKER keyword and that model's datasheet abilities.",
+  "Despot's Claim": "HERETIC ASTARTES model only. At the start of your Command phase, if the bearer is on the battlefield, roll one D6 (add 1 if it is wholly within 12\" of the enemy deployment zone): on a 5+ you gain 1CP.",
+  "Dread Reaver": "HERETIC ASTARTES model only. Melee attacks made by the bearer's unit while it is wholly within 12\" of the enemy deployment zone can re-roll the Hit roll and the Wound roll.",
+  "Mark of the Hound": "HERETIC ASTARTES model only. Models in the bearer's unit have Scouts 6\"",
+  "Tyrant's Lash": "HERETIC ASTARTES model only. The bearer's unit can re-roll Advance rolls, and can shoot in a turn in which it Fell Back.",
+  "Eater of Dread": "HERETIC ASTARTES model only. At the start of your Command phase, if the bearer is on the battlefield, roll one D6, adding 1 for each Battle-shocked enemy unit on the battlefield: on a 5+ you gain 1CP.",
+  "Night's Shroud": "CHAOS LORD model only (excluding TERMINATOR). Models in the bearer's unit have Stealth.",
+  "Warp-fuelled Thrusters": "CHAOS LORD JUMP PACK model only. At the end of your opponent's Fight phase, if the bearer's unit is not within Engagement Range, you can remove it and place it into Strategic Reserves.",
+  "Willbreaker": "HERETIC ASTARTES model only. In the Fight phase, after the bearer's unit has attacked, pick one enemy unit hit by those attacks: it must take a Battle-shock test.",
+  "Bastion Plate": "CHAOS LORD model only (excluding JUMP PACK). Once per battle round, when a saving throw is failed for the bearer's unit, you can change the Damage of that attack to 0.",
+  "Iron Artifice": "HERETIC ASTARTES INFANTRY model only. The bearer's weapons have [ANTI-VEHICLE 4+] and [ANTI-FORTIFICATION 4+].",
+  "Ironbound Enmity": "HERETIC ASTARTES model only. Attacks made by the bearer's unit while it is within range of an objective marker add 1 to the Wound roll.",
+  "Warp Tracer": "HERETIC ASTARTES model only. After the bearer has shot, pick one enemy unit hit by those attacks: it cannot have the Benefit of Cover until the end of the phase.",
+  "Eye of Tzeentch": "HERETIC ASTARTES TZEENTCH model only. If the bearer's unit passes a Dark Pact Leadership test with a result of 8+, you gain 1CP.",
+  "Intoxicating Elixir": "HERETIC ASTARTES SLAANESH model only. The bearer has Feel No Pain 5+. After its unit has shot or fought, if it passed a Dark Pact test this phase, pick one enemy unit hit by those attacks: it must take a Battle-shock test.",
+  "Orbs of Unlife": "HERETIC ASTARTES NURGLE model only. At the end of the Fight phase, roll one D6 for each enemy unit within 3\" of the bearer (add 1 if its unit passed a Dark Pact test this phase): on a 4+ that unit suffers D3 mortal wounds.",
+  "Talisman of Burning Blood": "HERETIC ASTARTES KHORNE model only. Add 1 to the Attacks and Strength of the bearer's melee weapons; when its unit passes a Dark Pact test, roll one D3 and add that result instead until the end of the phase.",
+  "Amulet of Tainted Vigour": "DARK APOSTLE model only. In your Command phase, return up to D3 destroyed non-CHARACTER DAMNED models to the bearer's unit.",
+  "Cultist's Brand": "DARK APOSTLE or DAMNED model only. If every other model in the bearer's unit (excluding Dark Disciples) is DAMNED, the unit can re-roll Advance and Charge rolls.",
+  "Incendiary Goad": "DARK APOSTLE or DAMNED model only. While the bearer's unit is below Starting Strength, add 1 to the Strength of DAMNED melee weapons in it; while it is at Half-strength or below, also add 1 to their Attacks.",
+  "Warped Foresight": "DARK APOSTLE or DAMNED model only. If the bearer leads a unit with Scouts 6\", every model in that unit has Scouts 6\"",
+  "Forge's Blessing": "HERETIC ASTARTES model only. In your Command phase, pick one friendly HERETIC ASTARTES VEHICLE unit within 12\": it has Feel No Pain 6+ until your next Command phase.",
+  "Invigorated Mechatendrils": "WARPSMITH model only. Add 4\" to the bearer's Move.",
+  "Tempting Addendum": "HERETIC ASTARTES model only. When a unit within 3\" of the bearer makes a Dark Pact, if it suffers mortal wounds it suffers 1 more, and its attacks can re-roll the Hit roll until the end of the phase.",
+  "Soul Harvester": "HERETIC ASTARTES model only. While the bearer is on the battlefield, each time an enemy unit within 12\" of it is destroyed, roll one D6: on a 5+ you gain 1CP.",
+  "Surgical Precision": "HERETIC ASTARTES model only (excluding DAMNED). The bearer's melee weapons have [PRECISION].",
+  "Living Carapace": "CHAOS LORD model only. Add 1 to the bearer's Wounds, and it has Feel No Pain 5+.",
+  "Helm of All-Seeing": "HERETIC ASTARTES INFANTRY model only (excluding DAMNED). Enemy units arriving from Reserves cannot be set up within 12\" of the bearer.",
+  "Prime Test Subject": "HERETIC ASTARTES INFANTRY model only (excluding DAMNED). Add 1 to the Damage of the bearer's melee weapons, and its melee attacks can re-roll the Hit roll.",
+  "Greyveil Hex": "CHAOS LORD model only. The bearer's unit has Stealth; while it is within range of an objective marker you control, it can only be targeted by ranged attacks from within 18\"",
+  "Terrorglut Parasite": "HERETIC ASTARTES model only. At the start of the Fight phase, each enemy unit within Engagement Range of the bearer's unit must take a Battle-shock test, subtracting 1 from the result.",
+  "Sorrowscent Vulture": "CHAOS LORD JUMP PACK model only. The bearer's unit has Scouts 6\", and the bearer can be attached to a WARP TALONS unit.",
+  "Voice of the Tyrant": "HERETIC ASTARTES model only (excluding DAMNED). The bearer's unit has both Tyrannical Motivation abilities.",
+  "Raid Leader": "HERETIC ASTARTES model only (excluding DAMNED). When the bearer's unit disembarks from a TRANSPORT that made a Normal move this phase, it can make an assault disembark move.",
+  "Dread Reputation": "HERETIC ASTARTES model only (excluding DAMNED). When the bearer's unit is set up on the battlefield, each enemy unit within 6\" (12\" if it was set up using Deep Strike) must take a Battle-shock test.",
+  "Eager for Bloodshed": "HERETIC ASTARTES model only. The bearer has Infiltrators.",
+  "Weaponised Hatred": "HERETIC ASTARTES model only. Once per battle round, after your Vendetta is destroyed, you can pick a new enemy unit visible to the bearer as your Vendetta.",
+  "Eyes of the Hunter": "HERETIC ASTARTES model only. Ranged weapons in the bearer's unit have [IGNORES COVER].",
+  "Fratricidal Trophies": "HERETIC ASTARTES TERMINATOR model only. If the bearer's unit Defaulted to Doctrine this turn, its attacks can re-roll the Hit roll until the end of the turn.",
+  "Empyric Symbiote": "HERETIC ASTARTES model only. Add 1 to the bearer's unit's Advance and Charge rolls.",
+  "Infernal Fulgurite": "HERETIC ASTARTES model only (excluding DAMNED). Once per battle, you can target the bearer's unit with the Rapid Ingress Stratagem for 0CP, even if another unit was already targeted with it this phase.",
+  "Eye of the Warp": "HERETIC ASTARTES model with Deep Strike only. When the bearer's unit is set up on the battlefield, it can re-roll Charge rolls until the end of the turn.",
+  "Akshur's Binding Runes": "HERETIC ASTARTES model with Deep Strike only. The bearer's unit can arrive using Deep Strike in the first, second or third battle round regardless of mission rules.",
+  "Tzagulla": "HERETIC ASTARTES model with Deep Strike only. Add 1 to the Attacks and Strength and improve the Armour Penetration by 1 of the bearer's weapons; when its unit arrives from Reserves, also add 1 to their Damage until the end of the turn.",
+  "Wyredjinn": "HERETIC ASTARTES model only (excluding DAMNED). In your Command phase, roll one D6 (add 1 if the bearer is within range of an objective marker): on a 4+ you gain 1CP.",
+  "Cybinfernal Font": "HERETIC ASTARTES model only (excluding DAMNED). Models in the bearer's unit gain the SOUL FORGE keyword.",
+  "Mark of the Soul Forges": "HERETIC ASTARTES model only (excluding DAMNED). The bearer's attacks score a Critical Hit on an unmodified Hit roll of 5+.",
+  "Crown of Worms": "WARPSMITH model only. Add 3\" to the range of the bearer's Warpsmith, Master of Mechanisms and Enrage Machine Spirits abilities.",
+  "Touched by the Warp": "HERETIC ASTARTES model only (excluding KHORNE). The bearer gains the PSYKER keyword, and its weapons have [PSYCHIC].",
+  "Conduit of Chaos": "HERETIC ASTARTES DAEMON model only (excluding KHORNE). The bearer's melee attacks have [LANCE].",
+  "Pact of Destruction": "WARPSMITH model only. When the bearer's unit makes a Dark Pact it can re-roll the Leadership test; after it shoots using a Dark Pact and destroys a model, it regains 3 lost wounds.",
+  "Eye of Oblivion": "WARPSMITH model only. When the bearer's unit is selected to shoot, pick one enemy unit within 24\": add 6\" to its detection range until your unit has shot.",
+  "Shadowcowl Talisman": "CHAOS LORD WITH JUMP PACK model only. The bearer's unit has a 5+ invulnerable save.",
+  "Pact of Cursed Pinions": "CHAOS LORD WITH JUMP PACK model only. The bearer gains the DAEMON keyword and adds 1 to the Attacks of its melee weapons."
+ },
+ "detachments": {
+  "chaos-space-marines.veterans-of-the-long-war": {
+   "Focus of Hatred": "At the start of your Command phase, pick one enemy unit as your focus of hatred. Until your next Command phase, attacks made by HERETIC ASTARTES units (excluding DAMNED) that target it can re-roll the Hit roll."
+  },
+  "chaos-space-marines.deceptors": {
+   "Masters of Misdirection": "In the Declare Battle Formations step, pick LEGIONARIES and CULTIST MOB units (and CHARACTERS attached to them, excluding EPIC HEROES): they have Infiltrators until the end of the battle. You can pick up to 2 of each (Incursion), 3 (Strike Force) or 4 (Onslaught)"
+  },
+  "chaos-space-marines.renegade-raiders": {
+   "Raiders and Reavers": "Ranged weapons equipped by HERETIC ASTARTES models have [ASSAULT], and attacks that target units within range of an objective marker improve their Armour Penetration by 1."
+  },
+  "chaos-space-marines.dread-talons": {
+   "Terror Descends (Aura)": "In your opponent's Battle-shock step, each enemy unit below its Starting Strength that is within 12\" of one or more HERETIC ASTARTES units must take a Battle-shock test, and enemy units within 12\" of such units subtract 1 from their Battle-shock results."
+  },
+  "chaos-space-marines.fellhammer-siege-host": {
+   "Iron Fortitude": "Subtract 1 from the Wound roll of ranged attacks that target HERETIC ASTARTES units (excluding DAMNED) whose Strength is greater than the target's Toughness."
+  },
+  "chaos-space-marines.pactbound-zealots": {
+   "Marks of Chaos": "Each HERETIC ASTARTES unit (excluding EPIC HEROES) must take one of the KHORNE, TZEENTCH, NURGLE, SLAANESH or CHAOS UNDIVIDED keywords (PSYKERS cannot take KHORNE). CHARACTERS can only be attached to, and units can only embark in, units sharing their mark. When a unit passes its Dark Pact Leadership test, it gains its mark's ability until the end of the phase."
+  },
+  "chaos-space-marines.chaos-cult": {
+   "Desperate Devotion": "DAMNED units can make a Desperate Pact: before its effects resolve, the unit takes a Leadership test, and if it fails it suffers D3 mortal wounds."
+  },
+  "chaos-space-marines.soulforged-warpack": {
+   "Debt to the Soul Forge": "When a HERETIC ASTARTES DAEMON VEHICLE makes a Dark Pact, subtract 1 from that Leadership test; until the end of the phase, its ranged attacks add 1 to the Wound roll and its melee weapons add 2 to their Attacks."
+  },
+  "chaos-space-marines.creations-of-bile": {
+   "Experimental Augmentations": "At the start of the battle, pick one augmentation, or roll two D6 to get two random ones; they apply to HERETIC ASTARTES INFANTRY units (excluding DAMNED). If FABIUS BILE is your Warlord, you can re-roll one or both dice."
+  },
+  "chaos-space-marines.nightmare-hunt": {
+   "Terror Made Manifest": "In your opponent's Battle-shock step, enemy units below Starting Strength within 12\" of HERETIC ASTARTES units take a Battle-shock test, subtracting 1. HERETIC ASTARTES attacks add 1 to the Hit roll against Below Half-strength units and add 1 to the Wound roll against Battle-shocked units; Battle-shocked enemy units subtract 1 from the Hit roll of attacks against HERETIC ASTARTES units."
+  },
+  "chaos-space-marines.hurons-marauders": {
+   "Tyrannical Motivation": "In your Command phase, pick one ability for HERETIC ASTARTES INFANTRY units until your next Command phase: Huron's Elite (add 1 to the Hit roll) or Mobile Marauders (can shoot and declare a charge after Falling Back). Units visible to HURON BLACKHEART gain both."
+  },
+  "chaos-space-marines.renegade-warband": {
+   "Slaves to None": "HERETIC ASTARTES models lose Dark Pacts, their ranged weapons have [ASSAULT], and you cannot use the Cult of the Dark Gods rule. In each Command phase, pick one enemy unit as your Vendetta: attacks by HERETIC ASTARTES units (excluding DAMNED) against it can re-roll the Hit roll. In your Movement phase, a HERETIC ASTARTES unit that is not Battle-shocked can Default to Doctrine after a Battle-shock test, letting it declare a charge after Falling Back or Advancing."
+  },
+  "chaos-space-marines.warpstrike-champions": {
+   "Warp Portals": "At the end of your opponent's turn, you can remove up to 1 (Incursion), 2 (Strike Force) or 3 (Onslaught) TERMINATOR, OBLITERATORS or MUTILATORS units not within Engagement Range and place them into Strategic Reserves."
+  },
+  "chaos-space-marines.cult-of-the-arkifane": {
+   "Soul Forge Boons": "HERETIC ASTARTES VEHICLE units gain the DAEMON keyword; VEHICLE, LORD DISCORDANT and VASHTORR units gain the SOUL FORGE keyword. SOUL FORGE units have a 5+ invulnerable save."
+  },
+  "chaos-space-marines.cabal-of-chaos": {
+   "Empyric Wellspring": "When a PSYKER unit (excluding DAEMON) makes a Dark Pact, add 1 to the Strength of its ranged attacks; when a DAEMON PRINCE unit (excluding KHORNE) makes a Dark Pact, add 2 to the Strength and improve the Armour Penetration by 1 of its melee attacks."
+  },
+  "chaos-space-marines.devotees-of-destruction": {
+   "Rain of Ruin": "Ranged attacks made by friendly HAVOCS and OBLITERATORS units have [HEAVY]."
+  },
+  "chaos-space-marines.murdertalon-raiders": {
+   "Prey on the Weak": "Attacks made by friendly INFANTRY FLY units that target Battle-shocked or Below Half-strength units can re-roll Hit rolls of 1; Battle-shocked or Below Half-strength enemy units subtract 1 from the Hit roll of attacks against those FLY units."
+  }
+ },
+ "stratagems": {
+  "endless-ire-veterans-of-the-long-war-chaos-space-marines": "2CP. Any phase, just after your focus of hatred is destroyed. Target one HERETIC ASTARTES CHARACTER unit (excluding DAMNED): pick one enemy unit within 12\" of and visible to it; that unit becomes your focus of hatred until your next Command phase.",
+  "contemptuous-disregard-veterans-of-the-long-war-chaos-space-marines": "Your opponent's Shooting or Fight phase, after an enemy unit selects a HERETIC ASTARTES unit (excluding DAMNED) as a target. Until that enemy unit has attacked, worsen the Armour Penetration of its attacks against your unit by 1.",
+  "bringers-of-despair-veterans-of-the-long-war-chaos-space-marines": "Fight phase. Target one HERETIC ASTARTES unit (excluding DAMNED) within Engagement Range of your focus of hatred: it has Fights First until the end of the phase.",
+  "black-crusade-veterans-of-the-long-war-chaos-space-marines": "Your Movement phase. Target one HERETIC ASTARTES INFANTRY or MOUNTED unit (excluding DAMNED): until the end of the turn it can shoot after Advancing or Falling Back, and its bolt pistols, boltguns and combi-bolters have [DEVASTATING WOUNDS] (until it has inflicted 6 wounds with them)",
+  "let-the-galaxy-burn-veterans-of-the-long-war-chaos-space-marines": "Your Shooting phase. Target one HERETIC ASTARTES unit (excluding TZEENTCH) that has not shot this phase: until the end of the phase its ranged weapons have [IGNORES COVER], and its [TORRENT] weapons have an Attacks characteristic of 6.",
+  "millennia-of-experience-veterans-of-the-long-war-chaos-space-marines": "Your opponent's Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move. Target one HERETIC ASTARTES INFANTRY or MOUNTED unit (excluding DAMNED) within 8\" of that enemy unit and not within Engagement Range: it can make a Normal move of up to 6\"",
+  "detonator-deceptors-chaos-space-marines": "Any phase, just after an enemy model with Deadly Demise (excluding TITANIC) is destroyed. Target one HERETIC ASTARTES CHARACTER unit within 18\" of it: that model's Deadly Demise mortal wounds are inflicted automatically (any random number is still rolled)",
+  "from-all-sides-deceptors-chaos-space-marines": "Start of your Charge phase. Target one HERETIC ASTARTES unit: add 1 to its Charge rolls for each other HERETIC ASTARTES unit that made a Charge move this phase (max +3)",
+  "pick-them-off-deceptors-chaos-space-marines": "Your Shooting phase. Target one HERETIC ASTARTES unit that has not shot this phase: its attacks that target units below Starting Strength can re-roll the Hit roll; against units at Half-strength or below they can also re-roll the Wound roll.",
+  "coils-of-deception-deceptors-chaos-space-marines": "Your Movement phase, after a HERETIC ASTARTES unit Falls Back. That unit can still shoot this turn.",
+  "relentless-pursuit-deceptors-chaos-space-marines": "Your opponent's Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move. Target one HERETIC ASTARTES INFANTRY or MOUNTED unit within 8\" of it and not within Engagement Range: it can make a Normal move of up to 6\"",
+  "scrambled-coordinates-deceptors-chaos-space-marines": "Start of the Reinforcements step of your opponent's Movement phase. Target one HERETIC ASTARTES unit: until the end of the phase, enemy units arriving from Reserves cannot be set up within 12\" horizontally of it.",
+  "unfailingly-obdurate-renegade-raiders-chaos-space-marines": "Your opponent's Shooting or Fight phase, after an enemy unit selects a HERETIC ASTARTES unit (excluding DAMNED) as a target. Until that enemy unit has attacked, worsen the Armour Penetration of its attacks against your unit by 1.",
+  "scour-and-seize-renegade-raiders-chaos-space-marines": "Fight phase. Target one HERETIC ASTARTES unit that has not fought this phase: until the end of the phase its attacks that target units within range of an objective marker have [PRECISION].",
+  "opportunistic-raiders-renegade-raiders-chaos-space-marines": "End of the Fight phase. Target one HERETIC ASTARTES unit that was eligible to fight: if it is not within Engagement Range it can make a Normal move of up to 6\" (12\" if MOUNTED), otherwise it can Fall Back. It cannot embark this turn if it disembarked this turn.",
+  "warpcharged-engines-renegade-raiders-chaos-space-marines": "Your Movement phase. Target one HERETIC ASTARTES TRANSPORT or MOUNTED unit that has not moved this phase: if it Advances, do not make an Advance roll; instead add 6\" to its Move until the end of the phase.",
+  "ruinous-raid-renegade-raiders-chaos-space-marines": "Your Shooting or Fight phase. Target one HERETIC ASTARTES unit that disembarked this turn and has not shot or fought this phase: its attacks that target units within range of an objective marker can re-roll the Hit roll and the Wound roll.",
+  "reavers-haste-renegade-raiders-chaos-space-marines": "Charge phase. Target one HERETIC ASTARTES INFANTRY or MOUNTED unit: it can declare a charge in a turn in which it Advanced, and adds 1 to its Charge roll against units within range of an objective marker.",
+  "depthless-cruelty-dread-talons-chaos-space-marines": "Fight phase. Target one HERETIC ASTARTES INFANTRY unit that has not fought this phase: its attacks that target Battle-shocked or Below Half-strength units improve their Armour Penetration by 1.",
+  "bloody-example-dread-talons-chaos-space-marines": "Fight phase, just after a HERETIC ASTARTES unit destroys an enemy CHARACTER unit. Each enemy unit within 12\" of and visible to your unit must take a Battle-shock test.",
+  "pitiless-hunters-dread-talons-chaos-space-marines": "Your Shooting phase. Target one HERETIC ASTARTES INFANTRY unit that has not shot this phase: its attacks that target Battle-shocked or Below Half-strength units can re-roll the Hit roll and the Wound roll.",
+  "relentless-terror-dread-talons-chaos-space-marines": "Your Movement phase, after a HERETIC ASTARTES INFANTRY unit Falls Back. It can still declare a charge this turn.",
+  "screaming-descent-dread-talons-chaos-space-marines": "The Reinforcements step of your Movement phase (battle round 2 onwards). Target one HERETIC ASTARTES JUMP PACK unit in Reserves: set it up more than 6\" horizontally from all enemy units (it cannot charge this turn); then one enemy INFANTRY or MOUNTED unit within 9\" of and visible to it must take a Battle-shock test.",
+  "merciless-pursuit-dread-talons-chaos-space-marines": "End of your opponent's Movement phase. Target one HERETIC ASTARTES INFANTRY unit not within Engagement Range: it can declare a charge against an enemy unit within 6\" that Fell Back this turn (no Charge bonuses apply)",
+  "persistent-assailants-fellhammer-siege-host-chaos-space-marines": "Fight phase. Target one HERETIC ASTARTES unit that was attacked this phase and has not fought: its attacks can re-roll the Hit roll, and also the Wound roll if it is at Half-strength or below.",
+  "brutal-attrition-fellhammer-siege-host-chaos-space-marines": "Fight phase, after an enemy unit selects a HERETIC ASTARTES INFANTRY unit (excluding DAMNED) as a target of melee attacks. After that enemy unit has attacked, roll one D6 (max 6) for each model destroyed: each 4+ inflicts 1 mortal wound on the attacking unit.",
+  "pitiless-cannonade-fellhammer-siege-host-chaos-space-marines": "Your Shooting phase. Target one HERETIC ASTARTES unit that has not shot this phase: its attacks that target Below Half-strength units score a Critical Hit on an unmodified Hit roll of 5+.",
+  "point-blank-destruction-fellhammer-siege-host-chaos-space-marines": "Your Shooting phase. Target one HERETIC ASTARTES unit within Engagement Range that has not shot this phase: its ranged weapons (excluding [BLAST] weapons) have [PISTOL] until the end of the phase.",
+  "steadfast-determination-fellhammer-siege-host-chaos-space-marines": "Your opponent's Shooting phase, after an enemy unit selects a HERETIC ASTARTES unit (excluding DAMNED) as a target. Models in your unit have Feel No Pain 5+ until the end of the phase.",
+  "siegecraft-fellhammer-siege-host-chaos-space-marines": "Start of your opponent's Charge phase. Target one HERETIC ASTARTES unit: enemy units that declare a charge against it subtract 2 from their Charge rolls (not cumulative)",
+  "eye-of-the-gods-pactbound-zealots-chaos-space-marines": "Fight phase, after a HERETIC ASTARTES CHARACTER unit (excluding DAMNED, DAEMON and EPIC HEROES) destroys an enemy unit. Target that CHARACTER model: until the end of the battle, add 1 to its Move, Toughness and Wounds, and to the Attacks, Strength and Damage of its melee weapons.",
+  "eternal-hate-pactbound-zealots-chaos-space-marines": "Fight phase, after an enemy unit selects a HERETIC ASTARTES unit as a target. Each time a model in your unit that has not fought is destroyed, roll one D6 (add 1 if KHORNE): on a 4+ it is not removed until it has fought.",
+  "profane-zeal-pactbound-zealots-chaos-space-marines": "Shooting or Fight phase. Target one CHAOS UNDIVIDED unit that has not shot or fought this phase: its attacks can re-roll the Wound roll.",
+  "skinshift-pactbound-zealots-chaos-space-marines": "Your Command phase. Target one HERETIC ASTARTES unit: one model in it regains up to 3 lost wounds; if it is TZEENTCH and below Starting Strength, you can instead return one destroyed non-CHARACTER model with full wounds.",
+  "torpefying-refrain-pactbound-zealots-chaos-space-marines": "Your Movement phase. Target one HERETIC ASTARTES unit: it can declare a charge after Falling Back this turn; if it is SLAANESH, it can also shoot and charge after Advancing or Falling Back.",
+  "festering-miasma-pactbound-zealots-chaos-space-marines": "Your opponent's Shooting phase, after an enemy unit selects a HERETIC ASTARTES unit as a target. Your unit has Stealth until the end of the phase; if it is NURGLE, ranged attacks can only target it from within 18\"",
+  "chosen-for-glory-chaos-cult-chaos-space-marines": "Your Shooting or Fight phase. Target one DAMNED unit that has not shot or fought: it can make a Desperate Pact; its attacks can re-roll the Hit roll, and also the Wound roll if the Leadership test was passed.",
+  "selfless-demise-chaos-cult-chaos-space-marines": "Fight phase, after an enemy unit selects a DAMNED unit as a target. Each time a model in your unit is destroyed, roll one D6: on a 6 the attacking unit suffers 1 mortal wound after it has attacked.",
+  "infernal-sacrifice-chaos-cult-chaos-space-marines": "Fight phase. Target one DAMNED unit that has not fought: it can make a Desperate Pact; add 1 to the Attacks of its melee weapons, and also 1 to their Strength if the Leadership test was passed.",
+  "crazed-focus-chaos-cult-chaos-space-marines": "Your Shooting phase. Target one DAMNED unit that has not shot: it can make a Desperate Pact; improve the Armour Penetration of its attacks by 1, and add 1 to their Strength if the Leadership test was passed.",
+  "reckless-haste-chaos-cult-chaos-space-marines": "Your Charge phase. Target one DAMNED unit: it can declare a charge in a turn in which it Advanced.",
+  "mortal-thralls-chaos-cult-chaos-space-marines": "Your opponent's Shooting phase, after an enemy unit selects a HERETIC ASTARTES unit as a target. Pick one DAMNED unit within 3\" of and visible to it: until the end of the phase, wounds that would be allocated to your HERETIC ASTARTES unit instead inflict mortal wounds equal to the attack's Damage on the DAMNED unit.",
+  "desperate-pledge-soulforged-warpack-chaos-space-marines": "Your Shooting or Fight phase. Target one HERETIC ASTARTES DAEMON VEHICLE unit that has not shot or fought: if it makes a Dark Pact, improve the Armour Penetration of its attacks by 1.",
+  "glut-of-souls-soulforged-warpack-chaos-space-marines": "Fight phase. Target one DAEMON VEHICLE unit (excluding TITANIC) that has not fought: if it makes a Dark Pact, each time it destroys an enemy model roll one D6: on a 5+ it regains 1 lost wound (max 6)",
+  "daemonic-possession-soulforged-warpack-chaos-space-marines": "Your Command phase. Target one HERETIC ASTARTES VEHICLE unit without the DAEMON keyword: it gains DAEMON until the end of the battle.",
+  "unstoppable-rampage-soulforged-warpack-chaos-space-marines": "Your Movement or Charge phase. Target one DAEMON VEHICLE or VASHTORR unit: until the end of the phase, its Normal, Advance and Charge moves can pass through terrain.",
+  "predatory-pursuit-soulforged-warpack-chaos-space-marines": "Your opponent's Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move. Target one DAEMON VEHICLE or VASHTORR unit within 8\" of it and not within Engagement Range: it can make a Normal move of up to 6\", ending as close as possible to that enemy unit.",
+  "feeding-frenzy-soulforged-warpack-chaos-space-marines": "Your opponent's Movement phase, when an enemy unit (excluding MONSTER and VEHICLE units) Falls Back from a DAEMON VEHICLE or VASHTORR unit. That enemy unit must make a desperate escape, subtracting 1 if it is Battle-shocked.",
+  "monstrous-visages-creations-of-bile-chaos-space-marines": "Your opponent's Shooting or Fight phase, after an enemy unit selects a HERETIC ASTARTES INFANTRY unit as a target. Until the end of the phase, subtract 1 from the Hit roll of attacks against your unit.",
+  "masters-are-watching-creations-of-bile-chaos-space-marines": "Fight phase, after an enemy unit selects a HERETIC ASTARTES INFANTRY unit as a target. Each time a model in your unit that has not fought is destroyed, roll one D6: on a 4+ (5+ for DAMNED) it is not removed until it has fought.",
+  "specimens-for-the-spider-creations-of-bile-chaos-space-marines": "2CP. Fight phase. Target one HERETIC ASTARTES INFANTRY unit that has not fought: its attacks against CHARACTER units can re-roll the Wound roll; if it destroys a CHARACTER, one enemy unit within 6\" must take a Battle-shock test (every enemy unit within 6\" if that CHARACTER was the Warlord)",
+  "delayed-mutations-creations-of-bile-chaos-space-marines": "2CP. Your Command phase. Target one HERETIC ASTARTES INFANTRY unit (excluding DAMNED): it suffers D3 mortal wounds, then gains an augmentation of your choice until your next Command phase.",
+  "diabolic-regeneration-creations-of-bile-chaos-space-marines": "Your Command phase. Target one HERETIC ASTARTES INFANTRY unit (excluding DAMNED): return 1 destroyed non-CHARACTER model to it (D3 if it is BATTLELINE)",
+  "autostimulants-creations-of-bile-chaos-space-marines": "Start of your Charge phase. Target one HERETIC ASTARTES INFANTRY unit: it can declare a charge in a turn in which it Advanced.",
+  "talons-sunk-deep-nightmare-hunt-chaos-space-marines": "Your Shooting or Fight phase. Target one HERETIC ASTARTES INFANTRY unit that has not shot or fought: improve the Armour Penetration of its attacks against Battle-shocked or Below Half-strength units by 1.",
+  "prey-on-the-weak-nightmare-hunt-chaos-space-marines": "Your Shooting or Fight phase. Target one HERETIC ASTARTES INFANTRY unit that has not shot or fought: its attacks against Battle-shocked or Below Half-strength units can re-roll the Hit roll.",
+  "sadistic-display-nightmare-hunt-chaos-space-marines": "Fight phase, after a HERETIC ASTARTES unit destroys an enemy unit. Each enemy unit (excluding MONSTER and VEHICLE units) within 6\" of and visible to your unit must take a Battle-shock test.",
+  "malicious-surge-nightmare-hunt-chaos-space-marines": "Your Charge phase. Target one HERETIC ASTARTES INFANTRY unit: it can declare a charge in a turn in which it Advanced.",
+  "relentless-terror-nightmare-hunt-chaos-space-marines": "Your Movement phase, after a HERETIC ASTARTES INFANTRY unit Falls Back. It can still shoot and declare a charge this turn.",
+  "horrific-incursion-nightmare-hunt-chaos-space-marines": "Your Movement phase. Target one HERETIC ASTARTES unit that arrived from Reserves this turn: one enemy unit (excluding MONSTER and VEHICLE units) within 12\" of and visible to it must take a Battle-shock test, subtracting 1 from the result.",
+  "hardened-killers-hurons-marauders-chaos-space-marines": "Your Command phase. Target one DAMNED unit: until your next turn pick one: improve the BS of its ranged attacks by 1, add 1 to the Attacks of its [RAPID FIRE] weapons, or improve its Save by 1.",
+  "at-the-tyrants-command-hurons-marauders-chaos-space-marines": "Your Movement phase. Target one HERETIC ASTARTES unit (excluding MONSTER and VEHICLE units): it can shoot and declare a charge in a turn in which it Advanced.",
+  "seize-the-prize-hurons-marauders-chaos-space-marines": "Your Movement phase, when a HERETIC ASTARTES unit (excluding MONSTER and VEHICLE units) Advances. Do not make an Advance roll; instead add 6\" to its Move until the end of the phase.",
+  "reavers-flurry-hurons-marauders-chaos-space-marines": "Fight phase. Target one HERETIC ASTARTES unit that made a Charge move this turn: add 1 to the Attacks of its melee weapons until the end of the phase.",
+  "to-the-favoured-the-spoils-hurons-marauders-chaos-space-marines": "Your opponent's Shooting phase, after an enemy unit has shot. Target one HERETIC ASTARTES unit that lost wounds from those attacks: it can make a surge move of up to D6\"",
+  "encircling-surge-hurons-marauders-chaos-space-marines": "End of your opponent's Fight phase. Target one HERETIC ASTARTES unit (excluding MONSTER and VEHICLE units) within 6\" of a battlefield edge and not within Engagement Range: place it into Strategic Reserves.",
+  "never-outgunned-renegade-warband-chaos-space-marines": "Your Shooting or Fight phase, when a HERETIC ASTARTES unit is selected to shoot or fight. Its attacks have your choice of [LETHAL HITS] or [SUSTAINED HITS 1] until the end of the phase.",
+  "vengeful-destruction-renegade-warband-chaos-space-marines": "Your Shooting or Fight phase. Target one HERETIC ASTARTES INFANTRY or MOUNTED unit (excluding DAMNED) that has not shot or fought: its attacks against your Vendetta add 1 to the Wound roll.",
+  "undying-hatred-renegade-warband-chaos-space-marines": "Fight phase, after an enemy unit selects a HERETIC ASTARTES unit as a target. Each time a model in your unit that has not fought is destroyed, roll one D6: on a 4+ it is not removed until it has fought.",
+  "renegade-claim-renegade-warband-chaos-space-marines": "Your Movement phase. Target one HERETIC ASTARTES unit within range of an objective marker you control: it remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+  "corrupted-munitions-renegade-warband-chaos-space-marines": "Your Shooting phase, when a HERETIC ASTARTES unit is selected to shoot. Improve the Armour Penetration of its ranged attacks by 1 until the end of the phase.",
+  "reavers-reaction-renegade-warband-chaos-space-marines": "Your opponent's Shooting phase, after an enemy unit has shot. Target one HERETIC ASTARTES unit (excluding MONSTER and VEHICLE units) hit by those attacks: it can make a Normal move of up to D6\"",
+  "empyric-dislocation-warpstrike-champions-chaos-space-marines": "Your opponent's Shooting or Fight phase, after an enemy unit selects a HERETIC ASTARTES unit (excluding DAMNED) as a target. Until that unit has attacked, worsen the Armour Penetration of its attacks by 1.",
+  "armour-of-corruption-warpstrike-champions-chaos-space-marines": "2CP. Fight phase, after an enemy unit selects a TERMINATOR, OBLITERATORS or MUTILATORS unit as a target. Until the end of the turn, subtract 1 from the Damage of attacks allocated to your unit (cannot be combined with Empyric Dislocation on the same unit)",
+  "warp-flicker-warpstrike-champions-chaos-space-marines": "Your Movement phase. Target one TERMINATOR, OBLITERATORS or MUTILATORS unit: it can shoot and declare a charge in a turn in which it Advanced.",
+  "warp-tainted-warpstrike-champions-chaos-space-marines": "Your Movement phase. Target one TERMINATOR, OBLITERATORS or MUTILATORS unit within range of an objective marker you control: it remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+  "siegebreaker-strike-warpstrike-champions-chaos-space-marines": "Your Shooting phase. Target up to two HERETIC ASTARTES units that arrived using Deep Strike this turn and have not shot: their ranged weapons have [IGNORES COVER] until the end of the phase.",
+  "portal-of-spite-warpstrike-champions-chaos-space-marines": "Your Charge phase. Target one HERETIC ASTARTES unit that arrived using Deep Strike this turn: add 2 to its Charge rolls.",
+  "touch-of-the-arkifane-cult-of-the-arkifane-chaos-space-marines": "Any phase. Target one HERETIC ASTARTES unit (excluding DAMNED) that has not been selected to shoot or fight: if it makes a Dark Pact this phase, its weapons gain both [LETHAL HITS] and [SUSTAINED HITS 1].",
+  "balefire-boon-cult-of-the-arkifane-chaos-space-marines": "Your Shooting or Fight phase. Target one SOUL FORGE unit that has not shot or fought: improve the Armour Penetration of its attacks by 1 until the end of the phase.",
+  "biomechanoid-regeneration-cult-of-the-arkifane-chaos-space-marines": "Your Command phase. Target one HERETIC ASTARTES unit (excluding DAMNED): one model in it regains up to D3 lost wounds (up to 3 if it is SOUL FORGE)",
+  "forge-fire-surge-cult-of-the-arkifane-chaos-space-marines": "Your Movement phase, after a HERETIC ASTARTES unit Advances. It can still shoot this turn; if it is SOUL FORGE, it can also declare a charge.",
+  "unholy-fortitude-cult-of-the-arkifane-chaos-space-marines": "Your opponent's Shooting phase, after an enemy unit selects a SOUL FORGE unit as a target. Add 1 to its Toughness until the end of the phase.",
+  "infernal-vigour-cabal-of-chaos-chaos-space-marines": "Your Command phase. Target one HERETIC ASTARTES PSYKER or DAEMON unit (excluding KHORNE): one model in it regains up to D3+1 lost wounds.",
+  "fleshy-curse-cabal-of-chaos-chaos-space-marines": "Start of your Shooting phase. Target one HERETIC ASTARTES PSYKER unit: pick one enemy unit within 12\" of and visible to it and roll one D6: on a 1 it suffers 1 mortal wound, on a 2-4 D3 mortal wounds, on a 5-6 2D3 mortal wounds (this is a psychic attack)",
+  "wreathed-in-warpflame-cabal-of-chaos-chaos-space-marines": "Your Shooting phase, when a HERETIC ASTARTES PSYKER unit is selected to shoot. Its ranged attacks have [IGNORES COVER] until the end of the phase.",
+  "ruinations-bounty-devotees-of-destruction-chaos-space-marines": "Your Shooting phase, when a HAVOCS or OBLITERATORS unit is selected to shoot. If it makes a Dark Pact this phase, its ranged attacks have both [LETHAL HITS] and [SUSTAINED HITS 1].",
+  "snare-of-fire-devotees-of-destruction-chaos-space-marines": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a HAVOCS unit that is not within Engagement Range. Your unit can make a Normal move of up to D3+3\"",
+  "undying-hatred-devotees-of-destruction-chaos-space-marines": "Your opponent's Shooting phase, when an enemy unit selects a HAVOCS or OBLITERATORS unit as a target. Subtract 1 from the Wound roll of attacks against it whose Strength is greater than its Toughness.",
+  "plunging-talons-murdertalon-raiders-chaos-space-marines": "Fight phase, when an INFANTRY FLY unit that made a Charge move this turn is selected to fight. Its melee attacks have [LANCE] until the end of the phase.",
+  "raking-pass-murdertalon-raiders-chaos-space-marines": "Your Movement phase, when an INFANTRY FLY unit is selected to Fall Back. It can still declare a charge this turn.",
+  "warp-twisted-terrors-murdertalon-raiders-chaos-space-marines": "Your Movement phase, after a WARP TALONS unit ends a move. One enemy unit (excluding MONSTER and VEHICLE units) within 9\" of and visible to it must take a Battle-shock test, subtracting 1 from the result.",
+  "soul-tally-offerings-cult-of-the-arkifane-chaos-space-marines": "2CP. Your Shooting or Fight phase. Target one SOUL FORGE unit that has not shot or fought: its attacks against CHARACTER, MONSTER or VEHICLE units can re-roll the Wound roll until the end of the phase."
+ },
+ "units": {
+  "abaddon-the-despoiler": {
+   "Warmaster": "In each Command phase, pick one Warmaster ability; it is active until your next Command phase. Paragon of Hatred: friendly HERETIC ASTARTES units (excluding DAMNED) within 6\" can re-roll the Hit roll. Mark of Chaos Ascendant: friendly HERETIC ASTARTES INFANTRY and MOUNTED units (excluding DAMNED) within 6\" have a 4+ invulnerable save. Lord of the Traitor Legions: friendly HERETIC ASTARTES units (excluding DAMNED) within 6\" can re-roll Leadership and Battle-shock tests.",
+   "Dark Destiny": "Each time this unit passes a Dark Pact Leadership test with a result of 7+, you gain 1CP.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord."
+  },
+  "cypher": {
+   "Agent of Discord (Aura)": "Once per turn, when your opponent targets a unit within 12\" of this model with a Stratagem, you can increase that use's CP cost by 1CP.",
+   "Guns Blazing": "Once per turn, in your opponent's Shooting phase, after an enemy unit has shot at a friendly HERETIC ASTARTES unit within 3\" of this model, this model can shoot at that enemy unit."
+  },
+  "fabius-bile": {
+   "Enhanced Warriors": "If this model is attached to a unit at the start of the battle, add 1 to the Strength of melee weapons and to the Toughness of Bodyguard models in that unit.",
+   "Surgeon Acolyte": "Once per turn, when an attack is allocated to this unit while FABIUS BILE is in it, you can change that attack's Damage to 0.",
+   "Chirurgeon": "When FABIUS BILE is destroyed, roll one D6 at the end of the phase: on a 2+, set him back up with full wounds as close as possible to where he was destroyed and not within Engagement Range."
+  },
+  "haarken-worldclaimer": {
+   "Head Taker": "When the unit this model leads ends a Charge move, roll one D6 for each model in it within Engagement Range of an enemy unit: each 4+ inflicts 1 mortal wound on that enemy unit.",
+   "Herald of the Apocalypse (Aura)": "In your opponent's Command phase, enemy units below Starting Strength within 6\" of this model must take a Battle-shock test."
+  },
+  "huron-blackheart": {
+   "Lord of Badab (Aura)": "Add 1 to the Objective Control of models in friendly HERETIC ASTARTES INFANTRY units (excluding DAMNED and Battle-shocked units) within 6\" of this model.",
+   "Hamadrya's Knowledge (Psychic)": "Once per battle round, when an enemy unit ends a Normal, Advance or Fall Back move within 8\" of this unit and it is not within Engagement Range, it can make a Normal move of up to D3+3\""
+  },
+  "kravek-morne": {
+   "Headlong Destruction": "Attacks made by this unit that target the closest eligible enemy unit improve their Armour Penetration by 1.",
+   "Architect of Ruin": "At the start of the battle, pick one enemy unit as the hated foe: this unit's attacks against it can re-roll the Wound roll. When it is destroyed, pick a new hated foe."
+  },
+  "masters-of-the-maelstrom": {
+   "Choice Samples": "While Garreon is alive, in your Command phase you can either return 1 destroyed non-CHARACTER model to this unit, or gain 1CP if nearby friendly INFANTRY units are below Starting Strength.",
+   "Fleet Command": "After both armies have deployed, you can redeploy up to three HERETIC ASTARTES units, and can place them into Strategic Reserves regardless of how many units are already there.",
+   "Plunder": "Once per battle, after this unit makes a Normal move, pick one enemy unit within 12\" of and visible to it and roll one D6: on a 2+ that unit suffers D3+1 mortal wounds."
+  },
+  "vashtorr-the-arkifane": {
+   "Unholy Mechanisms (Aura)": "Add 2 to the Strength of weapons equipped by friendly DAEMON VEHICLE units within 6\" of this model.",
+   "Reorder Reality": "When an enemy unit within 18\" selects this model as a target, subtract 1 from the Hit roll of its attacks, and its ranged weapons have [HAZARDOUS] until the end of the phase.",
+   "Indentured Daemon Engines": "While this model is within 3\" of a friendly DAEMON VEHICLE unit, it has Lone Operative."
+  },
+  "chaos-lord": {
+   "Lord of Chaos": "Once per battle round, when this unit is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
+   "Chance for Glory": "Once per battle, at the start of the Fight phase, add 1 to the Strength, Attacks, Armour Penetration and Damage of this model's melee weapons until the end of the phase."
+  },
+  "chaos-lord-in-terminator-armour": {
+   "Lord of Chaos": "Once per battle round, when this unit is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
+   "Formidably Resilient": "Halve the Damage of attacks allocated to this model."
+  },
+  "chaos-lord-with-jump-pack": {
+   "Lord of Chaos": "Once per battle round, when this unit is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
+   "Cruel Hunter": "While this model is leading a unit, models in it can move up to 6\" instead of 3\" when they pile in or consolidate."
+  },
+  "cultist-firebrand": {
+   "Fiery Faith": "While this model is leading a unit, that unit can re-roll Leadership tests.",
+   "Cursed Flames": "In your Shooting phase, after this unit has shot, pick one enemy INFANTRY unit hit by those attacks: it must take a Battle-shock test."
+  },
+  "dark-apostle": {
+   "Dark Zealotry": "While this model is leading a unit, add 1 to the Wound roll of melee attacks made by that unit.",
+   "Demagogue": "Once per battle, at the start of any phase, pick one friendly HERETIC ASTARTES unit within 12\": it is no longer Battle-shocked.",
+   "Malign Sacrifice": "At the start of the Fight phase, you can destroy one Dark Disciple in this unit and pick one nearby enemy unit, then roll one D6: on a 2-5 it suffers 1 mortal wound, on a 6 it suffers D3 mortal wounds."
+  },
+  "dark-commune": {
+   "Faithful Flock": "While this unit contains a Cult Demagogue, models in it have a 5+ invulnerable save.",
+   "Dark Ritual": "Once per battle, in your Command phase, until the end of the turn this unit can declare a charge after Advancing, and its attacks add 1 to the Hit roll and the Wound roll.",
+   "Chaos Icon": "When the bearer's unit takes a Dark Pact Leadership test, it can re-roll that test."
+  },
+  "master-of-executions": {
+   "Warp-sighted Butcher": "While this model is leading a unit, that unit's melee attacks against units below Starting Strength can re-roll the Hit roll, and against Below Half-strength units also the Wound roll.",
+   "Trophy Taker": "Each time this model destroys an enemy CHARACTER model, you gain 1CP."
+  },
+  "master-of-possession": {
+   "Daemonkin (Psychic)": "While this model is leading a unit, add 1 to that unit's Advance and Charge rolls.",
+   "Sacrificial Dagger": "Once per phase, when this unit is selected to shoot or fight, it can suffer 1 mortal wound: until the end of the phase, its psychic attacks add 1 to the Hit roll and the Wound roll."
+  },
+  "red-corsairs-reave-captain": {
+   "Brutal Raider": "After this unit ends a Charge move, add 1 to the Strength and improve the Armour Penetration by 1 of its melee weapons until the end of the turn.",
+   "Raider's Due": "When this unit declares a charge while an enemy unit within range of an objective marker is within 12\" of it, it can re-roll the Charge roll, but must end that move within Engagement Range of those units."
+  },
+  "sorcerer": {
+   "Prescience (Psychic)": "While this model is leading a unit, subtract 1 from the Hit roll of attacks that target that unit.",
+   "Gift of Chaos (Psychic)": "After this unit has attacked, pick one enemy unit hit by its psychic attacks: it must take a Leadership test, and if it fails it suffers D3 mortal wounds."
+  },
+  "sorcerer-in-terminator-armour": {
+   "Warptime (Psychic)": "While this model is leading a unit, that unit can re-roll Advance and Charge rolls.",
+   "Death Hex (Psychic)": "In your Shooting phase, pick one enemy unit within 12\" of and visible to this model and roll one D6: on a 1 this unit suffers D3 mortal wounds; on a 2+ your attacks against that enemy unit improve their Armour Penetration by 1 until your next Movement phase.",
+   "Chaos Familiar": "Once per battle, when an attack is allocated to the bearer, change its Damage to 0."
+  },
+  "traitor-enforcer": {
+   "Brutal Example": "Once per turn, while this model is leading a unit, you can target that unit with the Fire Overwatch Stratagem for 0CP, even if another unit was already targeted with it; destroy one Bodyguard model each time you do.",
+   "Mutated Bodyguard": "While this unit contains a Traitor Ogryn, CHARACTER models in it have Feel No Pain 4+."
+  },
+  "warpsmith": {
+   "Warpsmith": "While this model is within 3\" of a friendly HERETIC ASTARTES VEHICLE unit, it has Lone Operative.",
+   "Master of Mechanisms": "In your Command phase, pick one friendly VEHICLE model within 3\": it regains up to D3 lost wounds and adds 1 to the Hit roll of its attacks until your next Command phase (each model can only be picked once per phase)",
+   "Enrage Machine Spirits": "At the end of your Movement phase, pick one enemy VEHICLE unit within 12\": it must take a Battle-shock test."
+  },
+  "heretic-astartes-daemon-prince": {
+   "Daemonic Allegiance": "When this model is added to your army, pick one: Khorne (add 2 to the Strength of its hellforged weapons), Tzeentch (add 3 to the Attacks of its infernal cannon), Nurgle (add 1 to its Toughness) or Slaanesh (add 2\" to its Move)",
+   "Dark Blessing (Aura)": "Friendly HERETIC ASTARTES INFANTRY units within 6\" of this model have the Benefit of Cover against ranged attacks.",
+   "Ascended Daemon": "When this model shoots or fights, you can re-roll one Hit roll and one Wound roll.",
+   "Lord of Chaos": "While this model is within 3\" of a friendly HERETIC ASTARTES INFANTRY unit, it has Lone Operative."
+  },
+  "heretic-astartes-daemon-prince-with-wings": {
+   "Daemonic Allegiance": "When this model is added to your army, pick one: Khorne (add 2 to the Strength of its hellforged weapons), Tzeentch (add 3 to the Attacks of its infernal cannon), Nurgle (add 1 to its Toughness) or Slaanesh (add 2\" to its Move)",
+   "Daemonic Destruction": "After this model ends a Charge move, pick one enemy unit within Engagement Range and roll one D6 for each wound this model has remaining: each 4+ inflicts 1 mortal wound (max 6)",
+   "Flying Horror": "After this model makes a Normal or Advance move, pick one enemy unit it moved over: that unit must take a Battle-shock test."
+  },
+  "lord-discordant-on-helstalker": {
+   "Corrupt Machine Spirits": "At the start of your Shooting phase, pick one enemy VEHICLE unit within 12\" of and visible to this model and roll one D6: on a 2-3 it suffers D3 mortal wounds, on a 4-5 it suffers 3 mortal wounds, on a 6 it suffers D3+3 mortal wounds.",
+   "Spirit Thief": "At the start of your Shooting phase, pick one enemy VEHICLE unit visible to this model: until the end of the phase, attacks made by friendly HERETIC ASTARTES units against it can re-roll Wound rolls of 1."
+  },
+  "cultist-mob": {
+   "For the Dark Gods": "At the end of your Command phase, if this unit is within range of an objective marker you control, it remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase."
+  },
+  "legionaries": {
+   "Veterans of the Long War": "Melee attacks made by this unit can re-roll Wound rolls of 1; if the target is within range of an objective marker, they can re-roll the Wound roll instead.",
+   "Chaos Icon": "When the bearer's unit takes a Dark Pact Leadership test, it can re-roll that test."
+  },
+  "accursed-cultists": {
+   "Howling Horde": "In your opponent's Shooting phase, if one or more models in this unit were destroyed by an enemy unit's attacks, this unit can make a surge move of up to D6\""
+  },
+  "chaos-terminator-squad": {
+   "Despoilers": "When this unit makes a Dark Pact, its attacks can re-roll the Hit roll until the end of the phase."
+  },
+  "chosen": {
+   "Chosen Marauders": "This unit can shoot and declare a charge in a turn in which it Advanced or Fell Back.",
+   "Chaos Icon": "When the bearer's unit takes a Dark Pact Leadership test, it can re-roll that test."
+  },
+  "fellgor-beastmen": {
+   "Bestial Raiders": "If this unit is in Strategic Reserves, it can be set up in the Reinforcements step of your first, second or third Movement phase regardless of mission rules, and the battle round counts as one higher for it."
+  },
+  "havocs": {
+   "Stabilisation Talons": "Ranged attacks made by this unit ignore modifiers to BS and the Hit roll."
+  },
+  "mutilators": {
+   "Crushing Charge": "This unit can re-roll Charge rolls. When it ends a Charge move, roll one D6 for each model in it within Engagement Range of an enemy unit: each 4+ inflicts D3 mortal wounds on that unit."
+  },
+  "nemesis-claw": {
+   "Visions of Suffering (Psychic)": "Attacks made by this unit add 1 to the Hit roll against units below Starting Strength, and also 1 to the Wound roll against Below Half-strength units.",
+   "Voice Eater": "Enemy units (excluding MONSTER and VEHICLE units) within Engagement Range of this unit cannot be targeted by Stratagems.",
+   "Attached Unit": "If a CHARACTER unit from your army with the Leader ability can be attached to a LEGIONARIES unit, it can be attached to this unit instead."
+  },
+  "obliterators": {
+   "Warp Rift Firepower": "Once per battle, when this unit is selected to shoot, its ranged attacks have [INDIRECT FIRE] until the end of the phase."
+  },
+  "possessed": {
+   "Unholy Bloodshed": "Once per battle, when this unit makes a Dark Pact, its weapons have [DEVASTATING WOUNDS] until the end of the phase.",
+   "Chaos Icon": "When the bearer's unit takes a Dark Pact Leadership test, it can re-roll that test."
+  },
+  "raptors": {
+   "Fearsome (Aura)": "While an enemy unit is within 6\" of this unit, subtract 1 from its Battle-shock and Leadership tests.",
+   "Terrifying Assault": "At the start of the Fight phase, each enemy unit within Engagement Range of this unit must take a Battle-shock test."
+  },
+  "red-corsairs-raiders": {
+   "Trophy Takers": "After this unit destroys its first enemy unit, while it is not Battle-shocked, add 1 to the Objective Control of its models for the rest of the battle."
+  },
+  "traitor-guardsmen-squad": {
+   "Twisted Defence Force": "While this unit is within range of an objective marker, improve its Save by 1 against ranged attacks."
+  },
+  "warp-talons": {
+   "Warp Strike": "At the end of the Fight phase, if this unit destroyed one or more enemy units this phase and is not within Engagement Range, you can remove it and place it into Strategic Reserves."
+  },
+  "chaos-bikers": {
+   "Rapid Assault": "If this unit made a Charge move this turn, add 1 to the Strength of its melee attacks.",
+   "Chaos Icon": "When the bearer's unit takes a Dark Pact Leadership test, it can re-roll that test."
+  },
+  "chaos-spawn": {
+   "Mind-breaking Mutations (Aura)": "Subtract 1 from the Objective Control of models in enemy units (excluding VEHICLES) within 3\" of this unit."
+  },
+  "chaos-land-raider": {
+   "Assault Ramp": "When a unit disembarks from this model after it made a Normal move, that unit can make an assault disembark move."
+  },
+  "chaos-predator-annihilator": {
+   "Annihilator": "When a ranged attack made by this model is allocated to a MONSTER or VEHICLE model, you can re-roll the Damage roll."
+  },
+  "chaos-predator-destructor": {
+   "Destructor": "Ranged attacks made by this model that target INFANTRY units improve their Armour Penetration by 1."
+  },
+  "chaos-vindicator": {
+   "Siege Shield": "This model's demolisher cannon can target enemy units within Engagement Range of it, provided no other friendly units are within Engagement Range of that enemy unit, and it ignores the Hit penalty for shooting while within Engagement Range."
+  },
+  "defiler": {
+   "Scuttling Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain, and can move within Engagement Range but cannot end there; it automatically passes desperate escape tests.",
+   "Daemonforge": "When this model makes a Dark Pact, its attacks can re-roll Wound rolls of 1 until the end of the phase."
+  },
+  "forgefiend": {
+   "Daemonic Ordnance": "When this model is selected to shoot, its ranged weapons have [DEVASTATING WOUNDS] and [HAZARDOUS] until the end of the phase."
+  },
+  "helbrute": {
+   "Dark Ascension (Aura)": "While this model is within 6\" of a friendly HERETIC ASTARTES unit making a Dark Pact, that unit's weapons gain both Dark Pact abilities instead of one.",
+   "Devoted to Destruction": "If this model is equipped with two melee weapons in addition to its close combat weapon, add 2 to the Attacks of those two weapons."
+  },
+  "heldrake": {
+   "Airborne Predator": "Add 1 to the Hit roll of this model's attacks that target FLY units."
+  },
+  "khorne-lord-of-skulls": {
+   "Plough Through the Enemy": "After this model has fought, if it destroyed one or more enemy units this phase, each enemy unit within 6\" must take a Battle-shock test."
+  },
+  "maulerfiend": {
+   "Siege Crawler": "This model ignores modifiers to its Move characteristic and to its Advance and Charge rolls."
+  },
+  "venomcrawler": {
+   "Soul Eater": "At the end of the Fight phase, if this model's attacks destroyed an enemy unit this phase, add 1 to the Attacks of its weapons for the rest of the battle."
+  },
+  "chaos-rhino": {
+   "Self Repair": "At the start of your Command phase, this model regains 1 lost wound."
+  },
+  "noctilith-crown": {
+   "Malevolent Locus (Aura)": "Improve the Leadership of friendly HERETIC ASTARTES units within 9\" of this model by 1.",
+   "Malign Cover": "Ranged attacks allocated to models that are not fully visible to the attacker because of this model give the target the Benefit of Cover.",
+   "Fortification": "While an enemy unit is only within Engagement Range of FORTIFICATION units, it can still be targeted by ranged attacks, but those subtract 1 from the Hit roll (not [PISTOL] attacks). If it Falls Back while only within Engagement Range of FORTIFICATION units and is not Battle-shocked, it does not need to make desperate escape tests unless it moves over enemy models."
+  }
+ }
+}

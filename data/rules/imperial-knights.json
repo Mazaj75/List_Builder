@@ -1,0 +1,229 @@
+{
+ "modifiers": [
+  {
+   "rule": "Blessed Plate",
+   "enhancement": "blessed-plate-dominus-foebreakers-imperial-knights",
+   "target": "self",
+   "models": {
+    "T": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Sanctuary",
+   "enhancement": "sanctuary-freeblade-company-imperial-knights",
+   "target": "self",
+   "set": {
+    "InvSv": "5+"
+   },
+   "auto": true
+  },
+  {
+   "rule": "Bringer of Justice",
+   "enhancement": "bringer-of-justice-freeblade-company-imperial-knights",
+   "target": "self",
+   "melee": {
+    "A": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Hunter's Eye",
+   "enhancement": "hunters-eye-freeblade-company-imperial-knights",
+   "target": "self",
+   "rangedKeywords": [
+    "ignores cover"
+   ],
+   "auto": true
+  }
+ ],
+ "army": {
+  "Code Chivalric": "At the end of the Read Mission Objectives step, pick or roll (D6) one Deed and one Quality as your Oath. The first time you complete the Deed your army becomes Honoured and gains 2CP (3CP if any part was rolled), ignoring the usual 1CP per battle round limit. Deeds: destroy a chosen enemy CHARACTER by the end of a turn; control more objective markers than your opponent at the end of their turn; at the end of a battle round, have destroyed more enemy units that round than the battle round number. Qualities, for models with this ability while Honoured: re-roll one Hit roll and one Wound roll each time it is selected to shoot or fight; add 2\" to Move and 1 to Advance and Charge rolls; add 2 to Objective Control and 1 to Leadership.",
+  "Bondsman": "In your Command phase, each model with this ability can pick one friendly ARMIGER model within 12\" that is not already affected by a Bondsman ability; that model gains the listed effect until the start of your next Command phase.",
+  "Super-heavy Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain 4\" or less in height, and within Engagement Range but cannot end there. If it crosses taller terrain, roll one D6 afterwards: on a 1 it becomes Battle-shocked.",
+  "Freeblades": "If every model in your army is IMPERIAL, you can include one TITANIC IMPERIAL KNIGHTS model or up to three ARMIGER models even without your Army Faction keyword; they cannot be your Warlord or be given Enhancements."
+ },
+ "abilities": {
+  "Bearer of the Iron Chalice": "IMPERIAL KNIGHTS model only. At the end of your Movement phase, one visible IMPERIAL KNIGHTS model within 12\" regains up to D3 lost wounds (up to 3 while Honoured).",
+  "Bearer of the Evanescent Ion": "IMPERIAL KNIGHTS model only. At the end of your Movement phase, one visible IMPERIAL KNIGHTS model within 12\" has Stealth until the start of your next Movement phase.",
+  "Bearer of the Judicant's Helm": "IMPERIAL KNIGHTS model only. At the start of your Shooting phase, ranged weapons of one visible IMPERIAL KNIGHTS model within 12\" have [IGNORES COVER] until the end of the phase.",
+  "Bearer of the Lancer's Sigil": "IMPERIAL KNIGHTS model only. At the start of your Charge phase, one visible IMPERIAL KNIGHTS model within 12\" can re-roll Charge rolls until the end of the phase.",
+  "Acquisitor-at-Arms": "IMPERIAL KNIGHTS model only. While the bearer is on your defensive line and no enemy units are, models affected by its Bondsman ability add the bearer's Objective Control to their own.",
+  "Purgation's Hand": "IMPERIAL KNIGHTS model only. While on your defensive line, the bearer re-rolls melee Hit rolls of 1 and Wound rolls of 1.",
+  "Augury Halo": "IMPERIAL KNIGHTS model only. While on your defensive line, the bearer's ranged weapons have [IGNORES COVER].",
+  "Vengeful Tread": "IMPERIAL KNIGHTS model only. Once per turn, you can target the bearer with Crushing Impact for 0CP.",
+  "Herald of Triumph": "IMPERIAL KNIGHTS model only. After the bearer ends a Charge move, you can expend this: each enemy unit within Engagement Range takes a Battle-shock test, subtracting 1.",
+  "Wyrmslayer Divination": "IMPERIAL KNIGHTS model only. When the bearer is selected to shoot, you can expend this: it re-rolls Hit rolls against FLY units until the end of the phase.",
+  "Pennant of Silvered Fury": "IMPERIAL KNIGHTS model only. When the bearer is selected to fight, you can expend this: its melee weapons have [SUSTAINED HITS 2] until the end of the phase.",
+  "Crushing Condemnation": "IMPERIAL KNIGHTS model only. After the bearer's melee attacks destroy an enemy unit, you can expend this: pick a visible enemy unit within 12\" not in Engagement Range and roll six D6; each 4+ inflicts 1 mortal wound.",
+  "Mentor's Pride": "IMPERIAL KNIGHTS model only. While two or more ARMIGER models are affected by the bearer's Bondsman ability, each of them re-rolls Hit rolls of 1.",
+  "Fables of Nightmare": "IMPERIAL KNIGHTS model only. While two or more ARMIGER models are affected by the bearer's Bondsman ability, their melee weapons have [PRECISION].",
+  "Tales of Heroism": "IMPERIAL KNIGHTS model only. While two or more ARMIGER models are affected by the bearer's Bondsman ability, their melee attacks can ignore any or all modifiers to the Hit and Wound rolls.",
+  "Martial Tuition": "IMPERIAL KNIGHTS model only. While two or more ARMIGER models are affected by the bearer's Bondsman ability, once per turn you can target one of them with Counter-offensive for 0CP.",
+  "Bringer of Justice": "IMPERIAL KNIGHTS model only. Add 2 to the Attacks of the bearer's melee weapons and 1 to their Hit roll.",
+  "Hunter's Eye": "IMPERIAL KNIGHTS model only. The bearer's ranged weapons have [IGNORES COVER].",
+  "Mysterious Guardian": "IMPERIAL KNIGHTS model only. Once per battle, at the end of your opponent's turn, if the bearer is not within Engagement Range, place it into Strategic Reserves; it has Deep Strike and must arrive in your next Movement phase.",
+  "Sanctuary": "IMPERIAL KNIGHTS model only. The bearer has a 5+ invulnerable save.",
+  "Blessed Plate": "IMPERIAL KNIGHTS DOMINUS model only. Add 1 to the bearer's Toughness.",
+  "Archeotech Autoloaders": "IMPERIAL KNIGHTS DOMINUS model only. You can re-roll rolls to determine the bearer's weapons' Attacks.",
+  "Magos Questoris": "TECH-PRIEST model only. When the bearer repairs an IMPERIAL KNIGHTS model (Sacristan Pledge), it regains 2 additional lost wounds.",
+  "Knight of the Opus Machina (Aura)": "IMPERIAL KNIGHTS model only. While a friendly ADEPTUS MECHANICUS unit is within 6\", improve the WS and Armour Penetration of the bearer's melee attacks by 1.",
+  "Gyro-optimised Actuators (Upgrade)": "ARMIGER unit only. This unit has MOBILE.",
+  "Ancestral Overbleed (Upgrade)": "ARMIGER unit only. Targeting this unit with Fire Overwatch or Heroic Intervention costs 1CP less."
+ },
+ "detachments": {
+  "imperial-knights.valourstrike-lance": {
+   "Bold Gallantry": "Each time an IMPERIAL KNIGHTS unit Advances, ranged weapons of its models have [ASSAULT] until the end of the turn."
+  },
+  "imperial-knights.gate-warden-lance": {
+   "Dauntless Defenders": "At the start of the first battle round, pick two objective markers: the line between them is your defensive line, and units whose base or hull crosses it are on that line. Units on your defensive line can ignore any or all Hit roll modifiers against visible enemies, and their weapons have [SUSTAINED HITS 1]."
+  },
+  "imperial-knights.questoris-companions": {
+   "Heroes of Legend": "At the start of your turn, if your Oath is fulfilled, determine an additional Oath without repeating a Deed or Quality (when all are used, none is determined). Fulfilled Qualities keep applying, and each additional Deed grants 1CP instead. Some Enhancements are expended when used and are restored each time you fulfil an Oath.",
+   "Valour's Reward": "Some Enhancements in this detachment are expended when used; each time you fulfil an Oath, all of your expended Enhancements are restored."
+  },
+  "imperial-knights.spearhead-at-arms": {
+   "Knightly Teachings": "The first time a Bondsman ability is used each turn, you can pick up to three ARMIGER models within 12\" (15\" while Honoured) instead of one. ARMIGER models gain BATTLELINE."
+  },
+  "imperial-knights.freeblade-company": {
+   "Knights of Legend": "IMPERIAL KNIGHTS models have Feel No Pain 6+, and at the start of your Command phase each one regains 1 lost wound."
+  },
+  "imperial-knights.dominus-foebreakers": {
+   "Rain of Devastation": "Friendly IMPERIAL KNIGHTS DOMINUS units add 1 to the Hit roll against units within terrain areas."
+  },
+  "imperial-knights.questor-forgepact": {
+   "Cogbound Alliance": "IMPERIAL KNIGHTS models have an aura: friendly ADEPTUS MECHANICUS units within 6\" improve the BS of their ranged attacks by 1 and those weapons have [HEAVY]. In your Command phase, each friendly TECH-PRIEST model can repair one IMPERIAL KNIGHTS model within 3\" for up to D3 lost wounds. You can include TECH-PRIEST DOMINUS, TECH-PRIEST MANIPULUS, MARSHAL, RANGERS and VANGUARD units up to 500 points."
+  },
+  "imperial-knights.throne-bonded-outriders": {
+   "Driven from Their Lairs": "While a friendly ARMIGER unit is affected by a Bondsman ability, its ranged attacks have [IGNORES COVER]."
+  }
+ },
+ "stratagems": {
+  "run-them-through-valourstrike-lance-imperial-knights": "Fight phase. Target one IMPERIAL KNIGHTS unit that has not fought: its melee weapons have [LANCE] until the end of the phase.",
+  "thunderstomp-valourstrike-lance-imperial-knights": "Fight phase. Target one IMPERIAL KNIGHTS model that has not fought: its armoured feet have 8 Attacks (titanic feet 12) and improve Armour Penetration by 1.",
+  "vow-of-retribution-valourstrike-lance-imperial-knights": "Your Shooting phase. Target one IMPERIAL KNIGHTS unit that has not shot: its ranged weapons have [LETHAL HITS].",
+  "tactical-foil-valourstrike-lance-imperial-knights": "Your opponent's Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move. One IMPERIAL KNIGHTS model within 8\" of it can make a Normal move of up to D6\".",
+  "rotate-ion-shields-valourstrike-lance-imperial-knights": "Your opponent's Shooting phase, after an enemy unit selects an IMPERIAL KNIGHTS unit as a target. Its models have a 4+ invulnerable save until the end of the phase.",
+  "drive-them-out-gate-warden-lance-imperial-knights": "Your Shooting or Fight phase. Target one IMPERIAL KNIGHTS unit that has not shot or fought: attacks against enemies on your defensive line score a Critical Hit on an unmodified 5+.",
+  "lancebreaker-gate-warden-lance-imperial-knights": "Fight phase, after an enemy unit selects an IMPERIAL KNIGHTS unit on your defensive line as a target. Subtract 1 from the Wound roll of attacks whose Strength exceeds its Toughness.",
+  "steadfast-superiority-gate-warden-lance-imperial-knights": "Fight phase. Target one IMPERIAL KNIGHTS unit on your defensive line, within Engagement Range, that has not fought: it re-rolls Hit rolls.",
+  "marshal-the-defence-gate-warden-lance-imperial-knights": "Your Movement phase. Target up to two IMPERIAL KNIGHTS units that have not moved: add 3\" to their Move.",
+  "titanic-bombardment-gate-warden-lance-imperial-knights": "Your Shooting phase. Target one TITANIC IMPERIAL KNIGHTS unit on your defensive line that Remained Stationary and has not shot: its ranged weapons have [SUSTAINED HITS 2].",
+  "fortress-of-intimidation-gate-warden-lance-imperial-knights": "Start of your opponent's Charge phase. Target one TITANIC IMPERIAL KNIGHTS unit on your defensive line: enemy units that declare a charge against it take a Battle-shock test, subtracting 1.",
+  "courageous-stand-questoris-companions-imperial-knights": "Your opponent's Shooting or Fight phase, after an enemy unit selects a TITANIC IMPERIAL KNIGHTS unit as a target. Its models have Feel No Pain 6+ until the end of the phase.",
+  "titanic-duel-questoris-companions-imperial-knights": "Your Shooting or Fight phase. Target one TITANIC IMPERIAL KNIGHTS model that has not shot or fought: add 1 to the Hit and Wound rolls of its attacks against MONSTER, TITANIC or WALKER units.",
+  "moment-of-glory-questoris-companions-imperial-knights": "Fight phase, just before a TITANIC IMPERIAL KNIGHTS unit Consolidates. It can move an extra 3\" if it ends within Engagement Range of an enemy unit.",
+  "heros-tread-questoris-companions-imperial-knights": "End of your Command phase. Target one TITANIC IMPERIAL KNIGHTS model within range of an objective marker you control: your Level of Control there counts as 5 until your opponent's is greater at the end of a phase.",
+  "unstoppable-warrior-questoris-companions-imperial-knights": "2CP. Your Movement phase, just after a TITANIC IMPERIAL KNIGHTS unit Falls Back. It can still shoot and declare a charge this turn.",
+  "driven-by-the-past-questoris-companions-imperial-knights": "Your Charge phase. Target one TITANIC IMPERIAL KNIGHTS unit: it can declare a charge in a turn in which it Advanced.",
+  "virtue-of-courage-spearhead-at-arms-imperial-knights": "Start of the Fight phase. Target one ARMIGER or TITANIC model and the ARMIGER models affected by its Bondsman ability: pick one enemy unit; ARMIGER attacks against it add 1 to the Hit roll this phase.",
+  "exemplars-wisdom-spearhead-at-arms-imperial-knights": "Your Shooting phase, after a TITANIC IMPERIAL KNIGHTS model has shot. Pick one enemy unit it hit: attacks by ARMIGER models affected by its Bondsman ability improve Armour Penetration by 1 against it this phase.",
+  "mantle-of-the-mentor-spearhead-at-arms-imperial-knights": "Start of your Shooting phase. Target one ARMIGER or TITANIC model and its Bondsman ARMIGER models: those ARMIGERS can shoot this phase even if they Fell Back.",
+  "thin-their-ranks-spearhead-at-arms-imperial-knights": "Start of your Shooting phase. Target one ARMIGER or TITANIC model and its Bondsman ARMIGER models: those ARMIGERS' ranged weapons have [RAPID FIRE 1] this phase.",
+  "let-duty-be-your-shield-spearhead-at-arms-imperial-knights": "Your opponent's Shooting phase, after an enemy unit selects an ARMIGER unit as a target. Worsen the Armour Penetration of attacks against it by 1 until the end of the phase.",
+  "squires-of-the-hunt-spearhead-at-arms-imperial-knights": "End of your opponent's Fight phase. Target one ARMIGER or TITANIC model and its Bondsman ARMIGER models: each of those ARMIGERS within 9\" of a battlefield edge and not in Engagement Range is placed into Strategic Reserves.",
+  "noble-sacrifice-freeblade-company-imperial-knights": "Any phase, just after an IMPERIAL KNIGHTS unit is destroyed. Its Deadly Demise inflicts mortal wounds on a 4+ (add 1 to the roll for ARMIGERS) instead of only a 6.",
+  "strength-from-exile-freeblade-company-imperial-knights": "Your Shooting or Fight phase. Target one IMPERIAL KNIGHTS unit that has not shot or fought: if no other friendly units are within 9\", it re-rolls Hit and Wound rolls of 1.",
+  "full-tilt-freeblade-company-imperial-knights": "Your Movement phase. Target one IMPERIAL KNIGHTS unit: if it Advances, do not roll; add 6\" to its Move instead (9\" for ARMIGER units).",
+  "point-blank-barrage-freeblade-company-imperial-knights": "Your Shooting phase. Target one IMPERIAL KNIGHTS unit that has not shot: its [BLAST] weapons can target enemy units within Engagement Range (if no other friendly units are) without the Hit penalty; each unmodified Hit roll of 1 against them inflicts 1 mortal wound on your unit afterwards.",
+  "survivor-of-strife-freeblade-company-imperial-knights": "Your opponent's Shooting phase, after an enemy unit selects an IMPERIAL KNIGHTS unit as a target. Subtract 1 from the Wound roll of attacks whose Strength exceeds its Toughness.",
+  "flanking-manoeuvres-freeblade-company-imperial-knights": "End of your opponent's Fight phase. Target one ARMIGER unit within 9\" of a battlefield edge and not in Engagement Range: place it into Strategic Reserves.",
+  "ground-shaking-strides-dominus-foebreakers-imperial-knights": "Your Movement phase, when an IMPERIAL KNIGHTS DOMINUS unit is selected to move. Add 2\" to its Move.",
+  "foebreaker-firestorm-dominus-foebreakers-imperial-knights": "Your Shooting phase, when an IMPERIAL KNIGHTS DOMINUS unit within Engagement Range is selected to shoot. Its ranged weapons lose [BLAST] and add 1 to their Attacks.",
+  "fire-shocked-dominus-foebreakers-imperial-knights": "Your Shooting phase, after an IMPERIAL KNIGHTS DOMINUS unit has shot. One enemy unit it hit takes a Battle-shock test, subtracting 1.",
+  "omnissiahs-grace-questor-forgepact-imperial-knights": "Any phase, when an IMPERIAL KNIGHTS unit suffers a mortal wound. It has Feel No Pain 5+ against mortal wounds until the end of the phase.",
+  "vengeance-of-the-machine-cult-questor-forgepact-imperial-knights": "Any phase, when a TITANIC IMPERIAL KNIGHTS unit is destroyed by an enemy unit. That enemy unit is marked for the rest of the battle: friendly ADEPTUS MECHANICUS attacks against it can re-roll Wound rolls.",
+  "in-the-shadow-of-giants-questor-forgepact-imperial-knights": "Your Movement phase, when an ADEPTUS MECHANICUS unit is selected to Advance or Fall Back. It can still start an action this turn.",
+  "neural-lash-throne-bonded-outriders-imperial-knights": "Your Command phase. Target one TITANIC IMPERIAL KNIGHTS unit: one Battle-shocked friendly ARMIGER unit within 12\" is no longer Battle-shocked.",
+  "helm-conditioning-throne-bonded-outriders-imperial-knights": "Your Command phase, when an IMPERIAL KNIGHTS unit uses a Bondsman ability. The ARMIGER it picks can be within 18\" instead.",
+  "honoured-to-serve-throne-bonded-outriders-imperial-knights": "Your Shooting phase, after an ARMIGER unit has shot. It can still start an action this turn.",
+  "full-tilt-valourstrike-lance-imperial-knights": "2CP. Your Movement phase. Target one IMPERIAL KNIGHTS unit that has not moved: add 2\" to its models' Move and 2 to its Advance rolls until the end of the phase."
+ },
+ "units": {
+  "canis-rex": {
+   "Using Sir Hekhtur": "When this model is destroyed, Sir Hekhtur is set up as if disembarking from a destroyed Transport (Emergency Disembarkation). Only Core Stratagems can target him, and the unit is not destroyed until he is too.",
+   "Legendary Freeblade": "Once per turn, when you target this model with a Stratagem, reduce the cost of that use by 1CP.",
+   "Chainbreaker": "Once per battle, at the start of any phase, one Battle-shocked friendly IMPERIUM unit within 12\" is no longer Battle-shocked."
+  },
+  "knight-destrier": {
+   "Ram Jets": "When this model is selected to make a Normal or Advance move, add D3\" to its Move until the end of the phase.",
+   "Thundercharge": "If this model is equipped with both a thundershock spear and a bellatus reaper chainsword, add 2 to the Attacks of its melee weapons.",
+   "Saturation Fire": "This model's ranged attacks against units within range of an objective marker have [IGNORES COVER]."
+  },
+  "knight-castellan": {
+   "Ion Aegis (Aura)": "Friendly ARMIGER models within 6\" have the Benefit of Cover against ranged attacks.",
+   "Titan Hunter": "Each time this model's ranged attack is allocated to a MONSTER or VEHICLE, you can re-roll the Damage roll."
+  },
+  "knight-crusader": {
+   "Crusader's Duty": "While affected by this Bondsman ability, add 1 to the Hit roll of the model's ranged attacks.",
+   "Punishing Salvoes": "In a turn in which this model Remained Stationary, its ranged weapons have [SUSTAINED HITS 1]."
+  },
+  "knight-defender": {
+   "Defender's Duty": "While affected by this Bondsman ability, subtract 1 from the Damage of attacks allocated to the model.",
+   "Selfless Protector": "When an IMPERIAL KNIGHTS model is not fully visible to an attacker because of this model, it has the Benefit of Cover and a 4+ invulnerable save against that ranged attack."
+  },
+  "knight-errant": {
+   "Errant's Duty": "While affected by this Bondsman ability, the model can re-roll Advance rolls and its ranged weapons have [ASSAULT].",
+   "Aggressive Assault": "Add 1 to the Hit roll of this model's ranged attacks against the closest eligible target."
+  },
+  "knight-gallant": {
+   "Gallant's Duty": "While affected by this Bondsman ability, the model can re-roll Charge rolls and melee Hit rolls.",
+   "Martial Pride": "When this model Consolidates, it can move an extra 3\" if it ends within Engagement Range of an enemy unit."
+  },
+  "knight-paladin": {
+   "Paladin's Duty": "While affected by this Bondsman ability, the model's weapons have [LETHAL HITS] and its melee weapons have [LANCE].",
+   "Seasoned Noble": "Improve the Armour Penetration of this model's ranged attacks against the closest eligible target by 1."
+  },
+  "knight-preceptor": {
+   "Mentor (Bondsman)": "While affected by this Bondsman ability, the model can re-roll Wound rolls against this Knight's quarry.",
+   "Exemplar of the Code": "At the start of the battle, pick one enemy unit as quarry: this model can re-roll Wound rolls against it. When the quarry is destroyed, pick a new one."
+  },
+  "knight-valiant": {
+   "Ion Aegis (Aura)": "Friendly ARMIGER models within 6\" have the Benefit of Cover against ranged attacks.",
+   "Thundershock": "When this model shoots its thundercoil harpoon, roll one D6 for the target and each other enemy unit within 6\" of it: on a 4+ that unit suffers D3 mortal wounds after the attack is resolved."
+  },
+  "knight-warden": {
+   "Warden's Duty": "While affected by this Bondsman ability, the model's weapons have [SUSTAINED HITS 1] and its ranged weapons have [IGNORES COVER].",
+   "Thin Their Ranks": "This model's ranged attacks against units (excluding MONSTERS and VEHICLES) have [DEVASTATING WOUNDS]."
+  },
+  "cerastus-knight-acheron": {
+   "Acheron's Duty": "At the start of the Fight phase, each enemy unit within Engagement Range of a model affected by this Bondsman ability takes a Battle-shock test, subtracting 1.",
+   "Searing Flames": "After this model shoots, one enemy unit hit by its flame cannon loses the Benefit of Cover until the end of the phase."
+  },
+  "cerastus-knight-atrapos": {
+   "Atrapos' Duty (Bondsman)": "While affected by this Bondsman ability, the model can re-roll Hit and Wound rolls against TITANIC or TOWERING units.",
+   "Macro-extinction Protocols": "Add 1 to the Hit roll of this model's attacks against MONSTER or VEHICLE units; against TITANIC or TOWERING units also add 1 to the Wound roll."
+  },
+  "cerastus-knight-castigator": {
+   "Castigator's Duty": "While affected by this Bondsman ability, the model's ranged weapons have [SUSTAINED HITS 1] and improve Armour Penetration by 1.",
+   "Storm of Bolts": "After this model shoots, one hit enemy unit (excluding MONSTERS and VEHICLES) is suppressed until the start of your next turn: subtract 1 from its Hit rolls."
+  },
+  "cerastus-knight-lancer": {
+   "Lancer's Duty": "While affected by this Bondsman ability, the model can declare a charge in a turn in which it Advanced.",
+   "Shock Charge": "You can target this model with Crushing Impact for 0CP, even if it was already used on another unit this phase."
+  },
+  "questoris-knight-magaera": {
+   "Magaera's Duty": "While affected by this Bondsman ability, add 1 to the Strength and Armour Penetration of the model's ranged attacks against the closest eligible target.",
+   "Repair Auto-simulacra": "At the end of your Command phase, this model regains up to D3 lost wounds."
+  },
+  "questoris-knight-styrix": {
+   "Styrix's Duty": "While affected by this Bondsman ability, after the model shoots or fights, one enemy unit it hit takes a Battle-shock test, subtracting 1.",
+   "Grav-pinned": "After this model shoots, one INFANTRY unit hit by its graviton crusher is pinned until the end of your opponent's next turn: subtract 2\" from its Move and 2 from its Charge rolls."
+  },
+  "acastus-knight-asterius": {
+   "Sunderer of Fortresses": "Add 1 to the Strength and Damage of this model's attacks against VEHICLE units, or 2 against FORTIFICATIONS."
+  },
+  "acastus-knight-porphyrion": {
+   "Bastion of Firepower": "In a turn in which this model Remained Stationary, its ranged weapons have [LETHAL HITS]."
+  },
+  "armiger-helverin": {
+   "Suppression Protocols": "After this model shoots, one hit enemy unit (excluding MONSTERS and VEHICLES) is suppressed until your next turn: subtract 1 from its Hit rolls."
+  },
+  "armiger-warglaive": {
+   "Impetuous Glory": "In a turn in which this model made a Charge move, add 1 to the Attacks of its chain-cleaver strike and 2 to its sweep."
+  },
+  "armiger-moirax": {
+   "Protection Protocols": "You can target this model with Heroic Intervention even if it was already used on another unit this phase (that use costs 1CP more)."
+  }
+ }
+}

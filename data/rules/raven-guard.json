@@ -1,0 +1,81 @@
+{
+ "modifiers": [
+  {
+   "rule": "Trifold Path of Shadow",
+   "from": [
+    "kayvaan-shrike"
+   ],
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Shadow Tactics",
+   "detachment": "shadowmark-talon",
+   "keywords": [
+    "ADEPTUS ASTARTES"
+   ],
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Blackwing Shroud",
+   "enhancement": "blackwing-shroud-shadowmark-talon-raven-guard",
+   "addRule": [
+    "Infiltrators"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Umbral Raptor",
+   "enhancement": "umbral-raptor-shadowmark-talon-raven-guard",
+   "target": "self",
+   "addRule": [
+    "Fights First"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Umbral Raptor",
+   "enhancement": "umbral-raptor-shadowmark-talon-raven-guard",
+   "target": "self",
+   "addRule": [
+    "Lone Operative"
+   ],
+   "auto": true
+  }
+ ],
+ "army": {},
+ "abilities": {
+  "Blackwing Shroud": "ADEPTUS ASTARTES INFANTRY model only. The bearer's unit has the Infiltrators ability.",
+  "Umbral Raptor": "ADEPTUS ASTARTES INFANTRY model only. The bearer has the Fights First and Lone Operative abilities.",
+  "Hunter's Instincts": "ADEPTUS ASTARTES model only. In your first Movement phase, the bearer's unit can make an ingress move.",
+  "Coronal Susurrant": "PHOBOS model only. Enemy units (excluding MONSTER and VEHICLE units) within Engagement Range of the bearer's unit cannot be targeted by your opponent's Stratagems."
+ },
+ "detachments": {
+  "raven-guard.shadowmark-talon": {
+   "Shadow Tactics": "Friendly ADEPTUS ASTARTES units have Stealth. Subtract 3\" from the detection range of friendly PHOBOS and SCOUT SQUAD units. Friendly AETHON SHAAN units gain Unparalleled Tactician: once per battle round, the Into Darkness Stratagem costs 1CP less for your army."
+  }
+ },
+ "stratagems": {
+  "into-darkness-shadowmark-talon-raven-guard": "End of your opponent's Fight phase. Target one friendly ADEPTUS ASTARTES INFANTRY unit not within Engagement Range: place it into Strategic Reserves.",
+  "raptorial-vigilance-shadowmark-talon-raven-guard": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a friendly ADEPTUS ASTARTES INFANTRY unit not within Engagement Range. Your unit can make a Normal move of up to D6\" (up to 6\" if it is a PHOBOS or SCOUT SQUAD unit)",
+  "murderous-fusillade-shadowmark-talon-raven-guard": "Your Shooting phase, when a friendly ADEPTUS ASTARTES INFANTRY unit that made an ingress move this turn is selected to shoot. Until the end of the phase, improve the BS and Armour Penetration of its ranged attacks by 1.",
+  "suppressed-weapons-shadowmark-talon-raven-guard": "Your Shooting phase, after a friendly ADEPTUS ASTARTES INFANTRY unit has shot. Those attacks do not stop it from being hidden.",
+  "feint-and-thrust-shadowmark-talon-raven-guard": "Your Command phase. Target one friendly ADEPTUS ASTARTES INFANTRY unit: the tactical doctrine is active for it, in addition to any other combat doctrine, until the start of your next Command phase.",
+  "lay-low-the-tyrants-shadowmark-talon-raven-guard": "Fight phase, when a friendly ADEPTUS ASTARTES INFANTRY unit is selected to fight. Until the end of the phase, its melee attacks have [PRECISION]."
+ },
+ "units": {
+  "aethon-shaan": {
+   "Master of Shadows": "In your Command phase, pick one friendly ADEPTUS ASTARTES INFANTRY unit: it can re-roll Charge rolls until the start of your next Command phase.",
+   "Blackwing Mantle": "Once per phase, this unit can be targeted with the Heroic Intervention Stratagem even if another unit was already targeted with it this phase; that use costs 1CP less and does not count towards other units' uses."
+  },
+  "kayvaan-shrike": {
+   "Trifold Path of Shadow": "This unit has Stealth, and subtract 3\" from its detection range.",
+   "Echo of the Ravenspire": "At the end of your opponent's Fight phase, if this unit is not within Engagement Range, you can place it into Strategic Reserves."
+  }
+ }
+}

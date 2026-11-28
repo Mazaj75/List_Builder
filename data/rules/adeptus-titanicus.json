@@ -1,0 +1,28 @@
+{
+ "army": {},
+ "abilities": {},
+ "detachments": {},
+ "stratagems": {},
+ "units": {
+  "reaver-titan": {
+   "Striding Colossus": "Stratagems that target this model cost three times their listed CP.",
+   "God-machine": "This model can shoot and declare a charge in a turn in which it Fell Back.",
+   "Super Heavy Walker Imperial Knights": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain 4\" or less in height, and within Engagement Range but cannot end there; if it crosses taller terrain, roll one D6 afterwards and on a 1 it becomes Battle-shocked."
+  },
+  "warhound-titan": {
+   "Striding Colossus": "Stratagems that target this model cost twice their listed CP.",
+   "Flank Speed": "When this model Advances, do not roll; add 8\" to its Move until the end of the phase instead.",
+   "Super Heavy Walker Imperial Knights": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain 4\" or less in height, and within Engagement Range but cannot end there; if it crosses taller terrain, roll one D6 afterwards and on a 1 it becomes Battle-shocked."
+  },
+  "warlord-titan": {
+   "Striding Colossus": "Stratagems that target this model cost four times their listed CP.",
+   "Wrath of the Omnissiah": "After this model shoots, one enemy unit it hit must take a Battle-shock test.",
+   "Super Heavy Walker Imperial Knights": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain 4\" or less in height, and within Engagement Range but cannot end there; if it crosses taller terrain, roll one D6 afterwards and on a 1 it becomes Battle-shocked."
+  },
+  "warbringer-nemesis-titan": {
+   "Striding Colossus": "Stratagems that target this model cost three times their listed CP.",
+   "Titanic Fire Support": "After this model shoots, pick one enemy unit it hit: until the end of the phase, friendly IMPERIUM attacks that score a Critical Wound against it improve their Armour Penetration by 1.",
+   "Super Heavy Walker Imperial Knights": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain 4\" or less in height, and within Engagement Range but cannot end there; if it crosses taller terrain, roll one D6 afterwards and on a 1 it becomes Battle-shocked."
+  }
+ }
+}

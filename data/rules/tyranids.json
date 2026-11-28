@@ -1,0 +1,499 @@
+{
+ "modifiers": [
+  {
+   "rule": "Unnatural Resilience",
+   "from": [
+    "norn-emissary"
+   ],
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 4+ (mortal wounds)"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Alpha Warrior",
+   "from": [
+    "winged-tyranid-prime"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Alpha Invader",
+   "from": [
+    "hyperadapted-raveners"
+   ],
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Vicious Insight",
+   "from": [
+    "broodlord"
+   ],
+   "when": "leading",
+   "rangedKeywords": [
+    "devastating wounds"
+   ],
+   "meleeKeywords": [
+    "devastating wounds"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Node Lash (Psychic)",
+   "from": [
+    "neurotyrant"
+   ],
+   "when": "leading",
+   "ranged": {
+    "BS": 1
+   },
+   "melee": {
+    "WS": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Alpha Warrior",
+   "from": [
+    "tyranid-prime-with-lash-whip"
+   ],
+   "rangedKeywords": [
+    "sustained hits 1"
+   ],
+   "meleeKeywords": [
+    "sustained hits 1"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Mindhunger",
+   "detachment": "ambush-predators",
+   "anyKeywords": [
+    [
+     "DEATHLEAPER"
+    ],
+    [
+     "LICTOR"
+    ],
+    [
+     "NEUROLICTOR"
+    ]
+   ],
+   "addRule": [
+    "Deep Strike"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Ominous Presence",
+   "enhancement": "ominous-presence-crusher-stampede-tyranids",
+   "target": "self",
+   "models": {
+    "OC": 3
+   },
+   "auto": true
+  },
+  {
+   "rule": "Relentless Hunger",
+   "enhancement": "relentless-hunger-unending-swarm-tyranids",
+   "models": {
+    "M": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Chameleonic",
+   "enhancement": "chameleonic-vanguard-onslaught-tyranids",
+   "addRule": [
+    "Stealth"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Power of the Hive Mind",
+   "enhancement": "power-of-the-hive-mind-synaptic-nexus-tyranids",
+   "target": "self",
+   "ranged": {
+    "S": 1
+   },
+   "melee": {
+    "S": 1
+   },
+   "weaponKw": "psychic",
+   "auto": true
+  },
+  {
+   "rule": "Power of the Hive Mind",
+   "enhancement": "power-of-the-hive-mind-synaptic-nexus-tyranids",
+   "target": "self",
+   "ranged": {
+    "AP": 1
+   },
+   "melee": {
+    "AP": 1
+   },
+   "weaponKw": "psychic",
+   "auto": true
+  },
+  {
+   "rule": "Ocular Adaptation",
+   "enhancement": "ocular-adaptation-warrior-bioform-onslaught-tyranids",
+   "melee": {
+    "WS": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Destabilising Predation (Upgrade)",
+   "enhancement": "destabilising-predation-upgrade-talons-of-the-norn-queen-tyranids",
+   "rangedKeywords": [
+    "anti-character 2+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Synaptoprescience (Upgrade)",
+   "enhancement": "synaptoprescience-upgrade-talons-of-the-norn-queen-tyranids",
+   "set": {
+    "InvSv": "4+"
+   },
+   "auto": true
+  }
+ ],
+ "army": {
+  "Synapse": "TYRANIDS units within 6\" of a friendly SYNAPSE model are within Synapse Range of your army. While in range, they take Battle-shock tests on 3D6 instead of 2D6, and their melee attacks add 1 to their Strength.",
+  "Shadow in the Warp": "Once per battle, in either player's Command phase, you can make every enemy unit take a Battle-shock test; enemy units within 6\" of a friendly SYNAPSE unit subtract 1 from that test."
+ },
+ "abilities": {
+  "Alien Cunning": "TYRANIDS model only. After both armies have deployed, redeploy up to three TYRANIDS units, placing them into Strategic Reserves if you wish regardless of limits.",
+  "Perfectly Adapted": "TYRANIDS model only. Once per turn, you can re-roll one Hit roll, Wound roll, Damage roll, Advance roll, Charge roll or saving throw made for the bearer.",
+  "Synaptic Linchpin": "TYRANIDS model only. Friendly TYRANIDS units within 9\" of the bearer are within Synapse Range of your army.",
+  "Adaptive Biology": "TYRANIDS model only. The bearer has Feel No Pain 5+; at the start of any turn in which it has lost wounds, it has Feel No Pain 4+ instead for the rest of the battle.",
+  "Ominous Presence": "TYRANIDS MONSTER model only. Add 3 to the bearer's Objective Control.",
+  "Enraged Reserves": "TYRANIDS MONSTER model only. If the bearer is destroyed by a melee attack before it has fought this phase, roll one D6: on a 3+ it is not removed until it has fought.",
+  "Null Nodules": "TYRANIDS MONSTER model only. Once per battle, when a psychic attack targets the bearer, it can have Feel No Pain 5+ against psychic attacks until the end of the phase.",
+  "Monstrous Nemesis": "TYRANIDS MONSTER model only. The bearer's melee attacks against MONSTER or VEHICLE units add 1 to the Wound roll.",
+  "Relentless Hunger": "TYRANIDS model only. Add 2\" to the Move of models in the bearer's unit.",
+  "Naturalised Camouflage": "TYRANIDS model only. At the start of the first battle round, pick up to three friendly ENDLESS MULTITUDE units within 9\": until the end of that round, they have the Benefit of Cover against ranged attacks.",
+  "Piercing Talons": "TYRANIDS model only. When a model in the bearer's unit scores a Critical Wound, improve that attack's Armour Penetration by 1.",
+  "Adrenalised Onslaught": "TYRANIDS model only. When the bearer's unit piles in or consolidates, its models can move an extra 3\".",
+  "Regenerating Monstrosity": "TYRANIDS model only (excluding MONSTERS). The bearer's unit can be Regenerated up to twice per phase instead of once.",
+  "Instinctive Defence": "TYRANIDS model only. While the bearer is within 6\" of a friendly HARVESTER unit, targeting its unit with Heroic Intervention costs 1CP less, and its models have Fights First.",
+  "Biophagic Flow (Aura)": "TYRANIDS model only. Aura: while a friendly HARVESTER model is within 12\" of the bearer, Feed the Swarm can Regenerate a TYRANIDS unit within 9\" of that HARVESTER instead of 6\".",
+  "Parasitic Biomorphology": "TYRANIDS model only. Add 1 to the Strength of melee weapons in the bearer's unit; the first time that unit destroys an enemy unit in the Fight phase while within 6\" of a friendly HARVESTER, add 1 to the Attacks of its melee weapons for the rest of the battle.",
+  "Hunting Grounds": "TYRANIDS model only. While the bearer is on the battlefield, each time your opponent sets up a unit from Reserves, roll one D6: on a 2+ that unit must take a Battle-shock test.",
+  "Chameleonic": "VANGUARD INVADER model only. The bearer's unit has Stealth.",
+  "Stalker": "VANGUARD INVADER model only. At the start of the battle, pick one enemy unit: the bearer's attacks against it add 1 to the Hit roll and the Wound roll.",
+  "Neuronode": "TYRANIDS model only. After both armies have deployed, redeploy up to three VANGUARD INVADER units, placing them into Strategic Reserves if you wish regardless of limits.",
+  "Power of the Hive Mind": "TYRANIDS PSYKER model only. Add 1 to the Strength and Armour Penetration of the bearer's psychic weapons.",
+  "Psychostatic Disruption": "TYRANIDS SYNAPSE model only. Enemy units arriving from Reserves cannot be set up within 12\" of the bearer. Once per battle, in the first or second battle round, when an enemy unit is declared to arrive from Strategic Reserves, roll one D6: on a 4+ it cannot arrive this turn.",
+  "Synaptic Control": "TYRANIDS SYNAPSE model only. Subtract 1 from the Damage of attacks allocated to the bearer.",
+  "The Dirgeheart of Kharis (Aura)": "TYRANIDS SYNAPSE model only. Aura: worsen the Leadership of enemy units within 9\" of the bearer by 1.",
+  "Synaptic Strategy": "TYRANIDS model only. Once per battle, the bearer's unit can be targeted with Rapid Ingress for 0CP, even if another unit was already targeted with it this phase.",
+  "Tremor Senses": "TYRANIDS model only. After both armies have deployed, redeploy up to three friendly TYRANIDS units, placing them into Strategic Reserves if you wish regardless of limits.",
+  "Vanguard Intellect": "TYRANIDS model with Deep Strike only. The bearer's unit can arrive using Deep Strike in the first, second or third battle round regardless of mission rules.",
+  "Trygon Prime": "TRYGON model only. The bearer gains the SYNAPSE keyword, and add 1 to the Strength and improve the WS of its melee weapons by 1.",
+  "Encircling Horrors (Upgrade)": "NEUROLICTOR, LICTOR or VON RYAN'S LEAPERS unit only. In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit, it can make a Normal move of up to D3+3\".",
+  "Cryptophotaic Camouflage (Upgrade)": "VON RYAN'S LEAPERS unit only. Subtract 3\" from this unit's detection range.",
+  "Destabilising Predation (Upgrade)": "NORN EMISSARY unit only. This unit's ranged attacks have [ANTI-CHARACTER 2+].",
+  "Synaptoprescience (Upgrade)": "NORN ASSIMILATOR unit only. This unit has a 4+ invulnerable save.",
+  "Elevated Might": "WINGED TYRANID PRIME or TYRANID PRIME WITH LASH WHIP model only. The bearer's melee attacks can re-roll the Wound roll and improve their Armour Penetration by 1.",
+  "Ocular Adaptation": "WINGED TYRANID PRIME or TYRANID PRIME WITH LASH WHIP model only. Melee attacks made by the bearer's unit add 1 to the Hit roll."
+ },
+ "detachments": {
+  "tyranids.invasion-fleet": {
+   "Hyper-adaptations": "At the start of the first battle round, pick one adaptation for the battle. Swarming Instincts: [SUSTAINED HITS 1] against INFANTRY or SWARM units. Hyper-aggression: [LETHAL HITS] against MONSTER or VEHICLE units. Hive Predators: [PRECISION] on Critical Hits against CHARACTER units."
+  },
+  "tyranids.crusher-stampede": {
+   "Enraged Behemoths": "Attacks made by TYRANIDS MONSTER models add 1 to the Hit roll while their unit is below Starting Strength, and also 1 to the Wound roll while it is Below Half-strength. A TYRANIDS MONSTER unit at full strength (and not Battle-shocked) adds 2 to its Objective Control."
+  },
+  "tyranids.unending-swarm": {
+   "Insurmountable Odds": "In your opponent's Shooting phase, after an enemy unit has shot, if those attacks destroyed a model in a friendly ENDLESS MULTITUDE unit, that unit can make a surge move of up to D6\"."
+  },
+  "tyranids.assimilation-swarm": {
+   "Feed the Swarm": "In your Command phase, each HARVESTER unit can Regenerate one friendly TYRANIDS unit within 6\" (once per phase per unit): either one model regains up to D3+1 lost wounds, or one destroyed non-CHARACTER INFANTRY model returns with full wounds (up to 3 models for ENDLESS MULTITUDE units)."
+  },
+  "tyranids.vanguard-onslaught": {
+   "Questing Tendrils": "TYRANIDS units can declare a charge in a turn in which they Fell Back, and VANGUARD INVADER units can declare a charge in a turn in which they Advanced. DEATHLEAPER loses its Hunter Organism rule and can be your Warlord.",
+   "Vanguard Prime": "DEATHLEAPER loses its Hunter Organism rule and can be chosen as your Warlord."
+  },
+  "tyranids.synaptic-nexus": {
+   "Synaptic Imperatives": "At the start of each battle round, pick one Synaptic Imperative for that round (each only once per battle). Synaptic Augmentation: units within Synapse Range have a 5+ invulnerable save. Surging Vitality: units within Synapse Range add 1 to Advance and Charge rolls. Goaded to Slaughter: melee attacks by units within Synapse Range add 1 to the Hit roll."
+  },
+  "tyranids.subterranean-assault": {
+   "Surprise Assault": "TYRANIDS models can re-roll Hit rolls of 1. When a BURROWER unit arrives from Reserves, place a 40mm Tunnel Marker within 1\" of it and more than 3\" horizontally from enemy units; units arriving from Reserves can be set up within 9\" of a Tunnel Marker and more than 6\" from enemy units. A Tunnel Marker is removed when an enemy non-AIRCRAFT model ends a move within 3\" of it. MAWLOC and TRYGON units gain BURROWER, and up to 2 TRYGON models gain CHARACTER."
+  },
+  "tyranids.ambush-predators": {
+   "Mindhunger": "Friendly DEATHLEAPER, LICTOR and NEUROLICTOR units gain Deep Strike. Attacks made by friendly LICTOR and NEUROLICTOR units that target a CHARACTER unit can re-roll Hit rolls of 1."
+  },
+  "tyranids.talons-of-the-norn-queen": {
+   "Higher Imperatives": "Friendly NORN EMISSARY and NORN ASSIMILATOR units gain Protean Purpose: once per battle per unit, in your Command phase, that unit can make a new Singular Purpose selection, replacing the previous one."
+  },
+  "tyranids.warrior-bioform-onslaught": {
+   "Leader-beasts": "Friendly TYRANID WARRIORS WITH RANGED BIO-WEAPONS and TYRANID WARRIORS WITH MELEE BIO-WEAPONS units gain the TYRANID WARRIORS and BATTLELINE keywords. TYRANID WARRIORS, TYRANID PRIME WITH LASH WHIP and WINGED TYRANID PRIME models have a 5+ invulnerable save."
+  }
+ },
+ "stratagems": {
+  "rapid-regeneration-invasion-fleet-tyranids": "Your opponent's Shooting or Fight phase, after an enemy unit selects targets. Target one TYRANIDS unit that was selected: its models have Feel No Pain 6+ until the end of the phase (5+ if within Synapse Range).",
+  "adrenal-surge-invasion-fleet-tyranids": "2CP. Fight phase. Target up to two TYRANIDS units within Synapse Range that are eligible to fight, or one other eligible TYRANIDS unit: until the end of the phase, they score a Critical Hit on an unmodified Hit roll of 5+.",
+  "death-frenzy-invasion-fleet-tyranids": "Fight phase, after an enemy unit selects targets. Target one TYRANIDS unit that was selected: each time a model in it that has not fought is destroyed, roll one D6: on a 4+ it is not removed until it has fought.",
+  "overrun-invasion-fleet-tyranids": "Fight phase, just before a TYRANIDS unit consolidates. It can consolidate 3\" further if it ends within Engagement Range; if it is within Synapse Range and would not end within Engagement Range, it can make a 6\" Normal move instead.",
+  "predatory-imperative-invasion-fleet-tyranids": "Your Command phase. Target up to two TYRANIDS units within Synapse Range, or one other TYRANIDS unit: pick a Hyper-adaptation (not the one chosen at the start of the battle); it is active for them until your next Command phase.",
+  "endless-swarm-invasion-fleet-tyranids": "Your Command phase. Target up to two ENDLESS MULTITUDE units within Synapse Range, or one other ENDLESS MULTITUDE unit: return up to D3+3 destroyed models to each.",
+  "corrosive-viscera-crusher-stampede-tyranids": "Your opponent's Shooting or Fight phase, just after a TYRANIDS MONSTER model with Deadly Demise and without FLY is destroyed. Its Deadly Demise mortal wounds are inflicted automatically instead of on a D6 roll.",
+  "rampaging-monstrosities-crusher-stampede-tyranids": "Fight phase. Target one TYRANIDS MONSTER unit that has not fought: its attacks can re-roll the Hit roll until the end of the phase.",
+  "savage-roar-crusher-stampede-tyranids": "Fight phase, after an enemy unit selects a TYRANIDS MONSTER unit as a target. That enemy unit must take a Battle-shock test; until the end of the phase, its attacks against your unit subtract 1 from the Hit roll, and also 1 from the Wound roll if it failed.",
+  "untrammelled-ferocity-crusher-stampede-tyranids": "Your Movement phase. Target one TYRANIDS MONSTER unit that has not moved: its models can move through models (excluding TITANIC) and terrain up to 4\" tall, and can move within Engagement Range but not end there; crossing taller terrain, roll one D6 and on a 1 it becomes Battle-shocked.",
+  "swarm-guided-salvoes-crusher-stampede-tyranids": "Your Shooting phase. Target one TYRANIDS MONSTER unit that has not shot: its ranged weapons have [IGNORES COVER] and its attacks ignore modifiers to BS and the Hit roll.",
+  "massive-impact-crusher-stampede-tyranids": "Your Charge phase, just after a TYRANIDS MONSTER model ends a Charge move. Pick one enemy unit within Engagement Range and roll six D6: each 4+ inflicts 1 mortal wound on it.",
+  "synaptic-goading-unending-swarm-tyranids": "Any phase, just before an ENDLESS MULTITUDE unit within Synapse Range makes a surge move. You can re-roll the surge distance, and it ends the move as close as possible to the closest objective marker instead of the closest enemy unit.",
+  "unending-waves-unending-swarm-tyranids": "2CP. Any phase, just after an ENDLESS MULTITUDE unit is destroyed. Add an identical unit at Starting Strength to Strategic Reserves (destroyed attached CHARACTERS do not return). Once per battle.",
+  "teeming-masses-unending-swarm-tyranids": "Your opponent's Shooting or Fight phase, after an enemy unit selects an ENDLESS MULTITUDE unit as a target. Subtract 1 from the Hit roll of attacks against it until the end of the phase.",
+  "swarming-masses-unending-swarm-tyranids": "Your Shooting or Fight phase. Target one ENDLESS MULTITUDE unit that has not shot or fought: its weapons have [SUSTAINED HITS 1]; if it has 15 or more models, it also scores a Critical Hit on an unmodified 5+.",
+  "bounding-advance-unending-swarm-tyranids": "Your Movement phase. Target one ENDLESS MULTITUDE unit: instead of an Advance roll, add 6\" to its Move until the end of the phase.",
+  "preservation-imperative-unending-swarm-tyranids": "Your opponent's Shooting phase, after an enemy unit selects an ENDLESS MULTITUDE unit as a target. Until the end of the phase, it counts as having fewer than five models for [BLAST].",
+  "broodguard-impulse-assimilation-swarm-tyranids": "Any phase, just after a HARVESTER unit is destroyed. Until the end of the battle, attacks by friendly TYRANIDS models against the enemy unit that destroyed it add 1 to the Wound roll.",
+  "reclaim-biomass-assimilation-swarm-tyranids": "Any phase, when a TYRANIDS unit is destroyed, before its last model is removed. Target one HARVESTER unit within 6\" of it: Regenerate one friendly TYRANIDS unit within 6\" of that HARVESTER.",
+  "tyrannoformed-assimilation-swarm-tyranids": "Your Command phase. Target one HARVESTER unit within range of an objective marker you control: it remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+  "ablative-carapace-assimilation-swarm-tyranids": "2CP. Your opponent's Shooting or Fight phase, after an enemy unit selects a HARVESTER unit as a target. Its models have Feel No Pain 5+ until the end of the phase (4+ if it is within range of an objective marker you control).",
+  "secure-biomass-assimilation-swarm-tyranids": "Fight phase. Target one TYRANIDS unit that has not fought: its melee weapons have [LETHAL HITS] until the end of the phase; if it is a HARVESTER unit, it also scores a Critical Hit on an unmodified 5+.",
+  "rapacious-hunger-assimilation-swarm-tyranids": "Your Fight phase, just after a TYRANIDS unit destroys an enemy unit. It Regenerates immediately; if it is a HARVESTER and a model would regain D3 wounds, it regains 3 instead.",
+  "surprise-assault-vanguard-onslaught-tyranids": "Your Shooting or Fight phase, after a VANGUARD INVADER unit selects targets. One enemy unit it targeted must take a Battle-shock test; its attacks against that unit add 1 to the Hit roll, and also 1 to the Wound roll if the test was failed.",
+  "assassin-beasts-vanguard-onslaught-tyranids": "Fight phase. Target one VANGUARD INVADER INFANTRY unit that has not fought: its melee weapons have [PRECISION] until the end of the phase.",
+  "seeded-broods-vanguard-onslaught-tyranids": "Your Movement phase. Target one TYRANIDS unit, or up to two VANGUARD INVADER units, in Reserves: when setting them up this phase, treat the battle round number as one higher.",
+  "hypersensory-scillia-vanguard-onslaught-tyranids": "2CP. Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move. Target up to two VANGUARD INVADER units, or one other TYRANIDS INFANTRY unit, within 8\" of it and not within Engagement Range: each can make a 6\" Normal move.",
+  "unseen-lurkers-vanguard-onslaught-tyranids": "Your opponent's Shooting phase, after an enemy unit selects a VANGUARD INVADER unit as a target. Until the end of the phase, it can only be targeted by ranged attacks from within 18\" (6\" if it has Lone Operative); the attacker can pick new targets.",
+  "invisible-hunter-vanguard-onslaught-tyranids": "End of your opponent's Fight phase. Target up to two VANGUARD INVADER units, or one TYRANIDS INFANTRY unit, more than 3\" from all enemy units: place them into Strategic Reserves.",
+  "the-smothering-shadow-synaptic-nexus-tyranids": "Any phase, just after an enemy unit fails a Battle-shock test. Target one SYNAPSE unit within 12\" of it: roll six D6; each 3+ inflicts 1 mortal wound on that enemy unit.",
+  "synaptic-channelling-synaptic-nexus-tyranids": "Your Command phase. Target one SYNAPSE unit: until the end of the turn, friendly TYRANIDS units within 9\" of it are within Synapse Range of your army.",
+  "irresistible-will-synaptic-nexus-tyranids": "Your Shooting or Fight phase. Target one SYNAPSE unit that has not shot or fought, and one enemy unit within 24\" of and visible to it: until the end of the phase, attacks by friendly TYRANIDS units within 6\" of your SYNAPSE unit against that enemy can re-roll Hit rolls of 1 and Wound rolls of 1.",
+  "reinforced-hive-node-synaptic-nexus-tyranids": "Your opponent's Shooting or Fight phase, after an enemy unit selects a SYNAPSE unit as a target. Until that enemy unit has attacked, worsen the Armour Penetration of its attacks by 1.",
+  "imperative-dominance-synaptic-nexus-tyranids": "Your Command phase. Target one TYRANIDS unit within Synapse Range: pick any Synaptic Imperative (even one already used); until your next Command phase, it replaces the army's active imperative for that unit.",
+  "override-instincts-synaptic-nexus-tyranids": "Your Movement phase. Target one TYRANIDS unit within Synapse Range that Fell Back this phase: it can still shoot and declare a charge this turn.",
+  "adaptive-optimisation-subterranean-assault-tyranids": "Your Command phase. Target one MAWLOC or TRYGON unit: it has the SYNAPSE keyword until the start of your next Command phase.",
+  "replenishing-swarms-subterranean-assault-tyranids": "Your Movement phase. Target one TYRANIDS unit wholly within 9\" of one of your Tunnel Markers: one model regains up to D3+1 lost wounds, or up to D3+1 destroyed models with a Wounds characteristic of 1 return with full wounds.",
+  "enfilading-emergence-subterranean-assault-tyranids": "End of your Movement phase. Target one TYRANIDS unit set up as Reinforcements this turn: its weapons have [SUSTAINED HITS 1] and [IGNORES COVER] until the end of your next Fight phase.",
+  "tunnel-network-subterranean-assault-tyranids": "End of your Movement phase. Target one TYRANIDS unit wholly within 9\" of one of your Tunnel Markers and not within Engagement Range: remove it and set it up wholly within 9\" of another of your Tunnel Markers, more than 6\" horizontally from all enemy units.",
+  "swarming-assault-subterranean-assault-tyranids": "Your Charge phase. Target one TYRANIDS MONSTER unit set up as Reinforcements this turn: friendly TYRANIDS units within 6\" of it can re-roll Charge rolls until the end of the phase.",
+  "retreat-below-subterranean-assault-tyranids": "End of your opponent's Fight phase. Target one TYRANIDS unit, or up to two BURROWER units, not within Engagement Range: place them into Strategic Reserves.",
+  "counterpredation-ambush-predators-tyranids": "Fight phase, when a DEATHLEAPER, LICTOR, NEUROLICTOR or VON RYAN'S LEAPERS unit is selected to fight. Its attacks against hidden units add 1 to their Strength and improve their Armour Penetration by 1.",
+  "hypersensory-adaptations-ambush-predators-tyranids": "Start of your Shooting phase. Target one DEATHLEAPER, LICTOR, NEUROLICTOR or VON RYAN'S LEAPERS unit: pick one enemy unit within 12\" of and visible to it; add 6\" to that unit's detection range.",
+  "scanner-gheist-ambush-predators-tyranids": "End of your opponent's Fight phase. Target one DEATHLEAPER, LICTOR or NEUROLICTOR unit not within Engagement Range: place it into Strategic Reserves.",
+  "catalytic-biofortification-talons-of-the-norn-queen-tyranids": "Any phase, when a NORN ASSIMILATOR unit suffers a mortal wound. It has Feel No Pain 4+ against mortal wounds until the end of the phase.",
+  "lesser-prey-talons-of-the-norn-queen-tyranids": "Fight phase, when a NORN ASSIMILATOR or NORN EMISSARY unit is selected to fight. Add 2 to the Strength of its melee attacks until the end of the phase.",
+  "tanglestrike-rounds-talons-of-the-norn-queen-tyranids": "Your Shooting phase, after a NORN ASSIMILATOR unit has shot. Pick one enemy unit hit: it is tethered until the start of your next Command phase, subtracting 2\" from its Move.",
+  "alien-physiology-warrior-bioform-onslaught-tyranids": "Your opponent's Shooting or Fight phase, when an enemy unit selects a TYRANID WARRIORS unit as a target. Subtract 1 from the Wound roll of attacks against it whose Strength is greater than its Toughness.",
+  "synaptic-micronodes-warrior-bioform-onslaught-tyranids": "End of your Movement phase. Target one TYRANID WARRIORS unit: pick one objective marker it controls; it becomes secured for you.",
+  "parasitic-payload-warrior-bioform-onslaught-tyranids": "Your Shooting phase, when a TYRANID WARRIORS unit is selected to shoot. Its ranged attacks have [IGNORES COVER] until the end of the phase."
+ },
+ "units": {
+  "deathleaper": {
+   "Feeder Tendrils": "Each time this model destroys an enemy CHARACTER model, you gain 1CP.",
+   "Fear of the Unseen": "Worsen the Leadership of enemy units within 6\" of this model by 1; in your opponent's Battle-shock step, each such unit below its Starting Strength must take a Battle-shock test.",
+   "Hunter Organism": "This model cannot be your Warlord."
+  },
+  "old-one-eye": {
+   "Alpha Leader": "While this model is leading a unit, that unit's attacks can re-roll the Hit roll.",
+   "Unstoppable Monster": "At the start of each player's Command phase, this model regains up to D3 lost wounds."
+  },
+  "the-red-terror": {
+   "Swallow Whole": "Its gaping maw attacks against INFANTRY, MOUNTED or BEASTS units score a Critical Wound on any successful unmodified Wound roll; each model destroyed by it lets this model regain up to D3+2 lost wounds.",
+   "Subterranean Hunter": "At the end of the Fight phase, if this unit is not within Engagement Range, you can place it into Strategic Reserves."
+  },
+  "the-swarmlord": {
+   "Hive Commander": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
+   "Malign Presence": "If this model is your Warlord, enemy Stratagems that target units within 12\" of it cost 1CP more.",
+   "Domination of the Hive Mind": "Friendly TYRANIDS units within 9\" of this model are within Synapse Range of your army."
+  },
+  "broodlord": {
+   "Vicious Insight": "While this model is leading a unit, that unit's weapons have [DEVASTATING WOUNDS].",
+   "Hypnotic Gaze": "At the start of the Fight phase, pick one enemy unit within Engagement Range of this unit: its attacks subtract 1 from the Hit roll until the end of the phase.",
+   "Hypnotic Gaze (Psychic)": "At the start of the Fight phase, pick one enemy unit within Engagement Range of this unit: its attacks subtract 1 from the Hit roll until the end of the phase."
+  },
+  "hyperadapted-raveners": {
+   "Alpha Invader": "Weapons in this unit have [SUSTAINED HITS 1].",
+   "Hypersensory Array": "Once per battle round, this unit can be targeted with Rapid Ingress or Heroic Intervention even if another unit was already targeted with it this phase; that use costs 1CP less."
+  },
+  "parasite-of-mortrex": {
+   "Parasitic Infection": "When its barbed ovipositor destroys an INFANTRY model, after the attacks you can add a RIPPER SWARMS unit of D3 models within 3\", set up within Engagement Range of only that enemy unit.",
+   "It Itches!": "At the start of the Fight phase, pick one enemy unit within Engagement Range of this unit: it must take a Battle-shock test."
+  },
+  "tyranid-prime-with-lash-whip": {
+   "Alpha Warrior": "While this model is leading a unit, that unit's weapons have [SUSTAINED HITS 1].",
+   "Aggressive Leader-beast": "In your opponent's Shooting phase, after an enemy unit has shot, if a model in this unit was destroyed, this unit can make a surge move of up to D6\"."
+  },
+  "winged-tyranid-prime": {
+   "Alpha Warrior": "While this model is leading a unit, that unit's weapons have [SUSTAINED HITS 1].",
+   "Death Blow": "If this model is destroyed by a melee attack before it has fought this phase, roll one D6: on a 4+ it is not removed until it has fought."
+  },
+  "hive-tyrant": {
+   "Will of the Hive Mind": "Once per battle round, when a friendly TYRANIDS unit within 12\" of this model is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
+   "Onslaught": "Ranged weapons of friendly TYRANIDS units within 6\" of this model have [ASSAULT] and [LETHAL HITS].",
+   "Onslaught (Aura, Psychic)": "Ranged weapons of friendly TYRANIDS units within 6\" of this model have [ASSAULT] and [LETHAL HITS]."
+  },
+  "neurotyrant": {
+   "Node Lash": "While this model is leading a unit, that unit's attacks add 1 to the Hit roll, and also 1 to the Wound roll against Battle-shocked targets.",
+   "Psychic Terror": "If this model is on the battlefield when Shadow in the Warp is used, enemy units subtract 1 from the resulting Battle-shock tests.",
+   "Neuroloids": "In your Command phase, pick up to two friendly TYRANIDS units within 18\": until your next Command phase, they are within Synapse Range of your army.",
+   "Node Lash (Psychic)": "While this model is leading a unit, that unit's attacks add 1 to the Hit roll, and also 1 to the Wound roll against Battle-shocked targets.",
+   "Psychic Terror (Psychic)": "If this model is on the battlefield when Shadow in the Warp is used, enemy units subtract 1 from the resulting Battle-shock tests."
+  },
+  "tervigon": {
+   "Spawn Termagants": "In your Command phase, return up to D3+3 destroyed models to one TERMAGANTS unit within 6\" (each unit can only be picked once per phase).",
+   "Brood Progenitor": "Ranged weapons of friendly TERMAGANTS units within 6\" of this model have [LETHAL HITS].",
+   "Brood Progenitor (Aura, Psychic)": "Ranged weapons of friendly TERMAGANTS units within 6\" of this model have [LETHAL HITS]."
+  },
+  "winged-hive-tyrant": {
+   "Will of the Hive Mind": "Once per battle round, when a friendly TYRANIDS unit within 12\" of this model is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
+   "Paroxysm": "At the start of the Fight phase, pick one enemy unit within 12\" of and visible to this model and roll one D6: on a 1 this model suffers D3 mortal wounds; on a 2+ subtract 1 from the Attacks of that unit's weapons until the end of the phase.",
+   "Paroxysm (Psychic)": "At the start of the Fight phase, pick one enemy unit within 12\" of and visible to this model and roll one D6: on a 1 this model suffers D3 mortal wounds; on a 2+ subtract 1 from the Attacks of that unit's weapons until the end of the phase."
+  },
+  "gargoyles": {
+   "Winged Swarm": "After this unit has shot, if it is not within Engagement Range, it can make a Normal move of up to 6\", but cannot declare a charge that turn."
+  },
+  "hormagaunts": {
+   "Bounding Leap": "This unit can declare a charge in a turn in which it Advanced."
+  },
+  "termagants": {
+   "Skulking Horrors": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and it is not within Engagement Range, it can make a Normal move of up to D6\"."
+  },
+  "tyrannocyte": {
+   "Aerial Seeding": "This model starts in Reserves without counting towards Reserves limits and can arrive in your first, second or third Movement phase; units embarked in it disembark more than 8\" from enemy models, and no units can embark in it after it is set up."
+  },
+  "mucolid-spores": {
+   "Bio-minefield": "Enemy units cannot start or end an Advance move within 6\" of this unit.",
+   "Floating Death": "When a unit ends a move near this unit, each model in it within 3\" of an enemy unit is destroyed and that enemy unit suffers D3 mortal wounds (D6 on a roll of 6)."
+  },
+  "spore-mines": {
+   "Bio-minefield": "Enemy units cannot start or end an Advance move within 6\" of this unit.",
+   "Floating Death": "When a unit ends a move near this unit, each model in it within 3\" of an enemy unit is destroyed and that enemy unit suffers 1 mortal wound (D3 on a roll of 6)."
+  },
+  "barbgaunts": {
+   "Disruption Bombardment": "After this unit has shot, pick one enemy INFANTRY unit hit: it is disrupted until the end of your opponent's next turn, subtracting from its Move, Advance and Charge rolls."
+  },
+  "biovores": {
+   "Seed Spore Mines": "Once per turn, instead of shooting, this unit can add a new SPORE MINES unit within 48\" and more than 8\" horizontally from all enemy units."
+  },
+  "genestealers": {
+   "Vanguard Predator": "This unit's attacks can re-roll Hit rolls of 1, and Wound rolls of 1 against targets within range of an objective marker."
+  },
+  "hive-guard": {
+   "Defensive Stance": "When this unit uses Fire Overwatch, it hits on an unmodified 5+ (4+ if it is within range of an objective marker you control)."
+  },
+  "lictor": {
+   "Feeder Tendrils": "Each time this model destroys an enemy CHARACTER model, you gain 1CP.",
+   "Pheromone Trail": "Once per battle round, this model can be targeted with Rapid Ingress for 0CP."
+  },
+  "neurogaunts": {
+   "Neurocytes": "While this unit is within Synapse Range of a friendly TYRANIDS unit (excluding NEUROGAUNTS), it has the SYNAPSE keyword."
+  },
+  "neurolictor": {
+   "Feeder Tendrils": "Each time this model destroys an enemy CHARACTER model, you gain 1CP.",
+   "Neural Disruption": "In your Command phase, pick one enemy unit within 12\" of this model: it must take a Battle-shock test.",
+   "Psychological Saboteur": "Aura: Battle-shocked enemy units within 12\" subtract 1 from the Hit roll of their attacks, and friendly TYRANIDS attacks against them add 1 to the Wound roll."
+  },
+  "pyrovores": {
+   "Burning Spray": "After this unit has shot, pick one enemy unit hit: it cannot have the Benefit of Cover until the end of the phase."
+  },
+  "raveners": {
+   "Death From Below": "At the end of your opponent's turn, if this unit is not within Engagement Range, you can place it into Strategic Reserves."
+  },
+  "tyranid-warriors-with-melee-bio-weapons": {
+   "Adaptive Instincts": "Once per turn, in the Fight phase, pick one for this unit: add 1 to the Strength of its melee attacks, or add 1 to its Toughness."
+  },
+  "tyranid-warriors-with-ranged-bio-weapons": {
+   "Adaptable Predators": "This unit can shoot and declare a charge in a turn in which it Fell Back."
+  },
+  "tyrant-guard": {
+   "Guardian Organism": "A CHARACTER leading this unit has Feel No Pain 5+."
+  },
+  "venomthropes": {
+   "Foul Spores": "Aura: friendly TYRANIDS units within 6\" of this unit have Stealth."
+  },
+  "von-ryans-leapers": {
+   "Pouncing Leap": "This unit can be targeted with Heroic Intervention even if another unit was already targeted with it this phase; that use costs 1CP less."
+  },
+  "zoanthropes": {
+   "Spirit Leech": "Aura: when an enemy unit within 6\" fails a Battle-shock test, it suffers D3 mortal wounds; if this unit contains a NEUROTHROPE, one model in it can regain up to D3 lost wounds.",
+   "Warp Field": "Aura: friendly TYRANIDS units within 6\" of this unit have a 6+ invulnerable save.",
+   "Spirit Leech (Aura, Psychic)": "Aura: when an enemy unit within 6\" fails a Battle-shock test, it suffers D3 mortal wounds; if this unit contains a NEUROTHROPE, one model in it can regain up to D3 lost wounds.",
+   "Warp Field (Aura, Psychic)": "Aura: friendly TYRANIDS units within 6\" of this unit have a 6+ invulnerable save."
+  },
+  "carnifexes": {
+   "Blistering Assault": "In your opponent's Shooting phase, after an enemy unit has shot, if a model in this unit lost a wound, this unit can make a surge move of up to D6+2\"."
+  },
+  "exocrine": {
+   "Symbiotic Targeting": "After this model has shot, pick one enemy unit hit: until the end of the phase, friendly TYRANIDS attacks against it can re-roll Hit rolls of 1."
+  },
+  "harpy": {
+   "Spore Mine Cysts": "At the end of your opponent's Fight phase, either inflict mortal wounds on one enemy unit within 24\" of and visible to this model, or add D3 SPORE MINES within 6\" of it."
+  },
+  "haruspex": {
+   "Grisly Spectacle": "After this model has fought, if it destroyed one or more enemy units, each enemy unit within 6\" must take a Battle-shock test."
+  },
+  "hive-crone": {
+   "Airborne Predator": "This model's ranged attacks that target FLY units add 1 to the Hit roll."
+  },
+  "maleceptor": {
+   "Encephalic Diffusion": "Psychic aura: enemy units within 6\" subtract 1 from the Hit roll of their attacks, and Below Half-strength units also subtract 1 from the Wound roll.",
+   "Encephalic Diffusion (Aura, Psychic)": "Psychic aura: enemy units within 6\" subtract 1 from the Hit roll of their attacks, and Below Half-strength units also subtract 1 from the Wound roll."
+  },
+  "mawloc": {
+   "Terror From The Deep": "When this model is set up using Deep Strike, roll one D6 for each enemy unit within 12\": on a 2-4 it suffers D3 mortal wounds; on a 5+ it suffers 3 mortal wounds and must take a Battle-shock test."
+  },
+  "norn-assimilator": {
+   "Singular Purpose": "At the start of the first battle round, pick one enemy unit (this model can re-roll Hit and Wound rolls against it) or one objective marker (while within range of it, this model has Feel No Pain 5+ and OC 15).",
+   "Harpoon Barbs": "Once per turn, when an enemy unit within Engagement Range of this model is selected to Fall Back, roll one D6: on a 2+ it suffers D6 mortal wounds.",
+   "Harpooned": "When this model declares a charge after hitting an enemy MONSTER or VEHICLE unit within 12\" with this weapon, add 2 to the Charge roll, but it must end that move within Engagement Range of that unit."
+  },
+  "norn-emissary": {
+   "Singular Purpose": "At the start of the first battle round, pick one enemy unit (this model can re-roll Hit and Wound rolls against it) or one objective marker (while within range of it, this model has Feel No Pain 5+ and OC 15).",
+   "Unnatural Resilience": "This model has Feel No Pain 4+ against mortal wounds."
+  },
+  "psychophage": {
+   "Bio-stimulus": "After this model has shot, pick one enemy unit hit: until the end of the turn, friendly TYRANIDS melee attacks against it improve their Armour Penetration by 1 (once per unit per turn).",
+   "Feeding Frenzy": "Melee attacks against units below Starting Strength add 1 to the Hit roll, and also 1 to the Wound roll against Below Half-strength units."
+  },
+  "screamer-killer": {
+   "Death Scream": "After this model has shot, pick one enemy unit hit: it must take a Battle-shock test, subtracting 1 from the result."
+  },
+  "sporocyst": {
+   "Seed Mucolids": "Once per turn, instead of shooting, add one MUCOLID SPORES unit of 1 model within 18\" and more than 8\" from all enemy units.",
+   "Hive Defences": "Once per turn, this model can be targeted with Fire Overwatch for 0CP, even if another unit was already targeted with it."
+  },
+  "toxicrene": {
+   "Grasping Tendrils": "When an enemy unit (excluding TITANIC) within Engagement Range of this model is selected to Fall Back, roll one D6: on a 3+ it must Remain Stationary instead.",
+   "Hypertoxic Miasma": "At the end of your Movement phase, roll one D6 for each enemy unit within 6\": on a 2-3 it suffers 1 mortal wound, on a 4-5 D3 mortal wounds, and on a 6 D6 mortal wounds."
+  },
+  "trygon": {
+   "Subterranean Tunnels": "When this model is set up using Deep Strike in your Movement phase, it can be set up more than 6\" from all enemy units, but cannot declare a charge that turn."
+  },
+  "tyrannofex": {
+   "Resilient Organism": "Once per battle, when an attack is allocated to this model, change its Damage to 0."
+  },
+  "harridan": {
+   "Frenzied Metabolism": "When this model is selected to shoot, its attacks can add 1 to the Wound roll this phase; afterwards roll one D6: on a 2+ it suffers D3 mortal wounds."
+  },
+  "hierophant": {
+   "Apex-beast": "This model's attacks against Battle-shocked units add 1 to the Hit roll.",
+   "Stalking Forward": "When this model makes a Normal, Advance or Fall Back move, it can move over models (excluding TITANIC) and terrain up to 4\" tall as if they were not there."
+  },
+  "ripper-swarms": {
+   "Chitinous Horrors": "Halve the Objective Control of models in enemy units within Engagement Range of this unit."
+  }
+ }
+}

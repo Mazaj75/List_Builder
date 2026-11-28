@@ -1,0 +1,363 @@
+{
+ "modifiers": [
+  {
+   "rule": "Vector of Disease",
+   "from": [
+    "lord-of-contagion"
+   ],
+   "when": "leading",
+   "meleeKeywords": [
+    "sustained hits 1",
+    "lance"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Unclean Icon",
+   "from": [
+    "icon-bearer"
+   ],
+   "when": "leading",
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Furnace of Plagues",
+   "enhancement": "furnace-of-plagues-virulent-vectorium-death-guard",
+   "target": "self",
+   "melee": {
+    "A": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Furnace of Plagues",
+   "enhancement": "furnace-of-plagues-virulent-vectorium-death-guard",
+   "target": "self",
+   "melee": {
+    "S": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Furnace of Plagues",
+   "enhancement": "furnace-of-plagues-virulent-vectorium-death-guard",
+   "target": "self",
+   "meleeKeywords": [
+    "devastating wounds"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Revolting Regeneration",
+   "enhancement": "revolting-regeneration-virulent-vectorium-death-guard",
+   "target": "self",
+   "addRule": [
+    "Feel No Pain 5+"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Fell Harvester",
+   "enhancement": "fell-harvester-tallyband-summoners-death-guard",
+   "target": "self",
+   "melee": {
+    "A": 2
+   },
+   "auto": true
+  },
+  {
+   "rule": "Witherbone Pipes",
+   "enhancement": "witherbone-pipes-shamblerot-vectorium-death-guard",
+   "when": "leading",
+   "withKw": [
+    "POXWALKERS"
+   ],
+   "models": {
+    "OC": 1
+   },
+   "auto": true
+  },
+  {
+   "rule": "Witherbone Pipes",
+   "enhancement": "witherbone-pipes-shamblerot-vectorium-death-guard",
+   "when": "leading",
+   "withKw": [
+    "POXWALKERS"
+   ],
+   "addRule": [
+    "+1 to Battle-shock rolls"
+   ],
+   "auto": true
+  },
+  {
+   "rule": "Talisman of Burgeoning",
+   "enhancement": "talisman-of-burgeoning-shamblerot-vectorium-death-guard",
+   "when": "leading",
+   "keywords": [
+    "POXWALKERS"
+   ],
+   "models": {
+    "T": 1
+   },
+   "auto": true
+  }
+ ],
+ "army": {
+  "Nurgle's Gift (Aura)": "While an enemy unit is within Contagion Range of one or more DEATH GUARD models from your army, it is Afflicted. Contagion Range changes during the battle but cannot exceed 12\" after modifiers. In the Declare Battle Formations step, choose one Plague. While an enemy unit is Afflicted, subtract 1 from the Toughness of its models and it suffers the chosen Plague's effect. Skullsquirm Blight: targets of its ranged attacks have the Benefit of Cover, and its melee attacks subtract 1 from the Hit roll. Rattlejoint Ague: worsen the Save of its models by 1. Scabrous Soulrot: subtract 1 from the Move, Leadership and Objective Control of its models (Objective Control cannot drop below 1).",
+  "Pact of Decay": "Unless a rule says otherwise, you cannot select PLAGUE LEGIONS as your Army Faction."
+ },
+ "abilities": {
+  "Daemon Weapon of Nurgle": "DEATH GUARD model only. The bearer's melee attacks score a Critical Hit on an unmodified Hit roll of 5+.",
+  "Furnace of Plagues": "DEATH GUARD model only. Add 1 to the Strength and Attacks of the bearer's melee weapons, and they have [DEVASTATING WOUNDS].",
+  "Arch Contaminator": "DEATH GUARD model only. While the bearer's unit is within range of an objective marker you control, its attacks can re-roll the Wound roll.",
+  "Revolting Regeneration": "DEATH GUARD model only. The bearer has Feel No Pain 5+.",
+  "Eye of Affliction": "DEATH GUARD model only. Ranged weapons in the bearer's unit have [IGNORES COVER] against Afflicted units.",
+  "Bilemaw Blight": "MALIGNANT PLAGUECASTER model only. At the start of your Shooting phase, add 12\" to the Range of the bearer's Plague Wind until the end of the phase.",
+  "Shriekworm Familiar": "DEATH GUARD model only. Once per battle round, you can target the bearer's unit with Fire Overwatch for 0CP.",
+  "Tendrilous Emissions": "LORD OF VIRULENCE model only. While the bearer is within 3\" of a friendly DEATH GUARD VEHICLE unit, it has Lone Operative, and those VEHICLE units' ranged attacks against enemy units visible to the bearer can re-roll Wound rolls of 1.",
+  "Final Ingredient": "BIOLOGUS PUTRIFIER model only. Once per battle, after the bearer's unit has fought, if it destroyed one or more CHARACTER models, pick one Plague: for the rest of the battle, Afflicted enemy units also suffer that Plague's effect.",
+  "Visions of Virulence": "MALIGNANT PLAGUECASTER model only. While an enemy unit is enfeebled by the bearer's Pestilent Fallout ability, it is also Afflicted.",
+  "Needle of Nurgle": "PLAGUE SURGEON model only. When the bearer uses its Tainted Narthecium ability, up to D3 destroyed models return to its unit instead of 1.",
+  "Cornucophagus": "LORD OF POXES model only. In the Declare Battle Formations step, pick one Plague: for the rest of the battle, enemy units within Contagion Range of the bearer also suffer that Plague's effect.",
+  "Beckoning Blight": "DEATH GUARD model only. When a PLAGUE LEGIONS unit is set up using Deep Strike wholly within 12\" of the bearer, it can be set up more than 6\" horizontally from all enemy models instead of 8\".",
+  "Fell Harvester": "DEATH GUARD model only. Add 2 to the Attacks of the bearer's melee weapons.",
+  "Entropic Knell": "GREAT UNCLEAN ONE model only. In your opponent's Battle-shock step, each enemy unit below Starting Strength within 6\" of the bearer must take a Battle-shock test, subtracting 1.",
+  "Tome of Bounteous Blessings": "MALIGNANT PLAGUECASTER model only. When a PLAGUE LEGIONS unit within 12\" of the bearer takes a Battle-shock test, add 1 to it; if passed, one model in it regains up to D3 lost wounds (or up to D3 destroyed models return to a BATTLELINE unit).",
+  "Witherbone Pipes": "NOXIOUS BLIGHTBRINGER model only. While the bearer leads a POXWALKERS unit, add 1 to the Objective Control of its models and add 1 to its Battle-shock and Leadership tests.",
+  "Lord of the Walking Pox": "DEATH GUARD model only. If the bearer leads a POXWALKERS unit in Strategic Reserves, treat the battle round as the third when setting that unit up.",
+  "Sorrowsyphon": "MALIGNANT PLAGUECASTER model only. While the bearer leads a POXWALKERS unit, add 1 to the Damage of its Plague Wind; each time it attacks with it, D3 Bodyguard models in its unit are destroyed afterwards.",
+  "Talisman of Burgeoning": "DEATH GUARD model only. While the bearer leads a unit, add 1 to the Toughness of POXWALKERS models in it.",
+  "Face of Death": "TERMINATOR model only. At the start of the Fight phase, each enemy unit within Engagement Range of the bearer's unit must take a Battle-shock test.",
+  "Vile Vigour": "TERMINATOR model only. While the bearer leads a unit, add 1\" to its models' Move and it can re-roll Advance rolls.",
+  "Warprot Talisman": "TERMINATOR model only. Once per battle, at the end of your opponent's turn, if the bearer's unit is not within Engagement Range, you can place it into Strategic Reserves.",
+  "Helm of The Fly King": "TERMINATOR model only. While the bearer leads a unit, its models can only be targeted by ranged attacks from within 18\".",
+  "Parasitic Woe-reaper (Upgrade)": "CONTAGION ENGINE unit only. After this unit has fought, one of its models regains up to D3 lost wounds.",
+  "Lancet of the Worldsore (Upgrade)": "HELBRUTE or MYPHITIC BLIGHT-HAULER unit only. This unit has MOBILE.",
+  "Insectile Murmuration (Upgrade)": "PLAGUE MARINES unit only. This unit's attacks against units within Contagion Range of a friendly unit can re-roll Wound rolls of 1.",
+  "Plagueveil (Upgrade)": "PLAGUE MARINES unit only. Subtract 3\" from this unit's detection range.",
+  "Rejuvenating Swarm": "DEATH GUARD INFANTRY model only (excluding TERMINATOR). Subtract 1 from the Wound roll of attacks against the bearer's unit whose Strength is greater than its Toughness.",
+  "Host of the Hybridised Pox": "DEATH GUARD INFANTRY model only. Once per battle, in your Command phase, pick one Plague: for the rest of the battle, enemy units within Contagion Range of the bearer's unit also suffer that Plague's effect."
+ },
+ "detachments": {
+  "death-guard.virulent-vectorium": {
+   "Worldblight": "At the end of your Command phase, if a friendly DEATH GUARD unit controls an objective marker, it becomes secured for you; until you lose control of it, enemy units within range of it are Afflicted."
+  },
+  "death-guard.mortarions-hammer": {
+   "Miasmic Bombardment": "At the start of each battle round, pick up to 1 (Incursion), 2 (Strike Force) or 3 (Onslaught) enemy units more than 12\" from all of your models: they are Afflicted until the end of the battle round."
+  },
+  "death-guard.champions-of-contagion": {
+   "Manifold Maladies": "At the start of each battle round, you can pick one Plague from Nurgle's Gift; it replaces your previously chosen Plague for the rest of the battle."
+  },
+  "death-guard.tallyband-summoners": {
+   "Reverberant Rancidity": "While a PLAGUE LEGIONS unit is within 7\" of a DEATH GUARD unit from your army, it has Nurgle's Gift; while a DEATH GUARD unit is within 7\" of a PLAGUE LEGIONS unit, add 3\" to its Contagion Range. You can include PLAGUE LEGIONS units without the DEATH GUARD keyword up to 500 (Incursion), 1000 (Strike Force) or 1500 (Onslaught) points; none of them can be your Warlord."
+  },
+  "death-guard.shamblerot-vectorium": {
+   "Numberless Horde": "In your Command phase in battle rounds 2-3 (Incursion), 2-4 (Strike Force) or 2-5 (Onslaught), add a new POXWALKERS unit of 10 models to Strategic Reserves. POXWALKERS units gain the BATTLELINE keyword."
+  },
+  "death-guard.death-lords-chosen": {
+   "Deadly Vectors": "In your opponent's Command phase, roll 2D6 for each Afflicted enemy unit (subtract 1 if it is Below Half-strength): on a 6 or less it suffers D3 mortal wounds."
+  },
+  "death-guard.contagion-engines": {
+   "Warped and Rusted Animus": "FOETID BLOAT-DRONE, FOETID BLOAT-DRONE WITH HEAVY BLIGHT LAUNCHER, HELBRUTE and MYPHITIC BLIGHT-HAULER units gain the CONTAGION ENGINE keyword, and their ranged attacks have [ASSAULT]."
+  },
+  "death-guard.flyblown-host": {
+   "Verminous Haze": "In the Declare Battle Formations step, pick up to two friendly PLAGUE MARINES units: they have Infiltrators."
+  },
+  "death-guard.paragons-of-putrescence": {
+   "Hypervirulent Strains": "Add 3\" to the Contagion Range of friendly DEATH GUARD CHARACTER units (to a maximum of 12\")."
+  }
+ },
+ "stratagems": {
+  "putrid-detonation-virulent-vectorium-death-guard": "Any phase, just after a DEATH GUARD VEHICLE or MONSTER with Deadly Demise is destroyed. Its Deadly Demise mortal wounds are inflicted automatically, and enemy units that suffer them are Afflicted until the start of your next turn.",
+  "disgustingly-resilient-virulent-vectorium-death-guard": "2CP. Your opponent's Shooting or Fight phase, after an enemy unit selects a DEATH GUARD unit as a target. Subtract 1 from the Damage of attacks allocated to models in your unit until the end of the phase.",
+  "plaguesurge-virulent-vectorium-death-guard": "2CP. Your Command phase. Target your DEATH GUARD Warlord on the battlefield: until the start of your next Command phase, add 3\" to the Contagion Range of models in your army.",
+  "leechspore-eruption-virulent-vectorium-death-guard": "Your Command phase. Target one DEATH GUARD model that has lost wounds: pick one enemy unit within 3\" and roll one D6 per wound lost; each 5+ inflicts 1 mortal wound on that unit (max 6) and your model regains 1 lost wound.",
+  "overwhelming-generosity-virulent-vectorium-death-guard": "Start of your Shooting phase. Target one DEATH GUARD CHARACTER unit: pick one enemy unit visible to it; until the end of the phase, DEATH GUARD units shooting it can re-roll rolls to determine a weapon's number of attacks.",
+  "creeping-blight-virulent-vectorium-death-guard": "Your Shooting phase. Target one DEATH GUARD INFANTRY unit that has not shot: its ranged attacks against Afflicted units can re-roll the Hit roll and the Wound roll until the end of the phase.",
+  "blighted-land-mortarions-hammer-death-guard": "2CP. End of your Movement phase. Target one DEATH GUARD VEHICLE unit: pick one terrain feature within 24\" of and visible to it; until the start of your next turn, enemy units within 3\" of it are Afflicted.",
+  "relentless-grind-mortarions-hammer-death-guard": "Your Movement or Charge phase. Target one DEATH GUARD VEHICLE unit that has not moved or charged: its Normal, Advance and Charge moves can pass horizontally through terrain features this phase.",
+  "drawn-to-despair-mortarions-hammer-death-guard": "Your Shooting phase. Target one DEATH GUARD unit that has not shot: its attacks against visible enemy units (excluding AIRCRAFT) in your opponent's deployment zone can re-roll the Hit roll.",
+  "font-of-filth-mortarions-hammer-death-guard": "Your Shooting phase. Target one DEATH GUARD VEHICLE unit that has not shot: its ranged weapons have [ASSAULT] until the end of the phase.",
+  "eyestinger-storm-mortarions-hammer-death-guard": "Your opponent's Command phase. Target one DEATH GUARD VEHICLE unit: pick one objective marker visible to it; each Afflicted enemy unit within range of it must take a Battle-shock test.",
+  "stinking-mire-mortarions-hammer-death-guard": "Start of your opponent's Charge phase. Target one DEATH GUARD VEHICLE unit not within Engagement Range: pick one enemy unit within 12\" of and visible to it; it subtracts 1 from its Charge rolls.",
+  "blessings-of-filth-champions-of-contagion-death-guard": "Your Shooting or Fight phase. Target one DEATH GUARD Attached unit that has not shot or fought: its attacks score a Critical Hit on an unmodified Hit roll of 5+ until the end of the phase.",
+  "malignance-magnified-champions-of-contagion-death-guard": "2CP. Your Shooting or Fight phase. Target one DEATH GUARD Attached unit that has not shot or fought: its attacks against units below Starting Strength can re-roll the Hit roll and the Wound roll.",
+  "grotesque-fortitude-champions-of-contagion-death-guard": "Your opponent's Shooting or Fight phase, after an enemy unit selects a DEATH GUARD Attached unit as a target. Add 2 to the Toughness of its models until the end of the phase.",
+  "rabid-infusion-champions-of-contagion-death-guard": "Start of the Fight phase. Target one DEATH GUARD unit that includes two CHARACTER models: it has Fights First until the end of the phase.",
+  "mobile-vector-champions-of-contagion-death-guard": "Your Movement phase, before the Reinforcements step. Target one DEATH GUARD CHARACTER unit that is not leading a unit: it can attach as a Leader to another friendly DEATH GUARD unit (not Battle-shocked, and not already led by two Leaders) within 2\" horizontally and 5\" vertically.",
+  "deaths-heads-champions-of-contagion-death-guard": "Your Shooting phase. Target one BIOLOGUS PUTRIFIER unit not within Engagement Range that has not shot: pick one enemy unit (excluding VEHICLES) within 8\" of and visible to it; until the start of your next turn, it suffers the effects of all Plagues.",
+  "persistent-pests-tallyband-summoners-death-guard": "Any phase, just after a NURGLINGS unit is destroyed. Add an identical unit at Starting Strength to Strategic Reserves. Once per battle.",
+  "clutching-corruption-tallyband-summoners-death-guard": "Fight phase. Target one DEATH GUARD unit that has not fought: its attacks against enemy units within Engagement Range of PLAGUE LEGIONS units can re-roll the Hit roll.",
+  "all-is-rot-tallyband-summoners-death-guard": "Your Shooting phase. Target one PLAGUE LEGIONS unit within Engagement Range of enemy units: those enemies can be targeted by ranged attacks as if your unit were not there; for each wound they lose, roll one D6, and on a 5+ your unit suffers 1 mortal wound after the attacks.",
+  "fleshy-avalanche-tallyband-summoners-death-guard": "Your Movement or Charge phase. Target one PLAGUE LEGIONS MONSTER unit that has not moved or charged: its Normal, Advance and Charge moves can pass horizontally through terrain features this phase.",
+  "avatars-of-decay-tallyband-summoners-death-guard": "Your Shooting phase. Target one PLAGUE LEGIONS unit: until the end of the phase, enemy units within 6\" of it are Afflicted.",
+  "mireslick-tallyband-summoners-death-guard": "Your opponent's Movement phase, when an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of a PLAGUE LEGIONS unit is selected to Fall Back. It must take a Leadership test; if failed, it must Remain Stationary instead.",
+  "grip-of-the-walking-pox-shamblerot-vectorium-death-guard": "Fight phase, after an enemy unit selects a POXWALKERS unit as a target. After it has fought, roll one D6 for each of your models destroyed: on a 6 the attacker suffers 1 mortal wound; models destroyed this way count for Curse of the Walking Pox.",
+  "smeared-with-filth-shamblerot-vectorium-death-guard": "Fight phase, just after a POXWALKERS unit is destroyed. Pick one enemy unit that attacked it this phase: it is Afflicted until the end of the battle.",
+  "gnawing-hunger-shamblerot-vectorium-death-guard": "Your Command phase. Target one POXWALKERS unit: until the end of the turn, add 1 to its Move and to the Attacks and Strength of its melee weapons.",
+  "hidden-amongst-the-dead-shamblerot-vectorium-death-guard": "Reinforcements step of your Movement phase. Target one POXWALKERS unit in Strategic Reserves that is not an Attached unit: its models have Deep Strike until the end of the phase.",
+  "shock-and-horror-shamblerot-vectorium-death-guard": "Your Charge phase, after a DEATH GUARD unit ends a Charge move. Each enemy unit within Engagement Range of it must take a Battle-shock test, subtracting 1.",
+  "shambling-wall-shamblerot-vectorium-death-guard": "Your opponent's Shooting phase, after an enemy unit selects a DEATH GUARD unit as a target. Pick a POXWALKERS unit within 3\" of it and visible to both: until the end of the phase, instead of allocating an attack to a DEATH GUARD model, destroy a number of POXWALKERS models equal to its Damage (no saving throw).",
+  "blooming-pestilence-death-lords-chosen-death-guard": "Start of any phase. Target one TERMINATOR unit: add 3\" to the Contagion Range of its models until the end of the phase.",
+  "grim-reapers-death-lords-chosen-death-guard": "Fight phase. Target one TERMINATOR unit that has not fought: its attacks against units other than MONSTERS and VEHICLES can re-roll the Hit roll.",
+  "undying-spite-death-lords-chosen-death-guard": "Fight phase, after an enemy unit selects a TERMINATOR unit as a target. Each time a model in it that has not fought is destroyed, roll one D6: on a 4+ it is not removed until it has fought.",
+  "signal-pox-death-lords-chosen-death-guard": "Your Command phase. Target one LORD OF VIRULENCE model: pick one objective marker within 30\" of and visible to it; until the start of your next turn, enemy units within range of it are Afflicted.",
+  "mortarions-teachings-death-lords-chosen-death-guard": "Your Shooting phase. Target one TERMINATOR unit that has not shot: its ranged weapons have [ASSAULT] and [HEAVY] until the end of the phase.",
+  "sickening-impact-death-lords-chosen-death-guard": "Your Charge phase, after a TERMINATOR unit ends a Charge move. Pick one enemy unit within Engagement Range and roll one D6 for each of your models within Engagement Range of it: each 2+ inflicts 1 mortal wound (max 6).",
+  "fresh-vectors-contagion-engines-death-guard": "Your Shooting or Fight phase, when a CONTAGION ENGINE unit is selected to attack. Its attacks can re-roll Wound rolls of 1.",
+  "bloodrust-deluge-contagion-engines-death-guard": "Your Shooting phase, when a CONTAGION ENGINE unit is selected to shoot. Pick one visible enemy unit: it is Afflicted until your unit has attacked.",
+  "soulrot-flux-contagion-engines-death-guard": "Your opponent's Movement phase, when an enemy unit within Engagement Range of a CONTAGION ENGINE unit is selected to Fall Back. Roll one D6: on a 1 it suffers 1 mortal wound, on a 2-5 D3 mortal wounds, on a 6 3 mortal wounds.",
+  "nauseating-paroxysms-flyblown-host-death-guard": "Start of the Fight phase. Target one PLAGUE MARINES unit within Engagement Range: one enemy unit within Engagement Range of it must take a Battle-shock test, subtracting 1.",
+  "droning-horror-flyblown-host-death-guard": "Your Shooting phase, when a PLAGUE MARINES unit is selected to shoot. Its ranged attacks can re-roll Hit rolls of 1, and against targets within half range also Wound rolls of 1.",
+  "eye-of-the-swarm-flyblown-host-death-guard": "Your Shooting phase, when a PLAGUE MARINES unit is selected to shoot. Its ranged attacks have [CLOSE-QUARTERS].",
+  "territorial-infection-paragons-of-putrescence-death-guard": "Start of the Command phase. Target one DEATH GUARD CHARACTER unit: add 1 to its Objective Control until the end of the turn.",
+  "aggravus-spasms-paragons-of-putrescence-death-guard": "Start of your Shooting phase. Target one DEATH GUARD CHARACTER unit: pick one visible enemy unit within its Contagion Range; add 6\" to that unit's detection range.",
+  "simultaneous-contamination-paragons-of-putrescence-death-guard": "Your Shooting phase, when a DEATH GUARD CHARACTER unit starts an action. That action does not stop it from shooting."
+ },
+ "units": {
+  "typhus": {
+   "The Destroyer Hive": "While this model is leading a unit, melee attacks against that unit subtract 1 from the Hit roll.",
+   "Eater Plague (Psychic)": "In your Shooting phase, pick one enemy unit within 18\" of and visible to this model and roll one D6: on a 1 this model's unit suffers D3 mortal wounds; on a 2-5 the target suffers D6 mortal wounds; on a 6 it suffers D3+3 mortal wounds.",
+   "Destroyer Hive": "While this model is leading a unit, melee attacks against that unit subtract 1 from the Hit roll."
+  },
+  "mortarion": {
+   "Lord of the Death Guard": "In each Command phase, pick one Diseased Influence until your next Command phase. Diseased Influence: once per turn, after an enemy unit ends a Normal, Advance or Fall Back move within 8\" of a friendly DEATH GUARD unit within 6\" of this model, that unit (if not within Engagement Range) can make a Normal move of up to 5\". Boon of Death: in the Fight phase, when a friendly DEATH GUARD unit within 6\" is targeted, each destroyed model that has not fought rolls one D6, and on a 2+ it fights before being removed. Inflamed Reprisal: in your opponent's Shooting phase, after an enemy unit has shot a friendly DEATH GUARD unit within 6\", that unit can shoot back at it, worsening its BS by 1.",
+   "Host of Plagues": "At the end of your Movement phase, roll one D6 for each enemy unit within 6\" (add 1 if it is Afflicted): on a 3+ it suffers D3 mortal wounds.",
+   "Supreme Commander": "If this model is in your army, it must be your Warlord."
+  },
+  "rotigus": {
+   "Virulent Blessing (Psychic)": "At the start of the Fight phase, pick one enemy unit within 24\" of and visible to this model: until the end of the phase, add 1 to the Damage of PLAGUE LEGIONS attacks allocated to it.",
+   "Deluge of Nurgle (Aura)": "Subtract 2\" from the Move and 1 from the Objective Control of enemy units within 6\" of this model.",
+   "Deluge of Nurgle": "Subtract 2\" from the Move and 1 from the Objective Control of enemy units within 6\" of this model.",
+   "Virulent Blessing": "At the start of the Fight phase, pick one enemy unit within 24\" of and visible to this model: until the end of the phase, add 1 to the Damage of PLAGUE LEGIONS attacks allocated to it."
+  },
+  "biologus-putrifier": {
+   "Foul Infusion": "While this model is leading a unit, that unit's weapons have [LETHAL HITS] and score a Critical Hit on an unmodified Hit roll of 5+.",
+   "Extraction of Fresh Disease": "The first time this model's unit destroys an enemy unit with melee attacks, add 6 to this model's Objective Control for the rest of the battle."
+  },
+  "foul-blightspawn": {
+   "Blinding Spray": "Once per battle, in the Fight phase, this model's unit has Fights First until the end of the phase.",
+   "Putrefying Stink": "Enemy models cannot start or end an Advance move within 9\" of this model."
+  },
+  "icon-bearer": {
+   "Unclean Icon": "While this model is leading a unit, add 1 to the Objective Control of models in that unit.",
+   "Blessed Icon of Disease": "Once per battle, at the start of any phase, one Battle-shocked friendly DEATH GUARD unit within 12\" is no longer Battle-shocked."
+  },
+  "lord-of-contagion": {
+   "Vector of Disease": "While this model is leading a unit, that unit's melee weapons have [SUSTAINED HITS 1] and [LANCE].",
+   "Unholy Resilience": "Once per battle, when this model is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up near where it was destroyed, not within Engagement Range, with 3 wounds remaining."
+  },
+  "lord-of-poxes": {
+   "Gift of Poxes": "Add 3\" to this model's Contagion Range.",
+   "Shroud of Disease": "While this model is leading a unit, that unit can only be targeted by ranged attacks from within 18\"."
+  },
+  "lord-of-virulence": {
+   "Virulent Aura": "While this model is leading a unit, that unit's ranged attacks can re-roll the Wound roll.",
+   "Blight Bombardment": "At the start of your Shooting phase, pick one enemy unit within 30\" of and visible to this model: until the end of the phase, DEATH GUARD ranged attacks against it can re-roll Hit rolls of 1 ([BLAST] weapons can re-roll the Hit roll)."
+  },
+  "malignant-plaguecaster": {
+   "Gift of Contagion (Psychic)": "While this model is leading a unit, that unit's attacks against Afflicted units have [SUSTAINED HITS 1].",
+   "Pestilent Fallout (Psychic)": "After this model has shot, pick one enemy INFANTRY unit hit by its Plague Wind: until the end of your opponent's next turn it is enfeebled, subtracting 2\" from its Move."
+  },
+  "noxious-blightbringer": {
+   "Sickening Vitality": "While this model is leading a unit, add 1\" to that unit's Move, and it can re-roll Advance and Charge rolls.",
+   "Tocsin of Misery (Aura)": "In your opponent's Battle-shock step, each enemy unit below Starting Strength within 9\" must take a Battle-shock test (subtracting 1 if it is a PSYKER unit)."
+  },
+  "plague-surgeon": {
+   "Tainted Narthecium": "While this model is leading a unit, in your Command phase, return 1 destroyed Bodyguard model to that unit.",
+   "Inflamed Infections": "At the start of the Fight phase, pick one enemy unit within Engagement Range: this model's attacks against it score a Critical Hit on an unmodified 5+ (4+ if it is Below Half-strength)."
+  },
+  "tallyman": {
+   "Malicious Calculations": "While this model is leading a unit, that unit's attacks can ignore modifiers to BS, WS and the Hit roll.",
+   "Sevenfold Chant": "In your Command phase, if this model is on the battlefield, roll 2D6: on a 7+ you gain 1CP."
+  },
+  "daemon-prince-of-nurgle": {
+   "Death Guard Defenders": "While this model is within 3\" of a friendly DEATH GUARD INFANTRY unit, it has Lone Operative.",
+   "Fevered Strategist": "Once per battle round, when a friendly DEATH GUARD unit within 12\" is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
+   "Miasma of Pestilence": "Friendly DEATH GUARD units within 6\" of this model have the Benefit of Cover against ranged attacks."
+  },
+  "daemon-prince-of-nurgle-with-wings": {
+   "Horrifying Visage": "After this model ends a Charge move, one enemy unit within Engagement Range must take a Battle-shock test, subtracting 1.",
+   "Enfeebling Miasma": "Enemy units (excluding MONSTERS and VEHICLES) within 6\" of this model that Fall Back must make desperate escape tests, subtracting 1 if Battle-shocked."
+  },
+  "great-unclean-one": {
+   "Daemon Lord of Nurgle": "Add 1 to the Toughness of friendly PLAGUE LEGIONS units within 6\" of this model.",
+   "Nurgle's Rot": "At the end of your Movement phase, one enemy unit within 12\" is rotted until your next Movement phase, subtracting 1 from its Toughness.",
+   "Reverberating Summons": "Each time its doomsday bell destroys a model, return one destroyed PLAGUEBEARER model to a friendly unit within 12\"."
+  },
+  "plague-marines": {
+   "Infused with the Blessings of Nurgle": "After this unit has shot, one enemy unit hit is Afflicted until your next turn.",
+   "Icon of Despair": "Subtract 1 from the Leadership of enemy units within 6\" of the bearer."
+  },
+  "plaguebearers": {
+   "Infected Outbreak": "At the end of your Command phase, an objective marker this unit is within range of remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+   "Daemonic Icon": "Models in the bearer's unit have Leadership 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "chaos-rhino": {
+   "Fire Support": "After this model has shot, pick one enemy unit hit: until the end of the phase, models that disembarked from it this turn can re-roll the Wound roll against that unit."
+  },
+  "beasts-of-nurgle": {
+   "Grotesque Regeneration": "At the end of each phase, each surviving model in this unit regains all its lost wounds."
+  },
+  "chaos-spawn": {
+   "Lethal Ichor": "Each time a melee attack is allocated to a model in this unit, after the attacker has finished, roll one D6 (max six per attacking unit): each 4+ inflicts 1 mortal wound on the attacker."
+  },
+  "blightlord-terminators": {
+   "Blistering Fusillade": "If this unit has a Starting Strength of 5+ or is led by a CHARACTER, its ranged attacks against Afflicted units add 1 to their Strength and improve their Armour Penetration by 1."
+  },
+  "deathshroud-terminators": {
+   "Silent Bodyguard": "A CHARACTER leading this unit has Feel No Pain 4+.",
+   "Death Approaches": "When this unit is set up using Deep Strike, it must be set up more than 6\" from Afflicted enemy units and more than 8\" from other enemy units.",
+   "Icon of Despair": "Subtract 1 from the Leadership of enemy units within 6\" of the bearer."
+  },
+  "poxwalkers": {
+   "Curse of the Walking Pox": "Each time a model in this unit destroys an enemy model (excluding MONSTERS and VEHICLES), after the unit has attacked, return one destroyed model to this unit."
+  },
+  "plague-drones": {
+   "Death's Heads": "After this unit has shot, pick one enemy unit hit: until the end of the turn, PLAGUE LEGIONS attacks against it can re-roll the Wound roll.",
+   "Daemonic Icon": "Models in the bearer's unit have Leadership 6+.",
+   "Instrument of Chaos": "Add 1 to Charge rolls made for the bearer's unit."
+  },
+  "nurglings": {
+   "Mischief Makers": "When an enemy unit within Engagement Range of this unit is selected to fight, its melee attacks subtract 1 from the Hit roll until the end of the phase."
+  },
+  "chaos-land-raider": {
+   "Assault Ramp": "A unit that disembarks from this model after it made a Normal move can make an assault disembark move."
+  },
+  "chaos-predator-annihilator": {
+   "Metalophagic Infection": "After this model has shot, one enemy MONSTER or VEHICLE unit hit rolls one D6 (add 1 if it is Afflicted): on a 5+ it suffers D3 mortal wounds."
+  },
+  "chaos-predator-destructor": {
+   "Hail of Corrosive Disease": "Once per phase, after this model has shot, pick one enemy unit (excluding MONSTERS and VEHICLES) hit: until the end of the phase, friendly DEATH GUARD ranged attacks against it improve their Armour Penetration by 1."
+  },
+  "foetid-bloat-drone": {
+   "Hovering Death": "This model can shoot and declare a charge in a turn in which it Fell Back."
+  },
+  "foetid-bloat-drone-with-heavy-blight-launcher": {
+   "Explosive Blight": "When this model's attacks destroy an enemy unit, roll one D6 (add 1 if it was Afflicted): on a 5+ enemy units within 6\" of it are Afflicted until the start of your next turn."
+  },
+  "plagueburst-crawler": {
+   "Spore-laced Shock Waves": "When its Plagueburst mortar selects a target, roll one D6 for that unit and each enemy unit within 3\" of it (add 1 if Afflicted): on a 6+ that unit suffers D3 mortal wounds after the attacks."
+  },
+  "defiler": {
+   "Scuttling Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through models and terrain, and can move within Engagement Range but cannot end there; it automatically passes desperate escape tests.",
+   "Barrage of Filth": "After this model has shot, one enemy unit hit cannot have the Benefit of Cover until the end of the phase."
+  },
+  "helbrute": {
+   "Diseased Malice": "This model's attacks against Afflicted units add 1 to the Wound roll.",
+   "Froth-spattered Frenzy": "If this model is equipped with two extra melee weapons, add 2 to the Attacks of those weapons."
+  },
+  "miasmic-malignifier": {
+   "Putrescent Fog": "Enemy units cannot be set up as Reinforcements within 12\" of this model.",
+   "Diseased Cover": "Models that are not fully visible to the attacker because of this FORTIFICATION have the Benefit of Cover against ranged attacks.",
+   "Fortification": "While an enemy unit is only within Engagement Range of FORTIFICATION units, it can still be targeted by ranged attacks, but those subtract 1 from the Hit roll (not [PISTOL] attacks); if it Falls Back while only within Engagement Range of FORTIFICATION units, it does not need to make desperate escape tests unless it moves over enemy models."
+  },
+  "myphitic-blight-haulers": {
+   "Tank Hunters": "This unit's attacks against MONSTER or VEHICLE units add 1 to the Hit roll and the Wound roll."
+  }
+ }
+}
