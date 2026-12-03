@@ -2255,3 +2255,10 @@ button, select, input { touch-action: manipulation; }
 .lo-body .gear-select { flex: 1; min-width: 0; }
 .lo-body label.check-row:has(input:disabled) { opacity: 0.45; }
 .lo-model > summary .per-model-rest { font-size: 15px; }
+
+/* dropdowns (Unit size, long weapon lists): readable in light and dark mode, the open list too */
+.gear-select { background: var(--surface); color: var(--text); }
+.gear-select option, .gear-select optgroup { background: var(--surface); color: var(--text); }
+.gear-select option:disabled { color: var(--muted); }
+html[data-theme="dark"] select option, html[data-theme="dark"] select optgroup { background: #2a2a2a; color: #eee; }
+html[data-theme="dark"] select option:disabled { color: #888; }
