@@ -144,6 +144,153 @@ function addNote(list, text) {
 }
 
 // ---------- Create List dialog ----------
+// "Imperium - Adeptus Astartes - Space Wolves", like NewRecruit
+const facLabel = (group, faction) => group.name + ' - ' + (faction.prefix ? faction.prefix + ' - ' : '') + faction.name;
+
+// a weapon or item name for comparing ('Plasma gun – Standard' = 'plasma gun')
+const loG = (n) => String(n).split(' – ')[0].replace(/‑/g, '-').toLowerCase().trim();
+// ----- Unit composition and wargear (p.lo): the same unit sizes, options, limits and costs as NewRecruit -----
+// p.lo = { models: [{ name, key?, min, max, groups: [{ min, max, def, options: [{ items: [[name, n]], cost?, cap?: { total: most }, pool?, max? }] }],
+//          fixed: [[name, n]], extras: [{ items, max, cost?, cap? }] }], unit?: { groups, fixed, extras },
+//          tiers?: [{ modelKey: [min, max] }], role?: 'Leader' | 'Support', maxLeader?, maxSupport? }
+// inst.counts: { modelKey: n }   inst.wg: { 'modelKey#group': [how many models take each option], 'modelKey#xN': n }
+function loOf(info) { return (info && info.unit && info.unit.profile && info.unit.profile.lo) || null; }
+const mKey = (m) => m.key || m.name;
+function loTiers(lo) {
+  return lo.tiers || [Object.fromEntries(lo.models.map((m) => [mKey(m), [m.min, m.max]]))];
+}
+// how many of each model: always one of the unit sizes the datasheet allows
+function loCounts(inst, info) {
+  const lo = loOf(info);
+  const tiers = loTiers(lo);
+  const want = lo.models.map((m) => { const v = inst.counts && inst.counts[mKey(m)]; return v === undefined ? null : v; });
+  let best = null;
+  tiers.forEach((t, ti) => {
+    const r = lo.models.map((m) => t[mKey(m)] || [m.min, m.max]);
+    const n = want.map((v, i) => (v === null ? r[i][0] : Math.max(r[i][0], Math.min(r[i][1], v))));
+    const d = n.reduce((s, v, i) => s + (want[i] === null ? (ti ? 0.5 : 0) : Math.abs(v - want[i])), 0);
+    if (!best || d < best.d) best = { d, n, ti };
+  });
+  return lo.models.map((m, i) => ({
+    name: m.name, key: mKey(m), n: best.n[i], tier: best.ti,
+    min: Math.min(...tiers.map((t) => (t[mKey(m)] || [m.min, m.max])[0])),
+    max: Math.max(...tiers.map((t) => (t[mKey(m)] || [m.min, m.max])[1]))
+  }));
+}
+// change one model count; going past what this unit size allows moves to the next size
+function loSetCount(inst, info, key, v) {
+  const lo = loOf(info);
+  const now = loCounts(inst, info);
+  const i = now.findIndex((c) => c.key === key);
+  if (i < 0) return;
+  const tiers = loTiers(lo).map((t) => lo.models.map((m) => t[mKey(m)] || [m.min, m.max]));
+  const cur = now[i].n;
+  let pick = null;
+  if (v > cur) {
+    tiers.forEach((r) => { if (r[i][1] >= v && (!pick || r[i][0] < pick[i][0])) pick = r; });
+  } else if (v < cur) {
+    tiers.forEach((r) => { if (r[i][0] <= v && (!pick || r[i][1] > pick[i][1])) pick = r; });
+  }
+  if (!pick) return;
+  const n = v > cur ? Math.max(v, pick[i][0]) : Math.min(v, pick[i][1]);
+  inst.counts = {};
+  lo.models.forEach((m, j) => { inst.counts[mKey(m)] = j === i ? n : Math.max(pick[j][0], Math.min(pick[j][1], now[j].n)); });
+}
+// a limit that depends on the unit's size ({ "5": 1, "10": 2 })
+function capAt(cap, total) {
+  if (!cap) return Infinity;
+  if (cap[total] !== undefined) return cap[total];
+  const ks = Object.keys(cap).map(Number).sort((a, b) => a - b);
+  let v = cap[ks[0]];
+  ks.forEach((k) => { if (k <= total) v = cap[k]; });
+  return v;
+}
+// every choice of the unit, cleaned up: counts add up, limits are kept, the default option takes the rest
+function loState(inst, info) {
+  const lo = loOf(info);
+  const counts = loCounts(inst, info);
+  const total = counts.reduce((s, c) => s + c.n, 0);
+  const saved = inst.wg || {};
+  const pools = {};
+  const secs = lo.models.map((m, i) => ({ m, key: mKey(m), name: m.name, n: counts[i].n, count: counts[i] }));
+  if (lo.unit) secs.push({ m: lo.unit, key: '@unit', name: '', n: 1, unit: true });
+  secs.forEach((s) => {
+    s.groups = (s.m.groups || []).map((g, gi) => {
+      const k = s.key + '#' + gi;
+      const per = Math.max(1, g.max || 1);
+      const T = s.n * per;
+      const sv = saved[k] || [];
+      const caps = g.options.map((o) => Math.min(s.n * (o.max || 1), capAt(o.cap, total)));
+      let left = T;
+      const n = g.options.map((o, oi) => {
+        if (oi === g.def) return 0;
+        let v = Math.max(0, Math.min(sv[oi] || 0, caps[oi], left));
+        if (o.pool) { const used = pools[o.pool] || 0; v = Math.min(v, Math.max(0, caps[oi] - used)); pools[o.pool] = used + v; }
+        left -= v;
+        return v;
+      });
+      if (g.def >= 0) n[g.def] = left;
+      return { g, gi, k, n, caps, T, none: g.def >= 0 ? 0 : left };
+    });
+    s.extras = (s.m.extras || []).map((x, xi) => {
+      const k = s.key + '#x' + xi;
+      const cap = Math.min(s.n * (x.max || 1), capAt(x.cap, total));
+      return { x, xi, k, cap, n: Math.max(0, Math.min(cap, saved[k] || 0)) };
+    });
+  });
+  // how many more each option can take: its own limit, and what the others sharing its limit have used
+  secs.forEach((s) => s.groups.forEach((sg) => {
+    sg.room = sg.g.options.map((o, oi) => (o.pool ? Math.max(0, sg.caps[oi] - ((pools[o.pool] || 0) - sg.n[oi])) : sg.caps[oi]));
+  }));
+  return { secs, total, counts };
+}
+// what each kind of model carries: [{ key, name, n, items: [{ name, count }] }]
+function loItems(inst, info) {
+  const st = loState(inst, info);
+  return st.secs.map((s) => {
+    // count: how many in total, models: how many models carry it, fixed: every model always has it
+    const items = [];
+    const add = (name, k, models, fixed) => {
+      if (models <= 0) return;
+      const ex = items.find((y) => loG(y.name) === loG(name));
+      if (ex) { ex.count += k * models; ex.models += models; ex.fixed = ex.fixed && fixed; } else items.push({ name, count: k * models, models, fixed });
+    };
+    (s.m.fixed || []).forEach(([name, k]) => add(name, k, s.n, true));
+    s.groups.forEach((sg) => sg.g.options.forEach((o, oi) => o.items.forEach(([name, k]) => add(name, k, sg.n[oi], sg.g.options.length === 1))));
+    s.extras.forEach((sx) => sx.x.items.forEach(([name, k]) => add(name, k, sx.n, false)));
+    return { key: s.key, name: s.name, n: s.n, unit: !!s.unit, items };
+  });
+}
+// points the chosen wargear costs on top of the unit (a storm shield +5 per model...)
+function loCost(inst, info) {
+  if (!loOf(info)) return 0;
+  const st = loState(inst, info);
+  let c = 0;
+  st.secs.forEach((s) => {
+    s.groups.forEach((sg) => sg.g.options.forEach((o, oi) => { c += (o.cost || 0) * sg.n[oi]; }));
+    s.extras.forEach((sx) => { c += (sx.x.cost || 0) * sx.n; });
+  });
+  return c;
+}
+// inst.gear keeps the names of everything carried, for the weapon tables and the rules it gives
+function loSyncGear(inst, info) {
+  const names = [];
+  loItems(inst, info).forEach((m) => m.items.forEach((it) => { if (!names.some((x) => loG(x) === loG(it.name))) names.push(it.name); }));
+  inst.gear = names;
+}
+// set how many models take an option (the default option gets the rest); a single model just switches
+function loSetOption(inst, info, k, oi, v) {
+  const st = loState(inst, info);
+  let sg = null;
+  st.secs.forEach((s) => s.groups.forEach((g) => { if (g.k === k) sg = g; }));
+  if (!sg) return;
+  const arr = sg.n.slice();
+  if (sg.T === 1) { arr.fill(0); if (oi >= 0) arr[oi] = 1; } else arr[oi] = Math.max(0, v);
+  if (sg.g.def >= 0) arr[sg.g.def] = 0;
+  inst.wg = Object.assign({}, inst.wg, { [k]: arr });
+}
+
+
 const createDialog = document.getElementById('CreateListDialog');
 if (createDialog) {
   document.getElementById('CreateListButton').addEventListener('click', () => {
@@ -211,7 +358,15 @@ if (createDialog) {
   function showSubFactions(group) {
     subTitle.textContent = group.name;
     subList.innerHTML = '';
+    let lastPrefix = null;
     group.factions.forEach((faction) => {
+      if ((faction.prefix || '') !== (lastPrefix || '')) {
+        lastPrefix = faction.prefix || '';
+        const h = document.createElement('li');
+        h.className = 'faction-subhead';
+        h.textContent = lastPrefix || 'Other ' + group.name + ' factions';
+        subList.appendChild(h);
+      }
       const li = document.createElement('li');
       const btn = document.createElement('button');
       btn.type = 'button';
@@ -220,7 +375,7 @@ if (createDialog) {
       btn.querySelector('.faction-name').textContent = faction.name;
       btn.addEventListener('click', () => {
         chosen = { group, faction };
-        selectedFaction.textContent = group.name + ' - ' + faction.name;
+        selectedFaction.textContent = facLabel(group, faction);
         show('setup');
       });
       li.appendChild(btn);
@@ -459,7 +614,7 @@ function initMyLists() {
 
   function factionName(id) {
     const found = findFaction(id);
-    if (found) return found.group.name + ' - ' + found.faction.name;
+    if (found) return facLabel(found.group, found.faction);
     return id || 'No faction';
   }
 
@@ -704,7 +859,7 @@ async function initEditor() {
     console.warn(DATA_ERROR);
   }
 
-  const factionLabel = faction ? group.name + ' - ' + faction.name : list.factionId;
+  const factionLabel = faction ? facLabel(group, faction) : list.factionId;
 
   document.getElementById('EditorListName').textContent = list.name;
   listEditor.querySelectorAll('.faction-title').forEach((el) => { el.textContent = factionLabel; });
@@ -755,6 +910,21 @@ async function initEditor() {
     cat.units.forEach((unit) => { unitIndex[unit.id] = { unit: unit, cat: cat }; });
   });
 
+  // lists saved before Unit Composition existed: keep the single models' weapon picks (from inst.gear)
+  list.units.forEach((inst) => {
+    const info = unitIndex[inst.unit];
+    if (!loOf(info) || inst.wg || !inst.gear) return;
+    const had = new Set(inst.gear.map(loG));
+    const wg = {};
+    loState(inst, info).secs.forEach((sec) => sec.groups.forEach((sg) => {
+      if (sg.T !== 1 || sg.g.options.length < 2) return;
+      let best = -1, len = -1;
+      sg.g.options.forEach((o, oi) => { if (o.items.length > len && o.items.every(([n]) => had.has(loG(n)))) { best = oi; len = o.items.length; } });
+      if (best >= 0 && best !== sg.g.def) wg[sg.k] = sg.g.options.map((o, oi) => (oi === best ? 1 : 0));
+    }));
+    if (Object.keys(wg).length) inst.wg = wg;
+  });
+
   const state = {};
   const entryById = (id) => list.config.find((e) => e.id === id);
   const entriesOf = (type) => list.config.filter((e) => e.type === type);
@@ -801,6 +971,7 @@ async function initEditor() {
   }
   // how many models of each kind the unit has (the boxes in Unit Composition), and in total
   function modelCounts(inst, info) {
+    if (loOf(info)) return loCounts(inst, info);
     const cs = (info.unit.profile && info.unit.profile.counts) || [];
     return cs.map((c) => {
       const want = inst.counts && inst.counts[c.name] !== undefined ? inst.counts[c.name] : c.min;
@@ -863,7 +1034,7 @@ async function initEditor() {
     const spec = inst && cruSpec(inst, info);
     return (spec && spec.leads) || (info.unit.profile && info.unit.profile.leads);
   };
-  const instPts = (inst, info) => basePts(inst, info) + ((enhOf(inst) || {}).points || 0) + cruPts(inst, info);
+  const instPts = (inst, info) => basePts(inst, info) + ((enhOf(inst) || {}).points || 0) + cruPts(inst, info) + loCost(inst, info);
 
   function compute() {
     const first = entriesOf('battle').map(sizeOf).find(Boolean);
@@ -902,6 +1073,7 @@ async function initEditor() {
     // an enhancement only stays while its detachment is picked
     state.units.forEach((x) => {
       if (x.inst.enh && !enhOf(x.inst)) delete x.inst.enh;
+      if (loOf(x.info)) loSyncGear(x.inst, x.info);   // what it carries, from its composition
     });
     state.enhCount = {};
     state.units.forEach((x) => { if (x.inst.enh) state.enhCount[x.inst.enh] = (state.enhCount[x.inst.enh] || 0) + 1; });
@@ -1043,6 +1215,220 @@ async function initEditor() {
     });
   }
 
+
+  // the Unit Composition box: every kind of model with its count, and under it (openable) the wargear only it can take
+  function loCompositionBox(inst, info, done, eyeFor) {
+    const lo = loOf(info);
+    const st = loState(inst, info);
+    const box = make('div', 'gear-box comp-box lo-box', '<div class="gear-head">Unit Composition <span class="opt-count"></span></div>');
+    box.querySelector('.opt-count').textContent = '(' + st.total + ' model' + (st.total === 1 ? '' : 's') + ')';
+    const tiers = loTiers(lo);
+    const allFixed = tiers.length > 1 && tiers.every((t) => Object.values(t).every((r) => r[0] === r[1]));
+    if (allFixed) {
+      // unit sizes come in set combinations (6 = 1 Pack Leader, 4 Wolf Scouts, 1 Hunting Wolf)
+      const row = make('div', 'comp-row lo-size');
+      const lab = make('span', 'comp-name', 'Unit size');
+      const sel = make('select', 'gear-select');
+      tiers.forEach((t, ti) => {
+        const o = document.createElement('option');
+        const tot = lo.models.reduce((s2, m) => s2 + (t[mKey(m)] || [m.min])[0], 0);
+        o.value = ti;
+        o.textContent = tot + ' models (' + lo.models.map((m) => (t[mKey(m)] || [m.min])[0] + ' ' + m.name).join(', ') + ')';
+        sel.appendChild(o);
+      });
+      sel.value = st.counts[0] ? st.counts[0].tier : 0;
+      sel.addEventListener('change', () => {
+        const t = tiers[+sel.value];
+        inst.counts = {};
+        lo.models.forEach((m) => { inst.counts[mKey(m)] = (t[mKey(m)] || [m.min])[0]; });
+        done();
+      });
+      row.append(lab, sel);
+      box.appendChild(row);
+    }
+    const label = (o) => (o.items.length ? o.items.map(([n, k]) => (k > 1 ? k + 'x ' : '') + n).join(' + ') : 'None');
+    const costTag = (o) => (o.cost ? ' (+' + o.cost + ' pts' + ')' : '');
+    const summaryOf = (s) => {
+      const parts = [];
+      s.groups.forEach((sg) => sg.g.options.forEach((o, oi) => {
+        if (!sg.n[oi] || !o.items.length || sg.g.options.length === 1) return;
+        parts.push((s.n > 1 ? sg.n[oi] + 'x ' : '') + label(o));
+      }));
+      s.extras.forEach((sx) => { if (sx.n) parts.push((s.n > 1 ? sx.n + 'x ' : '') + label(sx.x)); });
+      return parts.join(', ');
+    };
+    st.secs.forEach((s) => {
+      if (s.unit && !s.groups.length && !s.extras.length) return;
+      const sec = make('details', 'lo-model');
+      const key = inst.id + '|' + s.key;
+      sec.open = loOpen.has(key);
+      sec.addEventListener('toggle', () => { if (sec.open) loOpen.add(key); else loOpen.delete(key); });
+      const sum = make('summary', 'comp-row lo-head');
+      const c = s.count;
+      if (s.unit) {
+        sum.appendChild(make('span', 'comp-name', 'Unit options'));
+      } else if (c && c.min !== c.max && !allFixed) {
+        const minus = make('button', 'comp-step', '−');
+        const plus = make('button', 'comp-step', '+');
+        minus.type = plus.type = 'button';
+        const input = document.createElement('input');
+        input.type = 'number';
+        input.className = 'comp-input';
+        input.min = c.min; input.max = c.max; input.value = c.n;
+        const set = (v) => { loSetCount(inst, info, s.key, Math.max(c.min, Math.min(c.max, parseInt(v, 10) || c.min))); done(); };
+        [minus, plus, input].forEach((el) => el.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); }));
+        minus.addEventListener('click', () => set(c.n - 1));
+        plus.addEventListener('click', () => set(c.n + 1));
+        input.addEventListener('change', () => set(input.value));
+        input.addEventListener('keydown', (e) => e.stopPropagation());
+        minus.disabled = c.n <= c.min;
+        plus.disabled = c.n >= c.max;
+        sum.append(minus, input, plus);
+        const nm = make('span', 'comp-name');
+        nm.textContent = s.name;
+        const rng = make('span', 'comp-range');
+        rng.textContent = c.min + '–' + c.max;
+        sum.append(nm, rng);
+      } else {
+        const cnt = make('span', 'per-model-rest');
+        cnt.textContent = s.n + 'x';
+        const nm = make('span', 'comp-name');
+        nm.textContent = s.name;
+        sum.append(cnt, nm);
+      }
+      const choices = s.groups.filter((sg) => sg.g.options.length > 1).length + s.extras.length;
+      if (choices) {
+        const sm = make('span', 'lo-sum');
+        sm.textContent = summaryOf(s);
+        sum.appendChild(sm);
+        sum.insertAdjacentHTML('beforeend', icon('tri-l', 'rule-tri'));
+      } else {
+        sec.classList.add('lo-plain');
+      }
+      sec.appendChild(sum);
+      const body = make('div', 'lo-body');
+      // what every model of this kind always has
+      const always = [];
+      (s.m.fixed || []).forEach(([n, k]) => always.push((k > 1 ? k + 'x ' : '') + n));
+      s.groups.filter((sg) => sg.g.options.length === 1).forEach((sg) => { if (sg.g.options[0].items.length) always.push(label(sg.g.options[0])); });
+      if (always.length) {
+        const p2 = make('div', 'gear-row locked lo-always');
+        p2.textContent = 'Equipped with: ' + always.join(', ');
+        body.appendChild(p2);
+      }
+      s.groups.forEach((sg) => {
+        const g = sg.g;
+        if (g.options.length === 1) return;
+        const grp = make('div', 'gear-choice');
+        if (sg.T === 1) {
+          // one model: pick one
+          const radioName = 'lo-' + inst.id + '-' + sg.k;
+          const opts = g.options.map((o, oi) => ({ o, oi }));
+          if (g.def < 0 && !g.options.some((o) => !o.items.length)) opts.unshift({ o: { items: [] }, oi: -1 });
+          const pickedI = sg.n.findIndex((v) => v > 0);
+          if (opts.length > 7) {
+            const row = make('div', 'gear-row gear-select-row');
+            const sel = make('select', 'gear-select');
+            opts.forEach(({ o, oi }) => {
+              const op = document.createElement('option');
+              op.value = oi; op.textContent = label(o) + costTag(o);
+              op.disabled = oi >= 0 && sg.room[oi] <= 0 && pickedI !== oi;
+              sel.appendChild(op);
+            });
+            sel.value = pickedI;
+            sel.addEventListener('change', () => { loSetOption(inst, info, sg.k, +sel.value, 1); done(); });
+            row.append(sel, eyeFor(pickedI >= 0 ? g.options[pickedI].items.map((x) => x[0]) : []));
+            grp.appendChild(row);
+          } else {
+            opts.forEach(({ o, oi }) => {
+              const row = make('label', 'check-row gear-row');
+              const r = document.createElement('input');
+              r.type = 'radio';
+              r.name = radioName;
+              r.checked = oi === pickedI;
+              r.disabled = oi >= 0 && sg.room[oi] <= 0 && !r.checked;
+              r.addEventListener('change', () => { if (r.checked) { loSetOption(inst, info, sg.k, oi, 1); done(); } });
+              const span = document.createElement('span');
+              span.textContent = label(o);
+              row.append(r, span);
+              if (o.cost) { const pill = make('span', 'pts-pill small'); pill.textContent = '+' + o.cost + ' pts'; row.appendChild(pill); }
+              if (o.items.length) row.appendChild(eyeFor(o.items.map((x) => x[0])));
+              if (r.disabled) row.title = 'Not allowed at this unit size';
+              grp.appendChild(row);
+            });
+          }
+        } else {
+          // several models: how many take each option, the default option gets the rest
+          g.options.forEach((o, oi) => {
+            const row = make('div', 'gear-row comp-row');
+            const nm = make('span', 'comp-name');
+            nm.textContent = label(o);
+            if (oi === g.def) {
+              const cnt = make('span', 'per-model-rest');
+              cnt.textContent = sg.n[oi] + 'x';
+              row.append(cnt, nm);
+            } else {
+              const free = sg.g.def >= 0 ? sg.n[sg.g.def] : sg.none;
+              const max = Math.min(sg.room[oi], sg.n[oi] + free);
+              const minus = make('button', 'comp-step', '−');
+              const plus = make('button', 'comp-step', '+');
+              minus.type = plus.type = 'button';
+              const input = document.createElement('input');
+              input.type = 'number';
+              input.className = 'comp-input';
+              input.min = 0; input.max = max; input.value = sg.n[oi];
+              const set = (v) => { loSetOption(inst, info, sg.k, oi, Math.max(0, Math.min(max, parseInt(v, 10) || 0))); done(); };
+              minus.addEventListener('click', () => set(sg.n[oi] - 1));
+              plus.addEventListener('click', () => set(sg.n[oi] + 1));
+              input.addEventListener('change', () => set(input.value));
+              minus.disabled = sg.n[oi] <= 0;
+              plus.disabled = sg.n[oi] >= max;
+              row.append(minus, input, plus, nm);
+              if (sg.caps[oi] < sg.T) { const rng = make('span', 'comp-range'); rng.textContent = '≤ ' + sg.caps[oi]; row.appendChild(rng); }
+            }
+            if (o.cost) { const pill = make('span', 'pts-pill small'); pill.textContent = '+' + o.cost + ' pts each'; row.appendChild(pill); }
+            if (o.items.length) row.appendChild(eyeFor(o.items.map((x) => x[0])));
+            grp.appendChild(row);
+          });
+        }
+        body.appendChild(grp);
+      });
+      // optional extras ("can be equipped with...")
+      s.extras.forEach((sx) => {
+        const o = sx.x;
+        if (s.n === 1 && sx.cap <= 1) {
+          const r = checkRow(label(o), sx.n > 0, (on) => { inst.wg = Object.assign({}, inst.wg, { [sx.k]: on ? 1 : 0 }); done(); });
+          r.row.classList.add('gear-row');
+          if (sx.cap <= 0) r.box.disabled = true;
+          if (o.cost) { const pill = make('span', 'pts-pill small'); pill.textContent = '+' + o.cost + ' pts'; r.row.appendChild(pill); }
+          r.row.appendChild(eyeFor(o.items.map((x) => x[0])));
+          body.appendChild(r.row);
+        } else {
+          const row = make('div', 'gear-row comp-row');
+          const minus = make('button', 'comp-step', '−');
+          const plus = make('button', 'comp-step', '+');
+          minus.type = plus.type = 'button';
+          const input = document.createElement('input');
+          input.type = 'number'; input.className = 'comp-input'; input.min = 0; input.max = sx.cap; input.value = sx.n;
+          const set = (v) => { inst.wg = Object.assign({}, inst.wg, { [sx.k]: Math.max(0, Math.min(sx.cap, parseInt(v, 10) || 0)) }); done(); };
+          minus.addEventListener('click', () => set(sx.n - 1));
+          plus.addEventListener('click', () => set(sx.n + 1));
+          input.addEventListener('change', () => set(input.value));
+          minus.disabled = sx.n <= 0; plus.disabled = sx.n >= sx.cap;
+          const nm = make('span', 'comp-name'); nm.textContent = label(o);
+          row.append(minus, input, plus, nm);
+          if (o.cost) { const pill = make('span', 'pts-pill small'); pill.textContent = '+' + o.cost + ' pts each'; row.appendChild(pill); }
+          row.appendChild(eyeFor(o.items.map((x) => x[0])));
+          body.appendChild(row);
+        }
+      });
+      sec.appendChild(body);
+      box.appendChild(sec);
+    });
+    return box;
+  }
+  const loOpen = new Set();   // model sections the user opened stay open when the panel is redrawn
+
   // Leaders and Supports: a unit that can join others (from the data), and which units it can join
   // a retinue (Cryptothralls) joins a unit that is led by a model with the given keywords (CRYPTEK INFANTRY)
   const retinueOf = (info) => ((factionRules && factionRules.retinues) || {})[info.unit.id] || null;
@@ -1068,11 +1454,27 @@ async function initEditor() {
     if (leads && leads.length) return leads.includes(target.unit.id);
     return (!fromInfo.unit.profile || hasLeaderRule(fromInfo)) && !isLeaderCat(target.cat);
   }
-  const roleOf = (info) => (retinueOf(info) ? 'Retinue' : ((info.unit.profile && info.unit.profile.core) || []).includes('Support') ? 'Support' : 'Leader');
+  // Leader or Support (from the datasheet data, else its core rules); a unit takes at most one of each
+  const roleOf = (info) => (retinueOf(info) ? 'Retinue' : (loOf(info) && loOf(info).role) ||
+    (((info.unit.profile && info.unit.profile.core) || []).includes('Support') ? 'Support' : 'Leader'));
+  const maxJoin = (targetInfo, role) => {
+    const lo = loOf(targetInfo) || {};
+    if (role === 'Support') return lo.maxSupport !== undefined ? lo.maxSupport : 1;
+    if (role === 'Leader') return lo.maxLeader !== undefined ? lo.maxLeader : 1;
+    return 1;
+  };
+  // is there still room for one more of this role in that unit?
+  const roomFor = (fromInfo, targetInst, fromInst) => {
+    const target = unitIndex[targetInst.unit];
+    if (!target) return false;
+    const role = roleOf(fromInfo);
+    const have = list.units.filter((u) => u !== fromInst && u.attachedTo === targetInst.id && unitIndex[u.unit] && roleOf(unitIndex[u.unit]) === role).length;
+    return have < maxJoin(target, role);
+  };
 
   // the "Attach to a unit" window: the units in the list this one can join
   function openAttachMenu(inst, info) {
-    const targets = state.units.filter((x) => x.inst !== inst && mayAttach(info, x.inst, inst));
+    const targets = state.units.filter((x) => x.inst !== inst && mayAttach(info, x.inst, inst) && roomFor(info, x.inst, inst));
     closeRulesWindow();
     const items = targets.map((x) => ({ x }));
     openRulesWindow('Attach ' + info.unit.name + ' to…', 'Units it can join', [], null);
@@ -1081,7 +1483,11 @@ async function initEditor() {
     if (!items.length) {
       const note = make('p', 'term-pop-text');
       const names = ((info.unit.profile && info.unit.profile.leads) || []).map((id) => unitIndex[id] && unitIndex[id].unit.name).filter(Boolean);
-      note.textContent = 'There is no unit in your list it can join.' + (names.length ? ' It can join: ' + names.join(', ') + '.' : '');
+      // units it could join that already have a Leader (or Support) of their own
+      const full = state.units.filter((x) => x.inst !== inst && mayAttach(info, x.inst, inst) && !roomFor(info, x.inst, inst)).map((x) => x.info.unit.name);
+      note.textContent = full.length
+        ? [...new Set(full)].join(', ') + ' already ' + (full.length > 1 ? 'have' : 'has') + ' a ' + roleOf(info) + ' attached. A unit can take one Leader and one Support.'
+        : 'There is no unit in your list it can join.' + (names.length ? ' It can join: ' + names.join(', ') + '.' : '');
       card.appendChild(note);
     }
     items.forEach(({ x }) => {
@@ -1121,8 +1527,11 @@ async function initEditor() {
       '<button class="act-btn act-delete" type="button" data-act="delete" aria-label="Delete">' + icon('trash', '') + '</button>'));
     row.querySelector('[data-act="copy"]').addEventListener('click', (e) => {
       e.stopPropagation();
-      // the copy is not attached: a unit can only be led by the leaders you attach to it
-      list.units.splice(list.units.indexOf(inst) + 1, 0, { id: newId(), unit: inst.unit });
+      // the copy has the same models and wargear; it is not attached, and the Warlord and Enhancement stay with the original
+      const copy = JSON.parse(JSON.stringify(inst));
+      copy.id = newId();
+      delete copy.attachedTo; delete copy.warlord; delete copy.enh;
+      list.units.splice(list.units.indexOf(inst) + 1, 0, copy);
       refresh();
     });
     row.querySelector('[data-act="delete"]').addEventListener('click', (e) => {
@@ -1165,7 +1574,7 @@ async function initEditor() {
         row.classList.remove('drop-target');
         if (!dragged) return;
         const from = unitIndex[dragged.unit];
-        if (from && !mayAttach(from, inst, dragged)) { dragged = null; return; }   // not a unit it can join
+        if (from && (!mayAttach(from, inst, dragged) || !roomFor(from, inst, dragged))) { dragged = null; return; }   // not a unit it can join, or it already has one
         dragged.attachedTo = inst.id;
         dragged = null;
         refresh();
@@ -2283,6 +2692,10 @@ async function initEditor() {
     const p = info.unit.profile;
     const out = {};
     if (!p) return out;
+    if (loOf(info)) {
+      loItems(inst, info).forEach((m) => m.items.forEach((it) => { const k = gnorm(it.name); out[k] = (out[k] || 0) + it.count; }));
+      return out;
+    }
     const counts = modelCounts(inst, info);
     const nOf = (m) => { const c = counts.find((y) => y.name === m); return c ? c.n : (counts.length === 1 ? counts[0].n : 1); };
     const key = (n) => gnorm(n.split(' – ')[0]);
@@ -2793,7 +3206,11 @@ async function initEditor() {
       return true;
     });
     if ((p.slots || []).some((sl) => sl.many) && !slots.length) slots.push({ model: '', choices: [[...manyDefaults]] });
-    if (slots.length) {
+    const lo = loOf(info);
+    if (lo) {
+      // models and wargear come from the Unit Composition box below
+      loSyncGear(inst, info);
+    } else if (slots.length) {
       // weapons are picked per slot: one choice of each slot (Bjorn: assault cannon OR helfrost cannon OR multi-melta)
       const slotModels = new Set(slots.map((sl) => sl.model));
       (p.slots || []).filter((sl) => sl.many).forEach((sl) => slotModels.add(sl.model));
@@ -3025,7 +3442,9 @@ async function initEditor() {
 
     const fr = factionRules || {};
     const auras = (fr.auras && fr.auras[unit.id]) || [];
-    const abilities = (p.datasheet || []).concat(p.wargearAb || [],
+    // wargear abilities only while it carries that wargear (a storm shield)
+    const carries = (a) => !lo || (inst.gear || []).some((g) => { const x = gn(g), y = gn(a); return x === y || x.startsWith(y + ' (') || y.startsWith(x + ' ('); });
+    const abilities = (p.datasheet || []).concat((p.wargearAb || []).filter(carries),
       cruOf(info) && inst.crucible ? [inst.crucible.spec, inst.crucible.ability].filter(Boolean) : []);
     const labelled = abilities.map((a) => (!/\(Aura\)$/i.test(a) && auras.some((x) => normName(x) === normName(a)) ? a + ' (Aura)' : a));
     // Leader / Support: which units this model can be attached to (worded like the datasheets)
@@ -3084,7 +3503,21 @@ async function initEditor() {
     const top = [];
     // Unit Composition: how many models of each kind ("10 ≤ [20] ≤ 20 Necron Warrior")
     const counts = modelCounts(inst, info);
-    if (counts.some((c) => c.min !== c.max)) {
+    if (lo) {
+      const eyeFor = (names) => {
+        const e = make('button', 'opt-eyewrap gear-eye', icon('eye', 'opt-eye'));
+        e.type = 'button';
+        e.setAttribute('aria-label', 'Show profile');
+        e.addEventListener('click', (ev) => { ev.preventDefault(); ev.stopPropagation(); openGearPop(names.map(nameOf), p, unit.id); });
+        return e;
+      };
+      top.push(loCompositionBox(inst, info, () => {
+        loSyncGear(inst, info);
+        save();
+        if (list.units.includes(inst)) refresh();
+        showUnit(shownUnit, true);
+      }, eyeFor));
+    } else if (counts.some((c) => c.min !== c.max)) {
       const box = make('div', 'gear-box comp-box', '<div class="gear-head">Unit Composition <span class="opt-count"></span></div>');
       const tot = counts.reduce((a, c) => a + c.n, 0);
       box.querySelector('.opt-count').textContent = '(' + tot + '/' + counts.reduce((a, c) => a + c.max, 0) + ')';
@@ -3185,7 +3618,7 @@ async function initEditor() {
     }
     const gearWrap = make('div', 'gear-box', '<div class="gear-head">Wargear</div>');
     gearWrap.appendChild(gearBox);
-    panelBody.append(...top, gearWrap, section('Stratagems', false, stratagemBox(info, inst)), section('Profiles', true, prof));
+    panelBody.append(...top, ...(lo ? [] : [gearWrap]), section('Stratagems', false, stratagemBox(info, inst)), section('Profiles', true, prof));
   }
 
   let shownUnit = null;   // { inst, info } of the unit in the panel (may be a preview)
@@ -3557,6 +3990,24 @@ async function initEditor() {
         const t = base.replace(/\s*\(.*?\)\s*/g, ' ').trim();
         return t.charAt(0).toUpperCase() + t.slice(1).toLowerCase();
       };
+      if (p && loOf(x.info)) {
+        // from the Unit Composition: per kind of model, what every model has, and the extras only some have
+        const isW = (name) => weapons.some((w) => w.toLowerCase() === name.toLowerCase());
+        const conv = (it) => { const name = nice(it.name); return { n: it.models, per: Math.max(1, Math.round(it.count / it.models)), name, weapon: isW(name), fixed: it.fixed }; };
+        const keepIt = (i) => constant || !i.fixed;
+        const sortIt = (a, b) => a.name.localeCompare(b.name);
+        const all = loItems(x.inst, x.info);
+        const live = all.filter((m) => !m.unit && m.n > 0);
+        const unitWide = all.filter((m) => m.unit).flatMap((m) => m.items.map(conv)).filter(keepIt);
+        if (N(x) <= 1 && live.length <= 1) return { single: true, unit: (live[0] ? live[0].items.map(conv) : []).concat(unitWide).filter(keepIt).sort(sortIt), models: [] };
+        const unitItems = unitWide.slice();
+        const models = live.map((m) => {
+          const its = m.items.map(conv).filter(keepIt);
+          its.filter((i) => i.n < m.n).forEach((i) => unitItems.push(i));
+          return { name: m.name, n: m.n, items: its.filter((i) => i.n >= m.n).sort(sortIt) };
+        });
+        return { single: false, unit: unitItems.sort(sortIt), models };
+      }
       const groups = [];
       const grp = (m) => {
         let g = groups.find((y) => y.name === m);
@@ -3744,6 +4195,13 @@ async function initEditor() {
       const counts = modelCounts(x.inst, x.info);
       const total = modelTotal(x.inst, x.info);
       const groups = [];
+      if (p && loOf(x.info)) {
+        const wn = p.ranged.concat(p.melee).map((w) => w.name.split(' – ')[0]);
+        const niceW = (n) => { const b = n.split(' – ')[0]; return wn.find((y) => y.toLowerCase() === b.toLowerCase()) || b; };
+        const ms = loItems(x.inst, x.info).filter((m) => m.n > 0 && m.items.length);
+        ms.forEach((m) => groups.push({ model: total > 1 && !m.unit ? m.name : null, n: m.unit ? 1 : m.n, gear: m.items.map((it) => [it.count, niceW(it.name)]).sort((a, b) => a[1].localeCompare(b[1])) }));
+        return groups;
+      }
       const many = manyLoadout(x.inst, x.info);
       const weaponNames = p ? p.ranged.concat(p.melee).map((w) => w.name.split(' – ')[0]) : [];
       const nice = (n) => {
@@ -4127,7 +4585,8 @@ async function initEditor() {
     state.units.forEach((x) => {
       const joined = state.units.filter((y) => y.inst.attachedTo === x.inst.id);
       ['Leader', 'Support', 'Retinue'].forEach((role) => {
-        if (joined.filter((y) => roleOf(y.info) === role).length > 1) enhErrors.push({ lead: x.info.unit.name, text: ' can only have one ' + (role === 'Retinue' ? 'retinue (like Cryptothralls)' : role) + ' attached' });
+        const most = maxJoin(x.info, role);
+        if (joined.filter((y) => roleOf(y.info) === role).length > most) enhErrors.push({ lead: x.info.unit.name, text: most ? ' can only have ' + (most === 1 ? 'one ' : most + ' ') + (role === 'Retinue' ? 'retinue (like Cryptothralls)' : role) + ' attached' : ' cannot have a ' + role + ' attached' });
       });
       const from = joined.find((y) => !retinueOf(y.info) && !mayAttach(y.info, Object.assign({}, x.inst, { attachedTo: undefined }), y.inst)) ||
         joined.find((y) => retinueOf(y.info) && !mayAttach(y.info, Object.assign({}, x.inst, { attachedTo: undefined }), y.inst));
@@ -4305,7 +4764,7 @@ if (document.getElementById('TextImportButton')) {
       const slug = fac.file.replace(/^factions\//, '').replace(/\.json$/, '');
       const [data, sizes] = await Promise.all([loadJson(fac.file), loadJson('battle-sizes.json')]);
       const rules = {};
-      for (const r of [slug === 'space-marines' || !/astartes/i.test(group.id + group.name) ? null : 'space-marines', slug]) {
+      for (const r of [slug === 'space-marines' || !/astartes/i.test(fac.id + (fac.prefix || '') + group.name) ? null : 'space-marines', slug]) {
         if (!r) continue;
         try { const x = await loadJson('rules/' + r + '.json'); Object.assign(rules, x.retinues || {}); } catch (e) {}
       }
@@ -4418,7 +4877,31 @@ if (document.getElementById('TextImportButton')) {
           if (m) addGear(m[2].replace(/:.*$/, ''), +m[1]); else addGear(part.replace(/^.*?:\s*/, ''), 1);
         });
       });
-      const slots = p.slots || [];
+      if (p.lo) {
+        // Unit Composition: the options whose items the lines name, with how many models
+        const info2 = { unit: u };
+        const left = new Map(gear);
+        const wg = {};
+        const st = loState(inst, info2);
+        st.secs.forEach((sec) => sec.groups.forEach((sg) => {
+          if (sg.g.options.length < 2) return;
+          const arr = sg.g.options.map(() => 0);
+          sg.g.options.forEach((o, oi) => {
+            if (oi === sg.g.def || !o.items.length) return;
+            if (!o.items.every(([nm]) => left.get(norm(nm)) > 0)) return;
+            const n = Math.min(sec.n, ...o.items.map(([nm, k]) => Math.floor(left.get(norm(nm)) / k) || 1));
+            arr[oi] = sg.T === 1 ? 1 : n;
+            o.items.forEach(([nm, k]) => left.set(norm(nm), left.get(norm(nm)) - n * k));
+          });
+          if (arr.some((v) => v)) wg[sg.k] = arr;
+        }));
+        st.secs.forEach((sec) => sec.extras.forEach((sx) => {
+          if (sx.x.items.length && sx.x.items.every(([nm]) => left.get(norm(nm)) > 0)) wg[sx.k] = Math.min(sx.cap, ...sx.x.items.map(([nm, k]) => Math.floor(left.get(norm(nm)) / k) || 1));
+        }));
+        if (Object.keys(wg).length) inst.wg = wg;
+        loSyncGear(inst, info2);
+      }
+      const slots = p.lo ? [] : (p.slots || []);
       const loadout = {};
       const chosen = [];
       slots.forEach((sl, k) => {
@@ -4923,7 +5406,8 @@ if (document.getElementById('SimRoot')) {
     lo = lo || { many: {}, single: {} };
     const p = u.profile;
     const per = {};
-    (p.composition || []).forEach((line) => {
+    // with p.lo the options already repeat items a model has twice (2x chainsword)
+    if (!p.lo) (p.composition || []).forEach((line) => {
       const m = /equipped with:?(.*)/i.exec(line);
       if (m) m[1].split(/;|,(?![^()]*\))/).forEach((it) => { const mm = /^\s*(\d+)\s+(.+?)\.?\s*$/.exec(it); if (mm && +mm[1] > 1) per[gnorm(mm[2])] = +mm[1]; });
     });

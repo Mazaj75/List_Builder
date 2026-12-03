@@ -2224,3 +2224,34 @@ button, select, input { touch-action: manipulation; }
 @media (max-width: 800px) {
   body.home #BuildButton, body.editor-page #BuildButton, body.sim-page #CombatSimulationButton { color: #1a73e8; }
 }
+
+/* sub-faction list: "Adeptus Astartes" over the chapters */
+.faction-subhead { list-style: none; padding: 10px 14px 4px; font-size: 13px; font-weight: bold; color: var(--muted, #666); text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* Unit Composition: each kind of model with its count; its own wargear opens under it */
+.lo-box { padding-bottom: 4px; }
+.lo-size { gap: 8px; }
+.lo-size .gear-select { flex: 1; min-width: 0; }
+.lo-model { border-top: 1px solid var(--border); }
+.lo-model > summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 6px 8px; }
+.lo-model > summary::-webkit-details-marker { display: none; }
+.lo-model.lo-plain > summary { cursor: default; }
+.lo-model > summary .comp-name { font-weight: bold; }
+.lo-model > summary .rule-tri { margin-left: auto; width: 12px; height: 12px; transition: transform 0.15s; }
+.lo-model[open] > summary .rule-tri { transform: rotate(-90deg); }
+.lo-sum { flex-basis: 100%; order: 9; font-size: 13px; color: var(--muted, #666); padding-left: 2px; }
+.lo-sum:empty { display: none; }
+.lo-body { padding: 0 8px 8px 18px; border-left: 3px solid var(--border); margin: 0 0 6px 10px; }
+.lo-always { font-size: 13px; color: var(--muted, #666); padding: 4px 0; }
+.lo-body .gear-choice { margin: 4px 0; }
+.lo-body .pts-pill { margin-left: 6px; }
+/* option rows in the Unit Composition stay on one line: control, name, cost, eye */
+.lo-body .check-row, .lo-body .comp-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; margin: 3px 0; font-size: 15px; }
+.lo-body .check-row > span:first-of-type, .lo-body .comp-row .comp-name { flex: 1 1 auto; min-width: 0; font-style: normal; color: var(--text); font-size: 15px; }
+.lo-body .gear-eye, .lo-body .pts-pill, .lo-body .comp-step, .lo-body .comp-input, .lo-body .comp-range, .lo-body .per-model-rest { flex: none; }
+.lo-body .comp-input { width: 46px; }
+.lo-body .comp-step { width: 30px; height: 30px; }
+.lo-body .gear-select-row { display: flex; gap: 6px; align-items: center; }
+.lo-body .gear-select { flex: 1; min-width: 0; }
+.lo-body label.check-row:has(input:disabled) { opacity: 0.45; }
+.lo-model > summary .per-model-rest { font-size: 15px; }
