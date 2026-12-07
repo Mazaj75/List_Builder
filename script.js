@@ -1,7 +1,28 @@
 // Offline support: the service worker (sw.js) keeps the site and its data on the device.
 // It only runs when the site is served over http(s) (or localhost), not when the file is opened directly.
+// An installed app is often only resumed, never reloaded, so it looks for a new version every time it comes back
+// to the screen (and every 30 minutes while open). When a new version has taken over, a bar offers to reload.
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
-  window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+  const hadController = !!navigator.serviceWorker.controller;
+  let shown = false;
+  const offerReload = () => {
+    if (shown || !hadController) return;   // the very first install needs no reload
+    shown = true;
+    const bar = document.createElement('div');
+    bar.className = 'update-bar';
+    bar.innerHTML = '<span>A new version is ready.</span><button type="button">Reload</button>';
+    bar.querySelector('button').addEventListener('click', () => location.reload());
+    document.body.appendChild(bar);
+  };
+  navigator.serviceWorker.addEventListener('controllerchange', offerReload);
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((reg) => {
+      const check = () => reg.update().catch(() => {});
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
+      window.addEventListener('online', check);
+      setInterval(check, 30 * 60 * 1000);
+    }).catch(() => {});
+  });
 }
 
 // Any element with a data-href attribute works as a link button.

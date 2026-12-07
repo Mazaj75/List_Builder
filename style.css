@@ -2276,3 +2276,8 @@ button, select, input { touch-action: manipulation; }
 .gear-select option:disabled { color: var(--muted); }
 html[data-theme="dark"] select option, html[data-theme="dark"] select optgroup { background: #2a2a2a; color: #eee; }
 html[data-theme="dark"] select option:disabled { color: #888; }
+
+/* "A new version is ready" bar */
+.update-bar { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 9999; display: flex; align-items: center; gap: 14px; max-width: calc(100vw - 24px); padding: 10px 12px 10px 16px; background: #1f2937; color: #fff; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.35); font-size: 15px; }
+.update-bar button { height: 36px; padding: 0 16px; background: #1a73e8; color: #fff; border: 0; border-radius: 6px; font: inherit; font-weight: bold; cursor: pointer; }
+@media (max-width: 800px) { .update-bar { bottom: calc(84px + env(safe-area-inset-bottom)); } }

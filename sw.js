@@ -1,6 +1,6 @@
 // Service worker: keeps the site working offline and loads it faster on repeat visits.
 // Bump VERSION on every deploy (deploy also changes the ?v= in the pages) so phones pick up the new files.
-const VERSION = '1796678852';
+const VERSION = '1796679138';
 const SHELL = 'shell-' + VERSION;
 const DATA = 'data-' + VERSION;
 const SHELL_FILES = [
@@ -8,8 +8,8 @@ const SHELL_FILES = [
   "listeditor.html",
   "menu.html",
   "combatsimulation.html",
-  "style.css?v=1796678852",
-  "script.js?v=1796678852",
+  "style.css?v=1796679138",
+  "script.js?v=1796679138",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/icon-512.png",
@@ -99,7 +99,7 @@ const DATA_FILES = [
 ];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_FILES)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {
@@ -111,16 +111,17 @@ self.addEventListener('activate', (event) => {
   // not awaited: the site works while the rest of the data downloads
   caches.open(DATA).then(async (c) => {
     for (const f of DATA_FILES) {
-      try { if (!(await c.match(f))) await c.add(f); } catch (e) { /* offline or missing: try again next time */ }
+      try { if (!(await c.match(f))) await c.add(new Request(f, { cache: 'reload' })); } catch (e) { /* offline or missing: try again next time */ }
     }
   });
 });
 
 // pages: the network first so changes show at once, the saved copy when offline
+// (no-cache: GitHub Pages lets browsers keep pages for 10 minutes, this always asks the server)
 async function networkFirst(req) {
   const c = await caches.open(SHELL);
   try {
-    const res = await fetch(req);
+    const res = await fetch(req, { cache: 'no-cache' });
     if (res.ok) c.put(req, res.clone());
     return res;
   } catch (e) {
@@ -133,7 +134,7 @@ async function cacheFirst(req) {
   const hit = await c.match(req);
   if (hit) return hit;
   try {
-    const res = await fetch(req);
+    const res = await fetch(req, { cache: 'no-cache' });
     if (res.ok) c.put(req, res.clone());
     return res;
   } catch (e) {
@@ -144,7 +145,7 @@ async function cacheFirst(req) {
 async function staleWhileRevalidate(req, event) {
   const c = await caches.open(DATA);
   const hit = (await c.match(req, { ignoreSearch: true })) || (await caches.match(req, { ignoreSearch: true }));
-  const fresh = fetch(req).then((res) => { if (res.ok) c.put(req.url.split('?')[0], res.clone()); return res; }).catch(() => null);
+  const fresh = fetch(req, { cache: 'no-cache' }).then((res) => { if (res.ok) c.put(req.url.split('?')[0], res.clone()); return res; }).catch(() => null);
   if (hit) { event.waitUntil(fresh); return hit; }
   return (await fresh) || Response.error();
 }
