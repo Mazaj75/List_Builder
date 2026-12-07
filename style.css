@@ -1738,7 +1738,7 @@ html[data-theme="dark"] .save-state { color: #ff6b6b; }
 html[data-theme="dark"] .save-state.ok { color: #4cd08f; }
 
 /* Export List window */
-.modal.export-menu { width: fit-content; max-width: calc(100vw - 32px); margin-top: 26vh; }
+.modal.export-menu { width: fit-content; max-width: calc(100vw - 32px); margin: auto; }
 .em-grid { display: flex; flex-wrap: wrap; gap: 12px; padding: 18px 18px 12px; }
 .em-btn {
   display: flex;
@@ -2281,3 +2281,9 @@ html[data-theme="dark"] select option:disabled { color: #888; }
 .update-bar { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 9999; display: flex; align-items: center; gap: 14px; max-width: calc(100vw - 24px); padding: 10px 12px 10px 16px; background: #1f2937; color: #fff; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.35); font-size: 15px; }
 .update-bar button { height: 36px; padding: 0 16px; background: #1a73e8; color: #fff; border: 0; border-radius: 6px; font: inherit; font-weight: bold; cursor: pointer; }
 @media (max-width: 800px) { .update-bar { bottom: calc(84px + env(safe-area-inset-bottom)); } }
+
+/* the Export List window sits in the middle of the screen on phones too */
+@media (max-width: 800px) {
+  dialog.modal.export-menu { width: fit-content; max-width: calc(100vw - 24px); max-height: calc(100dvh - 24px); margin: auto; border-radius: 8px; }
+  .em-grid { justify-content: center; }
+}
