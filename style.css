@@ -1851,9 +1851,23 @@ html[data-theme="dark"] .save-state.ok { color: #4cd08f; }
 .te-btn.primary { background: #1a73e8; border-color: #1a73e8; color: #fff; }
 .te-btn.primary:hover { background: #1765cc; }
 @media (max-width: 760px) {
-  .te-body { flex-direction: column; }
-  .te-side { width: auto; border-right: 0; border-bottom: 1px solid var(--line); }
-  .te-main { padding-left: 4px; }
+  /* phone: the window fills the screen, the formats sit in one row of chips and the Copy button stays in view */
+  dialog.modal.text-export { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; border: 0; border-radius: 0; }
+  .te-body { flex-direction: column; flex: 1; min-height: 0; overflow: hidden; padding: 0 8px; }
+  .te-side { width: auto; flex: none; display: flex; flex-wrap: wrap; align-items: center; column-gap: 14px; padding: 2px 2px 8px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .te-side > .te-label:first-child, .te-formats { flex: 0 0 100%; }
+  .te-side .te-label { margin: 6px 0 2px; }
+  .te-side > .te-label:not(:first-child), .te-content .te-label { display: none; }
+  .te-content, .te-opts { display: flex; flex-wrap: wrap; column-gap: 14px; }
+  .te-content[hidden] { display: none; }
+  .te-formats { flex-direction: row; flex-wrap: wrap; gap: 6px; }
+  .te-format { height: 34px; padding: 0 14px; border-color: var(--border); border-radius: 17px; font-size: 14px; }
+  .te-format.on { border-color: #1a73e8; background: #1a73e8; color: #fff; }
+  .te-main { flex: 1; min-height: 0; padding: 8px 0 0; }
+  .te-text { min-height: 0; font-size: 14px; }
+  .te-foot { flex: none; flex-wrap: wrap; gap: 8px; margin: 0; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); background: var(--surface); }
+  .te-count { flex: 0 0 100%; margin: 0; }
+  .te-foot .te-btn { flex: 1 1 0; justify-content: center; height: 44px; padding: 0 10px; }
 }
 .te-content[hidden] { display: none; }
 

@@ -148,7 +148,7 @@ function addNote(list, text) {
 const facLabel = (group, faction) => group.name + ' - ' + (faction.prefix ? faction.prefix + ' - ' : '') + faction.name;
 
 // a weapon or item name for comparing ('Plasma gun – Standard' = 'plasma gun')
-const loG = (n) => String(n).split(' – ')[0].replace(/‑/g, '-').toLowerCase().trim();
+const loG = (n) => String(n).split(' – ')[0].replace(/[‑‐‒]/g, '-').toLowerCase().trim();
 // ----- Unit composition and wargear (p.lo): the same unit sizes, options, limits and costs as NewRecruit -----
 // p.lo = { models: [{ name, key?, min, max, groups: [{ min, max, def, options: [{ items: [[name, n]], cost?, cap?: { total: most }, pool?, max? }] }],
 //          fixed: [[name, n]], extras: [{ items, max, cost?, cap? }] }], unit?: { groups, fixed, extras },
@@ -211,7 +211,8 @@ function loState(inst, info) {
   const counts = loCounts(inst, info);
   const total = counts.reduce((s, c) => s + c.n, 0);
   const saved = inst.wg || {};
-  const pools = {};
+  const byId = {};   // how many took each option with a shared limit (option id -> count)
+  const usedBy = (o) => (o.dec || []).reduce((a, d) => a + (byId[d] || 0), 0);
   const secs = lo.models.map((m, i) => ({ m, key: mKey(m), name: m.name, n: counts[i].n, count: counts[i] }));
   if (lo.unit) secs.push({ m: lo.unit, key: '@unit', name: '', n: 1, unit: true });
   secs.forEach((s) => {
@@ -225,11 +226,13 @@ function loState(inst, info) {
       const n = g.options.map((o, oi) => {
         if (oi === g.def) return 0;
         let v = Math.max(0, Math.min(sv[oi] || 0, caps[oi], left));
-        if (o.pool) { const used = pools[o.pool] || 0; v = Math.min(v, Math.max(0, caps[oi] - used)); pools[o.pool] = used + v; }
+        // a limit other options use up ("1 heavy weapon per 5 models")
+        if (o.dec) v = Math.min(v, Math.max(0, capAt(o.cap, total) - usedBy(o)));
+        if (o.id !== undefined) byId[o.id] = v;
         left -= v;
         return v;
       });
-      if (g.def >= 0) n[g.def] = left;
+      if (g.def >= 0) { n[g.def] = left; if (g.options[g.def].id !== undefined) byId[g.options[g.def].id] = left; }   // the default counts against shared limits too
       return { g, gi, k, n, caps, T, none: g.def >= 0 ? 0 : left };
     });
     s.extras = (s.m.extras || []).map((x, xi) => {
@@ -238,9 +241,23 @@ function loState(inst, info) {
       return { x, xi, k, cap, n: Math.max(0, Math.min(cap, saved[k] || 0)) };
     });
   });
-  // how many more each option can take: its own limit, and what the others sharing its limit have used
+  // options picked first can use up the limit of an option met earlier: take the excess back to the default
+  for (let pass = 0; pass < 4; pass++) {
+    let changed = false;
+    secs.forEach((s) => s.groups.forEach((sg) => sg.g.options.forEach((o, oi) => {
+      if (!o.dec || oi === sg.g.def || !sg.n[oi]) return;
+      const over = sg.n[oi] + usedBy(o) - capAt(o.cap, total);
+      if (over <= 0) return;
+      const cut = Math.min(over, sg.n[oi]);
+      sg.n[oi] -= cut; byId[o.id] = sg.n[oi];
+      if (sg.g.def >= 0) { sg.n[sg.g.def] += cut; const dfo = sg.g.options[sg.g.def]; if (dfo.id !== undefined) byId[dfo.id] = sg.n[sg.g.def]; } else sg.none += cut;
+      changed = true;
+    })));
+    if (!changed) break;
+  }
+  // how many each option can have at most now: its own limit, less what the options sharing it have used
   secs.forEach((s) => s.groups.forEach((sg) => {
-    sg.room = sg.g.options.map((o, oi) => (o.pool ? Math.max(0, sg.caps[oi] - ((pools[o.pool] || 0) - sg.n[oi])) : sg.caps[oi]));
+    sg.room = sg.g.options.map((o, oi) => (o.dec ? Math.max(0, Math.min(sg.caps[oi], capAt(o.cap, total) - usedBy(o))) : sg.caps[oi]));
   }));
   return { secs, total, counts };
 }
@@ -1181,7 +1198,7 @@ async function initEditor() {
   // leader is indented and has an unlink button
   // Per-model wargear of a squad: how many models take each option ("15 gauss flayers, 5 gauss reapers",
   // "2 Plasmacytes"). The default option gets whatever is left over.
-  const gnorm = (n) => n.split(' – ')[0].replace(/‑/g, '-').toLowerCase().trim();
+  const gnorm = (n) => n.split(' – ')[0].replace(/[‑‐‒]/g, '-').toLowerCase().trim();
   function manyLoadout(inst, info) {
     const p = info.unit.profile;
     if (!p) return [];
@@ -2879,7 +2896,7 @@ async function initEditor() {
 
   // the window that opens from the eye next to a piece of wargear: its profile, its ability and its rules
   function openGearPop(names, p, unitId) {
-    const gn = (n) => n.split(' – ')[0].replace(/‑/g, '-').toLowerCase().trim();
+    const gn = (n) => n.split(' – ')[0].replace(/[‑‐‒]/g, '-').toLowerCase().trim();
     const gnA = (n) => gn(n.replace(/ \(Aura\)$/i, ''));
     const want = new Set(names.map(gnA));
     const ranged = (p.ranged || []).filter((w) => want.has(gn(w.name)));
@@ -3182,7 +3199,7 @@ async function initEditor() {
     const gearNames = [];
     allWeapons.forEach((w) => { const n = w.name.split(' – ')[0]; if (!gearNames.some((g) => g.toLowerCase() === n.toLowerCase())) gearNames.push(n); });
     (p.wargearAb || []).forEach((n) => { if (!gearNames.some((g) => g.toLowerCase() === n.toLowerCase())) gearNames.push(n); });
-    const gn = (n) => n.split(' – ')[0].replace(/‑/g, '-').toLowerCase().trim();
+    const gn = (n) => n.split(' – ')[0].replace(/[‑‐‒]/g, '-').toLowerCase().trim();
     const nameOf = (n) => gearNames.find((g) => gn(g) === gn(n)) || n;
     const save = () => { try { sessionStorage.setItem('newList', JSON.stringify(list)); } catch (e) {} };
     const gearBox = make('div', 'gear-list');
@@ -4837,7 +4854,12 @@ if (document.getElementById('TextImportButton')) {
       const all = [f.head].concat(f.block);
       const blob = norm(all.join(' '));
       if (/\bwarlord\b/i.test(all.join(' '))) inst.warlord = true;
-      const e = enhs.filter((x) => blob.includes(norm(x.name))).sort((a, b) => b.name.length - a.name.length)[0];
+      // an Enhancement named in its lines (weapon names are taken out first: "Storm of Whispers" is not an Enhancement)
+      // words kept apart, so "Logis" is not found inside "Technoarcheologist"
+      const wnorm = (t) => ' ' + String(t || '').toLowerCase().replace(/[’‘]/g, "'").replace(/\s*\[[^\]]*\]/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+      let blobE = wnorm(all.join(' '));
+      [].concat(p.ranged || [], p.melee || []).map((w) => wnorm(w.name.split(' – ')[0])).concat((p.wargearAb || []).map(wnorm)).sort((a, b) => b.length - a.length).forEach((wn) => { if (wn.trim()) blobE = blobE.split(wn).join('  '); });
+      const e = enhs.filter((x) => wnorm(x.name).trim() && blobE.includes(wnorm(x.name))).sort((a, b) => b.name.length - a.name.length)[0];
       if (e) { inst.enh = e.id; if (!detIds.includes(e.detachment)) detIds.push(e.detachment); }
       // model count. Model lines ("• 6x Skorpekh Destroyer", NR's "• 20x Warrior w/ gauss flayer") are told
       // apart from gear lines ("• 2x Plasmacyte") by matching the datasheet's model names.
@@ -4845,8 +4867,14 @@ if (document.getElementById('TextImportButton')) {
       const bullets = f.block.map((l) => /^[•*\-]\s*(\d+)\s*x\s+(.+?)(?:\s+w\/.*)?(?::.*)?$/i.exec(l)).filter(Boolean)
         .map((m) => ({ n: +m[1], name: norm(m[2]) }));
       const isModel = (b, c) => { const cn = norm(c.name); return b.name === cn || cn.includes(b.name) || b.name.includes(cn) || cn.replace(/s$/, '') === b.name.replace(/s$/, ''); };
+      // each model line counts for one kind of model: the one with exactly that name, else the closest
       const perModel = {};
-      counts.forEach((c) => { const hits = bullets.filter((b) => isModel(b, c)); if (hits.length) perModel[c.name] = hits.reduce((s, b) => s + b.n, 0); });
+      const sing = (x) => x.replace(/s$/, '');
+      bullets.forEach((bl) => {
+        const c = counts.find((c2) => norm(c2.name) === bl.name) || counts.find((c2) => sing(norm(c2.name)) === sing(bl.name)) ||
+          counts.slice().sort((x, y) => norm(y.name).length - norm(x.name).length).find((c2) => isModel(bl, c2));
+        if (c) perModel[c.name] = (perModel[c.name] || 0) + bl.n;
+      });
       let n = f.n;
       if (!n && !Object.keys(perModel).length && bullets.length) n = Math.max(...bullets.map((b) => b.n));
       if (counts.length && (n || Object.keys(perModel).length)) {
@@ -4878,26 +4906,63 @@ if (document.getElementById('TextImportButton')) {
         });
       });
       if (p.lo) {
-        // Unit Composition: the options whose items the lines name, with how many models
+        // Unit Composition: each kind of model takes the options its own lines name ("• 1x Paragon Superior" and the
+        // lines under it, or "• 1x Pack Leader: Storm shield"); lines that name no model count for the whole unit
         const info2 = { unit: u };
-        const left = new Map(gear);
+        const lo = p.lo;
+        const mNames = lo.models.map((m) => ({ key: m.key || m.name, nm: norm(m.name) }));
+        const per = {};   // model key -> Map(item -> count)
+        const unitGear = new Map();
+        let curM = null, curIndent = -1;
+        const addTo = (map, name, k) => { const g = norm(name.replace(/\s*\[.*?\]/g, '')); if (g) map.set(g, (map.get(g) || 0) + k); };
+        f.block.forEach((l) => {
+          const indent = l.search(/\S/);
+          const t = l.replace(/^\s*[•*\-+]\s*/, '');
+          const mm = /^(\d+)\s*x\s+([^:]+?)(?:\s+w\/.*)?(?::\s*(.*))?$/i.exec(t);
+          const mk2 = mm && mNames.find((x) => x.nm === norm(mm[2])) || (mm && mNames.find((x) => x.nm.replace(/s$/, '') === norm(mm[2]).replace(/s$/, '')));
+          if (mk2) {
+            curM = mk2.key; curIndent = indent; per[curM] = per[curM] || new Map();
+            if (mm[3]) mm[3].split(/,\s*/).forEach((x) => { const q = /^(\d+)\s*x\s+(.*)$/i.exec(x); if (q) addTo(per[curM], q[2], +q[1]); else addTo(per[curM], x, +mm[1]); });
+            return;
+          }
+          const target = curM ? per[curM] : unitGear;
+          t.split(/,\s*/).forEach((part) => {
+            const q = /^\s*(\d+)\s*x\s+(.*)$/i.exec(part) || /^\s*(\d+)\s+with\s+(.*)$/i.exec(part);
+            if (q) addTo(target, q[2].replace(/:.*$/, ''), +q[1]); else if (part.trim()) addTo(target, part.replace(/^.*?:\s*/, ''), 1);
+          });
+        });
+        // the first line ("Unit [95 pts]: 2x Plasma gun, ...") lists what only some models carry
+        { const h = f.head; const c = h.indexOf(':', h.search(/[)\]]/)); if (c >= 0) h.slice(c + 1).split(/,\s*/).forEach((part) => { const q = /^\s*(\d+)\s*x\s+(.*)$/i.exec(part); if (q) addTo(unitGear, q[2], +q[1]); else if (part.trim()) addTo(unitGear, part, 1); }); }
+        if (!Object.keys(per).length) gear.forEach((v, k) => unitGear.set(k, v));
         const wg = {};
         const st = loState(inst, info2);
-        st.secs.forEach((sec) => sec.groups.forEach((sg) => {
-          if (sg.g.options.length < 2) return;
-          const arr = sg.g.options.map(() => 0);
-          sg.g.options.forEach((o, oi) => {
-            if (oi === sg.g.def || !o.items.length) return;
-            if (!o.items.every(([nm]) => left.get(norm(nm)) > 0)) return;
-            const n = Math.min(sec.n, ...o.items.map(([nm, k]) => Math.floor(left.get(norm(nm)) / k) || 1));
-            arr[oi] = sg.T === 1 ? 1 : n;
-            o.items.forEach(([nm, k]) => left.set(norm(nm), left.get(norm(nm)) - n * k));
+        st.secs.forEach((sec) => {
+          // its own lines first, then what the unit lines list
+          const own = per[sec.key] || new Map();
+          const has = (nm) => (own.get(norm(nm)) || 0) + (unitGear.get(norm(nm)) || 0);
+          const left = { set: (g, v) => { const o = own.get(g) || 0; const used = has(g) - v; const fromOwn = Math.min(o, used); own.set(g, o - fromOwn); unitGear.set(g, (unitGear.get(g) || 0) - (used - fromOwn)); } };
+          sec.groups.forEach((sg) => {
+            if (sg.g.options.length < 2) return;
+            const arr = sg.g.options.map(() => 0);
+            // options with more items first, so "Heavy bolter" does not take the place of "2x Heavy bolter + Lascannon"
+            const order = sg.g.options.map((o, oi) => oi).filter((oi) => oi !== sg.g.def && sg.g.options[oi].items.length)
+              .sort((x, y) => sg.g.options[y].items.reduce((a2, it) => a2 + it[1], 0) - sg.g.options[x].items.reduce((a2, it) => a2 + it[1], 0));
+            let room = sg.T;
+            for (const oi of order) {
+              if (room <= 0) break;
+              const o = sg.g.options[oi];
+              if (!o.items.every(([nm, k]) => has(nm) >= k)) continue;
+              const n = Math.min(room, ...o.items.map(([nm, k]) => Math.floor(has(nm) / k)));
+              if (n <= 0) continue;
+              arr[oi] = n; room -= n;
+              o.items.forEach(([nm, k]) => left.set(norm(nm), has(nm) - n * k));
+            }
+            if (arr.some((v) => v)) wg[sg.k] = arr;
           });
-          if (arr.some((v) => v)) wg[sg.k] = arr;
-        }));
-        st.secs.forEach((sec) => sec.extras.forEach((sx) => {
-          if (sx.x.items.length && sx.x.items.every(([nm]) => left.get(norm(nm)) > 0)) wg[sx.k] = Math.min(sx.cap, ...sx.x.items.map(([nm, k]) => Math.floor(left.get(norm(nm)) / k) || 1));
-        }));
+          sec.extras.forEach((sx) => {
+            if (sx.x.items.length && sx.x.items.every(([nm, k]) => has(nm) >= k)) wg[sx.k] = Math.min(sx.cap, ...sx.x.items.map(([nm, k]) => Math.floor(has(nm) / k)));
+          });
+        });
         if (Object.keys(wg).length) inst.wg = wg;
         loSyncGear(inst, info2);
       }
@@ -4972,7 +5037,7 @@ if (document.getElementById('SimRoot')) {
   const root = document.getElementById('SimRoot');
   const esc = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const mk = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; };
-  const gnorm = (s) => String(s || '').toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim();
+  const gnorm = (s) => String(s || '').toLowerCase().replace(/[’‘]/g, "'").replace(/[‑‐‒]/g, '-').replace(/\s+/g, ' ').trim();
   const bareId = (id) => String(id || '').replace(/^[^.]*\./, '');
   const eyeSvg = '<svg class="sim-eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="currentColor"/></svg>';
   const chevSvg = '<svg class="sim-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -5177,7 +5242,9 @@ if (document.getElementById('SimRoot')) {
       if (/\bfights? first\b/.test(s) && !/enemy|cannot|can't|\blos(?:e|es)\b|does not have|do not have|give up/.test(s)) add('ff', 1, Object.assign({}, base, { def: false }));
       if (defHere && !/(?:against|targets?) (?:it|them)\b[^.]*add 1/.test(s)) {
         // the protected unit's keywords: after "against/targets", or before it when nothing follows
-        const d = Object.assign({}, base, { def: true, subj: tgt.any.length || tgt.not.length ? tgt : subj, tgt: { any: [], not: [] } });
+        // a save or protection works against every attack unless it says which ones ("its ranged attacks have [ASSAULT]" is not about the save)
+        const dph = /against (?:ranged|shooting)|ranged attacks? (?:that )?(?:targets?|against)|shooting attacks? targets?/.test(s) ? 'ranged' : /against melee|melee attacks? (?:that )?(?:targets?|against)/.test(s) ? 'melee' : null;
+        const d = Object.assign({}, base, { def: true, phase: dph, subj: tgt.any.length || tgt.not.length ? tgt : subj, tgt: { any: [], not: [] } });
         if (/subtract 1 from (?:the |that attack'?s? )?hit roll/.test(s)) add('defHit', 1, d);
         if (/subtract 1 from (?:the |that attack'?s? )?wound roll/.test(s)) add('defWound', 1, Object.assign({}, d, { cond: Object.assign({}, cond, /strength[^.]{0,30}(?:(?:greater|higher) than|exceeds)[^.]{0,20}toughness/.test(s) ? { sGtT: true } : {}) }));
         if (/(?:reduce|subtract 1 from)[^.]{0,25}damage|damage (?:characteristic )?(?:is |has its )?reduced by 1|its damage reduced by 1|-1 damage/.test(s)) add('dmgMinus', 1, d);
@@ -5280,7 +5347,7 @@ if (document.getElementById('SimRoot')) {
       if (need && dice) effs.push({ t: 'chargeMW', v: need, per, dice, cap: cap ? +cap[1] : 0, self: /each 1 inflicts 1 mortal wound on your unit/.test(tl), phase: null, cond: {}, subj: { any: [], not: [] }, tgt: { any: [], not: [] }, def: false });
     }
     // mortal wounds rolled when the unit shoots or fights (not when something is destroyed, not on your own unit)
-    else if (/mortal wound/.test(tl) && !/(?:is|was|just) destroyed|when [^.]*destroyed|suffers? [^.]*mortal wounds? (?:and|,)? ?(?:it|the unit)? is no longer|that ends|objective marker|per mortal wound|feel no pain|your unit suffers|on your unit|attacking unit|for each model destroyed|command phase|destroys an?\b/.test(tl)) {
+    else if (/mortal wound/.test(tl) && !/(?:is|was|just) destroyed|when [^.]*destroyed|suffers? [^.]*mortal wounds? (?:and|,)? ?(?:it|the unit)? is no longer|that ends|objective marker|per mortal wound|feel no pain|your unit suffers|on your unit|attacking unit|(?:is|test) failed,? it suffers|if (?:that|the test|it) is failed|for each model destroyed|command phase|destroys an?\b/.test(tl)) {
       const when = /shooting phase|selected to shoot|has shot|\bshoots?\b/.test(tl) ? 'shooting' : /fight phase|selected to fight|has fought|\bfights?\b/.test(tl) ? 'fight' : null;
       let need = null, per = '1', dice = null;
       let m = /each (\d)\+ inflicts? 1 mortal wound/.exec(tl);
@@ -5297,14 +5364,18 @@ if (document.getElementById('SimRoot')) {
   }
 
   // rules that offer a choice (Martial Ka'tah stances, Doctrines, "[LETHAL HITS] or [SUSTAINED HITS 1]"): the options and their own text
-  const CHOICE = /one ka'?tah|can use one\b|pick one|choose one|select one|one of the following|\bdoctrine\b|your choice|choice of|\],? or \[|pick up to/i;
+  const CHOICE = /one ka'?tah|can use one\b|pick one|choose one|select one|one of the following|\bdoctrine\b|your choice|choice of|\],? or \[|pick up to|pick the [A-Z][\w'’-]+ or [A-Z][\w'’-]+|activate up to|up to (?:one|two|three) of/i;
+  // how many options can be used at once ("activate up to two Blessings")
+  const pickMaxOf = (text) => { const m = /(?:activate|pick|choose|select|use) up to (one|two|three|\d)/i.exec(text || ''); return m ? ({ one: 1, two: 2, three: 3 }[m[1].toLowerCase()] || +m[1] || 1) : 1; };
   function optionsOf(text) {
     if (!text || !CHOICE.test(text)) return [];
     const out = [];
     let m;
     // "Salvus: when it shoots, ..." items
-    const re = /(?:^|[.;]\s+)([A-Z][A-Za-z'’ -]{2,40}?):\s+([^.;]+)/g;
-    while ((m = re.exec(text))) { const nm = m[1].trim(); if (!/^(target|aura|note|applies to)$/i.test(nm)) out.push({ name: nm, text: m[2] }); }
+    const re = /(?:^|[.;]\s+)([A-Z][A-Za-z'’ -]{2,40}?):\s+/g;
+    const heads = [];
+    while ((m = re.exec(text))) { const nm = m[1].trim(); if (!/^(target|aura|note|applies to|deeds|qualities)$/i.test(nm)) heads.push({ name: nm, start: m.index, from: re.lastIndex }); }
+    heads.forEach((h, i) => out.push({ name: h.name, text: text.slice(h.from, i + 1 < heads.length ? heads[i + 1].start : text.length).replace(/^[.;\s]+|[.;\s]+$/g, '') }));
     // "while the Devastator Doctrine is active, ..."
     const rd = /while the (\w+) doctrine is active,? ([^.;]+)/gi;
     while ((m = rd.exec(text))) out.push({ name: m[1] + ' Doctrine', text: m[2] });
@@ -5320,6 +5391,17 @@ if (document.getElementById('SimRoot')) {
         const sentence = (text.split(/(?<=[.;])\s+/).find((x) => x.includes(lm[1])) || text);
         (lm[1].match(/\[[^\]]+\]/g) || []).forEach((k) => out.push({ name: title(k.slice(1, -1).toLowerCase()), text: sentence.replace(lm[1], k) }));
       }
+    }
+    // "While an enemy unit is Afflicted ... it suffers the chosen Plague's effect": "its" is the enemy unit, so each
+    // option is put the other way round (what that does for this army), and what does not touch a fight is left out
+    if (/enemy unit[^.]*\b(?:is|are) afflicted|while an enemy unit is afflicted/i.test(text)) {
+      out.forEach((o) => {
+        const t = o.text.toLowerCase(); const parts = [];
+        if (/targets of its ranged attacks have the benefit of cover/.test(t)) parts.push('This unit has the Benefit of Cover against ranged attacks.');
+        if (/its melee attacks subtract 1 from the hit roll/.test(t)) parts.push('Each time an enemy unit within Engagement Range makes a melee attack, subtract 1 from the Hit roll.');
+        if (/worsen the save (?:characteristic )?of its models by 1/.test(t)) parts.push('Each time this unit makes an attack, improve the Armour Penetration characteristic of that attack by 1.');
+        o.text = parts.join(' ');
+      });
     }
     return out.length >= 2 ? out : [];
   }
@@ -5546,10 +5628,12 @@ if (document.getElementById('SimRoot')) {
       const opts = optionsOf(r.text).map((o) => ({ name: o.name, effs: parseRule(r.name, o.text).effs })).filter((o) => o.effs.length);
       if (opts.length) {
         r.options = opts;
+        r.pickMax = Math.min(pickMaxOf(r.text), opts.length);
         const pickName = side.ruleOpt[r.key] !== undefined ? side.ruleOpt[r.key] : (r.strat ? opts[0].name : '');
-        const chosen = opts.find((o) => o.name === pickName);
-        r.picked = chosen ? chosen.name : '';
-        r.effs = chosen ? chosen.effs : [];
+        const names = String(pickName || '').split('|').filter(Boolean).slice(0, r.pickMax);
+        const chosen = names.map((nm) => opts.find((o) => o.name === nm)).filter(Boolean);
+        r.picked = chosen.map((o) => o.name).join('|');
+        r.effs = chosen.flatMap((o) => o.effs);
         r.situational = false;
       }
       out.push(r);
@@ -6112,14 +6196,20 @@ if (document.getElementById('SimRoot')) {
         cb.checked = on;
         if (r.options) {
           // pick which option is used
-          const sel = mk('select', 'sim-input small sim-opt');
-          sel.innerHTML = '<option value="">Not used</option>';
-          r.options.forEach((o) => { const op = mk('option'); op.value = o.name; op.textContent = o.name + ' – ' + [...new Set(o.effs.map(effLabel))].join(', '); sel.appendChild(op); });
-          sel.value = r.picked || '';
-          sel.addEventListener('click', (ev) => ev.preventDefault());
-          sel.addEventListener('change', () => { side.ruleOpt[r.key] = sel.value; changed(); });
+          // one dropdown per option it can use at once (Blessings of Khorne: up to two)
+          const picked = String(r.picked || '').split('|');
+          const sels = [];
+          for (let i = 0; i < (r.pickMax || 1); i++) {
+            const sel = mk('select', 'sim-input small sim-opt');
+            sel.innerHTML = '<option value="">' + (i ? 'No second choice' : 'Not used') + '</option>';
+            r.options.forEach((o) => { const op = mk('option'); op.value = o.name; op.textContent = o.name + ' – ' + [...new Set(o.effs.map(effLabel))].join(', '); sel.appendChild(op); });
+            sel.value = picked[i] || '';
+            sel.addEventListener('click', (ev) => ev.preventDefault());
+            sel.addEventListener('change', () => { side.ruleOpt[r.key] = [...new Set(sels.map((x) => x.value).filter(Boolean))].join('|'); changed(); });
+            sels.push(sel);
+            el.querySelector('.sim-label').appendChild(sel);
+          }
           cb.style.visibility = 'hidden';
-          el.querySelector('.sim-label').appendChild(sel);
           if (!r.picked) el.querySelector('.sim-effs').textContent = 'Pick which one you use';
         }
         if (r.once && side.oneShots[r.key] !== undefined) { cb.disabled = true; el.querySelector('small').textContent = '(' + r.src + ' · switch it on under Once per battle)'; }
@@ -6448,24 +6538,36 @@ if (document.getElementById('SimRoot')) {
     const dmgDist = b.roll.rrDmg ? rrDist(w.D) : diceDist(w.D);
     let A = b.roll.rrA ? rrDist(w.A).reduce((q, [x0, p0]) => q + x0 * p0, 0) : avgDice(w.A);
     const rf = kwOf(w, 'rapid fire'); if (rf && half) A += avgDice(rf.split(/\s+/).pop());
-    if (has(w, 'blast')) A += Math.floor(def.models / 5);
+    // [BLAST X]: X more dice for every 5 models in the target (1 when no X); [CLEAVE X]: the same for melee
+    const nOf = (k) => { const v = parseInt(String(k).split(/\s+/)[1], 10); return isNaN(v) ? 1 : v; };
+    // [PSYCHIC ASSASSIN]: 6 attacks against a PSYKER unit
+    if (has(w, 'psychic assassin') && (def.keywords || []).includes('PSYKER')) A = 6;
+    const bl = kwOf(w, 'blast'); if (bl) A += nOf(bl) * Math.floor(def.models / 5);
+    const cl = kwOf(w, 'cleave'); if (cl && melee) A += nOf(cl) * Math.floor(def.models / 5);
+    // [HUNTER KEYWORD]: this profile can only target units with that keyword
+    const hunter = kwOf(w, 'hunter');
+    if (hunter) { const need = hunter.split(/\s+/).slice(1).join(' ').toUpperCase(); if (!(def.keywords || []).some((k) => k === need || k === need + 'S' || k + 'S' === need)) A = 0; }
     // every count of dice is a whole number: you never roll 2.3 dice
     const R = (v) => Math.round(v + 1e-9);
     const attacks = R(A * x.n);
     const torrent = has(w, 'torrent');
     // Benefit of Cover (terrain, Stealth, Indirect Fire...): worsen the BS of the ranged attack by 1, unless [IGNORES COVER]
     const indirect = !melee && ctx.indirect && has(w, 'indirect fire');
-    const coverOn = !melee && !ctx.snap && (def.cover || def.stealth || ctx.targetCover || indirect) && !has(w, 'ignores cover');
+    // [PSYCHIC]: modifiers to its BS/WS and Hit roll can be ignored (so cover and -1 to Hit do not hurt it)
+    const psychic = has(w, 'psychic');
+    const coverOn = !melee && !ctx.snap && !psychic && (def.cover || def.stealth || ctx.targetCover || indirect) && !has(w, 'ignores cover');
     const skill = Math.min(7, (plus(melee ? w.WS : w.BS) || 7) + (coverOn ? 1 : 0));
     const susK = kwOf(w, 'sustained hits');
     const sus = susK ? avgDice(susK.split(/\s+/).pop()) : 0;
     const lethal = has(w, 'lethal hits');
     const bigEngaged = !melee && ctx.engaged && !isPistol(w) && kwsOf(x.unit).some((k) => k === 'MONSTER' || k === 'VEHICLE');
     let hitMod = b.roll.hit + (has(w, 'heavy') && ctx.stationary && !melee && !ctx.engaged ? 1 : 0) - def.defHit - (bigEngaged ? 1 : 0);
-    if (b.roll.ignHit) hitMod = Math.max(0, hitMod);   // ignore the modifiers that hurt
+    if (b.roll.ignHit || psychic) hitMod = Math.max(0, hitMod);   // ignore the modifiers that hurt
     hitMod = Math.max(-1, Math.min(1, hitMod));
     // snap shooting (Overwatch): only an unmodified 6 hits, it is not a Critical Hit, no re-rolls
-    let H = torrent ? { p: 1, c: 0 } : ctx.snap ? { p: 1 / 6, c: 0 } : rollChance(skill, hitMod, b.roll.critHit, b.roll.rrHit);
+    // [CONVERSION]: against a target more than 12" away, an unmodified 4+ is a Critical Hit
+    const critHitOn = !melee && has(w, 'conversion') && ctx.range > 12 ? Math.min(b.roll.critHit, 4) : b.roll.critHit;
+    let H = torrent ? { p: 1, c: 0 } : ctx.snap ? { p: 1 / 6, c: 0 } : rollChance(skill, hitMod, critHitOn, b.roll.rrHit);
     // Indirect Fire at a unit it cannot see: unmodified 1-5 fail (1-3 if it Remained Stationary and a friend spots the target), no re-rolls
     if (indirect && !torrent) {
       const lo = ctx.stationary && ctx.spotted ? 4 : 6;
