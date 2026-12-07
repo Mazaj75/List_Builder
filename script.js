@@ -6,7 +6,9 @@ if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
   const hadController = !!navigator.serviceWorker.controller;
   let shown = false;
   const offerReload = () => {
-    if (shown || !hadController) return;   // the very first install needs no reload
+    // only in the installed app: in a browser tab the next page load already brings the new version
+    const installed = window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: fullscreen)').matches || navigator.standalone === true;
+    if (shown || !hadController || !installed) return;   // the very first install needs no reload
     shown = true;
     const bar = document.createElement('div');
     bar.className = 'update-bar';
