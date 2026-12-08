@@ -360,7 +360,7 @@ const TERMS = [
   'once per battle round', 'once per battle', 'once per turn', 'CP'
 ];
 const TERM_RE = new RegExp('\\[[^\\]]+\\]|\\b(?:' + TERMS.join('|') + ')(?![\\w-])', 'gi');
-const CAPS_RE = /\b[A-Z][A-Z'\-]*[A-Z](?:[ -][A-Z][A-Z'\-]*[A-Z])*\b/g;   // keywords like NECRONS, EPIC HERO
+const CAPS_RE = /(?<![\wÀ-ÿ])[A-ZÀ-Þ][A-ZÀ-Þ'’\-]*[A-ZÀ-Þ](?:[ -][A-ZÀ-Þ][A-ZÀ-Þ'’\-]*[A-ZÀ-Þ])*(?![\wÀ-ÿ])/g;   // keywords like NECRONS, EPIC HERO
 // "[SUSTAINED HITS X]", "Sustained Hits 1" and "Sustained Hits" are the same rule
 const ruleKey = (w) => ruleBase(w.replace(/^\[|\]$/g, '').replace(/ \(Aura\)$/, '')).toLowerCase();
 const sameRule = (a, b) => ruleKey(a) === ruleKey(b);
@@ -1687,23 +1687,31 @@ async function initEditor() {
     if (inst.warlord) subs.push('Warlord');
     const enh = enhOf(inst);
     if (enh) subs.push(enh.name);
+    if (!groupAttached() && leaderOf(inst)) {
+      const host = unitIndex[leaderOf(inst).unit];
+      if (host) subs.push('Attached to ' + host.unit.name);
+    }
     if (subs.length) {
       const sub = make('p', 'cfg-sub');
       sub.textContent = subs.join(', ');
       el.appendChild(sub);
     }
+    if (playOn()) playExtras(el, inst, info);
     return el;
   }
 
   function renderUnits() {
     unitCards.innerHTML = '';
     ((factionData && factionData.categories) || []).forEach((cat) => {
-      const rows = state.units.filter((x) => x.info.cat.id === cat.id);
+      const play = playOn();
+      const grouped = groupAttached();
+      const lead = (inst) => grouped && leaderOf(inst);
+      const rows = state.units.filter((x) => x.info.cat.id === cat.id && !(play && list.play.hideDead && isDead(x.inst, x.info)));
       // an empty card only shows while it is still needed: an Epic Hero fills the Character slot, so
-      // the empty Character card goes away once one is in the list
-      if (!rows.length && (!cat.required || (state.catCount[cat.id] || 0) >= cat.required)) return;
+      // the empty Character card goes away once one is in the list (Play Mode shows no empty cards at all)
+      if (!rows.length && (play || !cat.required || (state.catCount[cat.id] || 0) >= cat.required)) return;
       // all of its units are attached to units in other cards, so the card would be empty
-      if (rows.length && rows.every(({ inst }) => leaderOf(inst))) return;
+      if (rows.length && rows.every(({ inst }) => lead(inst))) return;
 
       const card = make('details', 'card');
       card.open = !closedCards.has(cat.id);
@@ -1740,8 +1748,8 @@ async function initEditor() {
       card.appendChild(summary);
 
       // A leader attached to a unit is shown under that unit (in the unit's card), not in its own.
-      rows.filter(({ inst }) => !leaderOf(inst)).forEach(({ inst, info }) => {
-        const leaders = state.units.filter((x) => x.inst.attachedTo === inst.id);
+      rows.filter(({ inst }) => !lead(inst)).forEach(({ inst, info }) => {
+        const leaders = grouped ? state.units.filter((x) => x.inst.attachedTo === inst.id && !(play && list.play.hideDead && isDead(x.inst, x.info))) : [];
         card.appendChild(unitEntry(inst, info, leaders.length ? 'banner' : 'helmet', false));
         // a retinue (Cryptothralls) shows under the leader it guards (the Cryptek), and that leader gets the banner
         const rets = leaders.filter((l) => retinueOf(l.info));
@@ -2069,15 +2077,17 @@ async function initEditor() {
       let kws = ((unitInfo.unit.profile && unitInfo.unit.profile.keywords) || []).concat((unitInfo.unit.profile && unitInfo.unit.profile.factionKeywords) || []);
       // keywords it has in the list right now (a unit led by a Leader is a CHARACTER unit)
       if (inst) modifiersFor(inst, unitInfo).forEach((m) => (m.addKeywords || []).forEach((k) => kws.push(k)));
+      kws = kws.map((k) => String(k).replace(/[’‘]/g, "'"));
       all = all.filter((st) => !st.targets || st.targets.some((sp) => specOk(kws, sp)));
     }
     return all;
   }
   // which units a stratagem can pick: keywords it needs (all / one of / none of / alternatives)
   function specOk(kws, sp) {
-    return (sp.all || []).every((k) => kws.includes(k)) &&
-      (sp.any || []).every((g) => g.some((k) => kws.includes(k))) &&
-      !(sp.none || []).some((k) => kws.includes(k)) &&
+    const has = (k) => kws.includes(String(k).replace(/[’‘]/g, "'"));
+    return (sp.all || []).every(has) &&
+      (sp.any || []).every((g) => g.some(has)) &&
+      !(sp.none || []).some(has) &&
       (sp.or || []).every((alts) => alts.some((x) => specOk(kws, x)));
   }
   function specText(sp) {
@@ -5066,6 +5076,253 @@ table{border-collapse:collapse;width:100%}th,td{padding:3px 6px;text-align:left;
     dlg.showModal();
   }
 
+  // ----- List Options and Force Options (the ⋮ menus), like NewRecruit's -----
+  // (a function, so Play Mode can draw icons even before this part of the page has run)
+  function menuIcons() { return {
+    export: '<path d="M12 15V3m0 0L8 7m4-4 4 4M5 12v9h14v-9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>',
+    link: '<circle cx="6" cy="12" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="6" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6" stroke="currentColor" stroke-width="1.6"/>',
+    settings: '<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="6" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/>',
+    copy: '<rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" fill="none" stroke="currentColor" stroke-width="1.6"/>',
+    play: '<path d="M5 4h14v16H5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/>',
+    layers: '<path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
+    skull: '<path d="M12 3a7 7 0 0 0-7 7c0 2.6 1.4 4 2 4.6V18h10v-3.4c.6-.6 2-2 2-4.6a7 7 0 0 0-7-7z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="9.3" cy="10.5" r="1.4" fill="currentColor"/><circle cx="14.7" cy="10.5" r="1.4" fill="currentColor"/><path d="M10 18v3M14 18v3" stroke="currentColor" stroke-width="1.6"/>',
+    reset: '<path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>',
+    trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
+    swap: '<path d="M4 8h14l-3-3M20 16H6l3 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>',
+    pen: '<path d="M4 20l4-1 11-11-3-3L5 16z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>'
+  }; }
+  let openMenuEl = null;
+  function closeOptMenu() { if (openMenuEl) { openMenuEl.remove(); openMenuEl = null; } }
+  // sections: [[heading or '', [{ label, ico, act, on (tick), danger }]]]
+  function openOptMenu(btn, sections) {
+    const again = openMenuEl && openMenuEl.dataset.for === btn.dataset.menu;
+    closeOptMenu();
+    if (again) return;
+    const m = make('div', 'opt-menu');
+    m.dataset.for = btn.dataset.menu;
+    m.setAttribute('role', 'menu');
+    sections.forEach(([head, items], si) => {
+      if (si) m.appendChild(make('div', 'opt-sep'));
+      if (head) m.appendChild(make('div', 'opt-head', head));
+      items.forEach((it) => {
+        const b = make('button', 'opt-item' + (it.danger ? ' danger' : '') + (it.on ? ' on' : ''), (it.on !== undefined ? '<span class="opt-tick">' + (it.on ? '✓' : '') + '</span>' : '') +
+          '<svg viewBox="0 0 24 24" aria-hidden="true">' + (menuIcons()[it.ico] || '') + '</svg><span></span>');
+        b.type = 'button';
+        b.setAttribute('role', it.on !== undefined ? 'menuitemcheckbox' : 'menuitem');
+        if (it.on !== undefined) b.setAttribute('aria-checked', it.on ? 'true' : 'false');
+        b.querySelector('span:last-child').textContent = it.label;
+        b.addEventListener('click', (e) => { e.stopPropagation(); closeOptMenu(); it.act(); });
+        m.appendChild(b);
+      });
+    });
+    document.body.appendChild(m);
+    openMenuEl = m;
+    const r = btn.getBoundingClientRect();
+    const w = m.offsetWidth, h = m.offsetHeight;
+    let top = r.bottom + 6;
+    if (top + h > innerHeight - 8) top = Math.max(8, r.top - h - 6);
+    m.style.top = top + 'px';
+    m.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.right - w)) + 'px';
+    const first = m.querySelector('.opt-item');
+    if (first) first.focus({ preventScroll: true });
+  }
+  document.addEventListener('click', (e) => { if (openMenuEl && !e.target.closest('.opt-menu') && !e.target.closest('[data-menu]')) closeOptMenu(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeOptMenu(); });
+  window.addEventListener('resize', closeOptMenu);
+
+  // ----- Play Mode: the list to play with: no editing buttons, stat lines, and dead models counted -----
+  list.play = list.play || {};
+  function playOn() { return !!(list.play && list.play.on); }
+  function groupAttached() { try { return localStorage.getItem('groupAttached') !== '0'; } catch (e) { return true; } }
+  function deadOf(inst) { return ((list.play && list.play.dead) || {})[inst.id] || {}; }
+  function isDead(inst, info) {
+    const d = deadOf(inst);
+    const total = modelTotal(inst, info);
+    return Object.values(d).reduce((a, b) => a + b, 0) >= total;
+  }
+  function playExtras(el, inst, info) {
+    const p = info.unit.profile || {};
+    const mdl = (p.models || [])[0];
+    if (mdl) {
+      const line = make('div', 'play-stats');
+      [['M', mdl.M], ['T', mdl.T], ['Sv', mdl.Sv], ['W', mdl.W], ['LD', mdl.Ld], ['OC', mdl.OC]].concat(mdl.InvSv ? [['InSv', mdl.InvSv]] : []).forEach(([k, v]) => {
+        line.insertAdjacentHTML('beforeend', '<span class="play-stat"><i>' + k + '</i><b></b></span>');
+        line.lastChild.querySelector('b').textContent = v || '-';
+      });
+      el.appendChild(line);
+    }
+    const counts = modelCounts(inst, info).filter((c) => c.n > 0);
+    const kinds = counts.length ? counts : [{ name: info.unit.name, n: 1 }];
+    const dead = deadOf(inst);
+    kinds.forEach((c) => {
+      const row = make('div', 'play-dead', '<span class="play-dead-name"></span><button type="button" class="play-btn" data-d="-1" aria-label="One fewer destroyed">−</button><span class="play-skull">' +
+        '<svg viewBox="0 0 24 24" aria-hidden="true">' + menuIcons().skull + '</svg><b></b></span><button type="button" class="play-btn" data-d="1" aria-label="One more destroyed">+</button>');
+      row.querySelector('.play-dead-name').textContent = c.n + 'x ' + c.name;
+      const n = Math.min(c.n, dead[c.name] || 0);
+      row.querySelector('.play-skull b').textContent = n;
+      row.classList.toggle('some', n > 0);
+      row.addEventListener('click', (e) => e.stopPropagation());
+      row.querySelectorAll('.play-btn').forEach((b) => b.addEventListener('click', () => {
+        const all = (list.play.dead = list.play.dead || {});
+        const mine = (all[inst.id] = all[inst.id] || {});
+        mine[c.name] = Math.max(0, Math.min(c.n, (mine[c.name] || 0) + +b.dataset.d));
+        if (!mine[c.name]) delete mine[c.name];
+        if (!Object.keys(mine).length) delete all[inst.id];
+        refresh();
+      }));
+      el.appendChild(row);
+    });
+    if (isDead(inst, info)) el.classList.add('play-gone');
+  }
+  const playBadge = make('button', 'play-badge', '<svg viewBox="0 0 24 24" aria-hidden="true">' + menuIcons().play + '</svg><span>Play Mode</span><span class="play-x">✕</span>');
+  playBadge.type = 'button';
+  playBadge.title = 'Leave Play Mode';
+  playBadge.addEventListener('click', () => setPlay(false));
+  document.getElementById('SaveListBtn').before(playBadge);
+  function setPlay(on) {
+    list.play.on = on;
+    document.body.classList.toggle('play-mode', on);
+    playBadge.hidden = !on;
+    if (on) document.body.classList.remove('m-add');
+    refresh();
+  }
+  document.body.classList.toggle('play-mode', playOn());
+  playBadge.hidden = !playOn();
+
+  // ----- dialogs -----
+  function confirmBox(title, text, yesLabel, onYes) {
+    const dlg = smallDialog(title, '<p class="lb-note"></p><div class="lb-actions"><button type="button" class="te-btn" data-act="no">Cancel</button><button type="button" class="te-btn primary danger-btn" data-act="yes"></button></div>');
+    dlg.querySelector('.lb-note').textContent = text;
+    dlg.querySelector('[data-act="yes"]').textContent = yesLabel;
+    dlg.querySelector('[data-act="no"]').addEventListener('click', () => dlg.close());
+    dlg.querySelector('[data-act="yes"]').addEventListener('click', () => { dlg.close(); onYes(); });
+  }
+  function openListSettings() {
+    const battle = list.config.find((e) => e.type === 'battle');
+    const lim = state.limit || '';
+    const dlg = smallDialog('List settings', '<label class="ls-label">Name<input class="lb-url ls-name" type="text" maxlength="80"></label>' +
+      '<label class="ls-label">Note<textarea class="lb-url ls-note" rows="3" placeholder="Add a note"></textarea></label>' +
+      '<div class="ls-label">Points limit<div class="ls-row"><input class="lb-url ls-pts" type="number" min="1" step="5"><span>pts</span></div><small class="ls-hint">Sets the Battle Size. A number that is not a standard battle size becomes a custom limit.</small></div>' +
+      '<div class="lb-actions"><button type="button" class="te-btn primary" data-act="done">Done</button></div>');
+    const nm = dlg.querySelector('.ls-name'), note = dlg.querySelector('.ls-note'), pts = dlg.querySelector('.ls-pts');
+    nm.value = list.name || '';
+    note.value = list.note || '';
+    pts.value = lim;
+    dlg.querySelector('[data-act="done"]').addEventListener('click', () => {
+      list.name = nm.value.trim() || 'Unnamed list';
+      document.getElementById('EditorListName').textContent = list.name;
+      const t = note.value.trim();
+      if (t) list.note = t; else delete list.note;
+      const n = parseInt(pts.value, 10);
+      if (n > 0 && n !== state.limit && battle) {
+        const std = ((sizes && sizes.sizes) || []).find((x) => x.points === n);
+        if (std) { battle.size = std.id; delete battle.customPoints; } else { battle.size = 'custom'; battle.customPoints = n; }
+      }
+      dlg.close();
+      refresh();
+      if (openId && entryById(openId)) openPanel(openId);
+    });
+    nm.focus();
+  }
+  function duplicateWholeList() {
+    if (list.id) saveList();
+    const copy = JSON.parse(JSON.stringify(list));
+    copy.id = 'l' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    copy.name = (list.name || 'Unnamed list') + ' (copy)';
+    copy.updatedAt = new Date().toISOString();
+    try {
+      const lists = JSON.parse(localStorage.getItem('lists') || '[]');
+      lists.push(copy);
+      localStorage.setItem('lists', JSON.stringify(lists));
+      sessionStorage.setItem('newList', JSON.stringify(copy));
+    } catch (e) { return; }
+    window.location.href = 'listeditor.html';
+  }
+  function deleteWholeList() {
+    confirmBox('Delete List: ' + (list.name || 'Unnamed list') + '?', 'The list will be deleted from this device. This cannot be undone.', 'Delete', () => {
+      try {
+        const lists = JSON.parse(localStorage.getItem('lists') || '[]').filter((l) => l.id !== list.id);
+        localStorage.setItem('lists', JSON.stringify(lists));
+        sessionStorage.removeItem('newList');
+      } catch (e) {}
+      list.id = null;
+      window.location.href = 'index.html';
+    });
+  }
+  const MODES = ['Army Roster', 'Crusade Force'];
+  const forceLabel = () => list.forceName || list.mode || 'Army Roster';
+  const showForceLabel = () => listEditor.querySelectorAll('.mode-name').forEach((el) => { el.textContent = forceLabel(); });
+  showForceLabel();
+  function changeForce() {
+    const others = MODES.filter((x) => x !== list.mode);
+    const dlg = smallDialog('Change Force', '<p class="lb-note"></p><div class="tpl-list"></div><div class="lb-actions"><button type="button" class="te-btn" data-act="no">Cancel</button></div>');
+    dlg.querySelector('.lb-note').textContent = 'Select a force to replace ' + (list.mode || 'Army Roster') + '. The units and configuration stay.';
+    others.forEach((x) => {
+      const b = make('button', 'tpl-item', '<strong></strong>');
+      b.type = 'button';
+      b.querySelector('strong').textContent = x;
+      b.addEventListener('click', () => { list.mode = x; dlg.close(); showForceLabel(); refresh(); });
+      dlg.querySelector('.tpl-list').appendChild(b);
+    });
+    dlg.querySelector('[data-act="no"]').addEventListener('click', () => dlg.close());
+  }
+  function renameForce() {
+    const dlg = smallDialog('Rename Force', '<input class="lb-url rf-name" type="text" maxlength="60"><div class="lb-actions"><button type="button" class="te-btn" data-act="reset">Use "' + (list.mode || 'Army Roster') + '"</button><button type="button" class="te-btn primary" data-act="ok">Rename</button></div>');
+    const inp = dlg.querySelector('.rf-name');
+    inp.value = forceLabel();
+    const done = (v) => { if (v && v !== list.mode) list.forceName = v; else delete list.forceName; dlg.close(); showForceLabel(); refresh(); };
+    dlg.querySelector('[data-act="ok"]').addEventListener('click', () => done(inp.value.trim()));
+    dlg.querySelector('[data-act="reset"]').addEventListener('click', () => done(''));
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); done(inp.value.trim()); } });
+    inp.focus(); inp.select();
+  }
+  function deleteForce() {
+    confirmBox('Delete Force: ' + forceLabel() + '?', 'Every unit and the whole Configuration (battle size, detachments, disposition) will be removed. The list itself stays.', 'Delete', () => {
+      list.units = [];
+      list.config = TYPE_ORDER.map((type) => Object.assign({ id: newId(), type }, blankEntry(type)));
+      list.play = { on: playOn() };
+      closePanel();
+      refresh();
+    });
+  }
+
+  const listOptBtn = listEditor.querySelector('.bar-actions .text-btn:not(#ExportBtn)');
+  const forceOptBtn = listEditor.querySelector('.force-head > .text-btn');
+  if (listOptBtn) {
+    listOptBtn.dataset.menu = 'list';
+    listOptBtn.setAttribute('aria-haspopup', 'menu');
+    listOptBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const play = playOn();
+      const actions = [
+        { label: 'Export', ico: 'export', act: openExportMenu },
+        { label: 'Share Link to List', ico: 'link', act: openLink },
+        { label: 'List settings', ico: 'settings', act: openListSettings },
+        { label: 'Duplicate List', ico: 'copy', act: duplicateWholeList }
+      ];
+      if (play) actions.splice(2, 0, { label: 'Reset Wounds', ico: 'reset', act: () => { list.play.dead = {}; refresh(); } });
+      const display = [
+        { label: 'Play Mode', ico: 'play', on: play, act: () => setPlay(!play) },
+        { label: 'Group Attached Units', ico: 'layers', on: groupAttached(), act: () => { try { localStorage.setItem('groupAttached', groupAttached() ? '0' : '1'); } catch (e2) {} refresh(); } }
+      ];
+      if (play) display.push({ label: 'Hide Dead Units', ico: 'skull', on: !!list.play.hideDead, act: () => { list.play.hideDead = !list.play.hideDead; refresh(); } });
+      openOptMenu(listOptBtn, [['Actions', actions], ['Display', display], ['', [{ label: 'Delete List', ico: 'trash', danger: true, act: deleteWholeList }]]]);
+    });
+  }
+  if (forceOptBtn) {
+    forceOptBtn.dataset.menu = 'force';
+    forceOptBtn.setAttribute('aria-haspopup', 'menu');
+    forceOptBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      openOptMenu(forceOptBtn, [['', [
+        { label: 'Change Force', ico: 'swap', act: changeForce },
+        { label: 'Rename Force', ico: 'pen', act: renameForce },
+        { label: 'Delete Force', ico: 'trash', act: deleteForce },
+        { label: 'Export', ico: 'export', act: openExportMenu }
+      ]]]);
+    });
+  }
+
   if (exportBtn) exportBtn.addEventListener('click', openExportMenu);
 
   // ----- Edit name (pen next to the list name) -----
@@ -5717,10 +5974,11 @@ if (document.getElementById('SimRoot')) {
 
   // ----- stratagems a unit can use in this fight -----
   const tgtFits = (t, kws) => {
+    const has = (k) => kws.includes(String(k).replace(/[’‘]/g, "'"));
     if (t.or) return t.or.some((alts) => [].concat(alts).some((x) => tgtFits(x, kws)));
-    if (t.all && !t.all.every((k) => kws.includes(k))) return false;
-    if (t.any && !t.any.every((grp) => [].concat(grp).some((k) => kws.includes(k)))) return false;
-    if (t.none && t.none.some((k) => kws.includes(k))) return false;
+    if (t.all && !t.all.every(has)) return false;
+    if (t.any && !t.any.every((grp) => [].concat(grp).some(has))) return false;
+    if (t.none && t.none.some(has)) return false;
     return true;
   };
   // keywords a stratagem's target needs, read from its text ("friendly MONSTER or VEHICLE unit", "Target: a MOUNTED or SPEEDER unit")
@@ -5805,7 +6063,7 @@ if (document.getElementById('SimRoot')) {
     const slug = unit.id.split('.').slice(1).join('.');
     return pickName(fac.rules.units[unit.id], name) || pickName(fac.rules.units[slug], name) || pickName(fac.rules.abilities, name) || '';
   };
-  const kwsOf = (u) => (u.profile.keywords || []).concat(u.profile.factionKeywords || []).map((k) => String(k).toUpperCase());
+  const kwsOf = (u) => (u.profile.keywords || []).concat(u.profile.factionKeywords || []).map((k) => String(k).toUpperCase().replace(/[’‘]/g, "'"));
 
   // ----- rule texts and the rule window, as in the list builder (abilities, rules and keywords can be clicked) -----
   const nn = (n) => String(n).replace(/ \(Aura\)$/i, '').replace(/[’‘]/g, "'").toLowerCase().trim();
@@ -5943,11 +6201,11 @@ if (document.getElementById('SimRoot')) {
   //  characteristics) or protect a unit (Feel No Pain, -1 Damage...) are
   //  turned into effects with the conditions they need.
   // =====================================================================
-  const NOT_KW = new Set(['CP', 'AP', 'BS', 'WS', 'OC', 'D3', 'D6', 'II', 'III', 'I', 'A', 'S', 'T', 'W', 'M', 'LD', 'SV']);
+  const NOT_KW = new Set(['YP', 'VP', 'CP', 'AP', 'BS', 'WS', 'OC', 'D3', 'D6', 'II', 'III', 'I', 'A', 'S', 'T', 'W', 'M', 'LD', 'SV']);
   function capsPhrases(text) {
     const out = [];
     text = String(text).replace(/\[[^\]]*\]/g, ' ');
-    const re = /\b(excluding |other than |non-|except |does not have the |do not have the |without the |without |that are not |are not |is not )?((?:[A-Z][A-Z'’\-]*[A-Z](?:\s+|$))+)/g;
+    const re = /(?<![A-Za-zÀ-ÿ])(excluding |other than |non-|except |does not have the |do not have the |does not have |do not have |without the |without |that are not |are not |is not )?((?:[A-ZÀ-Þ][A-ZÀ-Þ'’\-]*[A-ZÀ-Þ](?:\s+|$|(?=[,.;:)!])))+)/g;
     let m, lastEnd = -1, lastNot = false;
     while ((m = re.exec(text))) {
       const ph = m[2].trim();
@@ -5962,7 +6220,7 @@ if (document.getElementById('SimRoot')) {
   }
   // does a keyword phrase ("NECRONS BATTLELINE", "DESTROYER CULT") fit a set of keywords?
   function phraseFits(ph, kws) {
-    let rest = ' ' + ph + ' ';
+    let rest = ' ' + String(ph).replace(/[’‘]/g, "'") + ' ';
     const sorted = kws.slice().sort((a, b) => b.length - a.length);
     sorted.forEach((k) => { rest = rest.split(' ' + k + ' ').join(' '); rest = rest.split(' ' + k + 'S ').join(' '); });
     return !rest.trim();
@@ -5982,6 +6240,10 @@ if (document.getElementById('SimRoot')) {
     const oppCtx = /enemy unit (?:selects|has selected|targets)[^.]*as (?:a |its )?targets?|after an enemy unit selects|your opponent'?s (?:shooting|fight|shooting or fight) phase/i.test(text);
     const aura = /^aura\b|\(aura\)/i.test(name) || /^aura:/i.test(text);
     const body = text.replace(/^[A-Z][A-Z' \-,]+ model only(?: \([^)]*\))?\.\s*/, '');
+    // "Friendly KELERMORPH, LOCUS and SANCTUS models gain KILLER": KILLER stands for those units
+    const gained = {};
+    { const gm = /([A-Z][A-Z'’-]*(?:(?:,\s*(?:and\s+|or\s+)?|\s+and\s+|\s+or\s+|\s)[A-Z][A-Z'’-]*)*)\s+(?:units?|models?)\s+gains?\s+(?:the\s+)?([A-Z][A-Z'’-]+(?: [A-Z][A-Z'’-]+)*)/g; let m1;
+      while ((m1 = gm.exec(String(text)))) { const kw = m1[2], list = m1[1].replace(/^(?:[A-Z]{1,2}\b[ ,]*)+/, '').trim(); if (list && !/^(?:CHARACTER|INFANTRY|BATTLELINE|DAEMON)$/.test(kw)) gained[kw] = list.replace(/,\s*(?:and\s+|or\s+)?|\s+and\s+/g, ' or '); } }
     const sentences = body.split(/(?<=[.;])\s+|:\s+(?=[A-Z])/).filter((x) => x.trim());
     // "its lightning claws have ... , and its thunder hammers have ...": each part on its own, the conditions shared
     // a later part keeps the opening condition ("If this unit made a Charge move, ...") but adds its own ("against targets within half range also ...")
@@ -5991,16 +6253,18 @@ if (document.getElementById('SimRoot')) {
       const s = sRaw.toLowerCase().replace(/stealth battlesuits?/g, 'battlesuits');
       const sf = fullRaw.toLowerCase();
       const add = (t, v, extra) => effs.push(Object.assign({ t, v }, extra || {}));
-      const phase = /ranged attack|shooting phase|\bshoots?\b|ranged weapon|ranged hit/.test(sf) && !/melee attack|fight phase|\bfights?\b|selected to fight|melee weapon/.test(sf) ? 'ranged'
-        : /melee attack|fight phase|\bfights?\b|selected to fight|melee weapon|melee hit/.test(sf) && !/ranged attack|shooting phase|\bshoots?\b/.test(sf) ? 'melee' : null;
+      let m0;
+      const phase = /ranged attack|shooting phase|\bshoots?\b|ranged weapon|ranged hit/.test(sf) && !/melee attack|fight phase|\bfights?\b|selected to fight|melee weapon|in melee/.test(sf) ? 'ranged'
+        : /melee attack|fight phase|\bfights?\b|selected to fight|melee weapon|melee hit|in melee\b/.test(sf) && !/ranged attack|shooting phase|\bshoots?\b/.test(sf) ? 'melee' : null;
       const cond = {};
       if (/(?:made|makes|making) a charge move|\bcharged\b|in a turn in which it (?:made a charge|charged)|turn it charged|if it charged/.test(sf)) cond.charged = true;
       if (/half range/.test(sf)) cond.half = true;
       if (/remained stationary|did not move/.test(sf)) cond.stationary = true;
       if (/closest eligible/.test(sf)) cond.closest = true;
-      if (/below (?:its |their )?starting strength/.test(sf)) { if (/(?:against|target)[^.]*below (?:its |their )?starting strength/.test(sf)) cond.belowStart = true; else if (!/return|heal|regain/.test(sf)) situational = true; }
+      if (/below (?:its |their )?starting strength/.test(sf)) { if (/(?:against|(?:that |attacks? |which )targets?|targeting)[^.]*below (?:its |their )?starting strength/.test(sf)) cond.belowStart = true; else if (!/return|heal|regain/.test(sf)) situational = true; }
       if (/half-strength or below|at or below half-strength/.test(sf)) cond.belowHalf = true;
-      if (/below half-strength/.test(sf)) { if (/(?:against|target)[^.]*below half-strength/.test(sf)) cond.belowHalf = true; else if (!/return|heal|regain/.test(sf)) situational = true; }
+      if (/(?:against|targets?)[^.]*\bat (?:its|their) starting strength/.test(sf)) cond.atStart = true;
+      if (/below half-strength/.test(sf)) { if (/(?:against|(?:that |attacks? |which )targets?|targeting)[^.]*below half-strength/.test(sf)) cond.belowHalf = true; else if (!/return|heal|regain/.test(sf)) situational = true; }
       if (/battle-shocked/.test(sf)) cond.shocked = true;
       const within = /(?:against|targets?|targeting) (?:an? )?(?:enemy )?units? within (\d+)"/.exec(sf);
       if (within) cond.within = +within[1];
@@ -6010,14 +6274,30 @@ if (document.getElementById('SimRoot')) {
       const ledM = /(?:[Ww]hile|[Ii]f|[Ee]ach time) (?:an? |the |one )?((?:[A-Z][A-Z'\-]*[A-Z]\s+)+)(?:model |unit )?(?:from your army )?is leading/.exec(fullRaw);
       if (ledM) { cond.ledBy = ledM[1].trim(); sClean = sRaw.replace(ledM[1], ''); }
       // who is attacked: a sentence about attacks against this unit protects it
-      const defSentence = /attacks? (?:made )?(?:that )?(?:targets?|against|allocated to|targeting) (?:this|the bearer|its|that unit|his|her|it\b|them\b|models in)|(?:an?|each) attack (?:is )?allocated to|allocated to (?:this|the bearer|a model in)|each time (?:an attack|a ranged attack|a melee attack) targets (?:this|the bearer|its)|(?:this|the bearer'?s?|that) (?:unit|model) is (?:selected as the )?target|is targeted|has feel no pain|have feel no pain|gains? feel no pain|feel no pain \d\+|invulnerable save|\bstealth\b|benefit of cover|allocated to (?:your|non-|models in|it\b)|save (?:characteristic )?of \d\+/.test(s);
+      const defSentence = /attacks? (?:made )?(?:that )?(?:targets?|against|allocated to|targeting) (?:this|the bearer|its|that unit|his|her|it\b|them\b|models in)|(?:an?|each) attack (?:is )?allocated to|allocated to (?:this|the bearer|a model in)|each time (?:an attack|a ranged attack|a melee attack) targets (?:this|the bearer|its)|(?:this|the bearer'?s?|that) (?:unit|model) is (?:selected as the )?target|is targeted|has feel no pain|have feel no pain|gains? feel no pain|feel no pain \d\+|invulnerable save|\bstealth\b|benefit of cover|allocated to (?:your|non-|models in|it\b)|save (?:characteristic )?of \d\+/.test(s) ||
+        /attacks? (?:made )?(?:that )?(?:targets?|against|targeting) (?:friendly )?(?!enemy\b)[a-z' -]{2,40}units?\b[^.]{0,40}(?:whose|with) strength|attacks? with strength (?:above|greater than|higher than|exceeding|that exceeds) (?:its|their|the target'?s) toughness|change the damage of (?:attacks|an attack|that attack)[^.]{0,30}allocated|allocated to (?:the|this) model|is allocated to an? [a-z]|attack'?s strength exceeds (?:this|its|the) (?:model'?s |unit'?s )?toughness|the attacker subtracts 1 from/.test(s);
       // a sentence about attacks against a unit only protects it when it takes something away (subtract, worsen, reduce...)
-      const protects = /subtract|worsen|reduc|halve|feel no pain|invulnerable|stealth|save of \d\+|cannot be re-rolled/.test(s) || (/benefit of cover/.test(s) && !/cannot have the benefit of cover/.test(s));
+      const protects = /subtract|worsen|reduc|halve|feel no pain|invulnerable|stealth|save (?:characteristic )?of \d\+|cannot be re-rolled|damage [^.]{0,40}to 1\b|add 1 to the armour saving throw/.test(s) || (/benefit of cover/.test(s) && !/cannot have the benefit of cover/.test(s));
       const defHere = (defSentence && protects) || (oppCtx && /subtract 1 from|worsen|reduce|halve/.test(s) && !/add \d to/.test(s));
       const enemyAura = /enemy units? within (\d+)"/.exec(s);
       // keyword filters: the attacker part before "against/targets", the target part after it
       // "Target one HERETIC ASTARTES unit ...:" names the stratagem's own unit, not the enemy: leave it out of the keyword filters
       sClean = sClean.replace(/^\s*target(?::\s*|\s+)(?:one|a|an|up to \w+)?[^:]*?(?::|$)/i, ' ');
+      // "While a MINISTORUM PRIEST is in this unit", "while this unit contains a TEMPESTOR PRIME": the unit's own make-up, not who is buffed
+      sClean = sClean.replace(/\b(?:[Ww]hile|[Ii]f) (?:a|an|one or more|this unit contains (?:a|an|one or more)?)\s*[A-Z][A-Z'’ -]*?(?: models?)? (?:is in|are in|is part of)? ?(?:this|that|the bearer'?s) unit,?|\b(?:[Ww]hile|[Ii]f) this unit contains (?:a|an|one or more)?\s*[A-Z][A-Z'’ -]*?(?: models?)?,/g, ' ');
+      // "PSYCHIC attacks" is the kind of attack, "(4+ for HYBRID METAMORPHS)" a side note, "attached to FLAYED ONES" / "if leading KASTELAN ROBOTS" who it joins
+      sClean = sClean.replace(/\bPSYCHIC (?=attacks?|weapons?)/g, 'psychic ').replace(/\((?!\s*(?:excluding|except|other than|non-))[^()]*\b[A-Z]{3,}[^()]*\)/g, ' ')
+        .replace(/\b(?:is |are )?led by (?:an? )?[A-Z][A-Z'’ -]*[A-Z]\b/g, ' ')
+        .replace(/\b\d+" of (?:an? |one or more )?(?:friendly |enemy )?[A-Z][A-Z'’ -]*[A-Z]\b/g, ' ')
+        .replace(/\b(?:disembark|embark)(?:s|ed)? (?:from|into|on|within) (?:an? |its )?[A-Z][A-Z'’ -]*[A-Z]\b/g, ' ').replace(/\b(?:attached to|can lead) (?:an? )?[A-Z][A-Z'’ -]*[A-Z]\b/g, ' ');
+      // "while this model is leading a BLOOD CLAWS unit", "if leading KASTELAN ROBOTS": only when the unit it leads is one of those
+      { const lk = /\b(?:is leading|if leading|while leading) (?:an? )?([A-Z][A-Z'’ -]*[A-Z])\b/.exec(sClean); if (lk) { cond.leading = true; cond.leads = lk[1].trim(); sClean = sClean.replace(lk[0], ' '); } }
+      // "while a friendly ADEPTUS MECHANICUS unit is within 6\"": a condition on the table, ticked by hand
+      if (/\b[Ww]hile (?:a|an|one or more) friendly [A-Z][A-Z'’ -]*? (?:unit|model)s? (?:is|are) within/.test(sClean) && /\b(?:the bearer|this model)(?:'s)? (?:melee |ranged )?(?:attacks|weapons|has|gets?|can)\b/.test(s)) { situational = true; sClean = sClean.replace(/\b[Ww]hile (?:a|an|one or more) friendly [A-Z][A-Z'’ -]*? (?:unit|model)s? (?:is|are) within \d+"( of [a-z' ]+)?,?/g, ' '); }
+      // "attacks allocated to a MONSTER or VEHICLE": the target
+      sClean = sClean.replace(/\ballocated to (?=an? [A-Z])/g, 'against ');
+      // keywords a rule hands out ("... models gain KILLER"): attacks by KILLER models mean those units
+      Object.keys(gained).forEach((k) => { if (sClean.includes(k)) sClean = sClean.split(k).join(gained[k]); });
       const cut = sClean.search(/\b(?:against|targets?|targeting)\b/i);
       const before = cut >= 0 ? sClean.slice(0, cut) : sClean;
       const after = cut >= 0 ? sClean.slice(cut) : '';
@@ -6035,6 +6315,19 @@ if (document.getElementById('SimRoot')) {
         add('defHit', 1, Object.assign({}, base, { def: true, phase: /engagement range/.test(s) ? 'melee' : phase, cond: c2, subj: { any: [], not: [] }, tgt: { any: [], not: [] } }));
         return;
       }
+      // "Add 1 to the Toughness of models in this unit", "add 1 to the bearer's Toughness": a sturdier unit
+      if (!/enemy/.test(s) && (m0 = /(?:add|and) (\d) to (?:the )?(?:bearer'?s |its |their |this model'?s )?toughness(?: characteristic)?(?: of (?:the )?(?:models? in )?(?:this|the bearer'?s|its|that|friendly)?)?|\+(\d) toughness/.exec(s))) {
+        add('tUp', +(m0[1] || m0[2]), Object.assign({}, base, { def: true, phase: null, subj: subj, tgt: { any: [], not: [] } }));
+      }
+      // an enemy unit picked by this one gets worse: "its attacks subtract 1 from the Wound roll", "subtract 1 from its Toughness"
+      if (/pick (?:one|an?) (?:visible )?enemy unit|one enemy unit within \d+"[^.]* is (?:rotted|suppressed|cursed)/.test(text.toLowerCase())) {
+        const d2 = Object.assign({}, base, { def: true, phase: null, subj: { any: [], not: [] }, tgt: { any: [], not: [] } });
+        let hitAny = false;
+        if (/(?:its|their|that unit'?s) attacks subtract 1 from (?:the |their )?wound roll|subtract(?:ing)? 1 from (?:its|their) wound rolls?/.test(s)) { add('defWound', 1, d2); hitAny = true; }
+        if (/(?:its|their|that unit'?s) attacks subtract 1 from (?:the |their )?hit roll|subtract(?:ing)? 1 from (?:its|their) hit rolls?/.test(s)) { add('defHit', 1, d2); hitAny = true; }
+        if ((m0 = /subtract(?:ing)? (\d) from (?:the toughness of its models|its toughness|the toughness of (?:that|the) unit'?s? models)/.exec(s))) { add('tMinus', +m0[1], Object.assign({}, base, { def: false, subj: { any: [], not: [] }, tgt: { any: [], not: [] } })); hitAny = true; }
+        if (hitAny) return;
+      }
       // Fights First for this unit (Counter-offensive, abilities); not a rule that takes it from the enemy
       if (/\bfights? first\b/.test(s) && !/enemy|cannot|can't|\blos(?:e|es)\b|does not have|do not have|give up/.test(s)) add('ff', 1, Object.assign({}, base, { def: false }));
       if (defHere && !/(?:against|targets?) (?:it|them)\b[^.]*add 1/.test(s)) {
@@ -6042,13 +6335,22 @@ if (document.getElementById('SimRoot')) {
         // a save or protection works against every attack unless it says which ones ("its ranged attacks have [ASSAULT]" is not about the save)
         const dph = /against (?:ranged|shooting)|ranged attacks? (?:that )?(?:targets?|against)|shooting attacks? targets?/.test(s) ? 'ranged' : /against melee|melee attacks? (?:that )?(?:targets?|against)/.test(s) ? 'melee' : null;
         const d = Object.assign({}, base, { def: true, phase: dph, subj: tgt.any.length || tgt.not.length ? tgt : subj, tgt: { any: [], not: [] } });
-        if (/subtract 1 from (?:the |that attack'?s? )?hit roll/.test(s)) add('defHit', 1, d);
-        if (/subtract 1 from (?:the |that attack'?s? )?wound roll/.test(s)) add('defWound', 1, Object.assign({}, d, { cond: Object.assign({}, cond, /strength[^.]{0,30}(?:(?:greater|higher) than|exceeds)[^.]{0,20}toughness/.test(s) ? { sGtT: true } : {}) }));
+        if (/subtracts? 1 from (?:the |its |that attack'?s? )?hit roll/.test(s)) add('defHit', 1, d);
+        if (/subtracts? 1 from (?:the |its |that attack'?s? )?wound roll/.test(s)) add('defWound', 1, Object.assign({}, d, { cond: Object.assign({}, cond, /strength[^.]{0,30}(?:(?:greater|higher) than|exceeds?|exceeding|above)[^.]{0,30}toughness/.test(s) ? { sGtT: true } : {}) }));
         if (/(?:reduce|subtract 1 from)[^.]{0,25}damage|damage (?:characteristic )?(?:is |has its )?reduced by 1|its damage reduced by 1|-1 damage/.test(s)) add('dmgMinus', 1, d);
         if (/halve (?:the |that attack'?s? )?damage/.test(s)) add('halve', 1, d);
-        if (/worsen[^.]{0,20}armour penetration[^.]{0,40}by 1|subtract 1 from[^.]{0,15}armour penetration|-1 ap\b|armour penetration[^.]{0,30}worsened by 1/.test(s)) add('apWorse', 1, d);
+        if (/worsen[^.]{0,20}armour penetration[^.]{0,80}by 1|subtract 1 from[^.]{0,15}armour penetration|-1 ap\b|armour penetration[^.]{0,30}worsened by 1/.test(s)) add('apWorse', 1, d);
         const fnp = /feel no pain (\d)\+/.exec(s);
-        if (fnp && !/feel no pain \d\+\*? (?:against|vs\.?) (?:mortal|psychic)/.test(s)) add('fnp', +fnp[1], d);
+        const fnpVs = /feel no pain (\d)\+\*? (?:against|vs\.?) ([^.;]*)/.exec(s);
+        if (fnp && !fnpVs) add('fnp', +fnp[1], d);
+        else if (fnpVs) {
+          // only against psychic attacks and/or mortal wounds (Devastating Wounds count as mortal wounds)
+          if (/psychic/.test(fnpVs[2])) add('fnpPsy', +fnpVs[1], d);
+          if (/mortal/.test(fnpVs[2])) add('fnpMW', +fnpVs[1], d);
+          if (!/psychic|mortal/.test(fnpVs[2])) add('fnp', +fnpVs[1], d);   // against some other attacks (Damage 1...): counted as always on
+        }
+        if (/change the damage of (?:attacks|an attack|that attack)[^.]{0,40}to 1\b/.test(s) && !/once per/.test(sf)) add('dmgOne', 1, d);
+        if (/unmodified damage of 1[^.]*add 1 to the armour saving throw|add 1 to (?:its |the )?armour sav(?:es|ing throws?) against damage 1/.test(s)) add('svD1', 1, d);
         const svm = /(?:a |have a |has a )?save (?:characteristic )?of (\d)\+/.exec(s);
         if (svm) add('sv', +svm[1], d);
         const inv = /(\d)\+ invulnerable save/.exec(s);
@@ -6080,8 +6382,17 @@ if (document.getElementById('SimRoot')) {
       if (/re-?roll (?:the )?damage rolls?|re-?roll damage/.test(s) && !/one damage roll/.test(s)) add('rrDmg', 1, a);
       if (/re-?roll (?:the )?rolls? to determine (?:a weapon'?s |the )?number of attacks/.test(s)) add('rrA', 1, a);
       if (!hit && /subtract 1 from (?:the |its |their )?hit roll/.test(s)) add('hit', -1, a);
+      // "re-roll Hit, Wound and Damage rolls"
+      const rrList = /re-?roll (?:the |its |their )?hit,? wound(?:,? and damage)? rolls|re-?roll (?:the |its |their )?hit, wound and damage rolls/.test(s);
+      if (rrList) { add('rrHit', 6, a); add('rrWound', 6, a); if (/damage/.test(s)) add('rrDmg', 1, a); }
+      // "re-roll one Hit roll and one Wound roll" (a single die each time the unit attacks)
+      else if (/re-?roll one hit roll/.test(s)) { add('rrOneHit', 1, a); if (/one wound roll/.test(s) && !/one hit roll,? or one wound roll/.test(s)) add('rrOneWound', 1, a); }
+      else if (/re-?roll one wound roll/.test(s)) add('rrOneWound', 1, a);
+      if (/successful hit rolls?[^.]{0,60}(?:are|count as|scores?) (?:a )?critical hits?/.test(s)) add('critHit', 0, a);
+      if (rrList || /re-?roll one (?:hit|wound) roll/.test(s)) {} else
       if (/re-?roll[^.]{0,40}hit (?:and wound )?rolls? of 1|re-?roll hit rolls of 1/.test(s)) add('rrHit', 1, a);
       else if (/re-?roll[^.]{0,30}\bhit (?:rolls?|and wound rolls)/.test(s) && !/re-?roll one hit roll/.test(s)) add('rrHit', 6, a);
+      if (rrList || /re-?roll one wound roll/.test(s)) {} else
       if (/re-?roll[^.]{0,40}wound rolls? of 1|hit and wound rolls of 1|\balso (?:re-?roll )?(?:the )?wound rolls? of 1/.test(s)) add('rrWound', 1, a);
       else if (/re-?rolls? (?:the |a |its |their |that attack'?s? )?(?:melee |ranged )?(?:hit and )?wound rolls?|re-?roll the hit roll and the wound roll|re-?roll (?:the |their )?(?:melee |ranged )?hit and wound rolls/.test(s)) add('rrWound', 6, a);
       // "add 1 to the Attacks, Strength and Damage of ..." changes each characteristic in the list
@@ -6105,6 +6416,11 @@ if (document.getElementById('SimRoot')) {
         m[2].split(/,? and (?:the )?/).forEach((w2) => { const k = k2[w2.trim()]; if (k && !got[k]) { got[k] = 1; add(k, +m[1], a); } });
       }
       if (!hit && (m = /add (\d) to [^.;]*?\b(?:and )?the hit roll of (?:its|their) attacks/.exec(s))) add('hit', +m[1], a);
+      // "+1 melee Attacks", "+2 ranged Attacks", "+1 melee WS", "+1 ranged BS" (short option texts)
+      if ((m = /\+(\d) (melee|ranged) (attacks|strength|damage|ws|bs)\b/.exec(s))) {
+        const k = { attacks: 'A', strength: 'S', damage: 'D', ws: 'WS', bs: 'BS' }[m[3]];
+        if (!got[k]) { got[k] = 1; add(k, +m[1], Object.assign({}, a, { phase: m[2] })); }
+      }
       if (!got.S && (m = /\+(\d) strength|strength (?:characteristic )?(?:is )?(?:increased|improved) by (\d)/.exec(s))) add('S', +(m[1] || m[2]), a);
       if (!got.A && (m = /\+(\d) attacks?\b|attacks (?:characteristic )?(?:is )?(?:increased|improved) by (\d)/.exec(s))) add('A', +(m[1] || m[2]), a);
       if (!got.D && (m = /\+(\d) damage/.exec(s))) add('D', +m[1], a);
@@ -6122,10 +6438,11 @@ if (document.getElementById('SimRoot')) {
       if ((m = /add (\d) to (?:the |their |its )?(?:advance and )?charge rolls?/.exec(s))) add('charge', +m[1], Object.assign({}, a, { cond: {} }));
       if (/re-?roll (?:the |their |its )?charge roll/.test(s)) add('rrCharge', 1, Object.assign({}, a, { cond: {} }));
       // abilities with common words (Heavy, Lance) only count when written as [HEAVY]
-      const kwRe = /\[?(lethal hits|sustained hits (?:\d|d3)|devastating wounds|ignores cover|anti-[a-z]+ \d\+)\]?|\[(lance|twin-linked|heavy|precision)\]/g;
+      const kwRe = /\[?(lethal hits|sustained hits (?:\d|d3)|devastating wounds|ignores cover|anti-[a-z]+ \d\+)\]?|\[(lance|twin-linked|heavy|precision|rapid fire \d|pistol)\]/g;
       // "[SUSTAINED HITS 1] or [LETHAL HITS] (your choice)": only the first one counts
       const choice = /your choice|choice of|\],? or \[|pick one of/.test(s);
       if (!/if (?:it|the weapon|that weapon) (?:already )?has/.test(s)) while ((m = kwRe.exec(s))) { add('kw', m[1] || m[2], a); if (choice) break; }
+      if (/(?:scores?|score) one extra hit (?:on|for each|with each) (?:a )?critical hit/.test(s)) add('kw', 'sustained hits 1', a);
     }); });
     // mortal wounds when the unit ends a Charge move (Crushing Impact, Hammer of Wrath...)
     // "roll six D6" -> "roll 6 D6"
@@ -6161,7 +6478,7 @@ if (document.getElementById('SimRoot')) {
   }
 
   // rules that offer a choice (Martial Ka'tah stances, Doctrines, "[LETHAL HITS] or [SUSTAINED HITS 1]"): the options and their own text
-  const CHOICE = /one ka'?tah|can use one\b|pick one|choose one|select one|one of the following|\bdoctrine\b|your choice|choice of|\],? or \[|pick up to|pick the [A-Z][\w'’-]+ or [A-Z][\w'’-]+|activate up to|up to (?:one|two|three) of/i;
+  const CHOICE = /one ka'?tah|can use one\b|pick one|choose one|select one|one of the following|\bdoctrine\b|your choice|choice of|\],? or \[|pick up to|pick the [A-Z][\w'’-]+ or [A-Z][\w'’-]+|activate up to|up to (?:one|two|three) of|^pick [A-Z]{3,}|switch it to|pick one [a-z ]+ (?:not yet used|or roll)/i;
   // how many options can be used at once ("activate up to two Blessings")
   const pickMaxOf = (text) => { const m = /(?:activate|pick|choose|select|use) up to (one|two|three|\d)/i.exec(text || ''); return m ? ({ one: 1, two: 2, three: 3 }[m[1].toLowerCase()] || +m[1] || 1) : 1; };
   function optionsOf(text) {
@@ -6169,7 +6486,7 @@ if (document.getElementById('SimRoot')) {
     const out = [];
     let m;
     // "Salvus: when it shoots, ..." items
-    const re = /(?:^|[.;]\s+)([A-Z][A-Za-z'’ -]{2,40}?):\s+/g;
+    const re = /(?:^|[.;]\s+)([A-Z][A-Za-z'’ -]{2,40}?(?: \([a-z ]+\))?):\s+/g;
     const heads = [];
     while ((m = re.exec(text))) { const nm = m[1].trim(); if (!/^(target|aura|note|applies to|deeds|qualities)$/i.test(nm)) heads.push({ name: nm, start: m.index, from: re.lastIndex }); }
     heads.forEach((h, i) => out.push({ name: h.name, text: text.slice(h.from, i + 1 < heads.length ? heads[i + 1].start : text.length).replace(/^[.;\s]+|[.;\s]+$/g, '') }));
@@ -6178,8 +6495,13 @@ if (document.getElementById('SimRoot')) {
     while ((m = rd.exec(text))) out.push({ name: m[1] + ' Doctrine', text: m[2] });
     // "Path of the Penitent (add 3" ...); Absolution in Battle (units that charged ...)"
     if (out.length < 2) {
-      const rp = /([A-Z][A-Za-z'’ -]{3,40}?) \(([^()]{8,})\)/g;
-      while ((m = rp.exec(text))) out.push({ name: m[1].trim(), text: m[2] });
+      out.length = 0;
+      const rp = /([A-Z][A-Za-z'’ -]{3,40}?) \(([^()]{4,})\)/g;
+      while ((m = rp.exec(text))) {
+        const nm = m[1].trim().replace(/^(?:pick|or|and|to|back to)\s+/i, '');
+        if (/\bunits?$|^(?:Incursion|Strike Force|Onslaught)$/i.test(nm) || /^including\b/i.test(m[2])) continue;
+        out.push({ name: nm, text: m[2] });
+      }
     }
     // "[IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS 1]": one option per ability, the sentence kept around it
     if (out.length < 2) {
@@ -6212,7 +6534,7 @@ if (document.getElementById('SimRoot')) {
     else if (e.t === 'rrHit') t = e.v === 1 ? 'Re-roll Hit 1s' : 'Re-roll Hits';
     else if (e.t === 'rrWound') t = e.v === 1 ? 'Re-roll Wound 1s' : 'Re-roll Wounds';
     else if (e.t === 'kw') t = title(e.v);
-    else if (e.t === 'critHit') t = e.v <= 1 ? 'Every Hit roll is a Critical Hit' : 'Critical Hit on ' + e.v + '+';
+    else if (e.t === 'critHit') t = e.v === 0 ? 'Successful Hit rolls are Critical Hits' : e.v <= 1 ? 'Every Hit roll is a Critical Hit' : 'Critical Hit on ' + e.v + '+';
     else if (e.t === 'critWound') t = e.v <= 1 ? 'Every Wound roll is a Critical Wound' : 'Critical Wound on ' + e.v + '+';
     else if (e.t === 'mul') t = (e.v === 2 ? 'Double ' : 'Triple ') + e.stat;
     else if (e.t === 'charge') t = '+' + e.v + ' to Charge';
@@ -6232,6 +6554,14 @@ if (document.getElementById('SimRoot')) {
     else if (e.t === 'halve') t = 'Halve Damage taken';
     else if (e.t === 'apWorse') t = '-1 AP against it';
     else if (e.t === 'fnp') t = 'Feel No Pain ' + e.v + '+';
+    else if (e.t === 'fnpPsy') t = 'Feel No Pain ' + e.v + '+ vs psychic attacks';
+    else if (e.t === 'fnpMW') t = 'Feel No Pain ' + e.v + '+ vs mortal wounds';
+    else if (e.t === 'dmgOne') t = 'Damage taken is 1';
+    else if (e.t === 'svD1') t = '+1 armour save vs Damage 1';
+    else if (e.t === 'tUp') t = '+' + e.v + ' Toughness';
+    else if (e.t === 'tMinus') t = '-' + e.v + ' Toughness (target)';
+    else if (e.t === 'rrOneHit') t = 'Re-roll one Hit roll';
+    else if (e.t === 'rrOneWound') t = 'Re-roll one Wound roll';
     else if (e.t === 'inv') t = e.v + '+ invulnerable';
     else if (e.t === 'stealth') t = 'Stealth';
     else if (e.t === 'cover') t = 'Benefit of Cover';
@@ -6245,6 +6575,7 @@ if (document.getElementById('SimRoot')) {
     if (e.cond.stationary) c.push('stationary');
     if (e.cond.closest) c.push('closest target');
     if (e.cond.belowStart) c.push('target below Starting Strength');
+    if (e.cond.atStart) c.push('target at Starting Strength');
     if (e.cond.belowHalf) c.push('target below Half-strength');
     if (e.cond.shocked) c.push('Battle-shocked target');
     if (e.cond.enemyRange) c.push('enemy within ' + e.cond.enemyRange + '"');
@@ -6274,7 +6605,7 @@ if (document.getElementById('SimRoot')) {
     mods.forEach(({ m }) => {
       ['ranged', 'melee'].forEach((t) => Object.keys(m[t] || {}).forEach((k) => c.add(k === 'BS' || k === 'WS' ? 'hit' : k)));
       if ([].concat(m.rangedKeyword || [], m.rangedKeywords || [], m.meleeKeyword || [], m.meleeKeywords || []).length) c.add('kw');
-      if ([].concat(m.addRule || []).length || (m.set && m.set.InvSv)) { c.add('fnp'); c.add('stealth'); c.add('inv'); }
+      if ([].concat(m.addRule || []).length || (m.set && m.set.InvSv)) { c.add('fnp'); c.add('fnpPsy'); c.add('fnpMW'); c.add('stealth'); c.add('inv'); c.add('cover'); }
     });
     return c;
   }
@@ -6418,9 +6749,23 @@ if (document.getElementById('SimRoot')) {
     const fac = side.fac;
     const det = side.detachment();
     const out = [];
+    // "for Aberrants, Biophagus and Purestrain Genestealers units": unit names written in lower case pick the units too
+    const unitNames = new Map();
+    ((fac && fac.data && fac.data.categories) || []).forEach((c) => (c.units || []).forEach((u) => { const k = gnorm(u.name).replace(/s$/, ''); if (k.length >= 4) unitNames.set(k, u.name.toUpperCase().replace(/[’‘]/g, "'")); }));
+    const lowerUnits = (effs) => { let last = null; effs.forEach((e) => {
+      if (!e.sent || e.subj.any.length) return;
+      if (last && /\bsuch (?:a )?units?\b|\b(?:those|these) units\b/.test(e.sent)) { e.subj = { any: last.slice(), not: [] }; return; }
+      const re = /(?:^|[;:,.]\s*|\b(?:for|by|of|friendly|add 1 to [a-z ]+ for)\s+)((?:[a-z][a-z' -]*?(?:,\s*(?:and\s+|or\s+)?|\s+and\s+|\s+or\s+))*[a-z][a-z' -]*?)\s+(?:units?|models?)\b/g;
+      let m;
+      while ((m = re.exec(e.sent))) {
+        const parts = m[1].split(/,\s*(?:and\s+|or\s+)?|\s+and\s+|\s+or\s+/).map((x) => gnorm(x.replace(/^(?:friendly|for|by|of|the|all|your)\s+/g, '')).replace(/s$/, ''));
+        if (parts.length && parts.every((x) => unitNames.has(x))) { e.subj = { any: parts.map((x) => unitNames.get(x)), not: [] }; last = e.subj.any; return; }
+      }
+    }); };
     const push = (r) => {
       const p = parseRule(r.name, r.text);
       r.effs = p.effs; r.situational = p.situational; r.aura = p.aura; r.mods = [];
+      lowerUnits(r.effs);
       // a rule with options counts only the option the player picks
       const opts = optionsOf(r.text).map((o) => ({ name: o.name, effs: parseRule(r.name, o.text).effs })).filter((o) => o.effs.length);
       if (opts.length) {
@@ -6505,6 +6850,7 @@ if (document.getElementById('SimRoot')) {
     const oi = r.owner ? group.findIndex((x) => x.u.id === r.owner.u.id) : -1;
     if (e.cond.leading && !(r.owner ? oi > 0 : group.length > 1)) return false;
     if (e.cond.ledBy && !group.slice(1).some((x) => phraseFits(e.cond.ledBy, kwsOf(x.u)))) return false;
+    if (e.cond.leads && !group.some((x) => (!r.owner || x.u.id !== r.owner.u.id) && phraseFits(e.cond.leads, kwsOf(x.u).concat(kwsOf(x.u).map((k) => k + 'S'))))) return false;
     if (r.owner) {
       // "the bearer" / "this model" is only that model; "that unit", "the bearer's unit", auras and friendly units reach the whole group
       const wide = r.aura || /leading|bearer'?s unit|models in (?:that|his|her|its|the bearer'?s) unit|this model'?s unit|that unit\b|friendly/i.test(text || '');
@@ -6521,6 +6867,7 @@ if (document.getElementById('SimRoot')) {
     if (c.stationary && !ctx.stationary) return false;
     if (c.closest && !ctx.closest) return false;
     if (c.belowStart && !ctx.belowStart && !ctx.belowHalf) return false;
+    if (c.atStart && (ctx.belowStart || ctx.belowHalf)) return false;
     if (c.belowHalf && !ctx.belowHalf) return false;
     if (c.shocked && !ctx.shocked) return false;
     if (c.enemyRange && ctx.phase === 'ranged' && ctx.range > c.enemyRange) return false;
@@ -6530,12 +6877,14 @@ if (document.getElementById('SimRoot')) {
   }
 
   // the weapon as it is after every rule, plus the roll modifiers
+  // a lone common noun at the end of a longer weapon name ("Power weapon", "Bolt pistol") does not name that weapon
+  const GENERIC_W = /^(?:weapon|blade|sword|pistol|rifle|cannon|launcher|gauntlet|hammer|staff|spear|glaive|claw|talon|flamer|carbine|bolter|missile|gun|axe|maul|lance|whip|scythe|fist|shield|grenade|array|projector|knife|stave)$/;
   function buffWeapon(side, x, ctx, oppKws) {
     const group = side.group();
     const w = Object.assign({}, x.w, { kw: (x.w.kw || []).slice() });
     const marks = {};
     const mark = (k, n) => { (marks[k] = marks[k] || []).includes(n) || marks[k].push(n); };
-    const roll = { hit: 0, wound: 0, rrHit: 0, rrWound: 0, critHit: 6, critWound: 6, ignHit: false, ignWound: false, rrDmg: false, rrA: false, from: [] };
+    const roll = { hit: 0, wound: 0, rrHit: 0, rrWound: 0, critHit: 6, critWound: 6, ignHit: false, ignWound: false, rrDmg: false, rrA: false, rrOneHit: false, rrOneWound: false, tMinus: 0, from: [] };
     const addKw = (k, n) => {
       const b = k.replace(/ [\dD+]+$/i, '').toLowerCase();
       if (w.kw.some((y) => y.toLowerCase().startsWith(b))) return;
@@ -6570,10 +6919,15 @@ if (document.getElementById('SimRoot')) {
           // "lightning claws" names "Twin lightning claws", "thunder hammers" names "Thunder Hammer"
           const sing = (t) => t.split(' ').map((wd) => wd.replace(/s$/, '')).join(' ');
           const sentS = sing(e.sent.replace(/[^a-z' -]/g, ' ').replace(/\s+/g, ' '));
-          const names2 = (nm) => { const ws = sing(nm).split(' '); const out2 = []; for (let i = 0; i < ws.length; i++) { const tail = ws.slice(i).join(' '); if (tail.length >= 5) out2.push(tail); } return out2; };
-          const hit2 = (nm) => names2(nm).some((t) => (' ' + sentS + ' ').includes(' ' + t + ' '));
-          const named = names.filter(hit2);
-          if (named.length && !named.includes(gnorm(x.w.name.split(' – ')[0]))) return;
+          const names2 = (nm) => { const ws = sing(nm).split(' '); const out2 = []; for (let i = 0; i < ws.length; i++) { const tail = ws.slice(i).join(' '); if (tail.length >= 5 && !(i > 0 && (GENERIC_W.test(tail) || /^(?:melee|ranged) weapon$/.test(tail)))) out2.push(tail); } return out2; };
+          // weapons named after "excluding" are left out rather than picked
+          const exM = /\((?:excluding|except) ([^)]*)\)|(?:excluding|except|other than) ([a-z' ,-]+?)(?:\)|:|;|\.|$| have| has| get| gain)/.exec(e.sent);
+          const exS = exM ? ' ' + sing((exM[1] || exM[2]).replace(/[^a-z' -]/g, ' ').replace(/\s+/g, ' ').trim()) + ' ' : '';
+          const own = gnorm(x.w.name.split(' – ')[0]);
+          if (exS && names2(own).some((t) => exS.includes(' ' + t + ' '))) return;
+          const restS = exM ? sing(e.sent.replace(exM[0], ' ').replace(/[^a-z' -]/g, ' ').replace(/\s+/g, ' ')) : sentS;
+          const named = names.filter((nm) => names2(nm).some((t) => (' ' + restS + ' ').includes(' ' + t + ' ')));
+          if (named.length && !named.includes(own)) return;
         }
         if (e.t === 'mul') {
           const v = String(w[e.stat]);
@@ -6590,7 +6944,8 @@ if (document.getElementById('SimRoot')) {
         else if (e.t === 'critHit' || e.t === 'critWound') { roll[e.t] = Math.min(roll[e.t], e.v); roll.from.push(effLabel(e) + ' – ' + r.name); }
         else if ((e.t === 'BS' && x.type === 'ranged') || (e.t === 'WS' && x.type === 'melee')) imp(e.t, e.v, r.name);
         else if (e.t === 'ignoreMods') { roll.ignHit = true; if (e.v === 2) roll.ignWound = true; roll.from.push(effLabel(e) + ' – ' + r.name); }
-        else if (e.t === 'rrDmg' || e.t === 'rrA') { roll[e.t] = true; roll.from.push(effLabel(e) + ' – ' + r.name); }
+        else if (e.t === 'rrDmg' || e.t === 'rrA' || e.t === 'rrOneHit' || e.t === 'rrOneWound') { roll[e.t] = true; roll.from.push(effLabel(e) + ' – ' + r.name); }
+        else if (e.t === 'tMinus') { roll.tMinus = Math.max(roll.tMinus, e.v); roll.from.push(effLabel(e) + ' – ' + r.name); }
       });
     });
     return { w, marks, roll };
@@ -6624,14 +6979,17 @@ if (document.getElementById('SimRoot')) {
   }
   function defenceOf(side, g, ctx, oppKws) {
     const group = side.group();
-    const d = { defHit: 0, defWound: 0, defWoundSgtT: 0, dmgMinus: 0, halve: false, apWorse: 0, fnp: 7, inv: 7, sv: 7, stealth: false, cover: false, from: [] };
+    const d = { defHit: 0, defWound: 0, defWoundSgtT: 0, dmgMinus: 0, halve: false, apWorse: 0, fnp: 7, fnpPsy: 7, fnpMW: 7, dmgOne: false, svD1: false, tUp: 0, inv: 7, sv: 7, stealth: false, cover: false, from: [] };
     rulesOf(side).forEach((r) => {
       if (!ruleOn(side, r)) return;
       r.mods.forEach(({ m, members }) => {
         if (!members.includes(g.u.id)) return;
         [].concat(m.addRule || []).forEach((a) => {
           const f = /feel no pain (\d)\+(\*)?/i.exec(a);
-          if (f && !f[2]) { d.fnp = Math.min(d.fnp, +f[1]); d.from.push(a + ' – ' + r.name); }
+          // "Feel No Pain 4+ (Psychic attacks)" / "(mortal wounds)" only works against those
+          const fk = /psychic/i.test(a) ? 'fnpPsy' : /mortal/i.test(a) ? 'fnpMW' : 'fnp';
+          if (f && !f[2]) { d[fk] = Math.min(d[fk], +f[1]); d.from.push(a + ' – ' + r.name); }
+          if (/^benefit of cover$/i.test(a)) { d.cover = true; d.from.push('Benefit of Cover – ' + r.name); }
           if (/^stealth$/i.test(a)) { d.stealth = true; d.from.push('Stealth – ' + r.name); }
         });
       });
@@ -6646,6 +7004,11 @@ if (document.getElementById('SimRoot')) {
         else if (e.t === 'halve') d.halve = true;
         else if (e.t === 'apWorse') d.apWorse = 1;
         else if (e.t === 'fnp') d.fnp = Math.min(d.fnp, e.v);
+        else if (e.t === 'fnpPsy') d.fnpPsy = Math.min(d.fnpPsy, e.v);
+        else if (e.t === 'fnpMW') d.fnpMW = Math.min(d.fnpMW, e.v);
+        else if (e.t === 'dmgOne') d.dmgOne = true;
+        else if (e.t === 'svD1') d.svD1 = true;
+        else if (e.t === 'tUp') d.tUp = Math.max(d.tUp, e.v);
         else if (e.t === 'inv') d.inv = Math.min(d.inv, e.v);
         else if (e.t === 'stealth') d.stealth = true;
         else if (e.t === 'cover') d.cover = true;
@@ -7398,21 +7761,25 @@ if (document.getElementById('SimRoot')) {
     hitMod = Math.max(-1, Math.min(1, hitMod));
     // snap shooting (Overwatch): only an unmodified 6 hits, it is not a Critical Hit, no re-rolls
     // [CONVERSION]: against a target more than 12" away, an unmodified 4+ is a Critical Hit
-    const critHitOn = !melee && has(w, 'conversion') && ctx.range > 12 ? Math.min(b.roll.critHit, 4) : b.roll.critHit;
+    let critHitOn = !melee && has(w, 'conversion') && ctx.range > 12 ? Math.min(b.roll.critHit, 4) : b.roll.critHit;
+    // "successful Hit rolls are Critical Hits": every roll that hits is a crit
+    if (critHitOn === 0) critHitOn = Math.max(2, Math.min(6, skill - hitMod));
     let H = torrent ? { p: 1, c: 0 } : ctx.snap ? { p: 1 / 6, c: 0 } : rollChance(skill, hitMod, critHitOn, b.roll.rrHit);
     // Indirect Fire at a unit it cannot see: unmodified 1-5 fail (1-3 if it Remained Stationary and a friend spots the target), no re-rolls
     if (indirect && !torrent) {
       const lo = ctx.stationary && ctx.spotted ? 4 : 6;
       let ok = 0, cr = 0;
-      for (let f = 1; f <= 6; f++) { const c = f >= b.roll.critHit || f === 6; if (c) cr++; if (f === 6 || (f >= lo && f + hitMod >= skill)) ok++; }
+      for (let f = 1; f <= 6; f++) { const c = f >= critHitOn || f === 6; if (c) cr++; if (f === 6 || (f >= lo && f + hitMod >= skill)) ok++; }
       H = { p: ok / 6, c: Math.min(ok, cr) / 6 };
     }
-    const hits = R(attacks * H.p);
+    // re-roll one Hit roll: when at least one die fails, one of them gets a second chance
+    const oneH = b.roll.rrOneHit && !b.roll.rrHit && !torrent && !ctx.snap ? (1 - Math.pow(H.p, attacks)) * H.p : 0;
+    const hits = R(attacks * H.p + oneH);
     const critHits = Math.min(hits, R(attacks * H.c));
     const extraHits = R(critHits * sus);
     const autoWounds = lethal ? critHits : 0;
     const rollHits = hits - autoWounds + extraHits;
-    const S = avgDice(w.S), T = def.T;
+    const S = avgDice(w.S), T = Math.max(1, def.T - (b.roll.tMinus || 0));
     const need = woundNeed(S, T);
     let woundMod = b.roll.wound + (melee && ctx.charged && has(w, 'lance') ? 1 : 0) - def.defWound - (def.defWoundSgtT && S > T ? 1 : 0);
     if (b.roll.ignWound) woundMod = Math.max(0, woundMod);
@@ -7421,45 +7788,51 @@ if (document.getElementById('SimRoot')) {
     (w.kw || []).forEach((k) => { const m = /^anti-(.+?)\s+(\d)\+$/i.exec(k); if (m && def.keywords.some((dk) => dk === m[1].toUpperCase() || dk === m[1].toUpperCase() + 'S' || dk + 'S' === m[1].toUpperCase())) critOn = Math.min(critOn, +m[2]); });
     const rrW = has(w, 'twin-linked') ? 6 : b.roll.rrWound;
     const Wn = rollChance(need, woundMod, critOn, rrW);
-    const rolledW = R(rollHits * Wn.p);
+    const oneW = b.roll.rrOneWound && !rrW ? (1 - Math.pow(Wn.p, rollHits)) * Wn.p : 0;
+    const rolledW = R(rollHits * Wn.p + oneW);
     const critW = Math.min(rolledW, R(rollHits * Wn.c));
     const wounds = rolledW + autoWounds;
     const mortals = has(w, 'devastating wounds') ? critW : 0;
     const normalWounds = wounds - mortals;
     const AP = Math.max(0, Math.abs(parseInt(w.AP, 10) || 0) - def.apWorse);
-    const armour = def.Sv + AP;
+    const d1 = String(w.D).trim() === '1';
+    const armour = def.Sv + AP - (def.svD1 && d1 ? 1 : 0);
     const save = Math.min(armour, def.Inv || 7);
     const unsaved = R(normalWounds * (1 - p6(save)));
     // damage per attack: the dice spread, then halving and -1, capped at the wounds of one model
     const melta = kwOf(w, 'melta');
     const extra = melta && half ? avgDice(melta.split(/\s+/).pop()) : 0;
     const dmgPer = dmgDist.reduce((s, [v, p]) => {
-      let d = v + extra;
+      let d = def.dmgOne ? 1 : v + extra;
       if (def.halve) d = Math.ceil(d / 2);
       if (def.dmgMinus) d = Math.max(1, d - def.dmgMinus);
       return s + p * Math.min(def.W, d);
     }, 0);
-    const fnp = def.fnp < 7 ? 1 - p6(def.fnp) : 1;
-    const damage = (unsaved + mortals) * dmgPer * fnp;
+    const fnpN = Math.min(def.fnp, psychic ? def.fnpPsy || 7 : 7);
+    const fnpM = Math.min(fnpN, def.fnpMW || 7);
+    const keepOf = (v) => (v < 7 ? 1 - p6(v) : 1);
+    const fnp = keepOf(fnpN);
+    const damage = (unsaved * keepOf(fnpN) + mortals * keepOf(fnpM)) * dmgPer;
     // the same wounds against one group of models (its own save, wounds and protections), for allocating damage in order
     const apRaw = Math.abs(parseInt(w.AP, 10) || 0);
-    const vs = (sg) => {
+    const vs = (sg, mortal) => {
       const ap = Math.max(0, apRaw - sg.apWorse);
-      const arm = sg.Sv + ap;
+      const arm = sg.Sv + ap - (sg.svD1 && String(w.D).trim() === '1' ? 1 : 0);
       const pass = 1 - p6(Math.min(arm, sg.Inv || 7));
       // damage after -1 Damage / halving (Necrodermis etc.), then Feel No Pain on top
       const raw = dmgDist.reduce((s2, [v, p]) => {
-        let d = v + extra;
+        let d = sg.dmgOne ? 1 : v + extra;
         if (sg.halve) d = Math.ceil(d / 2);
         if (sg.dmgMinus) d = Math.max(1, d - sg.dmgMinus);
         return s2 + p * Math.min(sg.W, d);
       }, 0);
-      const keep = sg.fnp < 7 ? 1 - p6(sg.fnp) : 1;
-      return { pass, per: raw * keep, raw, keep, fnp: sg.fnp < 7 ? sg.fnp : 0 };
+      const fv = Math.min(sg.fnp, psychic ? sg.fnpPsy || 7 : 7, mortal ? sg.fnpMW || 7 : 7);
+      const keep = fv < 7 ? 1 - p6(fv) : 1;
+      return { pass, per: raw * keep, raw, keep, fnp: fv < 7 ? fv : 0 };
     };
     // average damage of one unsaved wound before it is capped at the model's wounds (for the "(2x) 5.5" line)
     const each = dmgDist.reduce((s2, [v, p]) => {
-      let d = v + extra;
+      let d = def.dmgOne ? 1 : v + extra;
       if (def.halve) d = Math.ceil(d / 2);
       if (def.dmgMinus) d = Math.max(1, d - def.dmgMinus);
       return s2 + p * d;
@@ -7477,7 +7850,7 @@ if (document.getElementById('SimRoot')) {
     const d = defenceOf(side, g[0], ctx, oppKws);
     const models = g.reduce((s, x) => s + (Object.values(x.counts).reduce((a, b) => a + b, 0) || 1), 0);
     const inv = Math.min(plus(m.InvSv) || 7, d.inv);
-    return Object.assign(d, { T: avgDice(m.T), Sv: Math.min(plus(m.Sv) || 7, d.sv), Inv: inv < 7 ? inv : null, W: avgDice(m.W) || 1, models, keywords: kwsOf(side.unit), name: side.unit.name });
+    return Object.assign(d, { T: avgDice(m.T) + (d.tUp || 0), Sv: Math.min(plus(m.Sv) || 7, d.sv), Inv: inv < 7 ? inv : null, W: avgDice(m.W) || 1, models, keywords: kwsOf(side.unit), name: side.unit.name });
   }
   const chargeChance = (dist, mod, rr) => {
     let ok = 0;
@@ -7521,7 +7894,7 @@ if (document.getElementById('SimRoot')) {
       const m = bm.models.find((x) => gnorm(x.name) === gnorm(it.model) || gnorm(x.name).replace(/s$/, '') === gnorm(it.model).replace(/s$/, '')) || bm.models[0] || {};
       const d = defenceOf(side, it.g, ctx, oppKws);
       const inv = Math.min(plus(m.InvSv) || 7, d.inv);
-      return { key: it.key, label: it.label, uid: it.g.u.id, isChar: kwsOf(it.g.u).includes('CHARACTER'), n: it.n, T: avgDice(m.T) || 1, W: avgDice(m.W) || 1, Sv: Math.min(plus(m.Sv) || 7, d.sv), Inv: inv, fnp: d.fnp, dmgMinus: d.dmgMinus, halve: d.halve, apWorse: d.apWorse, cover: d.cover };
+      return { key: it.key, label: it.label, uid: it.g.u.id, isChar: kwsOf(it.g.u).includes('CHARACTER'), n: it.n, T: (avgDice(m.T) || 1) + (d.tUp || 0), W: avgDice(m.W) || 1, Sv: Math.min(plus(m.Sv) || 7, d.sv), Inv: inv, fnp: d.fnp, fnpPsy: d.fnpPsy, fnpMW: d.fnpMW, dmgOne: d.dmgOne, svD1: d.svD1, dmgMinus: d.dmgMinus, halve: d.halve, apWorse: d.apWorse, cover: d.cover };
     }).filter((x) => x.n > 0);
   }
   // wounds go to the first group until all its models are destroyed, then to the next
@@ -7540,7 +7913,7 @@ if (document.getElementById('SimRoot')) {
           while (i < order.length && capLeft(order[i]) <= 1e-9) i++;
           if (i >= segs.length) break;
           const sg = order[i];
-          const v = r.vs(sg);
+          const v = r.vs(sg, mortal);
           // whole unsaved wounds: after k wounds, round(sum of the chances) of them got through
           sum += mortal ? 1 : v.pass;
           const target = Math.round(sum + 1e-9);
