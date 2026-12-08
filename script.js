@@ -331,6 +331,40 @@ function loSetOption(inst, info, k, oi, v) {
 }
 
 
+// ----- rule names and game terms (shared by the list editor and the Combat Simulation) -----
+// "Sustained Hits 2" -> "Sustained Hits", "anti-infantry 4+" -> "Anti"
+function ruleBase(name) {
+  if (/^anti-/i.test(name)) return 'Anti';
+  if (/^hunter\b/i.test(name)) return 'Hunter';
+  return name.replace(/\s*\(.*\)$/, '').replace(/\*+$/, '')
+    .replace(/\s+(\d*D\d+(\+\d+)?|\d+\+?|\d+"|X\+?|X")$/i, '').trim();
+}
+
+// Warhammer terms in rule text turn blue: [PISTOL], NECRONS, Critical Hit, Hit roll, Command phase...
+const TERMS = [
+  'Critical Hits?', 'Critical Wounds?', 'Hit rolls?', 'Wound rolls?', 'Charge rolls?', 'Advance rolls?', 'Damage rolls?',
+  'saving throws?', 'invulnerable saves?', 'mortal wounds?', 'Psychic Attacks?', 'Leadership tests?', 'Battle-shock(?:ed)? tests?',
+  'Battle-shocked', 'Battle-shock step', 'Battle-shock', 'Desperate Escape tests?', 'hazard rolls?',
+  'Command phase', 'Movement phase', 'Shooting phase', 'Charge phase', 'Fight phase', 'Reinforcements step',
+  'Declare Battle Formations step', 'Resolve Pre-battle Abilities step', 'Muster Armies step', 'Select Targets step',
+  'Allocation Order step', 'Resolve Fights First Combats step',
+  'Normal moves?', 'Advance moves?', 'Fall Back moves?', 'Charge moves?', 'Pile-in moves?', 'Consolidation moves?',
+  'ingress moves?', 'scout moves?', 'emergency disembark moves?', 'Remained Stationary', 'Fell Back', 'Advanced', 'Advances',
+  'Engagement Range', 'Benefit of Cover', 'Strategic Reserves', 'Reserves', 'Starting Strength', 'Below Half-strength',
+  'Objective Control', 'objective markers?', 'No Man\'s Land', 'deployment zones?',
+  'Move characteristic', 'Strength characteristic', 'Damage characteristic', 'Attacks characteristic', 'Leadership characteristic',
+  'Armour Penetration', 'Toughness', 'Wounds Remaining',
+  'Stratagems?', 'Fire Overwatch', 'Heroic Intervention', 'Smokescreen', 'Rapid Ingress', 'Command Re-roll', 'Counter-offensive', 'Epic Challenge', 'Insane Bravery', 'Crushing Impact', 'snap shooting', 'Warlord', 'attached units?', 'bodyguard units?', 'Bodyguard',
+  'Reanimation Protocols', 'Feel No Pain(?: \\d\\+)?', 'Deep Strike', 'Deadly Demise', 'Fights First', 'Lone Operative',
+  'Stealth', 'Scouts(?: \\d+")?', 'Infiltrators', 'Leader', 'Hover', 'Super-heavy Walker', 'Aura', 'Epic Hero',
+  'once per battle round', 'once per battle', 'once per turn', 'CP'
+];
+const TERM_RE = new RegExp('\\[[^\\]]+\\]|\\b(?:' + TERMS.join('|') + ')(?![\\w-])', 'gi');
+const CAPS_RE = /\b[A-Z][A-Z'\-]*[A-Z](?:[ -][A-Z][A-Z'\-]*[A-Z])*\b/g;   // keywords like NECRONS, EPIC HERO
+// "[SUSTAINED HITS X]", "Sustained Hits 1" and "Sustained Hits" are the same rule
+const ruleKey = (w) => ruleBase(w.replace(/^\[|\]$/g, '').replace(/ \(Aura\)$/, '')).toLowerCase();
+const sameRule = (a, b) => ruleKey(a) === ruleKey(b);
+
 const createDialog = document.getElementById('CreateListDialog');
 if (createDialog) {
   document.getElementById('CreateListButton').addEventListener('click', () => {
@@ -2571,6 +2605,8 @@ async function initEditor() {
 
   function chip(text, cls) {
     const c = make('span', 'kw-chip' + (cls ? ' ' + cls : ''));
+    c.setAttribute('role', 'button');
+    c.tabIndex = 0;
     c.textContent = text;
     return c;
   }
@@ -2839,42 +2875,10 @@ async function initEditor() {
     return 'Core Rules';
   }
 
-  // "Sustained Hits 2" -> "Sustained Hits", "anti-infantry 4+" -> "Anti"
-  function ruleBase(name) {
-    if (/^anti-/i.test(name)) return 'Anti';
-    if (/^hunter\b/i.test(name)) return 'Hunter';
-    return name.replace(/\s*\(.*\)$/, '').replace(/\*+$/, '')
-      .replace(/\s+(\d*D\d+(\+\d+)?|\d+\+?|\d+"|X\+?|X")$/i, '').trim();
-  }
-
-  // Warhammer terms in rule text turn blue: [PISTOL], NECRONS, Critical Hit, Hit roll, Command phase...
-  const TERMS = [
-    'Critical Hits?', 'Critical Wounds?', 'Hit rolls?', 'Wound rolls?', 'Charge rolls?', 'Advance rolls?', 'Damage rolls?',
-    'saving throws?', 'invulnerable saves?', 'mortal wounds?', 'Psychic Attacks?', 'Leadership tests?', 'Battle-shock(?:ed)? tests?',
-    'Battle-shocked', 'Battle-shock step', 'Battle-shock', 'Desperate Escape tests?', 'hazard rolls?',
-    'Command phase', 'Movement phase', 'Shooting phase', 'Charge phase', 'Fight phase', 'Reinforcements step',
-    'Declare Battle Formations step', 'Resolve Pre-battle Abilities step', 'Muster Armies step', 'Select Targets step',
-    'Allocation Order step', 'Resolve Fights First Combats step',
-    'Normal moves?', 'Advance moves?', 'Fall Back moves?', 'Charge moves?', 'Pile-in moves?', 'Consolidation moves?',
-    'ingress moves?', 'scout moves?', 'emergency disembark moves?', 'Remained Stationary', 'Fell Back', 'Advanced', 'Advances',
-    'Engagement Range', 'Benefit of Cover', 'Strategic Reserves', 'Reserves', 'Starting Strength', 'Below Half-strength',
-    'Objective Control', 'objective markers?', 'No Man\'s Land', 'deployment zones?',
-    'Move characteristic', 'Strength characteristic', 'Damage characteristic', 'Attacks characteristic', 'Leadership characteristic',
-    'Armour Penetration', 'Toughness', 'Wounds Remaining',
-    'Stratagems?', 'Fire Overwatch', 'Heroic Intervention', 'Smokescreen', 'Rapid Ingress', 'Command Re-roll', 'Counter-offensive', 'Epic Challenge', 'Insane Bravery', 'Crushing Impact', 'snap shooting', 'Warlord', 'attached units?', 'bodyguard units?', 'Bodyguard',
-    'Reanimation Protocols', 'Feel No Pain(?: \\d\\+)?', 'Deep Strike', 'Deadly Demise', 'Fights First', 'Lone Operative',
-    'Stealth', 'Scouts(?: \\d+")?', 'Infiltrators', 'Leader', 'Hover', 'Super-heavy Walker', 'Aura', 'Epic Hero',
-    'once per battle round', 'once per battle', 'once per turn', 'CP'
-  ];
-  const TERM_RE = new RegExp('\\[[^\\]]+\\]|\\b(?:' + TERMS.join('|') + ')(?![\\w-])', 'gi');
-  const CAPS_RE = /\b[A-Z][A-Z'\-]*[A-Z](?:[ -][A-Z][A-Z'\-]*[A-Z])*\b/g;   // keywords like NECRONS, EPIC HERO
-  // "[SUSTAINED HITS X]", "Sustained Hits 1" and "Sustained Hits" are the same rule
-  const ruleKey = (w) => ruleBase(w.replace(/^\[|\]$/g, '').replace(/ \(Aura\)$/, '')).toLowerCase();
-  const sameRule = (a, b) => ruleKey(a) === ruleKey(b);
 
   // what a blue word means: a rule, a game term from core.json "terms", or a keyword
   function termInfo(word, unitId) {
-    const bare = word.replace(/^\[|\]$/g, '');
+    const bare = word.replace(/^\[|\]$/g, '').replace(/^Faction: /, '').trim();
     const rule = ruleText(unitId, bare) || ruleText(unitId, bare.replace(/\b\w+/g, (x) => x[0] + x.slice(1).toLowerCase()));
     if (rule) {
       const n = ruleText(unitId, bare) ? bare : bare.replace(/\b\w+/g, (x) => x[0] + x.slice(1).toLowerCase());
@@ -3020,11 +3024,14 @@ async function initEditor() {
   }
   document.addEventListener('click', (e) => {
     const link = e.target.closest('.r-link');
-    if (link) { e.preventDefault(); openTermPop(link); }
+    if (link) { e.preventDefault(); openTermPop(link); return; }
+    // keyword chips (Infantry, Fly, Sustained Hits 1...) open their rule too
+    const kc = e.target.closest('.kw-chip');
+    if (kc) { e.preventDefault(); e.stopPropagation(); openTermPop(kc); }
   });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeTermPop();
-    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('r-link')) { e.preventDefault(); openTermPop(e.target); }
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && (e.target.classList.contains('r-link') || e.target.classList.contains('kw-chip'))) { e.preventDefault(); openTermPop(e.target); }
   });
 
   // also blue: core rule names (Sustained Hits 1, Lethal Hits...) and keywords written
@@ -3528,6 +3535,7 @@ async function initEditor() {
     if (rules.length) prof.appendChild(ruleBar('Rules', rules, p.source, unit.id));
 
     const kw = make('div', 'kw-line', '<strong>Keywords:</strong> ');
+    kw.dataset.unit = unit.id;
     const kwMods = modifiersFor(inst, info).filter((m) => m.addKeywords);
     p.keywords.concat((p.faction || []).length ? ['Faction: ' + ((factionData && factionData.name) || '')] : []).forEach((k) => {
       kw.appendChild(chip(titleCase(k)));
@@ -5799,6 +5807,136 @@ if (document.getElementById('SimRoot')) {
   };
   const kwsOf = (u) => (u.profile.keywords || []).concat(u.profile.factionKeywords || []).map((k) => String(k).toUpperCase());
 
+  // ----- rule texts and the rule window, as in the list builder (abilities, rules and keywords can be clicked) -----
+  const nn = (n) => String(n).replace(/ \(Aura\)$/i, '').replace(/[’‘]/g, "'").toLowerCase().trim();
+  const pickR = (o, name) => { if (!o) return ''; if (o[name]) return o[name]; const k = Object.keys(o).find((x) => nn(x) === nn(name)); return k ? o[k] : ''; };
+  function simRuleText(fac, unitId, name) {
+    const fr = (fac && fac.rules) || {};
+    const slug = String(unitId || '').split('.').slice(1).join('.');
+    const own = pickR(fr.units && fr.units[unitId], name) || pickR(fr.units && fr.units[slug], name) || pickR(fr.abilities, name) || pickR(fr.army, name);
+    if (own) return own;
+    for (const d of Object.values(fr.detachments || {})) { const t = pickR(d, name); if (t) return t; }
+    const core = coreRules && coreRules.abilities;
+    if (!core) return '';
+    const base = ruleBase(name);
+    const key = Object.keys(core).find((k) => k.toLowerCase() === base.toLowerCase());
+    return key ? core[key] : '';
+  }
+  function simRuleSource(fac, unitId, name) {
+    const fr = (fac && fac.rules) || {};
+    const slug = String(unitId || '').split('.').slice(1).join('.');
+    if (pickR(fr.units && fr.units[unitId], name) || pickR(fr.units && fr.units[slug], name) || pickR(fr.abilities, name)) return 'Datasheet';
+    if (pickR(fr.army, name)) return 'Army Rule';
+    if (Object.values(fr.detachments || {}).some((d) => pickR(d, name))) return 'Detachment Rule';
+    return 'Core Rules';
+  }
+  function simTermInfo(word, fac, unitId) {
+    const bare = word.replace(/^\[|\]$/g, '').replace(/^Faction: /, '');
+    const cap = bare.replace(/\b\w+/g, (x) => x[0] + x.slice(1).toLowerCase());
+    for (const n of [bare, cap]) { const t = simRuleText(fac, unitId, n); if (t) return { title: bare, text: t, source: simRuleSource(fac, unitId, n) }; }
+    const terms = (coreRules && coreRules.terms) || {};
+    const keys = Object.keys(terms);
+    const low = bare.toLowerCase();
+    const tries = [low, low.replace(/s$/, ''), low.replace(/s(?= \w+$)/, ''), low.replace(/(s|es)$/, ''), low.replace(/ tests?$/, ' test')];
+    for (const t of tries) { const k = keys.find((x) => x.toLowerCase() === t); if (k) return { title: k, text: terms[k], source: 'Core Rules' }; }
+    const kw = bare.toUpperCase();
+    return { title: kw, source: 'Keyword', text: 'A keyword. Rules that mention ' + kw + ' apply to models and units that have the ' + kw + ' keyword.' };
+  }
+  const extraReOf = {};
+  function simExtraRe(fac) {
+    const id = fac && fac.f ? fac.f.id : '';
+    if (extraReOf[id] !== undefined) return extraReOf[id];
+    const rx = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const words = new Set();
+    Object.keys((coreRules && coreRules.abilities) || {}).forEach((k) => words.add(rx(k) + '(?: \\d+"| X"| D?\\d+\\+?| X\\+?)?'));
+    const tc = (k) => k.toLowerCase().replace(/(^|[ -])(\w)/g, (m, a, b) => a + b.toUpperCase());
+    ((fac && fac.units) || []).forEach((u) => (u.profile.keywords || []).forEach((k) => { if (k.length > 3) words.add(rx(tc(k)) + 's?'); }));
+    if (fac && fac.f && fac.f.name) words.add(rx(fac.f.name));
+    const list = [...words].sort((x, y) => y.length - x.length);
+    extraReOf[id] = list.length && Object.keys((coreRules && coreRules.abilities) || {}).length ? new RegExp('\\b(?:' + list.join('|') + ')(?![\\w-])', 'g') : null;
+    return extraReOf[id];
+  }
+  function simGameTerms(text, self, fac) {
+    const hits = [];
+    [TERM_RE, CAPS_RE, simExtraRe(fac)].forEach((re) => {
+      if (!re) return;
+      re.lastIndex = 0;
+      let m;
+      while ((m = re.exec(text))) {
+        if (re === CAPS_RE && m[0].length < 3 && m[0] !== 'CP') continue;
+        hits.push([m.index, m.index + m[0].length]);
+      }
+    });
+    hits.sort((x, y) => x[0] - y[0] || y[1] - x[1]);
+    let out = '', last = 0;
+    hits.forEach(([from, to]) => {
+      if (from < last) return;
+      const word = text.slice(from, to);
+      const own = self && sameRule(word, self);
+      out += esc(text.slice(last, from)) + (own ? '<span class="r-term">' : '<span class="r-term r-link" role="button" tabindex="0">') + esc(word) + '</span>';
+      last = to;
+    });
+    return out + esc(text.slice(last));
+  }
+  // a grey bar ("Abilities  Destroyer Cult, Driven by Hatred  ◀") that opens into the rule texts
+  const triSvg = '<svg class="rule-tri" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5v14L5 12z" fill="currentColor"/></svg>';
+  function simRuleBar(titleText, names, fac, unitId, extra) {
+    const d = mk('details', 'rule-bar');
+    const sm = mk('summary', '', '<strong></strong> <span class="rule-names"></span>' + triSvg);
+    sm.querySelector('strong').textContent = titleText;
+    sm.querySelector('.rule-names').textContent = names.join(', ');
+    d.appendChild(sm);
+    const body = mk('div', 'rule-body');
+    names.forEach((n) => {
+      const item = mk('div', 'rule-item');
+      const h = mk('div', 'rule-title');
+      h.textContent = n + ':';
+      const t = mk('p', 'rule-text');
+      const txt = (extra && extra[n]) || simRuleText(fac, unitId, n);
+      t.innerHTML = simGameTerms(txt || 'No summary yet.', n, fac);
+      if (!txt) t.classList.add('missing');
+      item.append(h, t);
+      body.appendChild(item);
+    });
+    d.appendChild(body);
+    return d;
+  }
+  let simPop = null;
+  const closeSimPop = () => { if (simPop) { simPop.remove(); simPop = null; } };
+  function openSimTerm(el) {
+    const holder = el.closest('[data-fac]');
+    const fac = holder ? cache[holder.dataset.fac] : null;
+    const info = simTermInfo(el.dataset.term || el.textContent.trim(), fac, holder ? holder.dataset.unit : '');
+    closeSimPop();
+    simPop = mk('div', 'term-overlay');
+    const box = mk('div', 'term-pop');
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    const head = mk('div', 'term-pop-head');
+    const h = mk('div', 'term-pop-title'); h.textContent = info.title;
+    const tag = mk('span', 'term-pop-source'); tag.textContent = info.source;
+    const x = mk('button', 'term-pop-close', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg>');
+    x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.addEventListener('click', closeSimPop);
+    head.append(h, tag, x);
+    const pp = mk('p', 'term-pop-text', simGameTerms(info.text, info.title, fac));
+    const hold = mk('div', '');
+    if (holder) { hold.dataset.fac = holder.dataset.fac; hold.dataset.unit = holder.dataset.unit || ''; }
+    hold.appendChild(pp);
+    box.append(head, hold);
+    simPop.appendChild(box);
+    simPop.addEventListener('click', (e) => { if (e.target === simPop) closeSimPop(); });
+    document.body.appendChild(simPop);
+    x.focus();
+  }
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('.r-link, .sim-kw, .sim-kwc');
+    if (link && (root.contains(link) || (simPop && simPop.contains(link)))) { e.preventDefault(); e.stopPropagation(); openSimTerm(link); }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeSimPop();
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && (e.target.classList.contains('r-link') || e.target.classList.contains('sim-kw') || e.target.classList.contains('sim-kwc'))) { e.preventDefault(); openSimTerm(e.target); }
+  });
+
   // =====================================================================
   //  Rules -> effects.  Each rule text is read sentence by sentence and the
   //  parts that change an attack (hit, wound, re-rolls, weapon abilities,
@@ -5971,7 +6109,7 @@ if (document.getElementById('SimRoot')) {
       if (!got.A && (m = /\+(\d) attacks?\b|attacks (?:characteristic )?(?:is )?(?:increased|improved) by (\d)/.exec(s))) add('A', +(m[1] || m[2]), a);
       if (!got.D && (m = /\+(\d) damage/.exec(s))) add('D', +m[1], a);
       if (!got.AP && (m = /improve[^.]{0,25}armour penetration[^.]{0,90}by (\d)|\+(\d) ap\b/.exec(s))) add('AP', +(m[1] || m[2]), a);
-      if ((m = /critical hit on (?:a |an )?(?:unmodified )?(?:hit roll of )?(\d)\+|hit rolls? of (\d)\+ (?:scores?|is|are) a critical hit|(\d)\+ (?:scores?|is) a critical hit/.exec(s))) add('critHit', +(m[1] || m[2] || m[3]), a);
+      if ((m = /critical hits? on (?:a |an )?(?:unmodified )?(?:hit rolls? of )?(\d)\+|hit rolls? of (\d)\+ (?:scores?|is|are) (?:a )?critical hits?|(\d)\+ (?:scores?|is) a critical hit/.exec(s))) add('critHit', +(m[1] || m[2] || m[3]), a);
       // "triple its Staff of Tomorrow's Attacks and Strength"
       if ((m = /\b(double|triple)[^.;]*?\b(attacks|strength|damage)(?:,? and (?:the )?(attacks|strength|damage))?/.exec(s))) {
         const f = m[1] === 'double' ? 2 : 3;
@@ -5980,7 +6118,7 @@ if (document.getElementById('SimRoot')) {
       // "its wound rolls score Critical Wounds": every wound roll counts as a Critical Wound
       if (/(?<!\d\+? )(?:its |their |the )?wound rolls? (?:score|scores|are|count as) critical wounds?/.test(s) && !/of \d\+? (?:score|scores)/.test(s)) add('critWound', 1, a);
       if (/(?<!\d\+? )(?:its |their |the )?hit rolls? (?:score|scores|are|count as) critical hits?/.test(s) && !/of \d\+? (?:score|scores)/.test(s)) add('critHit', 1, a);
-      if ((m = /critical wound on (?:a |an )?(?:unmodified )?(?:wound roll of )?(\d)\+|wound rolls? of (\d)\+ (?:scores?|is|are) a critical wound/.exec(s))) add('critWound', +(m[1] || m[2]), a);
+      if ((m = /critical wounds? on (?:a |an )?(?:unmodified )?(?:wound rolls? of )?(\d)\+|wound rolls? of (\d)\+ (?:scores?|is|are) (?:a )?critical wounds?/.exec(s))) add('critWound', +(m[1] || m[2]), a);
       if ((m = /add (\d) to (?:the |their |its )?(?:advance and )?charge rolls?/.exec(s))) add('charge', +m[1], Object.assign({}, a, { cond: {} }));
       if (/re-?roll (?:the |their |its )?charge roll/.test(s)) add('rrCharge', 1, Object.assign({}, a, { cond: {} }));
       // abilities with common words (Heavy, Lance) only count when written as [HEAVY]
@@ -6981,11 +7119,46 @@ if (document.getElementById('SimRoot')) {
               const b = buffWeapon(side, x, ctx, oppKws);
               b.roll.from.forEach((f) => rolls.add(f));
               return '<tr class="n' + (side.weaponOff[x.base] ? ' sim-woff' : '') + '"><td colspan="6"><label class="sim-wuse" title="Untick if this weapon attacks another unit"><input type="checkbox" data-base="' + esc(x.base) + '"' + (side.weaponOff[x.base] ? '' : ' checked') + '></label>' + esc(x.w.name) + (x.n > 1 ? ' <span class="sim-x">(x' + x.n + ')</span>' : '') +
-                (b.w.kw.length ? ' ' + b.w.kw.map((k) => '<span class="sim-kw' + ((b.w._added || []).includes(k) ? ' added" title="' + esc('From ' + (b.marks.kw || []).join(', ')) : '') + '">' + esc(title(k)) + '</span>').join(' ') : '') + '</td></tr><tr>' +
+                (b.w.kw.length ? ' ' + b.w.kw.map((k) => '<span role="button" tabindex="0" class="sim-kw' + ((b.w._added || []).includes(k) ? ' added" title="' + esc('From ' + (b.marks.kw || []).join(', ')) : '') + '">' + esc(title(k)) + '</span>').join(' ') : '') + '</td></tr><tr>' +
                 [['range', b.w.range], ['A', b.w.A], [skk, b.w[skk]], ['S', b.w.S], ['AP', b.w.AP], ['D', b.w.D]].map(([k, v]) => cell(v, b.marks[k])).join('') + '</tr>';
             })) + (rolls.size ? '<div class="sim-rolls">' + [...rolls].map((f) => '<span class="sim-chip">' + esc(f) + '</span>').join('') + '</div>' : '')));
         });
         if (prot.length) inner.appendChild(mk('div', 'sim-rolls sim-prot', '<span class="sim-rolls-t">Protection:</span>' + prot.map((f) => '<span class="sim-chip def">' + esc(f) + '</span>').join('')));
+        // Abilities, Rules and Keywords like in the list builder; every name opens its rule
+        inner.dataset.fac = side.fac.f.id;
+        inner.dataset.unit = u.id;
+        {
+          const carried = new Set();
+          Object.values(p.defaults || {}).forEach((d) => d.forEach((x) => carried.add(gnorm(x))));
+          (p.slots || []).forEach((sl, k) => {
+            if (sl.many) sl.choices.forEach((ch, i) => { if ((lo.many[k + '#' + i] || 0) > 0) ch.forEach((x) => carried.add(gnorm(x))); });
+            else { const i = lo.single[k]; if (i !== undefined && sl.choices[i]) sl.choices[i].forEach((x) => carried.add(gnorm(x))); }
+          });
+          if (mem.enh) carried.add(gnorm(mem.enh.name || mem.enh));
+          const wa = (p.wargearAb || []).filter((a2) => carried.has(gnorm(a2)) || [...carried].some((c2) => c2.startsWith(gnorm(a2) + ' (') || gnorm(a2).startsWith(c2 + ' (')));
+          const abil = (p.datasheet || []).concat(wa);
+          const role2 = (p.core || []).find((r) => /^(Leader|Support)$/.test(r));
+          if (role2 && !abil.includes(role2)) abil.push(role2);
+          if (abil.length) inner.appendChild(simRuleBar('Abilities', abil, side.fac, u.id));
+          const rules = (p.faction || []).slice();
+          side.detachment().forEach((d) => Object.keys((side.fac.rules.detachments || {})[d] || {}).forEach((r) => { if (!rules.some((x) => nn(x) === nn(r))) rules.push(r); }));
+          (p.core || []).forEach((r) => { if (!rules.includes(r)) rules.push(r); });
+          wl.filter((x) => x.unit === u).forEach((x) => (x.w.kw || []).forEach((k) => {
+            const base = ruleBase(k);
+            const label = base === 'Anti' ? 'Anti' : base.replace(/\b\w/g, (c2) => c2.toUpperCase()).replace('Twin-Linked', 'Twin-linked');
+            if (!rules.some((r) => ruleBase(r).toLowerCase() === label.toLowerCase())) rules.push(label);
+          }));
+          if (rules.length) inner.appendChild(simRuleBar('Rules', rules, side.fac, u.id));
+          const kwl = mk('div', 'kw-line', '<strong>Keywords:</strong> ');
+          (p.keywords || []).concat((p.faction || []).length ? ['Faction: ' + side.fac.f.name] : []).forEach((k) => {
+            const c2 = mk('span', 'kw-chip sim-kwc');
+            c2.setAttribute('role', 'button'); c2.tabIndex = 0;
+            c2.textContent = k.startsWith('Faction: ') ? k : k.toLowerCase().replace(/(^|[ -])(\w)/g, (m, a3, b3) => a3 + b3.toUpperCase());
+            if (k.startsWith('Faction: ')) c2.dataset.term = side.fac.f.name;
+            kwl.appendChild(c2);
+          });
+          inner.appendChild(kwl);
+        }
         profCard.appendChild(box2);
       });
     };

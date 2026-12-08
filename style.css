@@ -2441,3 +2441,21 @@ body.home .action-btn span { min-width: 0; line-height: 1.1; text-align: center;
 @media (max-width: 760px) {
   body.home .actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Combat Simulation: both sides shrink to fit (tablets, narrow windows); wide tables scroll inside their box */
+.sim-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.sim-side, .sim-card { min-width: 0; }
+.sim-row { flex-wrap: wrap; }
+.sim-row > select, .sim-input { min-width: 0; max-width: 100%; }
+.sim-card table, .sim-side table { max-width: 100%; }
+.sim-card { overflow-x: auto; }
+@media (max-width: 1240px) {
+  .sim-label { flex-basis: 120px; }
+  .sim-side { padding: 0 8px 8px; }
+  .sim-row { padding: 6px 8px; gap: 8px; }
+}
+@media (max-width: 1000px) { .sim-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* keyword chips open their rule when clicked */
+.kw-chip, .sim-kw { cursor: pointer; }
+.kw-chip:hover, .sim-kw:hover, .kw-chip:focus-visible, .sim-kw:focus-visible { text-decoration: underline; outline: none; filter: brightness(1.15); }
