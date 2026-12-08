@@ -4225,56 +4225,59 @@ async function initEditor() {
   }
 
   // GW format (also the old fallback for the others)
+  // the gear of a unit per model type: [{ model, n, gear: [[count, name]] }] (model is null for a single model)
+  const unitGear = (x) => {
+    // per model type: [{ model, n, gear: [[count, name]] }]
+    const p = x.info.unit.profile;
+    const counts = modelCounts(x.inst, x.info);
+    const total = modelTotal(x.inst, x.info);
+    const groups = [];
+    if (p && loOf(x.info)) {
+      const wn = p.ranged.concat(p.melee).map((w) => w.name.split(' – ')[0]);
+      const niceW = (n) => { const b = n.split(' – ')[0]; return wn.find((y) => y.toLowerCase() === b.toLowerCase()) || b; };
+      const ms = loItems(x.inst, x.info).filter((m) => m.n > 0 && m.items.length);
+      ms.forEach((m) => groups.push({ model: total > 1 && !m.unit ? m.name : null, n: m.unit ? 1 : m.n, gear: m.items.map((it) => [it.count, niceW(it.name)]).sort((a, b) => a[1].localeCompare(b[1])) }));
+      return groups;
+    }
+    const many = manyLoadout(x.inst, x.info);
+    const weaponNames = p ? p.ranged.concat(p.melee).map((w) => w.name.split(' – ')[0]) : [];
+    const nice = (n) => {
+      const base = n.split(' – ')[0];
+      const w = weaponNames.find((x) => x.toLowerCase() === base.toLowerCase());
+      if (w) return w;
+      const t = base.replace(/\s*\(.*?\)\s*/g, ' ').trim();
+      return t.charAt(0).toUpperCase() + t.slice(1).toLowerCase();
+    };
+    if (p && many.length) {
+      const byModel = {};
+      many.forEach((st) => {
+        const g = byModel[st.sl.model] || (byModel[st.sl.model] = { model: st.sl.model, n: st.N, gear: [] });
+        st.sl.choices.forEach((ch, i) => { if (st.n[i] > 0) ch.forEach((it) => g.gear.push([st.n[i] * gearPer(p, it), nice(it)])); });
+      });
+      // fixed weapons every model carries (from "many" slots with one choice)
+      (p.slots || []).filter((sl) => sl.many && sl.choices.length === 1).forEach((sl) => {
+        const g = byModel[sl.model] || (byModel[sl.model] = { model: sl.model, n: (counts.find((c) => c.name === sl.model) || {}).n || total, gear: [] });
+        sl.choices[0].forEach((it) => g.gear.push([g.n * gearPer(p, it), nice(it)]));
+      });
+      Object.values(byModel).forEach((g) => groups.push(g));
+    } else {
+      let gear = x.inst.gear;
+      if (!gear && p) gear = Object.values(p.defaults || {}).flat();
+      const per = {};
+      (gear || []).forEach((g) => { per[nice(g)] = gearPer(p, g); });
+      gear = Object.keys(per);
+      if (total > 1 && counts.length === 1) groups.push({ model: counts[0].name, n: total, gear: gear.map((g) => [total * per[g], g]) });
+      else groups.push({ model: null, n: 1, gear: gear.map((g) => [per[g], g]) });
+    }
+    groups.forEach((g) => g.gear.sort((a, b) => a[1].localeCompare(b[1])));
+    return groups;
+  };
+
   function exportGW(fmt, withHeader) {
     const unitsNow = list.units.map((inst) => ({ inst, info: unitIndex[inst.unit] })).filter((x) => x.info);
     const kw = (x) => ((x.info.unit.profile && x.info.unit.profile.keywords) || []).map((k) => k.toUpperCase());
     const isChar = (x) => kw(x).includes('CHARACTER') || ['character', 'epic-hero'].includes(x.info.cat.id);
-    const gearOf = (x) => {
-      // per model type: [{ model, n, gear: [[count, name]] }]
-      const p = x.info.unit.profile;
-      const counts = modelCounts(x.inst, x.info);
-      const total = modelTotal(x.inst, x.info);
-      const groups = [];
-      if (p && loOf(x.info)) {
-        const wn = p.ranged.concat(p.melee).map((w) => w.name.split(' – ')[0]);
-        const niceW = (n) => { const b = n.split(' – ')[0]; return wn.find((y) => y.toLowerCase() === b.toLowerCase()) || b; };
-        const ms = loItems(x.inst, x.info).filter((m) => m.n > 0 && m.items.length);
-        ms.forEach((m) => groups.push({ model: total > 1 && !m.unit ? m.name : null, n: m.unit ? 1 : m.n, gear: m.items.map((it) => [it.count, niceW(it.name)]).sort((a, b) => a[1].localeCompare(b[1])) }));
-        return groups;
-      }
-      const many = manyLoadout(x.inst, x.info);
-      const weaponNames = p ? p.ranged.concat(p.melee).map((w) => w.name.split(' – ')[0]) : [];
-      const nice = (n) => {
-        const base = n.split(' – ')[0];
-        const w = weaponNames.find((x) => x.toLowerCase() === base.toLowerCase());
-        if (w) return w;
-        const t = base.replace(/\s*\(.*?\)\s*/g, ' ').trim();
-        return t.charAt(0).toUpperCase() + t.slice(1).toLowerCase();
-      };
-      if (p && many.length) {
-        const byModel = {};
-        many.forEach((st) => {
-          const g = byModel[st.sl.model] || (byModel[st.sl.model] = { model: st.sl.model, n: st.N, gear: [] });
-          st.sl.choices.forEach((ch, i) => { if (st.n[i] > 0) ch.forEach((it) => g.gear.push([st.n[i] * gearPer(p, it), nice(it)])); });
-        });
-        // fixed weapons every model carries (from "many" slots with one choice)
-        (p.slots || []).filter((sl) => sl.many && sl.choices.length === 1).forEach((sl) => {
-          const g = byModel[sl.model] || (byModel[sl.model] = { model: sl.model, n: (counts.find((c) => c.name === sl.model) || {}).n || total, gear: [] });
-          sl.choices[0].forEach((it) => g.gear.push([g.n * gearPer(p, it), nice(it)]));
-        });
-        Object.values(byModel).forEach((g) => groups.push(g));
-      } else {
-        let gear = x.inst.gear;
-        if (!gear && p) gear = Object.values(p.defaults || {}).flat();
-        const per = {};
-        (gear || []).forEach((g) => { per[nice(g)] = gearPer(p, g); });
-        gear = Object.keys(per);
-        if (total > 1 && counts.length === 1) groups.push({ model: counts[0].name, n: total, gear: gear.map((g) => [total * per[g], g]) });
-        else groups.push({ model: null, n: 1, gear: gear.map((g) => [per[g], g]) });
-      }
-      groups.forEach((g) => g.gear.sort((a, b) => a[1].localeCompare(b[1])));
-      return groups;
-    };
+    const gearOf = unitGear;
     const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
     // the lines for one unit
     function unitBlock(x, role) {
@@ -4508,38 +4511,545 @@ async function initEditor() {
     dlg.showModal();
   }
 
+  // ----- More exports: roster files (.ros / .rosz / json), a share link, print views and templates -----
+  const escH = (t) => String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const rid = () => Math.random().toString(36).slice(2, 9);
+  const kwCase = (k) => String(k).replace(/\b([a-z])/g, (m) => m.toUpperCase());
+
+  // everything the exports show about the list, worked out once
+  function rosterModel() {
+    const unitsNow = list.units.map((inst) => ({ inst, info: unitIndex[inst.unit] })).filter((x) => x.info);
+    const size = entriesOf('battle').map(sizeOf).filter(Boolean)[0];
+    const dets = entriesOf('detachment').flatMap(picksOf);
+    const dispos = entriesOf('dispo').map((e) => (e.dispo ? (state.allowed || []).concat((factionData && factionData.dispositions) || []).find((y) => y.id === e.dispo) : null)).filter(Boolean);
+    const units = unitsNow.map((x) => {
+      const p = x.info.unit.profile || {};
+      const wcount = weaponCounts(x.inst, x.info);
+      const has = (w) => wcount[gnorm(w.name.split(' – ')[0])] > 0;
+      const anyW = Object.keys(wcount).length > 0;
+      const ranged = (p.ranged || []).filter((w) => !anyW || has(w));
+      const melee = (p.melee || []).filter((w) => !anyW || has(w));
+      const gearNames = Object.keys(wcount);
+      const gnA = (a) => gnorm(a);
+      const carries = (a) => !loOf(x.info) || gearNames.some((g) => g === gnA(a) || g.startsWith(gnA(a) + ' (') || gnA(a).startsWith(g + ' (')) ||
+        (x.inst.gear || []).some((g) => gnorm(g) === gnA(a));
+      const abil = (p.datasheet || []).concat((p.wargearAb || []).filter(carries));
+      const enh = enhOf(x.inst);
+      const leader = x.inst.attachedTo ? unitsNow.find((y) => y.inst.id === x.inst.attachedTo) : null;
+      return {
+        x, id: x.inst.id, name: x.info.unit.name, unitId: x.info.unit.id, pts: instPts(x.inst, x.info), cat: x.info.cat, p,
+        gear: unitGear(x), wcount, ranged, melee, models: modelTotal(x.inst, x.info),
+        abilities: abil.map((a) => ({ name: a, text: ruleText(x.info.unit.id, a) })),
+        rules: (p.core || []).concat(p.faction || []),
+        keywords: (p.keywords || []).map(kwCase), factionKw: (p.factionKeywords || []).map(kwCase),
+        warlord: !!x.inst.warlord, enh, enhText: enh ? ruleText(x.info.unit.id, enh.name) : '',
+        joins: leader ? leader.inst.id : null, role: leader ? roleOf(x.info) : null
+      };
+    });
+    // a Leader's card goes just before the unit it leads
+    const order = [];
+    units.forEach((u) => { if (!u.joins) { units.filter((y) => y.joins === u.id).forEach((y) => order.push(y)); order.push(u); } });
+    units.forEach((u) => { if (!order.includes(u)) order.push(u); });
+    const glossary = {};
+    order.forEach((u) => u.rules.forEach((r) => { if (!glossary[r]) glossary[r] = ruleText(u.unitId, r); }));
+    return {
+      name: list.name, faction: (factionData && factionData.name) || '', total: state.unitPts,
+      limit: size ? size.points : state.budget, size, dets, dispos, units: order, glossary,
+      strats: stratagemsFor().map((st) => ({ st, text: stratText(st) }))
+    };
+  }
+  const gearLine = (u) => u.gear.map((g) => (g.model ? g.n + 'x ' + g.model + (g.gear.length ? ': ' : '') : '') + g.gear.map((it) => it[0] + 'x ' + it[1]).join(', ')).filter(Boolean).join('; ');
+
+  // ----- BattleScribe roster (what NewRecruit's .ros, .rosz and json exports hold) -----
+  const BS = {
+    sys: 'sys-352e-adc2-7639-d610', pts: '51b2-306e-1021-d207',
+    unit: ['c547-1836-d8a-ff4f', [['M', 'e703-ecb6-5ce7-aec1', 'M'], ['T', 'd29d-cf75-fc2d-34a4', 'T'], ['Sv', '450-a17e-9d5e-29da', 'Sv'], ['W', '750a-a2ec-90d3-21fe', 'W'], ['LD', '58d2-b879-49c7-43bc', 'Ld'], ['OC', 'bef7-942a-1a23-59f8', 'OC'], ['InSv', '55a7-5b54-c60d-11dc', 'InvSv']]],
+    ranged: ['f77d-b953-8fa4-b762', [['Range', '9896-9419-16a1-92fc', 'range'], ['A', '3bb-c35f-f54-fb08', 'A'], ['BS', '94d-8a98-cf90-183e', 'BS'], ['S', '2229-f494-25db-c5d3', 'S'], ['AP', '9ead-8a10-520-de15', 'AP'], ['D', 'a354-c1c8-a745-f9e3', 'D'], ['Keywords', '7f1b-8591-2fcf-d01c', 'kw']]],
+    melee: ['8a40-4aaa-c780-9046', [['Range', '914c-b413-91e3-a132', 'range'], ['A', '2337-daa1-6682-b110', 'A'], ['WS', '95d1-95f-45b4-11d6', 'WS'], ['S', 'ab33-d393-96ce-ccba', 'S'], ['AP', '41a0-1301-112a-e2f2', 'AP'], ['D', '3254-9fe6-d824-513e', 'D'], ['Keywords', '893f-9000-ccf7-648e', 'kw']]],
+    abil: '9cc3-6d83-4dd3-9b64', desc: '9b8f-694b-e5e-b573', config: '4ac9-fd30-1e3d-b249'
+  };
+  const stripHtml = (t) => String(t || '').replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+  function bsProfile(kind, name, src) {
+    const [typeId, cols] = BS[kind];
+    return {
+      characteristics: cols.map(([n, t, k]) => {
+        let v = src[k];
+        if (k === 'kw') v = (v || []).map(kwCase).join(', ');
+        return v === undefined || v === null || v === '' || v === '-' && k === 'InvSv' ? { name: n, typeId: t } : { $text: String(v), name: n, typeId: t };
+      }),
+      id: rid(), name, hidden: false, typeId, typeName: kind === 'unit' ? 'Unit' : kind === 'ranged' ? 'Ranged Weapons' : 'Melee Weapons', from: 'entry'
+    };
+  }
+  const bsAbility = (name, text) => ({ characteristics: [{ $text: stripHtml(text), name: 'Description', typeId: BS.desc }], id: rid(), name, hidden: false, typeId: BS.abil, typeName: 'Abilities', from: 'entry' });
+  const bsCost = (v) => [{ name: 'pts', typeId: BS.pts, value: v }];
+  const bsUpgrade = (name, n, extra) => Object.assign({ id: rid(), name, entryId: 'lb-' + gnorm(name).replace(/[^a-z0-9]+/g, '-'), number: n, type: 'upgrade', from: 'entry' }, extra || {});
+
+  function bsRoster() {
+    const m = rosterModel();
+    const bs = (factionData && factionData.bs) || {};
+    const config = (name, children) => ({
+      selections: children, categories: [{ id: BS.config, entryId: BS.config, name: 'Configuration', primary: true }],
+      id: rid(), name, entryId: 'lb-' + name.toLowerCase().replace(/[^a-z]+/g, '-'), number: 1, type: 'upgrade', from: 'entry'
+    });
+    const sels = [];
+    if (m.size) sels.push(config('Battle Size', [bsUpgrade(m.size.name, 1)]));
+    if (m.dets.length) sels.push(config('Detachment', m.dets.map((d) => bsUpgrade(d.name, 1, { costs: [{ name: 'Detachment Points', typeId: 'lb-dp', value: detCost(d) }] }))));
+    if (m.dispos.length) sels.push(config('Force Disposition', m.dispos.map((d) => bsUpgrade(d.name, 1))));
+    const allCats = {};
+    m.units.forEach((u) => {
+      const p = u.p;
+      const w = {};   // weapon name -> its profiles
+      u.ranged.forEach((x) => { const k = gnorm(x.name.split(' – ')[0]); (w[k] = w[k] || []).push(bsProfile('ranged', x.name.replace(' – ', ' - '), x)); });
+      u.melee.forEach((x) => { const k = gnorm(x.name.split(' – ')[0]); (w[k] = w[k] || []).push(bsProfile('melee', x.name.replace(' – ', ' - '), x)); });
+      const used = new Set();
+      // BattleScribe ids of its models and their wargear, so NewRecruit and BattleScribe recognise them
+      const bsm = (p.bs && p.bs.m) || [];
+      const nk = (t) => gnorm(t).replace(/s$/, '');
+      const modelOf = (g) => bsm.find((x) => nk(x[0]) === nk(g.model || u.name)) ||
+        bsm.slice().sort((a, b) => g.gear.filter((it) => b[2][gnorm(it[1])]).length - g.gear.filter((it) => a[2][gnorm(it[1])]).length)[0];
+      let gearIds = {};
+      const gearSel = (it) => {
+        const k = gnorm(it[1]);
+        const s = bsUpgrade(it[1], it[0]);
+        if (gearIds[k]) s.entryId = gearIds[k];
+        if (w[k] && !used.has(k)) { s.profiles = w[k]; used.add(k); }
+        return s;
+      };
+      const children = [];
+      const single = u.models <= 1;
+      u.gear.forEach((g) => {
+        const bm = modelOf(g);
+        gearIds = bm ? bm[2] : {};
+        if (g.model && !single) children.push({ selections: g.gear.map(gearSel), id: rid(), name: bm && nk(bm[0]) === nk(g.model) ? bm[0] : g.model, entryId: bm ? bm[1] : 'lb-' + gnorm(g.model).replace(/[^a-z0-9]+/g, '-'), number: g.n, type: 'model', from: 'entry' });
+        else g.gear.forEach((it) => children.push(gearSel(it)));
+      });
+      const ups = (p.bs && p.bs.u) || {};
+      if (u.warlord) children.push(bsUpgrade('Warlord', 1, { entryId: ups.warlord || 'lb-warlord', categories: [{ id: 'lb-warlord', entryId: 'lb-warlord', name: 'Warlord', primary: false }] }));
+      if (u.enh) children.push(bsUpgrade(u.enh.name, 1, { entryId: ups[gnorm(u.enh.name)] || 'lb-' + gnorm(u.enh.name).replace(/[^a-z0-9]+/g, '-'), profiles: [bsAbility(u.enh.name, u.enhText)], costs: bsCost(u.enh.points || 0), group: 'Enhancements' }));
+      const cats = p.bs && p.bs.cats && p.bs.cats.length
+        ? p.bs.cats.map(([id, name, primary]) => ({ id, entryId: id, name, primary }))
+        : [{ id: 'lb-' + u.cat.id, entryId: 'lb-' + u.cat.id, name: u.cat.name, primary: true }].concat(u.keywords.map((k) => ({ id: 'lb-kw-' + gnorm(k), entryId: 'lb-kw-' + gnorm(k), name: k, primary: false })));
+      cats.forEach((c) => { allCats[c.entryId] = c.name; });
+      const rules = u.rules.map((r) => ({ description: stripHtml(m.glossary[r] || ''), id: 'lb-r-' + gnorm(r).replace(/[^a-z0-9]+/g, '-'), name: r, hidden: false }));
+      sels.push({
+        rules,
+        profiles: (p.models || []).map((x) => bsProfile('unit', x.name || u.name, x)).concat(u.abilities.map((a) => bsAbility(a.name, a.text))),
+        selections: children, costs: bsCost(u.pts), categories: cats,
+        id: u.id || rid(), name: u.name, entryId: (p.bs && p.bs.id) || 'lb-' + u.unitId, number: 1, type: single ? 'model' : 'unit', from: 'entry'
+      });
+    });
+    const cats = [{ name: 'Configuration', id: rid(), primary: false, entryId: BS.config }].concat(Object.entries(allCats).map(([entryId, name]) => ({ name, id: rid(), primary: false, entryId })));
+    return {
+      roster: {
+        costs: bsCost(m.total), costLimits: bsCost(m.limit || 2000),
+        forces: [{ selections: sels, categories: cats, id: rid(), name: 'Army Roster', entryId: 'bb9d-299a-ed60-2d8a', catalogueId: bs.catalogueId || 'lb-' + list.factionId, catalogueRevision: bs.catalogueRevision || 1, catalogueName: bs.catalogueName || m.faction }],
+        id: rid(), name: m.name, battleScribeVersion: 2.03, generatedBy: 'List Builder', gameSystemId: BS.sys,
+        gameSystemName: 'Warhammer 40,000 11th Edition', gameSystemRevision: 25, xmlns: 'http://www.battlescribe.net/schema/rosterSchema'
+      }
+    };
+  }
+
+  // the same roster as BattleScribe XML (.ros)
+  const ONE = { costs: 'cost', costLimits: 'costLimit', forces: 'force', selections: 'selection', categories: 'category', rules: 'rule', profiles: 'profile', characteristics: 'characteristic' };
+  function bsXml(obj) {
+    const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const el = (tag, o, pad) => {
+      const attrs = []; const kids = []; let text = null;
+      Object.entries(o).forEach(([k, v]) => {
+        if (v === undefined || v === null) return;
+        if (k === '$text') text = v;
+        else if (k === 'xmlns' && tag !== 'roster') return;
+        else if (Array.isArray(v)) { if (v.length) kids.push(pad + '  <' + k + '>\n' + v.map((c) => el(ONE[k] || k.replace(/s$/, ''), c, pad + '    ')).join('\n') + '\n' + pad + '  </' + k + '>'); }
+        else if (k === 'description') kids.unshift(pad + '  <description>' + esc(v) + '</description>');
+        else if (typeof v !== 'object') attrs.push(k + '="' + esc(v) + '"');
+      });
+      const open = pad + '<' + tag + (attrs.length ? ' ' + attrs.join(' ') : '');
+      if (text !== null) return open + '>' + esc(text) + '</' + tag + '>';
+      return kids.length ? open + '>\n' + kids.join('\n') + '\n' + pad + '</' + tag + '>' : open + '/>';
+    };
+    return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' + el('roster', obj.roster, '');
+  }
+
+  // a .zip with one file (a .rosz is a zipped .ros)
+  const CRC = (() => { const t = []; for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  const crc32 = (b) => { let c = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+  async function streamBytes(bytes, stream) {
+    const out = new Response(new Blob([bytes]).stream().pipeThrough(stream));
+    return new Uint8Array(await out.arrayBuffer());
+  }
+  async function zipOne(name, text) {
+    const data = new TextEncoder().encode(text);
+    const nameB = new TextEncoder().encode(name);
+    let packed = data, method = 0;
+    if (window.CompressionStream) { try { packed = await streamBytes(data, new CompressionStream('deflate-raw')); method = 8; } catch (e) { packed = data; method = 0; } }
+    const crc = crc32(data);
+    const head = (sig, central) => {
+      const b = new DataView(new ArrayBuffer(central ? 46 : 30));
+      let o = 0;
+      const u32 = (v) => { b.setUint32(o, v, true); o += 4; };
+      const u16 = (v) => { b.setUint16(o, v, true); o += 2; };
+      u32(sig); if (central) u16(20); u16(20); u16(0x0800); u16(method); u16(0); u16(0x21);
+      u32(crc); u32(packed.length); u32(data.length); u16(nameB.length); u16(0);
+      if (central) { u16(0); u16(0); u16(0); u32(0); u32(0); }
+      return new Uint8Array(b.buffer);
+    };
+    const local = head(0x04034b50, false);
+    const central = head(0x02014b50, true);
+    const end = new DataView(new ArrayBuffer(22));
+    end.setUint32(0, 0x06054b50, true); end.setUint16(8, 1, true); end.setUint16(10, 1, true);
+    end.setUint32(12, central.length + nameB.length, true); end.setUint32(16, local.length + nameB.length + packed.length, true);
+    return new Blob([local, nameB, packed, central, nameB, new Uint8Array(end.buffer)], { type: 'application/zip' });
+  }
+  async function downloadRosz() { download(fileName('.rosz'), await zipOne(fileName('.ros'), bsXml(bsRoster())), 'application/zip'); }
+
+  // ----- Link: the whole list packed into the address, so anyone who opens it gets a copy -----
+  async function listLink() {
+    const keep = Object.assign({}, list);
+    delete keep.id; delete keep.updatedAt;
+    const bytes = new TextEncoder().encode(JSON.stringify(keep));
+    let packed = bytes, mode = 'j';
+    if (window.CompressionStream) { try { packed = await streamBytes(bytes, new CompressionStream('deflate-raw')); mode = 'z'; } catch (e) {} }
+    let bin = '';
+    for (let i = 0; i < packed.length; i += 0x8000) bin += String.fromCharCode.apply(null, packed.subarray(i, i + 0x8000));
+    const b64 = btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    return new URL('index.html', location.href).href.split('#')[0] + '#list=' + mode + b64;
+  }
+  function smallDialog(title, html) {
+    const dlg = document.createElement('dialog');
+    dlg.className = 'modal small lb-dlg';
+    dlg.innerHTML = '<header class="modal-header"><h2></h2><button class="modal-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg></button></header><div class="lb-body">' + html + '</div>';
+    dlg.querySelector('h2').textContent = title;
+    const close = () => { dlg.close(); dlg.remove(); };
+    dlg.querySelector('.modal-close').addEventListener('click', close);
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+    dlg.addEventListener('close', () => dlg.remove());
+    document.body.appendChild(dlg);
+    dlg.showModal();
+    return dlg;
+  }
+  async function openLink() {
+    const url = await listLink();
+    const dlg = smallDialog('Share Link', '<p class="lb-note">Anyone who opens this link gets their own copy of the list.</p><input class="lb-url" type="text" readonly>' +
+      '<div class="lb-actions"><button type="button" class="te-btn" data-act="share" hidden>Share…</button><button type="button" class="te-btn primary" data-act="copy">Copy link</button></div>');
+    const inp = dlg.querySelector('.lb-url');
+    inp.value = url;
+    inp.addEventListener('focus', () => inp.select());
+    const copyBtn = dlg.querySelector('[data-act="copy"]');
+    copyBtn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(url); } catch (e) { copyFallback(url); }
+      copyBtn.textContent = 'Copied!';
+      setTimeout(() => { copyBtn.textContent = 'Copy link'; }, 1500);
+    });
+    if (navigator.share) {
+      const sb = dlg.querySelector('[data-act="share"]');
+      sb.hidden = false;
+      sb.addEventListener('click', () => navigator.share({ title: list.name, url }).catch(() => {}));
+    }
+  }
+
+  // ----- Yellowscribe (Tabletop Simulator): it reads a .rosz file uploaded on its site -----
+  async function openYellowscribe() {
+    await downloadRosz();
+    const dlg = smallDialog('Yellowscribe', '<p class="lb-note">Your list was saved as <b></b>.</p><ol class="lb-steps"><li>Open Yellowscribe and choose <b>Upload</b>.</li><li>Pick the downloaded .rosz file and check the units.</li><li>Press <b>Submit</b> at the bottom and copy the code into the Tabletop Simulator mod.</li></ol>' +
+      '<div class="lb-actions"><button type="button" class="te-btn" data-act="again">Download again</button><button type="button" class="te-btn primary" data-act="open">Open Yellowscribe</button></div>');
+    dlg.querySelector('.lb-note b').textContent = fileName('.rosz');
+    dlg.querySelector('[data-act="again"]').addEventListener('click', downloadRosz);
+    dlg.querySelector('[data-act="open"]').addEventListener('click', () => window.open('https://yellowscribe.xyz/', '_blank', 'noopener'));
+  }
+
+  // ----- Print views: Pretty and the templates, shown in a frame that prints on its own -----
+  const PRETTY_OPTS = [
+    ['rosterName', 'Roster name', true], ['config', 'Configuration', true], ['summary', 'Unit summary', true], ['role', 'Role', true], ['points', 'Points', true],
+    ['cards', 'Unit cards', true], ['models', 'Models and options', true], ['keywords', 'Keywords', true], ['onePerPage', 'One card per page', false],
+    ['combine', 'Leaders on their unit\'s card', false], ['rules', 'Rules glossary', true], ['strats', 'Stratagems', false]
+  ];
+  const TEMPLATES = [
+    ['datasheet', 'Datasheet Cards', 'Big cards with stat boxes, like a datasheet'],
+    ['profiles', 'Profile Tables', 'Every unit, weapon and ability in plain tables'],
+    ['light', 'Compact Cards', 'Two small cards per row'],
+    ['dark', 'Compact Cards (Dark)', 'The compact cards on a dark background'],
+    ['strats', 'Stratagems', 'The stratagems this list can use'],
+    ['classic', 'Classic', 'A plain roster with the rules written out underneath']
+  ];
+  const PRINT_CSS = `
+*{box-sizing:border-box}body{margin:0;padding:14px;font:13px/1.35 Arial,Helvetica,sans-serif;color:#1d232b;background:#fff}
+h1{font-size:20px;margin:0 0 6px;text-align:center}h2{font-size:16px;margin:16px 0 6px}
+.meta{margin:0 0 10px;color:#4a5361}.meta div{margin:1px 0}
+table{border-collapse:collapse;width:100%}th,td{padding:3px 6px;text-align:left;vertical-align:top}
+.sum{width:auto;margin:6px 0 14px}.sum th{border-bottom:2px solid #1d232b}.sum td{border-bottom:1px solid #d5dae1}
+.ctl{display:flex;justify-content:flex-end;gap:14px;margin:12px 0 3px;font-size:12px;color:#4a5361}.ctl button{border:0;background:none;color:inherit;font:inherit;cursor:pointer;padding:0}
+.ctl label{display:flex;align-items:center;gap:4px;cursor:pointer}
+.card{break-inside:avoid;page-break-inside:avoid}.skip{opacity:.35}
+.pc{border:1px solid #9aa6b5;border-radius:4px;overflow:hidden}
+.pc .bar{display:flex;justify-content:space-between;background:#5d6f84;color:#fff;font-weight:bold;padding:3px 10px;text-transform:uppercase}
+.pc table{border-top:1px solid #c7ced7}.pc th{background:#eef1f5;font-weight:normal;color:#4a5361}.pc td,.pc th{border-bottom:1px solid #e1e5ea}
+.pc .ab td:first-child{width:28%;font-weight:bold}
+.pc .row{padding:3px 6px;border-top:1px solid #c7ced7}.pc .row b{color:#4a5361;font-weight:normal;margin-right:6px}
+.gl dt{font-weight:bold;margin-top:6px}.gl dd{margin:0 0 4px 0}
+.page{break-after:page;page-break-after:always}
+@media print{body{padding:0}.ctl{display:none}.skip{display:none}}
+`;
+  const THEME_CSS = {
+    datasheet: `.ds{border:2px solid #24413a;border-radius:6px;overflow:hidden;margin-top:4px}
+.ds .top{background:linear-gradient(90deg,#1f3a33,#2c5248);color:#fff;padding:10px 14px}
+.ds .nm{display:flex;justify-content:space-between;align-items:baseline}.ds .nm b{font-size:22px;letter-spacing:.03em;text-transform:uppercase}
+.ds .stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.ds .st{text-align:center}.ds .st i{display:block;font-style:normal;font-size:11px;opacity:.85}
+.ds .st span{display:inline-block;min-width:42px;padding:4px 6px;background:#f3f5f2;color:#1f3a33;border:2px solid #9fc1b5;border-radius:4px;font-weight:bold;font-size:17px}
+.ds .mdl{color:#dfe9e5;font-size:12px;margin-top:6px}
+.ds .body{display:grid;grid-template-columns:1.6fr 1fr}.ds .wp th{background:#2c5248;color:#fff;text-transform:uppercase;font-size:12px}
+.ds .wp td{border-bottom:1px dotted #b9c7c2}.ds .wp .kw{color:#2c5248;font-size:11px;font-weight:bold;text-transform:uppercase}
+.ds .side{border-left:2px solid #2c5248;background:#f4f6f5}.ds .side h4{margin:0;padding:4px 8px;background:#2c5248;color:#fff;font-size:13px;text-transform:uppercase}
+.ds .side p{margin:4px 8px}.ds .kwb{display:flex;border-top:2px solid #2c5248}.ds .kwb div{padding:6px 10px}.ds .kwb div+div{margin-left:auto;background:#1f3a33;color:#fff}`,
+    light: `.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cc{border:1px solid #b8c0cb;border-radius:8px;padding:8px 10px;break-inside:avoid}
+.cc .h{display:flex;justify-content:space-between;font-weight:bold;font-size:15px;border-bottom:2px solid #3a6ea5;margin-bottom:4px}
+.cc table{font-size:12px}.cc th{color:#3a6ea5;font-weight:bold;border-bottom:1px solid #d5dae1}.cc td{border-bottom:1px solid #eef0f3}
+.cc .sm{font-size:11.5px;margin:4px 0}.cc .sm b{color:#3a6ea5}.ctl{grid-column:1/-1}`,
+    dark: `body{background:#15191f;color:#e5e9ef}.meta{color:#9aa5b4}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cc{border:1px solid #39424f;background:#1e242c;border-radius:8px;padding:8px 10px;break-inside:avoid}
+.cc .h{display:flex;justify-content:space-between;font-weight:bold;font-size:15px;border-bottom:2px solid #c9a227;margin-bottom:4px}
+.cc table{font-size:12px}.cc th{color:#c9a227;border-bottom:1px solid #39424f}.cc td{border-bottom:1px solid #2a313b}
+.cc .sm{font-size:11.5px;margin:4px 0}.cc .sm b{color:#c9a227}.ctl{grid-column:1/-1;color:#9aa5b4}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}`,
+    strats: `.sg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.sc{border:1px solid #9aa6b5;border-radius:6px;overflow:hidden;break-inside:avoid}
+.sc .h{display:flex;justify-content:space-between;background:#36475c;color:#fff;padding:4px 8px;font-weight:bold}.sc .t{padding:3px 8px;font-size:11px;color:#4a5361;background:#eef1f5}
+.sc p{margin:6px 8px;font-size:12px}`,
+    classic: `.cl h3{margin:14px 0 2px;font-size:15px;border-bottom:1px solid #1d232b}.cl p{margin:2px 0}.cl b{font-weight:bold}
+.cl table{margin:4px 0;font-size:12px}.cl th{border-bottom:1px solid #1d232b}.cl td{border-bottom:1px solid #e1e5ea}`
+  };
+
+  // pieces shared by the views
+  const statRow = (x) => ['M', 'T', 'Sv', 'W', 'Ld', 'OC', 'InvSv'].map((k) => x[k] || '');
+  const tbl = (head, rows, cls) => '<table' + (cls ? ' class="' + cls + '"' : '') + '><tr>' + head.map((h) => '<th>' + escH(h) + '</th>').join('') + '</tr>' +
+    rows.map((r) => '<tr>' + r.map((c) => '<td>' + c + '</td>').join('') + '</tr>').join('') + '</table>';
+  const wName = (u, w) => { const n = u.wcount[gnorm(w.name.split(' – ')[0])]; return escH(w.name) + (n > 1 ? ' (x' + n + ')' : ''); };
+  const wRows = (u, ws, bs) => ws.map((w) => [wName(u, w), escH(w.range), escH(w.A), escH(w[bs]), escH(w.S), escH(w.AP), escH(w.D), escH((w.kw || []).map(kwCase).join(', '))]);
+  const abText = (t) => escH(stripHtml(t)).replace(/\n/g, '<br>');
+
+  function renderView(tpl, m, o, st) {
+    const ctl = (i) => (st.controls ? '<div class="ctl"><button type="button" data-up="' + i + '">Move up ↑</button><button type="button" data-down="' + i + '">Move down ↓</button><label><input type="checkbox" data-skip="' + i + '"' + (st.skip.has(st.order[i]) ? ' checked' : '') + '>Don\'t print this card</label></div>' : '');
+    const units = st.order.map((id) => m.units.find((u) => u.id === id)).filter(Boolean);
+    const cardWrap = (i, html, extraCls) => (st.skip.has(st.order[i]) && !st.controls ? '' : '<div class="card' + (st.skip.has(st.order[i]) ? ' skip' : '') + (extraCls ? ' ' + extraCls : '') + '">' + ctl(i) + html + '</div>');
+    const head = () => {
+      let h = '';
+      if (o.rosterName !== false) h += '<h1>' + escH(m.name) + ' [' + m.total + ' pts]</h1>';
+      if (o.config !== false) {
+        h += '<div class="meta"><div><b>' + escH(m.faction) + '</b>' + (m.limit ? ' – ' + m.total + ' / ' + m.limit + ' pts' : '') + '</div>';
+        if (m.size) h += '<div>Battle Size: ' + escH(m.size.name) + '</div>';
+        m.dets.forEach((d) => { h += '<div>Detachment: ' + escH(d.name) + '</div>'; });
+        m.dispos.forEach((d) => { h += '<div>Force Disposition: ' + escH(d.name) + '</div>'; });
+        h += '</div>';
+      }
+      return h;
+    };
+    const opts = (u) => [gearLine(u), u.warlord ? 'Warlord' : '', u.enh ? 'Enhancement: ' + u.enh.name : ''].filter(Boolean).join('; ');
+    const summary = () => tbl(['Name'].concat(o.role !== false ? ['Role'] : [], o.points !== false ? ['Pts'] : [], ['Options']),
+      units.filter((u) => !st.skip.has(u.id)).map((u) => [escH((u.models > 1 ? '(' + u.models + ') ' : '') + u.name)].concat(o.role !== false ? [escH(u.joins ? u.role : u.cat.name)] : [], o.points !== false ? [u.pts] : [], [escH(opts(u))])), 'sum');
+    const glossary = () => {
+      const e = Object.entries(m.glossary).filter(([, t]) => t).sort((a, b) => a[0].localeCompare(b[0]));
+      return e.length ? '<h2>Rules</h2><dl class="gl">' + e.map(([n, t]) => '<dt>' + escH(n) + '</dt><dd>' + abText(t) + '</dd>').join('') + '</dl>' : '';
+    };
+    const stratCards = () => '<div class="sg">' + m.strats.map(({ st: s, text }) => '<div class="sc"><div class="h"><span>' + escH(s.name) + '</span><span>' + s.cp + ' CP</span></div><div class="t">' +
+      escH((s.kind === 'core' ? 'Core' : ((factionData.detachments || []).find((d) => d.id === s.detachment) || {}).name || 'Detachment') + ' – ' + (s.phases || []).map(titleCase).join(', ') + ' – ' + String(s.turn || '').replace(/-/g, ' ')) + '</div><p>' + abText(text) + '</p></div>').join('') + '</div>';
+
+    // Pretty: NewRecruit-like summary, then a table card per unit
+    const prettyCard = (u) => {
+      let h = '<div class="pc"><div class="bar"><span>' + (o.points !== false ? u.pts + ' pts' : '') + '</span><span>' + escH(u.name) + '</span><span>' + escH(u.joins ? u.role : '') + '</span></div>';
+      if (o.models !== false) h += tbl(['Models', 'Options'], [[escH(u.models > 1 ? u.models + ' models' : '1 model'), escH(opts(u))]]);
+      h += tbl(['Unit', 'M', 'T', 'Sv', 'W', 'Ld', 'OC', 'InSv'], (u.p.models || []).map((x) => [escH(x.name || u.name)].concat(statRow(x).map(escH))));
+      if (u.ranged.length) h += tbl(['Ranged Weapons', 'Range', 'A', 'BS', 'S', 'AP', 'D', 'Keywords'], wRows(u, u.ranged, 'BS'));
+      if (u.melee.length) h += tbl(['Melee Weapons', 'Range', 'A', 'WS', 'S', 'AP', 'D', 'Keywords'], wRows(u, u.melee, 'WS'));
+      const ab = u.abilities.concat(u.enh ? [{ name: u.enh.name + ' (Enhancement)', text: u.enhText }] : []);
+      if (ab.length) h += tbl(['Abilities', 'Description'], ab.map((a) => [escH(a.name), abText(a.text)]), 'ab');
+      if (u.rules.length) h += '<div class="row"><b>Rules</b>' + escH(u.rules.join(', ')) + '</div>';
+      if (o.keywords !== false) h += '<div class="row"><b>Keywords</b>' + escH(u.keywords.concat(u.factionKw.map((k) => 'Faction: ' + k)).join(', ')) + '</div>';
+      return h + '</div>';
+    };
+    // the datasheet-like card
+    const dsCard = (u) => {
+      const sx = (u.p.models || [])[0] || {};
+      const stats = ['M', 'T', 'Sv', 'W', 'Ld', 'OC'].map((k) => '<div class="st"><i>' + k + '</i><span>' + escH(sx[k] || '-') + '</span></div>').join('') + (sx.InvSv ? '<div class="st"><i>InSv</i><span>' + escH(sx.InvSv) + '</span></div>' : '');
+      const wt = (title, ws, bs) => (ws.length ? tbl([title, 'Range', 'A', bs, 'S', 'AP', 'D'], ws.map((w) => [wName(u, w) + ((w.kw || []).length ? ' <span class="kw">[' + escH(w.kw.map(kwCase).join(', ')) + ']</span>' : ''), escH(w.range), escH(w.A), escH(w[bs]), escH(w.S), escH(w.AP), escH(w.D)]), 'wp') : '');
+      const ab = u.abilities.concat(u.enh ? [{ name: u.enh.name + ' (Enhancement)', text: u.enhText }] : []);
+      return '<div class="ds"><div class="top"><div class="nm"><b>' + escH(u.name) + '</b><span>' + u.pts + ' pts</span></div><div class="stats">' + stats + '</div><div class="mdl">' + escH(opts(u)) + '</div></div>' +
+        '<div class="body"><div>' + wt('Ranged Weapons', u.ranged, 'BS') + wt('Melee Weapons', u.melee, 'WS') + '</div><div class="side"><h4>Abilities</h4>' +
+        (u.rules.length ? '<p><b>Rules:</b> ' + escH(u.rules.join(', ')) + '</p>' : '') + ab.map((a) => '<p><b>' + escH(a.name) + ':</b> ' + abText(a.text) + '</p>').join('') + '</div></div>' +
+        '<div class="kwb"><div><b>Keywords:</b> ' + escH(u.keywords.join(', ')) + '</div><div><b>Faction:</b> ' + escH(u.factionKw.join(', ')) + '</div></div></div>';
+    };
+    // the compact card (light / dark)
+    const ccCard = (u) => '<div class="cc"><div class="h"><span>' + escH(u.name) + '</span><span>' + u.pts + ' pts</span></div>' +
+      tbl(['', 'M', 'T', 'Sv', 'W', 'Ld', 'OC', 'Inv'], (u.p.models || []).map((x) => [escH(x.name || u.name)].concat(statRow(x).map(escH)))) +
+      (u.ranged.length || u.melee.length ? tbl(['Weapon', 'Rng', 'A', 'Hit', 'S', 'AP', 'D'], u.ranged.map((w) => [wName(u, w), escH(w.range), escH(w.A), escH(w.BS), escH(w.S), escH(w.AP), escH(w.D)]).concat(u.melee.map((w) => [wName(u, w), 'Melee', escH(w.A), escH(w.WS), escH(w.S), escH(w.AP), escH(w.D)]))) : '') +
+      '<div class="sm"><b>Gear:</b> ' + escH(opts(u)) + '</div>' + (u.abilities.length ? '<div class="sm"><b>Abilities:</b> ' + escH(u.abilities.map((a) => a.name).join(', ')) + '</div>' : '') +
+      (u.rules.length ? '<div class="sm"><b>Rules:</b> ' + escH(u.rules.join(', ')) + '</div>' : '') + '<div class="sm"><b>Keywords:</b> ' + escH(u.keywords.join(', ')) + '</div></div>';
+
+    let body = head();
+    if (tpl === 'pretty') {
+      if (o.summary !== false) body += summary();
+      if (o.cards !== false) {
+        let i = 0;
+        while (i < units.length) {
+          // with "Leaders on their unit's card" a Leader and its unit share one block
+          const grp = [units[i]];
+          if (o.combine && units[i].joins) {
+            const to = units[i].joins;
+            while (i + grp.length < units.length && units[i + grp.length].joins === to) grp.push(units[i + grp.length]);
+            if (i + grp.length < units.length && units[i + grp.length].id === to) grp.push(units[i + grp.length]);
+          }
+          body += cardWrap(i, grp.map(prettyCard).join('<div style="height:6px"></div>'), o.onePerPage ? 'page' : '');
+          i += grp.length;
+        }
+      }
+      if (o.rules !== false) body += glossary();
+      if (o.strats) body += '<h2>Stratagems</h2>' + stratCards();
+    } else if (tpl === 'datasheet') {
+      units.forEach((u, i) => { body += cardWrap(i, dsCard(u)); });
+      body += glossary();
+    } else if (tpl === 'light' || tpl === 'dark') {
+      body += '<div class="grid">' + units.map((u, i) => cardWrap(i, ccCard(u))).join('') + '</div>';
+    } else if (tpl === 'profiles') {
+      const seen = new Set();
+      const once = (k) => (seen.has(k) ? false : (seen.add(k), true));
+      const live = units.filter((u) => !st.skip.has(u.id));
+      body += summary();
+      body += '<h2>Units</h2>' + tbl(['Unit', 'M', 'T', 'Sv', 'W', 'Ld', 'OC', 'InSv'], live.flatMap((u) => (u.p.models || []).filter((x) => once('u' + (x.name || u.name))).map((x) => [escH(x.name || u.name)].concat(statRow(x).map(escH)))));
+      const rw = live.flatMap((u) => u.ranged.filter((w) => once('r' + w.name)).map((w) => [escH(w.name), escH(w.range), escH(w.A), escH(w.BS), escH(w.S), escH(w.AP), escH(w.D), escH((w.kw || []).map(kwCase).join(', '))]));
+      if (rw.length) body += '<h2>Ranged Weapons</h2>' + tbl(['Weapon', 'Range', 'A', 'BS', 'S', 'AP', 'D', 'Keywords'], rw);
+      const mw = live.flatMap((u) => u.melee.filter((w) => once('m' + w.name)).map((w) => [escH(w.name), escH(w.range), escH(w.A), escH(w.WS), escH(w.S), escH(w.AP), escH(w.D), escH((w.kw || []).map(kwCase).join(', '))]));
+      if (mw.length) body += '<h2>Melee Weapons</h2>' + tbl(['Weapon', 'Range', 'A', 'WS', 'S', 'AP', 'D', 'Keywords'], mw);
+      const ab = live.flatMap((u) => u.abilities.filter((a) => once('a' + a.name)).map((a) => [escH(a.name), escH(u.name), abText(a.text)]));
+      if (ab.length) body += '<h2>Abilities</h2>' + tbl(['Ability', 'Unit', 'Description'], ab);
+      body += glossary();
+    } else if (tpl === 'strats') {
+      body += '<h2>Stratagems</h2>' + stratCards();
+    } else if (tpl === 'classic') {
+      body += '<div class="cl">';
+      units.forEach((u, i) => {
+        body += cardWrap(i, '<h3>' + escH(u.name) + ' [' + u.pts + ' pts]</h3><p><b>Selections:</b> ' + escH(opts(u) || '-') + '</p>' +
+          '<p><b>Categories:</b> ' + escH([u.cat.name].concat(u.keywords).join(', ')) + '</p>' + (u.rules.length ? '<p><b>Rules:</b> ' + escH(u.rules.join(', ')) + '</p>' : '') +
+          tbl(['Unit', 'M', 'T', 'Sv', 'W', 'Ld', 'OC', 'InSv'], (u.p.models || []).map((x) => [escH(x.name || u.name)].concat(statRow(x).map(escH)))) +
+          (u.ranged.length ? tbl(['Ranged Weapons', 'Range', 'A', 'BS', 'S', 'AP', 'D', 'Keywords'], wRows(u, u.ranged, 'BS')) : '') +
+          (u.melee.length ? tbl(['Melee Weapons', 'Range', 'A', 'WS', 'S', 'AP', 'D', 'Keywords'], wRows(u, u.melee, 'WS')) : '') +
+          (u.abilities.length ? tbl(['Abilities', 'Description'], u.abilities.map((a) => [escH(a.name), abText(a.text)])) : ''));
+      });
+      body += '</div>' + glossary();
+    }
+    const css = PRINT_CSS + (THEME_CSS[tpl] || '') + (tpl === 'pretty' ? THEME_CSS.strats : '') + (tpl === 'profiles' || tpl === 'datasheet' || tpl === 'classic' ? '' : '');
+    return '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + escH(m.name) + '</title><style>' + css + '</style></head><body>' + body + '</body></html>';
+  }
+
+  function openPrintView(tpl, title) {
+    const m = rosterModel();
+    const st = { order: m.units.map((u) => u.id), skip: new Set(), controls: true };
+    const o = {};
+    PRETTY_OPTS.forEach(([k, , def]) => { o[k] = def; });
+    const dlg = document.createElement('dialog');
+    dlg.className = 'modal pv-dlg';
+    dlg.innerHTML = '<header class="modal-header"><h2></h2>' + (tpl === 'pretty' ? '<button type="button" class="te-btn pv-opt-btn">Options</button>' : '') +
+      '<button class="modal-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg></button></header>' +
+      '<div class="pv-body"><iframe class="pv-frame" title="Print preview"></iframe><aside class="pv-opts" hidden></aside></div>' +
+      '<div class="pv-foot"><button type="button" class="te-btn" data-act="html">Save as HTML</button><button type="button" class="te-btn primary" data-act="print">Print</button><button type="button" class="te-btn" data-act="close">Close</button></div>';
+    dlg.querySelector('h2').textContent = title;
+    const frame = dlg.querySelector('.pv-frame');
+    const draw = () => {
+      const y = frame.contentWindow ? frame.contentWindow.scrollY : 0;
+      frame.onload = () => {
+        const d = frame.contentDocument;
+        if (!d) return;
+        frame.contentWindow.scrollTo(0, y);
+        d.addEventListener('click', (e) => {
+          const up = e.target.closest('[data-up]'), down = e.target.closest('[data-down]');
+          const move = (i, by) => { const j = i + by; if (j < 0 || j >= st.order.length) return; [st.order[i], st.order[j]] = [st.order[j], st.order[i]]; draw(); };
+          if (up) move(+up.dataset.up, -1);
+          if (down) move(+down.dataset.down, 1);
+        });
+        d.addEventListener('change', (e) => {
+          const sk = e.target.closest('[data-skip]');
+          if (!sk) return;
+          const id = st.order[+sk.dataset.skip];
+          if (sk.checked) st.skip.add(id); else st.skip.delete(id);
+          draw();
+        });
+      };
+      frame.srcdoc = renderView(tpl, m, o, st);
+    };
+    if (tpl === 'pretty') {
+      const box = dlg.querySelector('.pv-opts');
+      box.innerHTML = PRETTY_OPTS.map(([k, label]) => '<label class="check-row"><input type="checkbox" data-o="' + k + '"' + (o[k] ? ' checked' : '') + '><span>' + escH(label) + '</span></label>').join('');
+      box.addEventListener('change', (e) => { const k = e.target.dataset.o; if (k) { o[k] = e.target.checked; draw(); } });
+      dlg.querySelector('.pv-opt-btn').addEventListener('click', () => { box.hidden = !box.hidden; });
+    }
+    const close = () => { dlg.close(); dlg.remove(); };
+    dlg.querySelector('.modal-close').addEventListener('click', close);
+    dlg.querySelector('[data-act="close"]').addEventListener('click', close);
+    dlg.querySelector('[data-act="print"]').addEventListener('click', () => { frame.contentWindow.focus(); frame.contentWindow.print(); });
+    dlg.querySelector('[data-act="html"]').addEventListener('click', () => download(fileName('.html'), renderView(tpl, m, o, Object.assign({}, st, { controls: false })), 'text/html'));
+    dlg.addEventListener('close', () => dlg.remove());
+    document.body.appendChild(dlg);
+    dlg.showModal();
+    draw();
+  }
+
+  function openTemplates() {
+    const dlg = smallDialog('Templates', '<div class="tpl-list"></div>');
+    const box = dlg.querySelector('.tpl-list');
+    TEMPLATES.forEach(([id, name, sub]) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'tpl-item';
+      b.innerHTML = '<strong></strong><span></span>';
+      b.querySelector('strong').textContent = name;
+      b.querySelector('span').textContent = sub;
+      b.addEventListener('click', () => { dlg.close(); openPrintView(id, name); });
+      box.appendChild(b);
+    });
+  }
+
   function openExportMenu() {
     const dlg = document.createElement('dialog');
     dlg.className = 'modal export-menu';
-    dlg.innerHTML = '<header class="modal-header"><h2>Export List</h2><button class="modal-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg></button></header><div class="em-grid"></div>';
+    dlg.innerHTML = '<header class="modal-header"><h2>Export List</h2><button class="modal-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg></button></header><div class="em-list"></div>';
     const ICONS = {
       text: '<path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7M9 7h3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
       print: '<path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
+      tpl: '<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
       share: '<path d="M12 15V3m0 0L8 7m4-4 4 4M5 12v9h14v-9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>',
       json: '<path d="M6 3h9l4 4v14H6zM11 11c-1 0-1 1-1 2s-1 1-1 1c0 0 1 0 1 1s0 2 1 2M14 11c1 0 1 1 1 2s1 1 1 1c0 0-1 0-1 1s0 2-1 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>',
+      dice: '<rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="9" cy="9" r="1.4" fill="currentColor"/><circle cx="15" cy="15" r="1.4" fill="currentColor"/><circle cx="15" cy="9" r="1.4" fill="currentColor"/><circle cx="9" cy="15" r="1.4" fill="currentColor"/>',
       link: '<circle cx="6" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6" stroke="currentColor" stroke-width="1.6"/>'
     };
-    const items = [
-      ['Text', 'text', openTextExport],
-      ['Pretty', 'print', null],
-      ['Templates', 'print', null],
-      ['.rosz', 'share', null],
-      ['.ros', 'share', null],
-      ['json', 'json', () => download(fileName('.json'), JSON.stringify(list, null, 2), 'application/json')],
-      ['Yellow Scribe', 'json', null],
-      ['Link', 'link', null]
+    const sections = [
+      ['Share', [
+        ['Text', 'Copy or share the list as text', 'text', openTextExport],
+        ['Link', 'A link that opens a copy of this list', 'link', openLink]
+      ]],
+      ['Print', [
+        ['Pretty', 'A tidy sheet to preview and print', 'print', () => openPrintView('pretty', 'Pretty')],
+        ['Templates', 'Print with a card or table template', 'tpl', openTemplates]
+      ]],
+      ['Files', [
+        ['.rosz', 'Zipped roster for BattleScribe and other tools', 'share', downloadRosz],
+        ['.ros', 'Roster file, not zipped', 'share', () => download(fileName('.ros'), bsXml(bsRoster()), 'application/xml')],
+        ['json', 'The roster as data for other tools', 'json', () => download(fileName('.json'), JSON.stringify(bsRoster(), null, 2), 'application/json')],
+        ['Yellowscribe', 'Get your army into Tabletop Simulator', 'dice', openYellowscribe]
+      ]]
     ];
-    const grid = dlg.querySelector('.em-grid');
+    const box = dlg.querySelector('.em-list');
     const close = () => { dlg.close(); dlg.remove(); };
-    items.forEach(([label, ico, act]) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'em-btn';
-      b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICONS[ico] + '</svg><span></span>';
-      b.querySelector('span').textContent = label;
-      if (act) b.addEventListener('click', () => { close(); act(); });
-      else { b.disabled = true; b.title = 'Not available yet'; }
-      grid.appendChild(b);
+    sections.forEach(([head, items]) => {
+      const h = document.createElement('p');
+      h.className = 'em-head';
+      h.textContent = head;
+      box.appendChild(h);
+      items.forEach(([label, sub, ico, act]) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'em-item';
+        b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICONS[ico] + '</svg><span class="em-txt"><strong></strong><small></small></span>';
+        b.querySelector('strong').textContent = label;
+        b.querySelector('small').textContent = sub;
+        b.addEventListener('click', () => { close(); Promise.resolve().then(act).catch(() => alert('This export did not work in this browser.')); });
+        box.appendChild(b);
+      });
     });
     dlg.querySelector('.modal-close').addEventListener('click', close);
     dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
@@ -4798,6 +5308,12 @@ if (document.getElementById('TextImportButton')) {
       if (hit) { fid = hit.id; sel.value = fid; syncSel(); }
     }
     if (!fid) { say('Select your army first.'); sel.focus(); return; }
+    const err = await importText(text, fid, dlg.querySelector('.ti-name').value.trim() || 'Imported List', +dlg.querySelector('.ti-pts').value || 2000);
+    if (err) say(err);
+  });
+
+  // makes a list from text and opens it; returns what went wrong, if anything
+  async function importText(text, fid, name, pts) {
     const group = idx.groups.find((g) => g.factions.some((f) => f.id === fid));
     const fac = group.factions.find((f) => f.id === fid);
     try {
@@ -4808,22 +5324,142 @@ if (document.getElementById('TextImportButton')) {
         if (!r) continue;
         try { const x = await loadJson('rules/' + r + '.json'); Object.assign(rules, x.retinues || {}); } catch (e) {}
       }
-      const list = parseList(text, data, rules, sizes, +dlg.querySelector('.ti-pts').value || 2000);
-      if (!list.units.length) { say('No units from ' + fac.name + ' were recognised in the text.'); return; }
-      list.name = dlg.querySelector('.ti-name').value.trim() || 'Imported List';
+      const list = parseList(text, data, rules, sizes, pts);
+      if (!list.units.length) return 'No units from ' + fac.name + ' were recognised.';
+      list.name = name;
       list.factionId = fid;
       list.mode = 'Army Roster';
-      list.id = 'l' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-      list.updatedAt = new Date().toISOString();
-      let lists = [];
-      try { lists = JSON.parse(localStorage.getItem('lists') || '[]'); } catch (e) {}
-      lists.push(list);
-      try { localStorage.setItem('lists', JSON.stringify(lists)); sessionStorage.setItem('newList', JSON.stringify(list)); } catch (e) {}
-      window.location.href = 'listeditor.html';
+      openNewList(list);
+      return '';
     } catch (e) {
-      say(DATA_ERROR);
+      return DATA_ERROR;
     }
-  });
+  }
+  function openNewList(list) {
+    list.id = 'l' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    list.updatedAt = new Date().toISOString();
+    let lists = [];
+    try { lists = JSON.parse(localStorage.getItem('lists') || '[]'); } catch (e) {}
+    lists.push(list);
+    try { localStorage.setItem('lists', JSON.stringify(lists)); sessionStorage.setItem('newList', JSON.stringify(list)); } catch (e) {}
+    window.location.href = 'listeditor.html';
+  }
+  const idxReady = loadJson('index.json');
+  const factionByCatalogue = async (catName) => {
+    const index = await idxReady;
+    const all = index.groups.flatMap((g) => g.factions);
+    const n = norm(String(catName || '').replace(/^.*\s-\s/, ''));
+    return all.find((f) => norm(f.name) === n) || all.filter((f) => norm(catName).endsWith(norm(f.name))).sort((a, b) => b.name.length - a.name.length)[0] || null;
+  };
+
+  // ----- Import file: our own lists, and BattleScribe / NewRecruit rosters (.json, .ros, .rosz) -----
+  // a roster is turned into text in the NR format and read by the same code as Text Import
+  function rosterToText(r) {
+    const out = [];
+    const force = (r.forces || [])[0] || {};
+    const sels = force.selections || [];
+    const isConfig = (s) => (s.categories || []).some((c) => /configuration/i.test(c.name || ''));
+    sels.filter(isConfig).forEach((s) => (s.selections || []).forEach((c) => out.push(c.name)));
+    out.push('');
+    const ptsOf = (s) => ((s.costs || []).find((c) => /pts/i.test(c.name || '')) || {}).value;
+    const items = (s) => (s.selections || []).filter((c) => c.type !== 'model').map((c) => (c.number > 1 ? c.number + 'x ' : '') + c.name);
+    sels.filter((s) => !isConfig(s)).forEach((s) => {
+      out.push(s.name + ' [' + (ptsOf(s) || 0) + ' pts]:' + (items(s).length ? ' ' + items(s).join(', ') : ''));
+      (s.selections || []).filter((c) => c.type === 'model').forEach((c) => {
+        const it = (c.selections || []).map((g) => (g.number ? g.number + 'x ' : '') + g.name);
+        out.push('• ' + (c.number || 1) + 'x ' + c.name + (it.length ? ': ' + it.join(', ') : ''));
+      });
+      out.push('');
+    });
+    return out.join('\n');
+  }
+  // .ros XML -> the same shape as the json roster
+  function xmlToRoster(xml) {
+    const doc = new DOMParser().parseFromString(xml, 'application/xml');
+    const kids = (el, tag) => [...el.children].filter((c) => c.tagName === tag);
+    const list1 = (el, wrap, tag) => kids(el, wrap).flatMap((w) => kids(w, tag));
+    const sel = (el) => ({
+      name: el.getAttribute('name'), number: +el.getAttribute('number') || 1, type: el.getAttribute('type'),
+      costs: list1(el, 'costs', 'cost').map((c) => ({ name: c.getAttribute('name'), value: +c.getAttribute('value') })),
+      categories: list1(el, 'categories', 'category').map((c) => ({ name: c.getAttribute('name') })),
+      selections: list1(el, 'selections', 'selection').map(sel)
+    });
+    const root = doc.documentElement;
+    return {
+      name: root.getAttribute('name'),
+      costLimits: list1(root, 'costLimits', 'costLimit').map((c) => ({ name: c.getAttribute('name'), value: +c.getAttribute('value') })),
+      forces: list1(root, 'forces', 'force').map((f) => ({ catalogueName: f.getAttribute('catalogueName'), selections: list1(f, 'selections', 'selection').map(sel) }))
+    };
+  }
+  async function unzipFirst(buf) {
+    const dv = new DataView(buf);
+    let e = buf.byteLength - 22;
+    while (e >= 0 && dv.getUint32(e, true) !== 0x06054b50) e--;
+    if (e < 0) throw new Error('not a zip');
+    let o = dv.getUint32(e + 16, true);
+    const method = dv.getUint16(o + 10, true), size = dv.getUint32(o + 20, true), nl = dv.getUint16(o + 28, true);
+    const off = dv.getUint32(o + 42, true);
+    const start = off + 30 + dv.getUint16(off + 26, true) + dv.getUint16(off + 28, true);
+    const data = new Uint8Array(buf, start, size);
+    if (method === 0) return new TextDecoder().decode(data);
+    const out = new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw')));
+    return new TextDecoder().decode(await out.arrayBuffer());
+  }
+  async function importRoster(r) {
+    const force = (r.forces || [])[0];
+    if (!force) return 'This file has no army in it.';
+    const fac = await factionByCatalogue(force.catalogueName);
+    if (!fac) return 'The army "' + (force.catalogueName || '?') + '" is not in the builder.';
+    const limit = ((r.costLimits || []).find((c) => /pts/i.test(c.name || '')) || {}).value;
+    return importText(rosterToText(r), fac.id, r.name || 'Imported List', limit > 0 ? limit : 2000);
+  }
+  async function importFile(file) {
+    const name = file.name.toLowerCase();
+    if (name.endsWith('.rosz')) return importRoster(xmlToRoster(await unzipFirst(await file.arrayBuffer())));
+    const text = await file.text();
+    if (name.endsWith('.ros') || /^\s*</.test(text)) return importRoster(xmlToRoster(text));
+    let j;
+    try { j = JSON.parse(text); } catch (e) { return 'This file could not be read.'; }
+    if (j.roster) return importRoster(j.roster);
+    if (j.units && j.factionId) { openNewList(Object.assign({}, j, { name: j.name || 'Imported List' })); return ''; }
+    return 'This file is not a list or roster.';
+  }
+  const fileBtn = document.getElementById('ImportFileButton');
+  if (fileBtn) {
+    const inp = document.createElement('input');
+    inp.type = 'file';
+    inp.accept = '.rosz,.ros,.json,application/json';
+    inp.hidden = true;
+    document.body.appendChild(inp);
+    fileBtn.addEventListener('click', () => { inp.value = ''; inp.click(); });
+    inp.addEventListener('change', async () => {
+      const f = inp.files && inp.files[0];
+      if (!f) return;
+      if (!idx) idx = await idxReady.catch(() => null);
+      let err;
+      try { err = await importFile(f); } catch (e) { err = 'This file could not be read.'; }
+      if (err) alert(err);
+    });
+  }
+
+  // ----- a shared link (index.html#list=...) opens a copy of that list -----
+  (async () => {
+    const m = /#list=([jz])([A-Za-z0-9_-]+)/.exec(location.hash);
+    if (!m) return;
+    history.replaceState(null, '', location.pathname + location.search);
+    try {
+      const b64 = m[2].replace(/-/g, '+').replace(/_/g, '/');
+      const bin = atob(b64 + '==='.slice((b64.length + 3) % 4));
+      let bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      if (m[1] === 'z') bytes = new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
+      const l = JSON.parse(new TextDecoder().decode(bytes));
+      if (!l.units || !l.factionId) throw new Error('bad');
+      openNewList(l);
+    } catch (e) {
+      alert('This link does not hold a list that can be opened.');
+    }
+  })();
 
   function parseList(text, data, retinues, sizes, pts) {
     const lines = text.replace(/\r/g, '').split('\n');
