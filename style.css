@@ -16,17 +16,22 @@
 /* Dark mode: script.js sets data-theme="dark" on <html> */
 html[data-theme="dark"] {
   color-scheme: dark;
-  --border: #444;
-  --bg: #1a1a1a;
-  --text: #eee;
-  --surface: #2a2a2a;
-  --hover: #3a3a3a;
-  --line: #333;
-  --panel: #242424;
-  --muted: #aaa;
-  --row-hover: #4a4a4a;
-  --pill-bg: #2b3550;
-  --pill-fg: #9db8f0;
+  /* black and red, like NewRecruit's dark look */
+  --border: #2e2e2e;
+  --bg: #111111;
+  --text: #ececec;
+  --surface: #1b1b1b;
+  --hover: #262626;
+  --line: #242424;
+  --panel: #181818;
+  --muted: #9a9a9a;
+  --row-hover: #2c2c2c;
+  --pill-bg: #1e2a44;
+  --pill-fg: #8fb2f2;
+  --accent: #d32f2f;
+  --accent-hover: #e53935;
+  --accent-soft: #4a1517;
+  --accent-text: #ff6b6b;
 }
 
 * { box-sizing: border-box; }
@@ -2327,3 +2332,55 @@ html[data-theme="dark"] select option:disabled { color: #888; }
   .pv-foot .te-btn { flex: 1 1 0; justify-content: center; height: 44px; }
   dialog.modal.lb-dlg { width: calc(100vw - 24px); margin: auto; border-radius: 8px; }
 }
+
+
+/* ===== Dark mode: black and red ===== */
+html[data-theme="dark"] body { background: var(--bg); }
+html[data-theme="dark"] .topbar { background: #0b0b0b; border-bottom-color: #1f1f1f; }
+html[data-theme="dark"] body.home #BuildButton, html[data-theme="dark"] body.editor-page #BuildButton,
+html[data-theme="dark"] body.sim-page #CombatSimulationButton, html[data-theme="dark"] body.menu-page #MenuButton { color: var(--accent-text); }
+/* panels and boxes get rounded corners on near-black */
+html[data-theme="dark"] .modal { background: #141414; border-color: #2a2a2a; border-radius: 10px; }
+html[data-theme="dark"] .modal-header { background: #1b1b1b; border-color: #2a2a2a; border-radius: 8px; }
+html[data-theme="dark"] .modal::backdrop { background: rgba(0, 0, 0, 0.78); }
+/* red for "go" buttons, ticks and switches */
+html[data-theme="dark"] .te-btn.primary, html[data-theme="dark"] .update-bar button { background: var(--accent); border-color: var(--accent); color: #fff; }
+html[data-theme="dark"] .te-btn.primary:hover, html[data-theme="dark"] .update-bar button:hover { background: var(--accent-hover); }
+html[data-theme="dark"] .check-row input:checked, html[data-theme="dark"] .details-body .check-row input:checked { background: var(--accent); border-color: var(--accent); }
+html[data-theme="dark"] .switch:checked { background: var(--accent); }
+html[data-theme="dark"] input[type="checkbox"], html[data-theme="dark"] input[type="radio"], html[data-theme="dark"] .gear-row input[type="radio"] { accent-color: var(--accent); }
+html[data-theme="dark"] .te-format.on { border-color: var(--accent); background: var(--accent-soft); color: #fff; }
+/* hover outlines in red instead of cyan */
+html[data-theme="dark"] .next-btn:not(:disabled):hover, html[data-theme="dark"] .save-list-btn:hover, html[data-theme="dark"] .save-btn:hover,
+html[data-theme="dark"] .cd-btn:hover, html[data-theme="dark"] .cd-btn:focus-visible, html[data-theme="dark"] .em-btn:hover:not(:disabled),
+html[data-theme="dark"] .te-part-copy:hover, html[data-theme="dark"] .te-btn:hover, html[data-theme="dark"] .tpl-item:hover { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+html[data-theme="dark"] input:focus, html[data-theme="dark"] select:focus, html[data-theme="dark"] textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+/* picked rows: deep red with a red edge instead of grey stripes */
+html[data-theme="dark"] .list-row.selected,
+html[data-theme="dark"] .cfg-item.selected .cfg-row,
+html[data-theme="dark"] .unit-entry.selected .cfg-row { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+html[data-theme="dark"] .cfg-item.selected .cfg-sub, html[data-theme="dark"] .unit-entry.selected .cfg-sub { background: #2a1213; }
+/* points stay blue; red is kept for going over a limit */
+html[data-theme="dark"] .pts-pill.over { color: #ff6b6b; background: #3a1416; }
+/* blue details turned red/rose */
+html[data-theme="dark"] .warlord-tag { background: var(--accent-soft); color: #ff8a80; }
+html[data-theme="dark"] .r-term, html[data-theme="dark"] .err-link, html[data-theme="dark"] .stat-table td.stat-mod,
+html[data-theme="dark"] .sim-ptable td.sim-mod, html[data-theme="dark"] .sim-effs { color: #ff8a80; }
+html[data-theme="dark"] .r-link { border-color: #7a2a2a; }
+html[data-theme="dark"] .r-link:hover { background: var(--accent-soft); }
+html[data-theme="dark"] .term-pop { background: #1b1b1b; border: 1px solid #2e2e2e; }
+html[data-theme="dark"] .term-pop-head { background: #262626; }
+html[data-theme="dark"] .gear-card-head { background: #222; }
+html[data-theme="dark"] select option, html[data-theme="dark"] select optgroup { background: #1b1b1b; color: #ececec; }
+html[data-theme="dark"] .em-item:hover, html[data-theme="dark"] .list-row:hover { background: #222; }
+html[data-theme="dark"] .em-item svg { color: #d0d0d0; }
+/* phone: red + buttons and the active tab */
+@media (max-width: 800px) {
+  html[data-theme="dark"] .roster-panel .plus-btn { color: var(--accent-text); background: #1b1b1b; }
+  html[data-theme="dark"] .m-fab { background: var(--accent); }
+  html[data-theme="dark"] .m-bar, html[data-theme="dark"] .bottom-bar { background: #0b0b0b; }
+}
+/* the main "Create List" button is the red one, like NewRecruit's "New list" */
+html[data-theme="dark"] #CreateListButton { background: var(--accent); border-color: var(--accent); color: #fff; }
+html[data-theme="dark"] #CreateListButton:hover { background: var(--accent-hover); border-color: var(--accent-hover); box-shadow: none; }
+html[data-theme="dark"] #CreateListButton .ico-green { fill: #fff; }
