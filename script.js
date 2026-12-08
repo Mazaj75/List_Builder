@@ -5229,7 +5229,7 @@ table{border-collapse:collapse;width:100%}th,td{padding:3px 6px;text-align:left;
   fab.type = 'button';
   fab.className = 'm-fab';
   document.body.appendChild(fab);
-  const phone = window.matchMedia('(max-width: 800px)');
+  const phone = window.matchMedia('(max-width: 800px), (max-width: 1100px) and (orientation: portrait)');
   const listScroll = { y: 0 };
   function setAddScreen(on, fromHistory) {
     if (on === document.body.classList.contains('m-add')) return;

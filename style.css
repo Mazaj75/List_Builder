@@ -1341,7 +1341,7 @@ html[data-theme="dark"] .r-chip { color: #6ea8ff; border-color: #6ea8ff; }
 
 .kw-line { margin: 8px 0 4px; line-height: 1.6; }
 
-@media (max-width: 800px) {
+@media (max-width: 800px), (max-width: 1100px) and (orientation: portrait) {
   .editor { overflow-y: auto; }
   .editor-body,
   .editor-body.collapsed,
@@ -2101,7 +2101,7 @@ button, select, input { touch-action: manipulation; }
 
 
 /* list editor on a phone: one column, the page scrolls, unit details open over the page */
-@media (max-width: 800px) {
+@media (max-width: 800px), (max-width: 1100px) and (orientation: portrait) {
   body.editor-page { height: auto; }
   body.editor-page .editor { height: auto; min-height: calc(100dvh - 56px); overflow: visible; }
   .editor-body,
@@ -2155,7 +2155,7 @@ button, select, input { touch-action: manipulation; }
    - the page buttons become a bar along the bottom
    - the list editor has two screens: the list, and the unit picker (round + / back button)
    ================================================================ */
-@media (max-width: 800px) {
+@media (max-width: 800px), (max-width: 1100px) and (orientation: portrait) {
   .topbar {
     position: fixed; z-index: 50; left: 0; right: 0; bottom: 0; top: auto;
     height: calc(60px + env(safe-area-inset-bottom)); padding: 4px 0 env(safe-area-inset-bottom);
@@ -2230,8 +2230,8 @@ button, select, input { touch-action: manipulation; }
   .m-fab svg { width: 34px; height: 34px; }
   body.m-add .m-fab { bottom: calc(136px + env(safe-area-inset-bottom)); }
 }
-@media (min-width: 801px) { .m-fab, .cat-add { display: none; } }
-@media (max-width: 800px) {
+@media (min-width: 801px) and (orientation: landscape), (min-width: 1101px) { .m-fab, .cat-add { display: none; } }
+@media (max-width: 800px), (max-width: 1100px) and (orientation: portrait) {
   /* each card: arrow, name and points on the left, + on the right (opens the unit picker for that category) */
   .force-panel .card > summary { display: flex; align-items: center; gap: 10px; }
   .force-panel .card > summary .tri-end { order: -1; margin-left: 0; width: 18px; height: 18px; }
@@ -2240,7 +2240,7 @@ button, select, input { touch-action: manipulation; }
   .cat-add:active { background: var(--hover); }
   .cat-add svg { width: 34px; height: 34px; }
 }
-@media (max-width: 800px) {
+@media (max-width: 800px), (max-width: 1100px) and (orientation: portrait) {
   body.home #BuildButton, body.editor-page #BuildButton, body.sim-page #CombatSimulationButton { color: #1a73e8; }
 }
 
@@ -2285,10 +2285,10 @@ html[data-theme="dark"] select option:disabled { color: #888; }
 /* "A new version is ready" bar */
 .update-bar { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 9999; display: flex; align-items: center; gap: 14px; max-width: calc(100vw - 24px); padding: 10px 12px 10px 16px; background: #1f2937; color: #fff; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.35); font-size: 15px; }
 .update-bar button { height: 36px; padding: 0 16px; background: #1a73e8; color: #fff; border: 0; border-radius: 6px; font: inherit; font-weight: bold; cursor: pointer; }
-@media (max-width: 800px) { .update-bar { bottom: calc(84px + env(safe-area-inset-bottom)); } }
+@media (max-width: 800px), (max-width: 1100px) and (orientation: portrait) { .update-bar { bottom: calc(84px + env(safe-area-inset-bottom)); } }
 
 /* the Export List window sits in the middle of the screen on phones too */
-@media (max-width: 800px) {
+@media (max-width: 800px), (max-width: 1100px) and (orientation: portrait) {
   dialog.modal.export-menu { width: fit-content; max-width: calc(100vw - 24px); max-height: calc(100dvh - 24px); margin: auto; border-radius: 8px; }
   .em-grid { justify-content: center; }
 }
@@ -2375,7 +2375,7 @@ html[data-theme="dark"] select option, html[data-theme="dark"] select optgroup {
 html[data-theme="dark"] .em-item:hover, html[data-theme="dark"] .list-row:hover { background: #222; }
 html[data-theme="dark"] .em-item svg { color: #d0d0d0; }
 /* phone: red + buttons and the active tab */
-@media (max-width: 800px) {
+@media (max-width: 800px), (max-width: 1100px) and (orientation: portrait) {
   html[data-theme="dark"] .roster-panel .plus-btn { color: var(--accent-text); background: #1b1b1b; }
   html[data-theme="dark"] .m-fab { background: var(--accent); }
   html[data-theme="dark"] .m-bar, html[data-theme="dark"] .bottom-bar { background: #0b0b0b; }
@@ -2384,3 +2384,60 @@ html[data-theme="dark"] .em-item svg { color: #d0d0d0; }
 html[data-theme="dark"] #CreateListButton { background: var(--accent); border-color: var(--accent); color: #fff; }
 html[data-theme="dark"] #CreateListButton:hover { background: var(--accent-hover); border-color: var(--accent-hover); box-shadow: none; }
 html[data-theme="dark"] #CreateListButton .ico-green { fill: #fff; }
+
+/* ===== Tablets =====
+   upright (portrait) tablets use the phone layout, but an opened unit shows as a panel on the right half
+   so the list stays in view; sideways (landscape) tablets use the desktop layout with bigger touch targets */
+@media (min-width: 801px) and (max-width: 1100px) and (orientation: portrait) {
+  .details-panel:not([hidden]) {
+    inset: 0 0 calc(60px + env(safe-area-inset-bottom)) auto; width: 46vw;
+    border-left: 1px solid var(--border); box-shadow: -6px 0 18px rgba(0, 0, 0, 0.18); z-index: 45;
+  }
+  body:has(.details-panel:not([hidden])) .list-bar,
+  body:has(.details-panel:not([hidden])) .force-panel,
+  body:has(.details-panel:not([hidden])).m-add .roster-panel { margin-right: 46vw; }
+  body:has(.details-panel:not([hidden])) .m-fab { right: calc(46vw + 16px); }
+  body:has(.details-panel:not([hidden])).m-add .search-row { right: 46vw; }
+  .force-panel .card { margin: 12px 14px; }
+  .list-bar { padding: 10px 16px; }
+  /* the home page buttons in one row */
+  body.home .actions { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  /* bigger windows on a big screen */
+  .modal.lb-dlg, .modal.export-menu { width: 520px; }
+}
+@media (pointer: coarse) and (min-width: 801px) and (orientation: landscape) {
+  .cfg-row { min-height: 46px; }
+  .cfg-row .acts button, .eye-btn, .plus-btn, .icon-only { min-width: 36px; min-height: 38px; display: inline-flex; align-items: center; justify-content: center; }
+  .cfg-row .acts { align-items: center; flex: none; }
+  .cfg-row .acts button { min-width: 32px; }
+  .cfg-row .row-label { min-width: 0; }
+  .unit-row { min-height: 46px; }
+  .check-row { min-height: 36px; }
+  select, input[type="text"], input[type="number"], input[type="search"] { min-height: 40px; }
+}
+/* sideways tablets: a little more room for the list in the middle */
+@media (min-width: 801px) and (max-width: 1240px) and (orientation: landscape) {
+  .editor-body.has-details { grid-template-columns: minmax(240px, 24%) 1fr minmax(290px, 30%); }
+}
+
+/* home page: long names and big text never push things off the screen */
+.lists-area { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.list-group { min-width: 0; }
+.list-row { min-width: 0; }
+.list-row .list-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.list-row .list-time { flex: none; white-space: nowrap; }
+.list-row .row-btn { flex: none; }
+.group-head, .list-group > summary { min-width: 0; overflow-wrap: anywhere; }
+body.home .actions > * { min-width: 0; }
+body.home .action-btn { padding-left: 40px; padding-right: 8px; }
+body.home .action-btn span { min-width: 0; line-height: 1.1; text-align: center; overflow-wrap: anywhere; }
+@media (max-width: 600px) { body.home .action-btn { padding-left: 34px; padding-right: 6px; } }
+/* narrow screens: the time goes under the list name so the name has room */
+@media (max-width: 480px) {
+  .list-row { flex-wrap: wrap; row-gap: 0; position: relative; }
+  .list-row .list-name { flex: 1 1 0; padding: 8px 0 0; }
+  .list-row .list-time { order: 5; flex: 0 0 100%; padding: 0 0 8px 4px; margin-top: -4px; font-size: 13px; }
+}
+@media (max-width: 760px) {
+  body.home .actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

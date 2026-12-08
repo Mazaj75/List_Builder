@@ -1,6 +1,6 @@
 // Service worker: keeps the site working offline and loads it faster on repeat visits.
 // Bump VERSION on every deploy (deploy also changes the ?v= in the pages) so phones pick up the new files.
-const VERSION = '1796726542';
+const VERSION = '1796730838';
 const SHELL = 'shell-' + VERSION;
 const DATA = 'data-' + VERSION;
 const SHELL_FILES = [
@@ -8,8 +8,8 @@ const SHELL_FILES = [
   "listeditor.html",
   "menu.html",
   "combatsimulation.html",
-  "style.css?v=1796726542",
-  "script.js?v=1796726542",
+  "style.css?v=1796730838",
+  "script.js?v=1796730838",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/icon-512.png",
