@@ -4765,18 +4765,21 @@ async function initEditor() {
     }
   }
 
-  // ----- Yellowscribe (Tabletop Simulator): the list goes straight to Yellowscribe, which answers with a code -----
-  // Yellowscribe's server does not allow other sites to read its answers, so the roster is posted from a form into a
-  // new tab: that tab shows the code. The .ros is sent as plain text (Yellowscribe reads plain XML as well as .rosz).
+  // ----- Yellowscribe (Tabletop Simulator): the list goes to Yellowscribe, which answers with a code -----
+  // Yellowscribe's server does not let other sites read its answers, so the code comes back through our own small
+  // relay (relay/yellowscribe-relay.js, a free Cloudflare Worker) and shows in the dialog. Without the relay, or if it
+  // fails, the roster is posted from a form into a new tab, which shows the code. The .ros goes as plain text
+  // (Yellowscribe reads plain XML as well as .rosz).
   const YS_URL = 'https://yellowscribe.link/makeArmyAndReturnCode';
-  function sendToYellowscribe() {
-    const xml = bsXml(bsRoster());
+  const YS_RELAY = 'https://yellowscribe-relay.mazaljakub48.workers.dev';   // the worker's address, e.g. https://yellowscribe-relay.<name>.workers.dev (also allow it in each page's connect-src)
+  const ysQuery = () => '?filename=' + encodeURIComponent(fileName('.ros')) + '&allocationMode=allModels&modules=MatchedPlay';
+  function ysInTab(xml) {
     const cut = xml.indexOf('=');   // a text/plain form sends name=value: split the XML at its first "=" so the body is the XML itself
     const f = document.createElement('form');
     f.method = 'POST';
     f.enctype = 'text/plain';
     f.target = '_blank';
-    f.action = YS_URL + '?filename=' + encodeURIComponent(fileName('.ros')) + '&allocationMode=allModels&modules=MatchedPlay';
+    f.action = YS_URL + ysQuery();
     const inp = document.createElement('input');
     inp.type = 'hidden';
     inp.name = xml.slice(0, cut);
@@ -4786,12 +4789,48 @@ async function initEditor() {
     f.submit();
     f.remove();
   }
+  async function ysCode(xml) {
+    const res = await fetch(YS_RELAY + ysQuery(), { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: xml });
+    if (!res.ok) throw new Error(res.status === 403 ? 'the relay refused this page' : 'Yellowscribe answered ' + res.status);
+    const j = await res.json();
+    if (!j || !/^[a-z0-9]{4,16}$/i.test(String(j.code || ''))) throw new Error('no code');
+    return String(j.code);
+  }
   function openYellowscribe() {
-    const dlg = smallDialog('Yellowscribe code', '<p class="lb-note">Get a code for the <b>Yellowscribe v2</b> mod in Tabletop Simulator.</p>' +
-      '<ol class="lb-steps"><li>Press <b>Get code</b>: a new tab opens with your code, e.g. <code>{"code":"1a2b3c4d"}</code>.</li><li>Copy the 8 characters and paste them into the Yellow Machine in Tabletop Simulator.</li></ol>' +
-      '<p class="lb-note">The code works for about 10 minutes.</p>' +
+    const dlg = smallDialog('Yellowscribe code', '<p class="lb-note">Get a code for the <b>Yellowscribe v2</b> mod in Tabletop Simulator, then paste it into the Yellow Machine.</p>' +
+      '<div class="ys-result" hidden><div class="ys-code" aria-live="polite"></div><button type="button" class="te-btn" data-act="copy">Copy</button></div>' +
+      '<p class="lb-note ys-msg">' + (YS_RELAY ? 'The code works for about 10 minutes.' : 'A new tab opens with your code, e.g. <code>{"code":"1a2b3c4d"}</code>. It works for about 10 minutes.') + '</p>' +
       '<div class="lb-actions"><button type="button" class="te-btn" data-act="file">Download .rosz instead</button><button type="button" class="te-btn primary" data-act="code">Get code</button></div>');
-    dlg.querySelector('[data-act="code"]').addEventListener('click', sendToYellowscribe);
+    const btn = dlg.querySelector('[data-act="code"]');
+    const box = dlg.querySelector('.ys-result');
+    const codeEl = dlg.querySelector('.ys-code');
+    const msg = dlg.querySelector('.ys-msg');
+    btn.addEventListener('click', async () => {
+      const xml = bsXml(bsRoster());
+      if (!YS_RELAY) { ysInTab(xml); return; }
+      btn.disabled = true; btn.textContent = 'Getting code…';
+      try {
+        const code = await ysCode(xml);
+        codeEl.textContent = code;
+        box.hidden = false;
+        msg.textContent = 'It works for about 10 minutes.';
+        btn.textContent = 'New code';
+      } catch (e) {
+        // the relay is down or Yellowscribe refused: fall back to the tab, which shows the code (or Yellowscribe's error)
+        // say why, so a problem can be told apart from a refused page address or Yellowscribe being down
+        const why = e instanceof TypeError ? 'the relay did not answer this page (' + location.origin + ')' : String(e.message || e);
+        console.warn('Yellowscribe relay:', e);
+        msg.textContent = 'Could not get the code here (' + why + '), so it opens in a new tab instead.';
+        ysInTab(xml);
+        btn.textContent = 'Get code';
+      }
+      btn.disabled = false;
+    });
+    dlg.querySelector('[data-act="copy"]').addEventListener('click', async (e) => {
+      const t = codeEl.textContent;
+      try { await navigator.clipboard.writeText(t); } catch (er) { copyFallback(t); }
+      e.target.textContent = 'Copied'; setTimeout(() => { e.target.textContent = 'Copy'; }, 1500);
+    });
     dlg.querySelector('[data-act="file"]').addEventListener('click', downloadRosz);
   }
 
