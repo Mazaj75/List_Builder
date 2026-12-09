@@ -4797,39 +4797,36 @@ async function initEditor() {
     return String(j.code);
   }
   function openYellowscribe() {
-    const dlg = smallDialog('Yellowscribe code', '<p class="lb-note">Get a code for the <b>Yellowscribe v2</b> mod in Tabletop Simulator, then paste it into the Yellow Machine.</p>' +
-      '<div class="ys-result" hidden><div class="ys-code" aria-live="polite"></div><button type="button" class="te-btn" data-act="copy">Copy</button></div>' +
-      '<p class="lb-note ys-msg">' + (YS_RELAY ? 'The code works for about 10 minutes.' : 'A new tab opens with your code, e.g. <code>{"code":"1a2b3c4d"}</code>. It works for about 10 minutes.') + '</p>' +
-      '<div class="lb-actions"><button type="button" class="te-btn" data-act="file">Download .rosz instead</button><button type="button" class="te-btn primary" data-act="code">Get code</button></div>');
-    const btn = dlg.querySelector('[data-act="code"]');
-    const box = dlg.querySelector('.ys-result');
+    // the code is fetched as soon as the dialog opens; only if that fails is there a button (for the new tab)
+    const dlg = smallDialog('Yellowscribe code', '<p class="lb-note">Paste this code into the Yellow Machine of the <b>Yellowscribe v2</b> mod in Tabletop Simulator.</p>' +
+      '<div class="ys-result"><div class="ys-code ys-wait" aria-live="polite">Getting code…</div><button type="button" class="te-btn" data-act="copy" disabled>Copy</button></div>' +
+      '<p class="lb-note ys-msg">The code works for about 10 minutes.</p>' +
+      '<div class="lb-actions"><button type="button" class="te-btn" data-act="file">Download .rosz instead</button><button type="button" class="te-btn primary" data-act="tab" hidden>Open code in a new tab</button></div>');
     const codeEl = dlg.querySelector('.ys-code');
+    const copyBtn = dlg.querySelector('[data-act="copy"]');
+    const tabBtn = dlg.querySelector('[data-act="tab"]');
     const msg = dlg.querySelector('.ys-msg');
-    btn.addEventListener('click', async () => {
-      const xml = bsXml(bsRoster());
-      if (!YS_RELAY) { ysInTab(xml); return; }
-      btn.disabled = true; btn.textContent = 'Getting code…';
-      try {
-        const code = await ysCode(xml);
-        codeEl.textContent = code;
-        box.hidden = false;
-        msg.textContent = 'It works for about 10 minutes.';
-        btn.textContent = 'New code';
-      } catch (e) {
-        // the relay is down or Yellowscribe refused: fall back to the tab, which shows the code (or Yellowscribe's error)
-        // say why, so a problem can be told apart from a refused page address or Yellowscribe being down
-        const why = e instanceof TypeError ? 'the relay did not answer this page (' + location.origin + ')' : String(e.message || e);
-        console.warn('Yellowscribe relay:', e);
-        msg.textContent = 'Could not get the code here (' + why + '), so it opens in a new tab instead.';
-        ysInTab(xml);
-        btn.textContent = 'Get code';
-      }
-      btn.disabled = false;
+    const xml = bsXml(bsRoster());
+    const fail = (why) => {
+      // a new tab cannot open by itself here (browsers block it without a click), so offer the button
+      dlg.querySelector('.ys-result').hidden = true;
+      msg.textContent = 'Could not get the code here (' + why + ').';
+      tabBtn.hidden = false;
+    };
+    if (!YS_RELAY) fail('no relay is set up');
+    else ysCode(xml).then((code) => {
+      codeEl.textContent = code;
+      codeEl.classList.remove('ys-wait');
+      copyBtn.disabled = false;
+    }).catch((e) => {
+      console.warn('Yellowscribe relay:', e);
+      fail(e instanceof TypeError ? 'the relay did not answer this page (' + location.origin + ')' : String(e.message || e));
     });
-    dlg.querySelector('[data-act="copy"]').addEventListener('click', async (e) => {
+    tabBtn.addEventListener('click', () => ysInTab(xml));
+    copyBtn.addEventListener('click', async () => {
       const t = codeEl.textContent;
       try { await navigator.clipboard.writeText(t); } catch (er) { copyFallback(t); }
-      e.target.textContent = 'Copied'; setTimeout(() => { e.target.textContent = 'Copy'; }, 1500);
+      copyBtn.textContent = 'Copied'; setTimeout(() => { copyBtn.textContent = 'Copy'; }, 1500);
     });
     dlg.querySelector('[data-act="file"]').addEventListener('click', downloadRosz);
   }

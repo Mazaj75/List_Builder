@@ -2512,3 +2512,4 @@ body.play-mode .editor-body.has-details, body.play-mode .editor-body.collapsed.h
 .ys-result { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 6px 0 12px; }
 .ys-result[hidden] { display: none; }
 .ys-code { font: 700 28px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 3px; padding: 8px 16px; border: 1px solid var(--border, #ccc); border-radius: 8px; user-select: all; }
+.ys-code.ys-wait { font-size: 16px; letter-spacing: 0; font-weight: 400; opacity: .7; }
