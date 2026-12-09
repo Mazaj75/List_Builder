@@ -4810,7 +4810,9 @@ async function initEditor() {
     const fail = (why) => {
       // a new tab cannot open by itself here (browsers block it without a click), so offer the button
       dlg.querySelector('.ys-result').hidden = true;
-      msg.textContent = 'Could not get the code here (' + why + ').';
+      const sel = window.getSelection && window.getSelection(); if (sel) sel.removeAllRanges();   // no leftover highlight in the dialog
+      console.warn('Yellowscribe: could not get the code here (' + why + ')');
+      msg.hidden = true;
       tabBtn.hidden = false;
     };
     if (!YS_RELAY) fail('no relay is set up');
