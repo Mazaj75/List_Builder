@@ -28,7 +28,8 @@
  },
  "detachments": {
   "iron-hands.medusas-wrath": {
-   "Armoured Wrath": "When a friendly ADEPTUS ASTARTES unit is selected to shoot or fight, pick one: Hit roll, Wound roll or Damage roll. Until the end of the phase, you can re-roll one roll of that type for that unit; if it is within 6\" of a friendly IRON FATHER FEIRROS unit, you can re-roll one of each type instead."
+   "Armoured Wrath": "When a friendly ADEPTUS ASTARTES unit is selected to shoot or fight, pick one: Hit roll, Wound roll or Damage roll. Until the end of the phase, you can re-roll one roll of that type for that unit; if it is within 6\" of a friendly IRON FATHER FEIRROS unit, you can re-roll one of each type instead.",
+   "Restriction": "Your army can include IRON HANDS units, but no ADEPTUS ASTARTES units from any other Chapter. (Units added through the Deathwatch Support Detachment are an exception.)"
   }
  },
  "stratagems": {

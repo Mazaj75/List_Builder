@@ -2,7 +2,7 @@
 // VERSION changes on every deploy (the deploy also changes the ?v= in the pages) so phones pick up the new code.
 // The data files are kept apart from that: each is saved under its own content hash, so an update only
 // downloads the data files that really changed, not all 36 factions again.
-const VERSION = '1796931546';
+const VERSION = '1796933042';
 const SHELL = 'shell-' + VERSION;
 const DATA = 'data';   // never renamed: it lives across updates
 const SHELL_FILES = [
@@ -10,9 +10,9 @@ const SHELL_FILES = [
   "listeditor.html",
   "menu.html",
   "combatsimulation.html",
-  "style.css?v=1796931546",
-  "script.js?v=1796931546",
-  "sim.js?v=1796931546",
+  "style.css?v=1796933042",
+  "script.js?v=1796933042",
+  "sim.js?v=1796933042",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/icon-512.png"
@@ -79,19 +79,19 @@ const DATA_HASH = {
   "data/rules/grey-knights.json": "e42391ebd1",
   "data/rules/imperial-fists.json": "5bb5fdec7e",
   "data/rules/imperial-knights.json": "5af86f8327",
-  "data/rules/iron-hands.json": "b01bd3a7fc",
+  "data/rules/iron-hands.json": "b9fce69a95",
   "data/rules/leagues-of-votann.json": "b87a67bf1b",
   "data/rules/necrons.json": "861ff8a6d1",
   "data/rules/orks.json": "54713cd892",
-  "data/rules/raven-guard.json": "01cacc535e",
+  "data/rules/raven-guard.json": "ad6867c483",
   "data/rules/salamanders.json": "4f1de599db",
   "data/rules/space-marines.json": "f96bdf0a84",
-  "data/rules/space-wolves.json": "be091871ee",
+  "data/rules/space-wolves.json": "05776626b2",
   "data/rules/tau-empire.json": "f4b2012975",
   "data/rules/thousand-sons.json": "7dc3f58593",
   "data/rules/titanicus-traitoris.json": "f8da46d965",
   "data/rules/tyranids.json": "3589807f46",
-  "data/rules/ultramarines.json": "58d9939838",
+  "data/rules/ultramarines.json": "057d23d500",
   "data/rules/white-scars.json": "b275f28d4a",
   "data/rules/world-eaters.json": "9017c07a70",
   "data/stratagems.json": "5cdedd688f"

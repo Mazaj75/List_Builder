@@ -36,7 +36,8 @@
  },
  "detachments": {
   "ultramarines.blade-of-ultramar": {
-   "Mastered Doctrines": "If your army includes MARNEUS CALGAR, you can select each of the assault, devastator and tactical doctrines one additional time per battle."
+   "Mastered Doctrines": "If your army includes MARNEUS CALGAR, you can select each of the assault, devastator and tactical doctrines one additional time per battle.",
+   "Restriction": "Your army can include ULTRAMARINES units, but no ADEPTUS ASTARTES units from any other Chapter. (Units added through the Deathwatch Support Detachment are an exception.)"
   }
  },
  "stratagems": {

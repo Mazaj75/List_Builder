@@ -103,13 +103,16 @@
  },
  "detachments": {
   "space-wolves.champions-of-fenris": {
-   "The Great Wolf Watches": "Friendly ADEPTUS ASTARTES CHARACTER units have the Countercharge ability: once per battle round per unit, when you target that unit with the Heroic Intervention Stratagem, that use costs 1CP less."
+   "The Great Wolf Watches": "Friendly ADEPTUS ASTARTES CHARACTER units have the Countercharge ability: once per battle round per unit, when you target that unit with the Heroic Intervention Stratagem, that use costs 1CP less.",
+   "Restriction": "Your army can include SPACE WOLVES units, but no ADEPTUS ASTARTES units from any other Chapter. (Units added through the Deathwatch Support Detachment are an exception.)"
   },
   "space-wolves.saga-of-the-beastslayer": {
-   "Legendary Slayers": "Attacks made by friendly BLOOD CLAWS, THUNDERWOLF CAVALRY and WULFEN units have [LETHAL HITS] against CHARACTER, MONSTER and VEHICLE units."
+   "Legendary Slayers": "Attacks made by friendly BLOOD CLAWS, THUNDERWOLF CAVALRY and WULFEN units have [LETHAL HITS] against CHARACTER, MONSTER and VEHICLE units.",
+   "Restriction": "Your army can include SPACE WOLVES units, but no ADEPTUS ASTARTES units from any other Chapter. (Units added through the Deathwatch Support Detachment are an exception.)"
   },
   "space-wolves.saga-of-the-great-wolf": {
-   "Master of Wolves": "Howling Onslaught, for friendly ADEPTUS ASTARTES units (excluding MONSTER and VEHICLE units): while the Assault Doctrine is active, add 1 to their Advance and Charge rolls (Encircling Jaws); while the Devastator Doctrine is active, their ranged attacks can re-roll Hit rolls of 1 (Hunter's Eye); while the Tactical Doctrine is active, their attacks that target enemy units within 9\" have [SUSTAINED HITS 1] (Ferocious Strike). Once per battle, in your Command phase, a LOGAN GRIMNAR unit can give this rule to friendly ADEPTUS ASTARTES MONSTER and VEHICLE units until the start of your next Command phase. You cannot include ADEPTUS ASTARTES units from any other Chapter."
+   "Master of Wolves": "Howling Onslaught, for friendly ADEPTUS ASTARTES units (excluding MONSTER and VEHICLE units): while the Assault Doctrine is active, add 1 to their Advance and Charge rolls (Encircling Jaws); while the Devastator Doctrine is active, their ranged attacks can re-roll Hit rolls of 1 (Hunter's Eye); while the Tactical Doctrine is active, their attacks that target enemy units within 9\" have [SUSTAINED HITS 1] (Ferocious Strike). Once per battle, in your Command phase, a LOGAN GRIMNAR unit can give this rule to friendly ADEPTUS ASTARTES MONSTER and VEHICLE units until the start of your next Command phase. You cannot include ADEPTUS ASTARTES units from any other Chapter.",
+   "Restriction": "Your army can include SPACE WOLVES units, but no ADEPTUS ASTARTES units from any other Chapter. (Units added through the Deathwatch Support Detachment are an exception.)"
   },
   "space-wolves.gladius-task-force": {
    "Codex Discipline": "You can select one combat doctrine one more time per battle than normal."
