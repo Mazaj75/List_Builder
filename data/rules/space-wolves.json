@@ -94,6 +94,11 @@
    "Violent Fury": "If this model is equipped with two melee weapons, this unit's melee attacks have [TWIN-LINKED].",
    "Bestial Rage": "In your opponent's Shooting phase, after an enemy unit has shot, if this unit lost one or more wounds from those attacks, it can make a surge move of up to D6+1\".",
    "Blizzard Shield": "This model has a 4+ invulnerable save."
+  },
+  "damned-legionnaires": {
+   "Vengeful Spectres": "In your Shooting phase or the Fight phase, after this unit has attacked, pick one enemy unit it hit (not a MONSTER or VEHICLE): that unit takes a Battle-shock test, subtracting 1 from the result.",
+   "Combat Squads": "In the Declare Battle Formations step, you can split this unit into two units of as equal size as possible (note which models are in each).",
+   "Legionnaire Banner": "At the end of your Movement phase, if this unit controls an objective marker, that objective stays under your control (it is secured) even after this unit leaves it."
   }
  },
  "detachments": {

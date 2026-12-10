@@ -58,6 +58,11 @@
   "suboden-khan": {
    "Spear of Chogoris": "This unit's ranged attacks have [ASSAULT], and Advancing does not stop it from being eligible to declare a charge. While the assault doctrine is active for it, add 1 to its Advance and Charge rolls.",
    "Skilled Riders": "This model has MOBILE."
+  },
+  "damned-legionnaires": {
+   "Vengeful Spectres": "In your Shooting phase or the Fight phase, after this unit has attacked, pick one enemy unit it hit (not a MONSTER or VEHICLE): that unit takes a Battle-shock test, subtracting 1 from the result.",
+   "Combat Squads": "In the Declare Battle Formations step, you can split this unit into two units of as equal size as possible (note which models are in each).",
+   "Legionnaire Banner": "At the end of your Movement phase, if this unit controls an objective marker, that objective stays under your control (it is secured) even after this unit leaves it."
   }
  }
 }

@@ -881,6 +881,104 @@ function initMyLists() {
   groupDispo.addEventListener('change', () => { if (groupDispo.checked) groupFaction.checked = false; render(); });
   window.addEventListener('pageshow', render); // coming back from the editor
 
+
+  // ----- Sync Lists: send lists to another device with a short code -----
+  // The lists go to our Cloudflare worker (relay/yellowscribe-relay.js), which keeps them for 7 days under a
+  // 6-character code. On the other device the code brings them back: new lists are added, and a list that exists
+  // on both devices keeps whichever copy was changed last. Anyone who has the code can download those lists.
+  const SYNC_URL = 'https://yellowscribe-relay.mazaljakub48.workers.dev/lists';
+  const syncBtn = document.getElementById('SyncListsButton');
+  if (syncBtn) syncBtn.addEventListener('click', openSync);
+  function openSync() {
+    const dlg = document.createElement('dialog');
+    dlg.className = 'modal small lb-dlg sync-dlg';
+    dlg.innerHTML = '<header class="modal-header"><h2>Sync Lists</h2><button class="modal-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg></button></header>' +
+      '<div class="lb-body">' +
+      '<h3 class="sync-h">Send lists</h3><p class="lb-note">Get a code, then type it in on your other device. The code works for 7 days.</p>' +
+      '<label class="sync-all"><input type="checkbox" checked> All lists</label><div class="sync-pick"></div>' +
+      '<div class="lb-actions"><button type="button" class="te-btn primary" data-act="send">Get code</button></div>' +
+      '<div class="sync-out" hidden><span class="ys-code"></span><button type="button" class="te-btn" data-act="copy">Copy</button></div>' +
+      '<p class="sync-msg send-msg" role="status"></p>' +
+      '<h3 class="sync-h">Get lists from a code</h3>' +
+      '<div class="sync-row"><input class="lb-url sync-code" type="text" maxlength="6" autocomplete="off" spellcheck="false" placeholder="ABC123" aria-label="Code"><button type="button" class="te-btn primary" data-act="get">Download</button></div>' +
+      '<p class="sync-msg get-msg" role="status"></p></div>';
+    document.body.appendChild(dlg);
+    const close = () => { dlg.close(); };
+    dlg.querySelector('.modal-close').addEventListener('click', close);
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+    dlg.addEventListener('close', () => dlg.remove());
+    const lists = readLists();
+    const pick = dlg.querySelector('.sync-pick');
+    const all = dlg.querySelector('.sync-all input');
+    lists.forEach((l) => {
+      const lab = document.createElement('label');
+      const cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.checked = true; cb.value = l.id;
+      cb.addEventListener('change', () => { all.checked = [...pick.querySelectorAll('input')].every((x) => x.checked); });
+      lab.append(cb, ' ' + (l.name || 'Unnamed list') + ' – ' + factionName(l.factionId));
+      pick.appendChild(lab);
+    });
+    all.addEventListener('change', () => pick.querySelectorAll('input').forEach((x) => { x.checked = all.checked; }));
+    const sendMsg = dlg.querySelector('.send-msg'), getMsg = dlg.querySelector('.get-msg');
+    const out = dlg.querySelector('.sync-out'), codeEl = out.querySelector('.ys-code');
+    if (!lists.length) { dlg.querySelector('[data-act="send"]').disabled = true; sendMsg.textContent = 'There are no lists in this browser yet.'; }
+    dlg.querySelector('[data-act="send"]').addEventListener('click', async (e) => {
+      const ids = new Set([...pick.querySelectorAll('input:checked')].map((x) => x.value));
+      const chosen = readLists().filter((l) => ids.has(l.id));
+      if (!chosen.length) { sendMsg.textContent = 'Pick at least one list.'; return; }
+      e.target.disabled = true; sendMsg.textContent = 'Uploading…'; out.hidden = true;
+      try {
+        const r = await fetch(SYNC_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ v: 1, lists: chosen }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok || !j.code) throw new Error(j.error || ('HTTP ' + r.status));
+        codeEl.textContent = j.code; out.hidden = false;
+        sendMsg.textContent = chosen.length + (chosen.length === 1 ? ' list' : ' lists') + ' ready. Anyone with this code can download them for 7 days.';
+      } catch (err) {
+        console.warn('Sync upload failed:', err);
+        sendMsg.textContent = 'The lists could not be uploaded. Check your connection and try again.';
+      }
+      e.target.disabled = false;
+    });
+    out.querySelector('[data-act="copy"]').addEventListener('click', async (e) => {
+      try { await navigator.clipboard.writeText(codeEl.textContent); e.target.textContent = 'Copied!'; setTimeout(() => { e.target.textContent = 'Copy'; }, 1500); } catch (err) {}
+    });
+    const codeIn = dlg.querySelector('.sync-code');
+    codeIn.addEventListener('input', () => { codeIn.value = codeIn.value.toUpperCase().replace(/[^A-Z0-9]/g, ''); });
+    codeIn.addEventListener('keydown', (e) => { if (e.key === 'Enter') dlg.querySelector('[data-act="get"]').click(); });
+    dlg.querySelector('[data-act="get"]').addEventListener('click', async (e) => {
+      const code = codeIn.value.trim();
+      if (!/^[A-Z0-9]{6}$/.test(code)) { getMsg.textContent = 'A code has 6 letters and numbers.'; return; }
+      e.target.disabled = true; getMsg.textContent = 'Downloading…';
+      try {
+        const r = await fetch(SYNC_URL + '/' + code);
+        if (r.status === 404) { getMsg.textContent = 'No lists were found for this code. Codes work for 7 days.'; e.target.disabled = false; return; }
+        const j = await r.json();
+        const incoming = (Array.isArray(j.lists) ? j.lists : []).filter((l) => l && typeof l === 'object' && typeof l.id === 'string' && typeof l.factionId === 'string' && Array.isArray(l.units)).slice(0, 500);
+        if (!incoming.length) throw new Error('no lists');
+        const mine = readLists();
+        let added = 0, updated = 0, same = 0;
+        incoming.forEach((l) => {
+          const i = mine.findIndex((m) => m.id === l.id);
+          if (i < 0) { mine.push(l); added++; }
+          else if (String(l.updatedAt || '') > String(mine[i].updatedAt || '')) { mine[i] = l; updated++; }
+          else same++;
+        });
+        writeLists(mine);
+        const parts = [];
+        if (added) parts.push(added + ' added');
+        if (updated) parts.push(updated + ' updated');
+        if (same) parts.push(same + ' already up to date');
+        getMsg.textContent = 'Done: ' + parts.join(', ') + '.';
+        render();
+      } catch (err) {
+        console.warn('Sync download failed:', err);
+        getMsg.textContent = 'The lists could not be downloaded. Check the code and your connection.';
+      }
+      e.target.disabled = false;
+    });
+    dlg.showModal();
+  }
+
   loadJson('index.json').then((data) => { index = data; render(); }).catch(() => {});
   render();
 }

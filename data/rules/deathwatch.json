@@ -117,6 +117,11 @@
   "corvus-blackstar": {
    "Blackstar Cluster Launcher": "When this model ends a Normal move in your Movement phase, pick one enemy unit it moved over during that move and roll six D6: each 4+ inflicts 1 mortal wound on that unit.",
    "Auspex Array": "The bearer's ranged weapons have [IGNORES COVER]."
+  },
+  "damned-legionnaires": {
+   "Vengeful Spectres": "In your Shooting phase or the Fight phase, after this unit has attacked, pick one enemy unit it hit (not a MONSTER or VEHICLE): that unit takes a Battle-shock test, subtracting 1 from the result.",
+   "Combat Squads": "In the Declare Battle Formations step, you can split this unit into two units of as equal size as possible (note which models are in each).",
+   "Legionnaire Banner": "At the end of your Movement phase, if this unit controls an objective marker, that objective stays under your control (it is secured) even after this unit leaves it."
   }
  }
 }

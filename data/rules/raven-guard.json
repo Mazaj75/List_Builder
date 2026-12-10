@@ -77,6 +77,11 @@
   "kayvaan-shrike": {
    "Trifold Path of Shadow": "This unit has Stealth, and subtract 3\" from its detection range.",
    "Echo of the Ravenspire": "At the end of your opponent's Fight phase, if this unit is not within Engagement Range, you can place it into Strategic Reserves."
+  },
+  "damned-legionnaires": {
+   "Vengeful Spectres": "In your Shooting phase or the Fight phase, after this unit has attacked, pick one enemy unit it hit (not a MONSTER or VEHICLE): that unit takes a Battle-shock test, subtracting 1 from the result.",
+   "Combat Squads": "In the Declare Battle Formations step, you can split this unit into two units of as equal size as possible (note which models are in each).",
+   "Legionnaire Banner": "At the end of your Movement phase, if this unit controls an objective marker, that objective stays under your control (it is secured) even after this unit leaves it."
   }
  }
 }

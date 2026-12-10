@@ -37,6 +37,11 @@
   "tor-garadon": {
    "Siege Captain": "Add 2 to the Strength, Armour Penetration and Damage of this model's attacks that target FORTIFICATION, MONSTER or VEHICLE units.",
    "Signum Array": "In your Shooting phase, pick one enemy unit within 18\" of and visible to this unit: until the end of the phase, that unit cannot have the Benefit of Cover."
+  },
+  "damned-legionnaires": {
+   "Vengeful Spectres": "In your Shooting phase or the Fight phase, after this unit has attacked, pick one enemy unit it hit (not a MONSTER or VEHICLE): that unit takes a Battle-shock test, subtracting 1 from the result.",
+   "Combat Squads": "In the Declare Battle Formations step, you can split this unit into two units of as equal size as possible (note which models are in each).",
+   "Legionnaire Banner": "At the end of your Movement phase, if this unit controls an objective marker, that objective stays under your control (it is secured) even after this unit leaves it."
   }
  }
 }

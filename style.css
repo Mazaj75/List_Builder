@@ -2514,3 +2514,13 @@ body.play-mode .editor-body.has-details, body.play-mode .editor-body.collapsed.h
 .ys-code { font: 700 28px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 3px; padding: 8px 16px; border: 1px solid var(--border, #ccc); border-radius: 8px; }
 .ys-code.ys-wait { font-size: 16px; letter-spacing: 0; font-weight: 400; opacity: .7; }
 .lb-dlg .ys-msg { user-select: none; }
+/* Sync Lists dialog (home page) */
+.sync-dlg .sync-h { font-size: 16px; margin: 4px 0 6px; }
+.sync-dlg .sync-h + .lb-note { margin-bottom: 8px; }
+.sync-dlg .sync-all, .sync-dlg .sync-pick label { display: flex; align-items: center; gap: 8px; padding: 3px 0; cursor: pointer; }
+.sync-dlg .sync-pick { max-height: 180px; overflow-y: auto; padding-left: 22px; margin-bottom: 4px; }
+.sync-dlg .sync-out { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 12px; }
+.sync-dlg .sync-out[hidden] { display: none; }
+.sync-dlg .sync-msg { min-height: 1.2em; margin: 8px 0 14px; font-size: 14px; }
+.sync-dlg .sync-row { display: flex; gap: 8px; }
+.sync-dlg .sync-code { flex: 1; text-transform: uppercase; letter-spacing: 3px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }

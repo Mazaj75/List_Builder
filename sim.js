@@ -2400,10 +2400,13 @@ if (document.getElementById('SimRoot')) {
     let W = weaponsOf(att.group()).filter((x) => useW(att, x));
     // a weapon with several profiles fires the one that destroys the most models here (then the most damage),
     // worked out against this target's toughness, saves, Feel No Pain, wounds and the damage it already has
+    // if earlier attacks already destroyed the target, every profile scores 0 there, so the last tie-breaks are
+    // the same against an undamaged target (models destroyed, then damage)
     const fightScore = (r, segs, dmg) => {
       if (!segs) return [0, r.damage];
       const cp = Object.assign({}, dmg); allocate([r], segs, cp); settle(segs, cp);
-      return [killsOf(segs, cp), dmgTotal(cp) - dmgTotal(dmg), r.damage];
+      const fresh = {}; allocate([r], segs, fresh); settle(segs, fresh);
+      return [killsOf(segs, cp), dmgTotal(cp) - dmgTotal(dmg), killsOf(segs, fresh), dmgTotal(fresh), r.damage];
     };
     const better = (a2, b2) => { for (let i = 0; i < a2.length; i++) { if (a2[i] > b2[i] + 1e-9) return true; if (a2[i] < b2[i] - 1e-9) return false; } return false; };
     const best = (list, ctx, D, segs, dmg) => {

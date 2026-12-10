@@ -163,6 +163,11 @@
   "death-company-dreadnought": {
    "Black Rage": "Melee attacks made by this unit can re-roll Hit rolls of 1. Unless this unit is within 6\" of a friendly BLOOD ANGELS CHARACTER unit or within 12\" of a friendly CHAPLAIN unit, it cannot Fall Back and its Objective Control is 0.",
    "Driven by Fury": "In your opponent's Shooting phase, after an enemy unit has shot, if this unit was hit by one or more of those attacks, it can make a surge move of up to D6+1\""
+  },
+  "damned-legionnaires": {
+   "Vengeful Spectres": "In your Shooting phase or the Fight phase, after this unit has attacked, pick one enemy unit it hit (not a MONSTER or VEHICLE): that unit takes a Battle-shock test, subtracting 1 from the result.",
+   "Combat Squads": "In the Declare Battle Formations step, you can split this unit into two units of as equal size as possible (note which models are in each).",
+   "Legionnaire Banner": "At the end of your Movement phase, if this unit controls an objective marker, that objective stays under your control (it is secured) even after this unit leaves it."
   }
  }
 }

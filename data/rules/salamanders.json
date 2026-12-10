@@ -56,6 +56,11 @@
   "vulkan-hestan": {
    "Seeker of the Unfound": "When this model is first set up, pick one objective marker: while it is within range of that objective marker, it has OC 10, Leadership 5+ and Feel No Pain 4+.",
    "Forgefather": "In your Shooting phase, pick one enemy unit within 24\" of and visible to this model: until the end of the phase, add 2 to the Strength of [MELTA] and [TORRENT] attacks made by friendly ADEPTUS ASTARTES units that target it."
+  },
+  "damned-legionnaires": {
+   "Vengeful Spectres": "In your Shooting phase or the Fight phase, after this unit has attacked, pick one enemy unit it hit (not a MONSTER or VEHICLE): that unit takes a Battle-shock test, subtracting 1 from the result.",
+   "Combat Squads": "In the Declare Battle Formations step, you can split this unit into two units of as equal size as possible (note which models are in each).",
+   "Legionnaire Banner": "At the end of your Movement phase, if this unit controls an objective marker, that objective stays under your control (it is secured) even after this unit leaves it."
   }
  }
 }
