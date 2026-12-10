@@ -99,7 +99,8 @@
  ],
  "army": {
   "Pact of Blood": "Unless a rule says otherwise, you cannot select BLOOD LEGIONS as your Army Faction.",
-  "Blessings of Khorne": "At the start of each battle round, roll eight D6 and use the results to activate up to two Blessings of Khorne (each once per battle round). Active Blessings apply to all units with this ability until the end of the battle round; unused dice are discarded. Unbridled Bloodlust: add 1 to Charge rolls. Rage-Fuelled Invigoration: models can pile in and consolidate up to 6\". Total Carnage: when a model is destroyed by a melee attack before it has fought, roll one D6, and on a 4+ it fights before being removed. Martial Excellence: melee weapons have [SUSTAINED HITS 1]. Warp Blades: melee weapons have [LETHAL HITS]. Decapitating Strikes: melee attacks against INFANTRY units have [DEVASTATING WOUNDS]."
+  "Blessings of Khorne": "At the start of each battle round, roll eight D6 and use the results to activate up to two Blessings of Khorne (each once per battle round). Active Blessings apply to all units with this ability until the end of the battle round; unused dice are discarded. Unbridled Bloodlust: add 1 to Charge rolls. Rage-Fuelled Invigoration: models can pile in and consolidate up to 6\". Total Carnage: when a model is destroyed by a melee attack before it has fought, roll one D6, and on a 4+ it fights before being removed. Martial Excellence: melee weapons have [SUSTAINED HITS 1]. Warp Blades: melee weapons have [LETHAL HITS]. Decapitating Strikes: melee attacks against INFANTRY units have [DEVASTATING WOUNDS].",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Berzerker Glaive": "WORLD EATERS model only. Add 1 to the Attacks and Damage of the bearer's melee weapons (excluding [EXTRA ATTACKS] weapons).",
@@ -234,7 +235,7 @@
   "daemon-prince-of-khorne": {
    "Lord of Murder": "While this model is within 3\" of a friendly WORLD EATERS INFANTRY unit, it has Lone Operative.",
    "Devastating Assault": "After this model makes a Charge move, its melee weapons have [DEVASTATING WOUNDS] until the end of the turn.",
-   "Direct the Slaughter": "Once per battle round, when a friendly WORLD EATERS unit within 12\" is targeted with a Stratagem, reduce that use's CP cost by 1CP."
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "daemon-prince-of-khorne-with-wings": {
    "Bloodied Terror": "At the start of the Fight phase, each enemy unit within Engagement Range must take a Battle-shock test, subtracting 1 if it is Below Half-strength.",
@@ -255,7 +256,7 @@
    "Icon of Khorne": "While the bearer's unit contains its Icon, each enemy unit it destroys gives you 1 Bloodshed point; each point adds one D6 to your next Blessings of Khorne roll, then all points are lost."
   },
   "chaos-rhino": {
-   "Meet Any Challenge": "In your opponent's Movement phase, when an enemy unit is set up or ends a Normal, Advance or Fall Back move within 8\" of this model, units embarked in it can disembark."
+   "Meet Any Challenge": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked in it can disembark using the rapid disembark mode."
   },
   "chaos-spawn": {
    "To Slake its Rage": "This unit can declare a charge in a turn in which it Advanced."
@@ -303,7 +304,7 @@
   },
   "defiler": {
    "Scuttling Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain, but cannot end within Engagement Range; it automatically passes desperate escape tests.",
-   "Unleash Wrath": "At the end of your opponent's Movement phase, pick one enemy unit set up within 12\": this model can shoot it, or declare a charge against it (no Charge bonus)."
+   "Unleash Wrath": "At the end of your opponent's Movement phase, you can pick one enemy unit that was set up within 12\" of this model that phase: this model can shoot it (if it is an eligible target) or declare a charge that must end engaged with it."
   },
   "forgefiend": {
    "Furious Onslaught": "This model's ranged attacks against the closest eligible target within 18\" can re-roll the Hit roll."

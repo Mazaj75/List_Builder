@@ -233,7 +233,8 @@
   }
  ],
  "army": {
-  "Doctrina Imperatives": "At the start of each battle round, pick the Protector or Conqueror Imperative for your army until the end of the round. Protector: ranged weapons have [HEAVY] and improve their BS by 1; units that are BATTLELINE or within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit also subtract 1 from the Hit roll of melee attacks against them. Conqueror: ranged weapons have [ASSAULT] and melee weapons improve their WS by 1; units that are BATTLELINE or within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit also improve the Armour Penetration of their attacks by 1."
+  "Doctrina Imperatives": "At the start of each battle round, pick the Protector or Conqueror Imperative for your army until the end of the round. Protector: ranged weapons have [HEAVY] and improve their BS by 1; units that are BATTLELINE or within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit also subtract 1 from the Hit roll of melee attacks against them. Conqueror: ranged weapons have [ASSAULT] and melee weapons improve their WS by 1; units that are BATTLELINE or within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit also improve the Armour Penetration of their attacks by 1.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Radial Suffusion": "ADEPTUS MECHANICUS model only. From the second battle round, while the bearer is on the battlefield, Fallout also affects enemy units within 6\" of your opponent's deployment zone.",
@@ -276,7 +277,7 @@
    "Rad-Bombardment": "At the start of the first battle round, for each enemy unit in your opponent's deployment zone, your opponent picks take cover or stand firm and you roll one D6: stand firm, on a 3+ it suffers D3 mortal wounds; take cover, it becomes Battle-shocked and on a 5+ suffers D3 mortal wounds. In battle rounds 2-5, at the start of your Command phase, roll one D6 for each enemy unit in their deployment zone: on a 3+ it suffers 1 mortal wound and takes a Battle-shock test (Fallout)."
   },
   "adeptus-mechanicus.skitarii-hunter-cohort": {
-   "Stealth Optimisation": "Friendly SKITARII INFANTRY, SKITARII MOUNTED and IRONSTRIDER BALLISTARII units have Stealth."
+   "Stealth Optimisation": "In your opponent's Shooting phase, when an enemy unit is picked to shoot, friendly SKITARII INFANTRY, SKITARII MOUNTED and IRONSTRIDER BALLISTARII units more than 12\" away from that enemy unit have Stealth until it has finished shooting."
   },
   "adeptus-mechanicus.data-psalm-conclave": {
    "Benedictions of the Omnissiah": "At the start of the first battle round, pick one Benediction for CULT MECHANICUS units for the battle: Panegyric Procession (improve the Armour Penetration of ranged attacks against targets within half range by 1) or Citation in Savagery (units that charged this turn add 1 to the Strength and Attacks of their melee weapons when they fight)."

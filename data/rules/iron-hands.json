@@ -32,7 +32,7 @@
   }
  },
  "stratagems": {
-  "methodical-brutality-medusas-wrath-iron-hands": "When a friendly ADEPTUS ASTARTES unit is selected to shoot or fight. Until the end of the phase, its attacks have [SUSTAINED HITS 1]; if it is a VEHICLE unit, they also add 1 to the Wound roll.",
+  "methodical-brutality-medusas-wrath-iron-hands": "When a friendly ADEPTUS ASTARTES unit is selected to shoot or fight. Until the end of the phase, its attacks have [SUSTAINED HITS 1].",
   "spirits-of-iron-medusas-wrath-iron-hands": "Any phase, when a friendly ADEPTUS ASTARTES unit suffers a mortal wound. Until the end of the phase, it has Feel No Pain 5+ against mortal wounds.",
   "vengeful-animus-medusas-wrath-iron-hands": "Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit is destroyed. Before rolling for its Deadly Demise, change those rolls to an unmodified 6.",
   "ancient-fury-medusas-wrath-iron-hands": "Your Command phase. Target one friendly ADEPTUS ASTARTES DREADNOUGHT unit: until your next Command phase, add 1\" to its Move and add 1 to its Toughness, Leadership, Objective Control and the Hit roll of its attacks.",

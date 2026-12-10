@@ -72,14 +72,15 @@
   }
  ],
  "army": {
-  "Harbingers of Dread": "CHAOS KNIGHTS units with this ability benefit from active Dread abilities. Deathly Terror is active from the start; at the start of battle rounds 1, 3 and 5, pick one more Dread ability, or roll two D6 for two random ones. They stay active for the battle. Deathly Terror and Despair (each a 9\" aura): worsen the Leadership of enemy units by 1 (cumulative). Doom: add 1 to the Wound roll against Battle-shocked units. Darkness: Stealth. Dismay (9\" aura): enemy units below Starting Strength must take Battle-shock tests in your opponent's Battle-shock step. Delirium (9\" aura): Below Half-strength enemy units that fail a Battle-shock test suffer D3 mortal wounds. Dominion: add 3\" to the range of this model's auras.",
+  "Harbingers of Dread": "CHAOS KNIGHTS units with this ability benefit from the Dread abilities active for your army. Deathly Terror is active from the start of the battle. At the start of battle rounds 1, 2 and 4, pick one more Dread ability, or roll two D6 (re-rolling duplicates) to activate two at random. Active Dread abilities stay active for the rest of the battle and each can be picked only once. Deathly Terror (9\" aura): enemy units worsen their Leadership by 1. Despair: in your Command phase, pick one enemy unit within 12\" of a friendly CHARACTER with this ability; it takes a Battle-shock test. Doom: add 1 to the Wound roll against Battle-shocked units. Darkness: in your opponent's Shooting phase, when an enemy unit is picked to shoot, friendly CHAOS KNIGHTS units more than 12\" away from it have Stealth until it has shot. Dismay (9\" aura): in your opponent's Battle-shock step, enemy units below Starting Strength must take a Battle-shock test. Delirium (9\" aura): enemy units that fail a Battle-shock test suffer D3 mortal wounds. Dominion: add 3\" to the range of this model's auras.",
   "Dreadblades": "If every model in your army has the CHAOS keyword, you can include one TITANIC CHAOS KNIGHTS model or up to three WAR DOG models even without your Army Faction keyword; they cannot be your Warlord or be given Enhancements.",
-  "Super-heavy Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain up to 4\" tall, and within Engagement Range but cannot end there; crossing taller terrain, roll one D6 afterwards and on a 1 it becomes Battle-shocked."
+  "Super-heavy Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through enemy models (including MONSTER and VEHICLE models, but not TITANIC ones) and horizontally through terrain 4\" tall or less. Before the move, all its models can gain MOBILE for that move; if they do, roll one D6 after the move: on a 1 the unit suffers D3 mortal wounds.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Nightmare's Master": "CHAOS KNIGHTS model only. At the start of the Fight phase, each enemy unit within Engagement Range of the bearer must take a Battle-shock test.",
   "Tyrant's Shadow": "CHAOS KNIGHTS model only. At the end of your Command phase, one objective marker you control within range of the bearer remains yours until your opponent's Level of Control is greater at the end of a phase; while you control it, it has Deathly Terror as if it were a CHAOS KNIGHTS model.",
-  "Malevolent Heraldry": "CHAOS KNIGHTS model only. While the bearer is on the battlefield, you can re-roll one or both dice when randomly rolling Dread abilities.",
+  "Malevolent Heraldry": "CHAOS KNIGHTS model only. While an enemy unit is within 9\" of the bearer, worsen its Leadership by 1.",
   "Veil of Medrengard": "CHAOS KNIGHTS model only. The bearer has a 4+ invulnerable save against ranged attacks and 5+ against melee attacks.",
   "Knight Diabolus": "CHAOS KNIGHTS model only. Improve the WS of the bearer's melee weapons by 1; while it uses Diabolic Power, they also have [LANCE].",
   "Blasphemous Engine": "CHAOS KNIGHTS model only. Add 2 to the bearer's Wounds; you can re-roll its unit's Malefic Surge Leadership test.",
@@ -93,7 +94,7 @@
   "Blessing of the Dark Master": "CHAOS KNIGHTS model only. The bearer has Stealth; once per battle, after a saving throw is made for it, you can change that attack's Damage to 0.",
   "Pterrorshade Rookery": "KNIGHT TYRANT model only. When the bearer's unit is selected to shoot, pick one enemy unit within 24\": add 6\" to its detection range until the unit has shot.",
   "Hate-filled Dominion": "KNIGHT TYRANT model only. The bearer's unit can re-roll rolls to determine a weapon's Attacks.",
-  "Aspect of the Beast": "CHAOS KNIGHTS model only. At the start of your Command phase, pick one Dread ability: it is active for the bearer until your next Command phase.",
+  "Aspect of the Beast": "CHAOS KNIGHTS model only. (Aura) While a friendly WAR DOG unit is within 9\" of the bearer, its attacks can re-roll Wound rolls of 1.",
   "Hunter's Helm": "CHAOS KNIGHTS model only. The bearer's unit can re-roll Advance and Charge rolls.",
   "Octagram of Conjuration": "KNIGHT ABOMINANT model only. Aura: after a friendly WAR DOG model within 9\" has shot, one enemy unit it hit must take a Battle-shock test.",
   "Throne Tyrannicus": "TITANIC CHAOS KNIGHTS model only. In your Command phase, pick another CHAOS KNIGHTS CHARACTER within 9\": the bearer's auras that affect WAR DOGS are also given to it until your next Command phase.",
@@ -108,7 +109,7 @@
  },
  "detachments": {
   "chaos-knights.traitoris-lance": {
-   "Paragons of Terror": "At the start of the first battle round, after Dread abilities are chosen, you can pick one additional (non-random) Dread ability."
+   "Paragons of Terror": "Instead of picking Dread abilities with Harbingers of Dread, every Dread ability is active for your army from the start of the first battle round."
   },
   "chaos-knights.infernal-lance": {
    "Malefic Surge": "In your Command phase, pick CHAOS KNIGHTS units to take a Leadership test; failing units suffer D3 mortal wounds, passing ones are Empowered until your next Command phase. An Empowered unit can use it once: Unholy Hunger (add 3\" to a Normal, Advance or Fall Back move), Diabolic Power ([LETHAL HITS] or [SUSTAINED HITS 1] when shooting or fighting) or Unnatural Fortitude (5+ invulnerable save or Feel No Pain 6+ when targeted)."
@@ -117,16 +118,16 @@
    "Tyrannical Court": "Add 2 to the Objective Control of CHAOS KNIGHTS CHARACTER models. Once per battle round, while your Warlord is on the battlefield, you can use Claimed for the Dark Gods for 0CP."
   },
   "chaos-knights.houndpack-lance": {
-   "Marked Prey": "At the start of your Command phase, pick one enemy unit: until your next Command phase, WAR DOG attacks against it have [SUSTAINED HITS 1]. You need 3 or more WAR DOG units, which gain BATTLELINE; pick three of them to gain CHARACTER."
+   "Marked Prey": "In your Command phase, pick up to one enemy unit: it is marked prey until the end of the turn, and friendly WAR DOG attacks against it have either [LETHAL HITS] or [SUSTAINED HITS 1] (pick when the unit attacks). Your army needs 3 or more WAR DOG units, which gain BATTLELINE; pick three of them to gain CHARACTER and Strategic Commander (so they can take Enhancements and be your WARLORD)."
   },
   "chaos-knights.helhunt-lance": {
-   "Masters of the Pack": "If a TITANIC CHAOS KNIGHTS unit's aura affects friendly WAR DOG units, it also affects that unit itself while two or more friendly WAR DOG models are within its range."
+   "Masters of the Pack": "If a TITANIC CHAOS KNIGHTS unit has an aura that affects friendly WAR DOG units, that aura also affects the TITANIC unit itself while one or more friendly WAR DOG models are within its range."
   },
   "chaos-knights.bastions-of-tyranny": {
-   "Annihilate the Unworthy": "Friendly KNIGHT TYRANT units add 1 to the Hit roll against Battle-shocked units."
+   "Annihilate the Unworthy": "Friendly KNIGHT TYRANT units add 1 to the Hit roll of attacks against units that are below their Starting Strength."
   },
   "chaos-knights.hunting-warpack": {
-   "Scenting Fear": "Once per battle round, in your Shooting phase, pick one visible enemy unit within 12\" of a friendly WAR DOG unit: add 6\" to its detection range."
+   "Scenting Fear": "Friendly WAR DOG units gain Scenting Fear: in your Shooting phase, this unit can pick one visible enemy unit within 24\"; that unit is scented and has +3\" detection range."
   },
   "chaos-knights.iconoclast-fiefdom": {
    "Wretched Thralls": "You can include DAMNED units from Chaos Space Marines up to 500 points; friendly DAMNED units can re-roll Leadership tests."
@@ -145,7 +146,7 @@
   "unleash-balefire-infernal-lance-chaos-knights": "Your Shooting phase. Target one CHAOS KNIGHTS unit that has not shot: after it shoots, one enemy unit hit must take a Battle-shock test; if failed, until the end of your opponent's next turn it subtracts 2\" from its Move and 2 from its Charge rolls.",
   "warp-vision-infernal-lance-chaos-knights": "Your Shooting phase. Target one CHAOS KNIGHTS unit that has not shot: its ranged weapons have [IGNORES COVER] until the end of the phase.",
   "diabolic-bulwark-infernal-lance-chaos-knights": "Your opponent's Shooting phase, after an enemy unit selects a CHAOS KNIGHTS unit as a target. It has a 4+ invulnerable save until the end of the phase.",
-  "claimed-for-the-dark-gods-lords-of-dread-chaos-knights": "Start of your Command phase. Target one CHAOS KNIGHTS CHARACTER unit within range of an objective marker you control: your Level of Control over it counts as 5 (if lower) until your opponent's is greater at the end of a phase.",
+  "claimed-for-the-dark-gods-lords-of-dread-chaos-knights": "End of your Movement phase. Target one CHAOS KNIGHTS CHARACTER unit within range of an objective marker you control: your Level of Control over it counts as 5 (if lower) until your opponent's is greater at the end of a phase.",
   "spiteful-demise-lords-of-dread-chaos-knights": "Any phase, just after a CHAOS KNIGHTS CHARACTER unit is destroyed. Its Deadly Demise inflicts mortal wounds on a 4+ instead of a 6.",
   "runes-of-disdain-lords-of-dread-chaos-knights": "2CP. Your opponent's Shooting or Fight phase, after an enemy unit selects a CHAOS KNIGHTS CHARACTER unit as a target. Subtract 1 from the Damage of attacks allocated to it until the end of the phase.",
   "titanic-duel-lords-of-dread-chaos-knights": "Your Shooting or Fight phase. Target one CHAOS KNIGHTS CHARACTER unit that has not shot or fought: pick one enemy MONSTER or VEHICLE; its attacks against it can re-roll Hit rolls of 1 and Wound rolls of 1 (the Hit roll and the Wound roll against TITANIC units).",
@@ -158,9 +159,9 @@
   "harrying-hounds-houndpack-lance-chaos-knights": "Your opponent's Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move. One WAR DOG unit within 8\" of it can make a Normal move of up to 6\".",
   "encircling-pack-houndpack-lance-chaos-knights": "End of your opponent's Fight phase. Target one WAR DOG unit wholly within 12\" of a battlefield edge and not within Engagement Range: place it into Strategic Reserves.",
   "feral-arrogance-helhunt-lance-chaos-knights": "Any phase, after a mortal wound is allocated to a CHAOS KNIGHTS unit. Its models have Feel No Pain 5+ against mortal wounds until the end of the phase.",
-  "merciless-fusillade-helhunt-lance-chaos-knights": "Start of the Shooting or Fight phase. Target one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units that have not shot or fought: pick one enemy unit for each; until the end of the phase, their attacks must target it and have [SUSTAINED HITS 1].",
+  "merciless-fusillade-helhunt-lance-chaos-knights": "Start of the Shooting or Fight phase. Target one TITANIC CHAOS KNIGHTS unit and up to two WAR DOG units that have not shot or fought: pick one enemy unit that each of them could target; until the end of the phase, when those units shoot or fight, their attacks against it have [SUSTAINED HITS 1].",
   "beasthide-manifestation-helhunt-lance-chaos-knights": "Your opponent's Shooting or Fight phase, after an enemy unit selects a CHAOS KNIGHTS unit as a target. Until it has attacked, worsen the Armour Penetration of its attacks by 1.",
-  "flush-the-quarry-helhunt-lance-chaos-knights": "Start of your Movement phase. Target one TITANIC CHAOS KNIGHTS unit and up to three WAR DOG units within 6\" of it: until the end of the phase, those WAR DOGS can move through models and terrain and automatically pass desperate escape tests.",
+  "flush-the-quarry-helhunt-lance-chaos-knights": "Start of your Movement phase. Target one TITANIC CHAOS KNIGHTS unit and up to three friendly WAR DOG units within 9\" of it: those WAR DOG units have MOBILE until the end of the phase.",
   "contemptuous-volleys-helhunt-lance-chaos-knights": "Your Movement phase, after a CHAOS KNIGHTS unit Falls Back. It can still shoot and declare a charge this turn.",
   "goaded-beast-helhunt-lance-chaos-knights": "Your opponent's Shooting phase, after an enemy unit has shot. Target one CHAOS KNIGHTS unit that lost wounds from those attacks: it can make a surge move of up to D6\".",
   "rune-cursed-stronghold-bastions-of-tyranny-chaos-knights": "Any phase, when a KNIGHT TYRANT unit suffers a mortal wound. It has Feel No Pain 5+ against mortal wounds until the end of the phase.",
@@ -179,7 +180,7 @@
    "Warp Storms (Psychic)": "At the end of your Movement phase, roll one D6 for each enemy unit within 9\": on a 3+ that unit suffers D3 mortal wounds."
   },
   "knight-desecrator": {
-   "Obsessive Ruthlessness": "When this model shoots at a MONSTER or VEHICLE unit, ignore all modifiers to its Ballistic Skill and to its Hit and Wound rolls.",
+   "Obsessive Ruthlessness": "When this model's ranged attacks target a MONSTER or VEHICLE unit, they can ignore modifiers to its BS and WS and to the Hit and Wound rolls.",
    "Taskmaster (Aura)": "Friendly WAR DOG models within 9\" can re-roll ranged Hit rolls of 1."
   },
   "knight-despoiler": {
@@ -195,7 +196,7 @@
    "Close-range Killers (Aura)": "Friendly WAR DOG models within 9\" improve the Armour Penetration of their attacks by 1 when targeting the closest eligible enemy unit."
   },
   "knight-tyrant": {
-   "Infernal Aegis (Aura)": "Friendly WAR DOG units within 6\" have the Benefit of Cover.",
+   "Infernal Aegis (Aura)": "Friendly WAR DOG units within 6\" of this model have Feel No Pain 6+.",
    "Bastion of Corruption": "Enemy units set up as Reinforcements cannot be placed within 12\" of this model."
   },
   "chaos-cerastus-knight-acheron": {
@@ -223,10 +224,12 @@
    "Grav-pinned": "After this model shoots, one INFANTRY unit hit by its graviton crusher is slowed until the end of your opponent's next turn: subtract 2\" from its Move and 2 from its Charge rolls."
   },
   "chaos-acastus-knight-asterius": {
-   "Sunderer of Fortresses": "Add 1 to the Strength and Damage of this model's attacks against VEHICLE units, or 2 against FORTIFICATIONS."
+   "Sunderer of Fortresses": "Add 1 to the Strength and Damage of this model's attacks against VEHICLE units, or 2 against FORTIFICATIONS.",
+   "A Class of Their Own": "This unit cannot be given an Enhancement unless a rule says otherwise."
   },
   "chaos-acastus-knight-porphyrion": {
-   "Bastion of Firepower": "In a turn in which this model Remained Stationary, its ranged weapons have [LETHAL HITS]."
+   "Bastion of Firepower": "In a turn in which this model Remained Stationary, its ranged weapons have [LETHAL HITS].",
+   "A Class of Their Own": "This unit cannot be given an Enhancement unless a rule says otherwise."
   },
   "war-dog-brigand": {
    "Brigand": "This model's ranged attacks against units within range of an objective marker have [IGNORES COVER]."

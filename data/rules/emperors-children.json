@@ -176,7 +176,8 @@
  ],
  "army": {
   "Thrill Seekers": "Units with this ability can shoot and declare a charge in a turn in which they Advanced or Fell Back, but cannot target a unit they started the phase within Engagement Range of with those shots or charges.",
-  "Pact of Excess": "Unless a rule says otherwise, you cannot select LEGIONS OF EXCESS as your Army Faction."
+  "Pact of Excess": "Unless a rule says otherwise, you cannot select LEGIONS OF EXCESS as your Army Faction.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Steeped in Suffering": "EMPEROR'S CHILDREN model only. The bearer's unit adds 1 to the Hit roll against units below Starting Strength, and also 1 to the Wound roll against Below Half-strength units.",

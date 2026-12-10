@@ -221,7 +221,8 @@
  ],
  "army": {
   "Dark Pacts": "When a unit with this ability is selected to shoot or fight, it can make a Dark Pact: it first takes a Leadership test, and if that is failed it suffers D3 mortal wounds. Then its weapons have your choice of [LETHAL HITS] or [SUSTAINED HITS 1] until the end of the phase.",
-  "Cult of the Dark Gods": "KHORNE BERZERKERS, RUBRIC MARINES, PLAGUE MARINES and NOISE MARINES units can be included in a HERETIC ASTARTES army, up to 250 points (Incursion), 500 points (Strike Force) or 750 points (Onslaught)"
+  "Cult of the Dark Gods": "KHORNE BERZERKERS, RUBRIC MARINES, PLAGUE MARINES and NOISE MARINES units can be included in a HERETIC ASTARTES army, up to 250 points (Incursion), 500 points (Strike Force) or 750 points (Onslaught)",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Eager for Vengeance": "HERETIC ASTARTES model only (excluding DAMNED). The bearer's unit can shoot and declare a charge in a turn in which it Fell Back. Its attacks that target your focus of hatred add 1 to the Hit roll, and add 1 to its Charge rolls when it declares a charge against that unit.",
@@ -231,7 +232,7 @@
   "Cursed Fang": "HERETIC ASTARTES INFANTRY model only. Improve the Armour Penetration of the bearer's melee weapons by 1, and they have [PRECISION].",
   "Falsehood": "CHAOS LORD model only (excluding TERMINATOR and JUMP PACK). The bearer can start the battle in Reserves. In a Movement phase, you can destroy one model in a friendly LEGIONARIES or CHOSEN unit (with 2+ models and no Leader attached) and set the bearer up near it, attached as that unit's Leader.",
   "Shroud of Obfuscation": "HERETIC ASTARTES INFANTRY model only. The bearer has Stealth and Lone Operative.",
-  "Soul Link": "HERETIC ASTARTES INFANTRY model only. At the start of your Command phase, pick another friendly HERETIC ASTARTES INFANTRY CHARACTER model (excluding EPIC HEROES): until your next Command phase, the bearer gains the PSYKER keyword and that model's datasheet abilities.",
+  "Soul Link": "HERETIC ASTARTES INFANTRY model only. Once per battle, at the start of the first battle round, pick another friendly HERETIC ASTARTES CHARACTER model: it is soul-linked for the battle. When the bearer is destroyed, if the soul-linked model is on the battlefield, set the bearer back up at the end of the phase as close as possible to where it was destroyed, not engaged, with 3 wounds remaining; the link then ends.",
   "Despot's Claim": "HERETIC ASTARTES model only. At the start of your Command phase, if the bearer is on the battlefield, roll one D6 (add 1 if it is wholly within 12\" of the enemy deployment zone): on a 5+ you gain 1CP.",
   "Dread Reaver": "HERETIC ASTARTES model only. Melee attacks made by the bearer's unit while it is wholly within 12\" of the enemy deployment zone can re-roll the Hit roll and the Wound roll.",
   "Mark of the Hound": "HERETIC ASTARTES model only. Models in the bearer's unit have Scouts 6\"",
@@ -351,7 +352,7 @@
   "pick-them-off-deceptors-chaos-space-marines": "Your Shooting phase. Target one HERETIC ASTARTES unit that has not shot this phase: its attacks that target units below Starting Strength can re-roll the Hit roll; against units at Half-strength or below they can also re-roll the Wound roll.",
   "coils-of-deception-deceptors-chaos-space-marines": "Your Movement phase, after a HERETIC ASTARTES unit Falls Back. That unit can still shoot this turn.",
   "relentless-pursuit-deceptors-chaos-space-marines": "Your opponent's Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move. Target one HERETIC ASTARTES INFANTRY or MOUNTED unit within 8\" of it and not within Engagement Range: it can make a Normal move of up to 6\"",
-  "scrambled-coordinates-deceptors-chaos-space-marines": "Start of the Reinforcements step of your opponent's Movement phase. Target one HERETIC ASTARTES unit: until the end of the phase, enemy units arriving from Reserves cannot be set up within 12\" horizontally of it.",
+  "scrambled-coordinates-deceptors-chaos-space-marines": "Start of your opponent's Movement phase. Target one HERETIC ASTARTES unit: until the end of the phase, enemy units arriving from Reserves cannot be set up within 12\" horizontally of it.",
   "unfailingly-obdurate-renegade-raiders-chaos-space-marines": "Your opponent's Shooting or Fight phase, after an enemy unit selects a HERETIC ASTARTES unit (excluding DAMNED) as a target. Until that enemy unit has attacked, worsen the Armour Penetration of its attacks against your unit by 1.",
   "scour-and-seize-renegade-raiders-chaos-space-marines": "Fight phase. Target one HERETIC ASTARTES unit that has not fought this phase: until the end of the phase its attacks that target units within range of an objective marker have [PRECISION].",
   "opportunistic-raiders-renegade-raiders-chaos-space-marines": "End of the Fight phase. Target one HERETIC ASTARTES unit that was eligible to fight: if it is not within Engagement Range it can make a Normal move of up to 6\" (12\" if MOUNTED), otherwise it can Fall Back. It cannot embark this turn if it disembarked this turn.",
@@ -369,7 +370,7 @@
   "pitiless-cannonade-fellhammer-siege-host-chaos-space-marines": "Your Shooting phase. Target one HERETIC ASTARTES unit that has not shot this phase: its attacks that target Below Half-strength units score a Critical Hit on an unmodified Hit roll of 5+.",
   "point-blank-destruction-fellhammer-siege-host-chaos-space-marines": "Your Shooting phase. Target one HERETIC ASTARTES unit within Engagement Range that has not shot this phase: its ranged weapons (excluding [BLAST] weapons) have [PISTOL] until the end of the phase.",
   "steadfast-determination-fellhammer-siege-host-chaos-space-marines": "Your opponent's Shooting phase, after an enemy unit selects a HERETIC ASTARTES unit (excluding DAMNED) as a target. Models in your unit have Feel No Pain 5+ until the end of the phase.",
-  "siegecraft-fellhammer-siege-host-chaos-space-marines": "Start of your opponent's Charge phase. Target one HERETIC ASTARTES unit: enemy units that declare a charge against it subtract 2 from their Charge rolls (not cumulative)",
+  "siegecraft-fellhammer-siege-host-chaos-space-marines": "Start of your opponent's Charge phase. Target one HERETIC ASTARTES unit: until the end of the phase, each time an enemy unit declares a charge against it, subtract 1 from the Charge roll (not cumulative with other penalties to that roll).",
   "eye-of-the-gods-pactbound-zealots-chaos-space-marines": "Fight phase, after a HERETIC ASTARTES CHARACTER unit (excluding DAMNED, DAEMON and EPIC HEROES) destroys an enemy unit. Target that CHARACTER model: until the end of the battle, add 1 to its Move, Toughness and Wounds, and to the Attacks, Strength and Damage of its melee weapons.",
   "eternal-hate-pactbound-zealots-chaos-space-marines": "Fight phase, after an enemy unit selects a HERETIC ASTARTES unit as a target. Each time a model in your unit that has not fought is destroyed, roll one D6 (add 1 if KHORNE): on a 4+ it is not removed until it has fought.",
   "profane-zeal-pactbound-zealots-chaos-space-marines": "Shooting or Fight phase. Target one CHAOS UNDIVIDED unit that has not shot or fought this phase: its attacks can re-roll the Wound roll.",
@@ -437,8 +438,8 @@
  "units": {
   "abaddon-the-despoiler": {
    "Warmaster": "In each Command phase, pick one Warmaster ability; it is active until your next Command phase. Paragon of Hatred: friendly HERETIC ASTARTES units (excluding DAMNED) within 6\" can re-roll the Hit roll. Mark of Chaos Ascendant: friendly HERETIC ASTARTES INFANTRY and MOUNTED units (excluding DAMNED) within 6\" have a 4+ invulnerable save. Lord of the Traitor Legions: friendly HERETIC ASTARTES units (excluding DAMNED) within 6\" can re-roll Leadership and Battle-shock tests.",
-   "Dark Destiny": "Each time this unit passes a Dark Pact Leadership test with a result of 7+, you gain 1CP.",
-   "Supreme Commander": "If this model is in your army, it must be your Warlord."
+   "Supreme Commander": "If this model is in your army, it must be your Warlord.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "cypher": {
    "Agent of Discord (Aura)": "Once per turn, when your opponent targets a unit within 12\" of this model with a Stratagem, you can increase that use's CP cost by 1CP.",
@@ -472,16 +473,16 @@
    "Indentured Daemon Engines": "While this model is within 3\" of a friendly DAEMON VEHICLE unit, it has Lone Operative."
   },
   "chaos-lord": {
-   "Lord of Chaos": "Once per battle round, when this unit is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
-   "Chance for Glory": "Once per battle, at the start of the Fight phase, add 1 to the Strength, Attacks, Armour Penetration and Damage of this model's melee weapons until the end of the phase."
+   "Chance for Glory": "Once per battle, at the start of the Fight phase, add 1 to the Strength, Attacks, Armour Penetration and Damage of this model's melee weapons until the end of the phase.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "chaos-lord-in-terminator-armour": {
-   "Lord of Chaos": "Once per battle round, when this unit is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
-   "Formidably Resilient": "Halve the Damage of attacks allocated to this model."
+   "Formidably Resilient": "Halve the Damage of attacks allocated to this model.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "chaos-lord-with-jump-pack": {
-   "Lord of Chaos": "Once per battle round, when this unit is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
-   "Cruel Hunter": "While this model is leading a unit, models in it can move up to 6\" instead of 3\" when they pile in or consolidate."
+   "Cruel Hunter": "While this model is leading a unit, models in it can move up to 6\" instead of 3\" when they pile in or consolidate.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "cultist-firebrand": {
    "Fiery Faith": "While this model is leading a unit, that unit can re-roll Leadership tests.",

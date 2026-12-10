@@ -92,7 +92,7 @@
  "units": {
   "chaplain-grimaldus": {
    "Temple Relics": "At the start of your Command phase, if this unit contains one or more Cenobyte Servitors, pick one Temple Relic; this unit has it until your next Command phase. Banner of the Emperor Victorious: add 1 to this unit's Advance and Charge rolls. Column from the Major Altar: add 1 to the Toughness of models in this unit. Water from the Stoup of Elucidation: improve the Armour Penetration of this unit's melee attacks by 1.",
-   "Faithful Cenobytes": "If Chaplain Grimaldus is destroyed, any Cenobyte Servitors left in the unit are destroyed too. Cenobyte Servitors take up no transport capacity.",
+   "Faithful Cenobytes": "Cenobyte Servitors take up no transport capacity.",
    "Litanies of the Devout": "Melee attacks made by this unit can re-roll the Hit roll."
   },
   "high-marshal-helbrecht": {

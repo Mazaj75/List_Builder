@@ -1,7 +1,8 @@
 {
  "about": "Necron rules, summarized in our own words.",
  "army": {
-  "Reanimation Protocols": "At the end of your Command phase, every friendly NECRONS unit on the battlefield with this ability activates its Reanimation Protocols and heals D3 wounds: damaged models regain wounds and destroyed models can be returned to the unit."
+  "Reanimation Protocols": "In your Command phase, every friendly NECRONS unit on the battlefield with this ability activates its Reanimation Protocols and heals D3 wounds: damaged models regain wounds and destroyed models can be returned to the unit.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Necrodermis": "Each attack allocated to this model has its Damage reduced by 1.",
@@ -115,8 +116,8 @@
    "Atomic Energy Manipulator": "If it destroyed models in the Fight phase, its Mechanical Augmentation range grows by 3\" for the rest of the battle, up to 12\"."
   },
   "necrons.imotekh-the-stormlord": {
-   "Grand Strategist": "While on the battlefield, you gain 1CP at the start of each of your Command phases.",
-   "Lord of the Storm": "Once per battle, at end of your Command phase, roll a D6 per enemy unit within 12\": 2-5 deals D3 mortal wounds, 6 deals D3+3."
+   "Lord of the Storm": "Once per battle, at end of your Command phase, roll a D6 per enemy unit within 12\": 2-5 deals D3 mortal wounds, 6 deals D3+3.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "necrons.nekrosor-ammentar": {
    "Protective Disciples": "Gains Lone Operative while it is within 3\" of another friendly DESTROYER CULT unit.",
@@ -177,10 +178,12 @@
    "Multi-threat Eliminator": "Once per turn, in the opponent's Shooting phase, after an enemy shoots a Necrons unit within 3\", a nearby model can shoot that enemy as if it were your Shooting phase."
   },
   "necrons.overlord": {
-   "Implacable Resilience": "Each attack allocated to this model has its Damage reduced by 1."
+   "Implacable Resilience": "Each attack allocated to this model has its Damage reduced by 1.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "necrons.overlord-with-translocation-shroud": {
-   "Translocation Shroud": "When its unit Advances, skip the roll and gain 6\" of Move; Normal, Advance, or Fall Back moves can pass through models and terrain but not end on them."
+   "Translocation Shroud": "When its unit Advances, skip the roll and gain 6\" of Move; Normal, Advance, or Fall Back moves can pass through models and terrain but not end on them.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "necrons.plasmancer": {
    "Harbinger of Destruction": "While leading, unmodified ranged Hit rolls of 5+ score a Critical Hit for the unit.",
@@ -312,7 +315,7 @@
    "Transport": "Carries one NECRONS INFANTRY unit."
   },
   "necrons.annihilation-barge": {
-   "Malevolent Arcing": "When targeting with the twin tesla destructor, roll a D6 for the target and each other enemy within 3\"; on 5+ that unit suffers D3 mortal wounds after the attacks."
+   "Malevolent Arcing": "In your Shooting phase, after this model has shot, pick up to one enemy unit hit by its twin tesla destructor: roll one D6 for it and for every other enemy unit within 3\" of it; on a 5+, that unit suffers D3 mortal wounds after this model's attacks are resolved."
   },
   "necrons.canoptek-spyders": {
    "Canoptek Swarm": "In your Command phase, pick a friendly Canoptek Scarab Swarms unit within 6\" and return one destroyed model to it for each Spyder in this unit.",
@@ -426,7 +429,7 @@
    "Command Protocols": "While a NECRONS CHARACTER model is leading a unit, each time a model in that unit makes an attack, add 1 to the Hit roll."
   },
   "necrons.annihilation-legion": {
-   "Annihilation Protocol": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll; if one or more of the targets of that charge are Below Half-strength, also add 1 to the Charge roll. Each time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to that attack's Armour Penetration."
+   "Annihilation Protocol": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll; if one or more of the targets of that charge are Below Half-strength, also add 1 to the Charge roll. Each time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to that attack's Armour Penetration. Friendly NEKROSOR AMMENTAR models have Strategic Commander."
   },
   "necrons.canoptek-court": {
    "Power Matrix": "Your deployment zone is always within your Power Matrix. At the start of any phase, if you control at least half the objective markers in No Man's Land, No Man's Land is within your Power Matrix until the end of that phase; the same applies to your opponent's deployment zone if you control at least half the objective markers in it. Each time a model in a CRYPTEK or CANOPTEK unit from your army makes an attack, re-roll a Hit roll of 1; if that unit is wholly within your Power Matrix, you can re-roll the Hit roll instead."
@@ -444,7 +447,7 @@
    "Technosorcerous Augmentations": "Ranged weapons equipped by CRYPTEK models from your army have the [ASSAULT] ability. In your Shooting phase, each time a CRYPTEK unit from your army is selected to shoot, choose one of [ANTI-INFANTRY 3+], [ANTI-MOUNTED 4+], [ASSAULT], [HEAVY] or [IGNORES COVER]; until the end of the phase, ranged weapons equipped by models in that unit have that ability."
   },
   "necrons.cursed-legion": {
-   "Cold Fervour": "Add 2 to the Strength characteristic of weapons equipped by DESTROYER CULT models from your army. The first time each turn a DESTROYER CULT unit from your army destroys an enemy unit or leaves it Below Half-strength with its attacks, after it has finished its attacks add 2 to the Strength characteristic of weapons equipped by friendly NECRONS models (excluding DESTROYER CULT, MONSTER and TITANIC models) until the end of the turn."
+   "Cold Fervour": "Add 2 to the Strength characteristic of weapons equipped by DESTROYER CULT models from your army. The first time each turn a DESTROYER CULT unit from your army destroys an enemy unit or leaves it Below Half-strength with its attacks, after it has finished its attacks add 2 to the Strength characteristic of weapons equipped by friendly NECRONS models (excluding DESTROYER CULT, MONSTER and TITANIC models) until the end of the turn. Friendly NEKROSOR AMMENTAR models have Strategic Commander."
   },
   "necrons.pantheon-of-woe": {
    "Cosmic Distortion": "Friendly NECRONS MONSTER units have the Distortion Fields (Aura) ability: while an enemy unit is within 6\" of such a unit, each attack that targets that enemy unit gets +1 Armour Penetration. At the start of any phase, a NECRONS MONSTER unit can suffer 3 mortal wounds; if it does, its aura range becomes 9\" until the end of that phase."

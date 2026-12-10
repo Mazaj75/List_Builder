@@ -126,12 +126,11 @@
    "The Spiritshield Helm": "This unit has Feel No Pain 3+ against psychic attacks and mortal wounds."
   },
   "lion-eljonson": {
-   "Dark Angels Bodyguard": "While this model is within 3\" of a friendly DARK ANGELS INFANTRY unit, it has Lone Operative.",
-   "The Emperor's Shield": "Subtract 1 from the Wound roll of attacks that target this model whose Strength is greater than its Toughness.",
-   "Primarch of the First Legion": "In each Command phase, pick up to two of the following; they last until your next Command phase. Mist-wreathed Shadow Realms: when not within Engagement Range, this model can be placed into Strategic Reserves and make an ingress move in your next turn. Martial Exemplar (aura): melee attacks made by nearby friendly DARK ANGELS units can re-roll Hit rolls of 1 and Wound rolls of 1. No Hiding from the Watchers (aura): nearby friendly DARK ANGELS units have Feel No Pain 5+ against psychic attacks and mortal wounds.",
+   "Dark Angels Bodyguard": "While this model is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, it has Lone Operative.",
+   "The Emperor's Shield": "Subtract 1 from the Wound roll of attacks that target this model whose Strength is greater than its Toughness. Once per battle (one use for your whole army), when attacks are allocated to this model, it can have a 3+ invulnerable save against them.",
+   "Primarch of the First Legion": "In each Command phase, pick up to two of the following; they last until your next Command phase. Mist-wreathed Shadow Realms: when not within Engagement Range, this model can be placed into Strategic Reserves and make an ingress move in your next turn. Martial Exemplar (aura): melee attacks made by nearby friendly ADEPTUS ASTARTES units can re-roll Hit rolls of 1 and Wound rolls of 1. No Hiding from the Watchers (aura): nearby friendly ADEPTUS ASTARTES units have Feel No Pain 5+ against psychic attacks and mortal wounds.",
    "Supreme Commander": "If this model is in your army, it must be your Warlord.",
-   "Master Strategist": "In your Command phase, pick one combat doctrine: it is active for this model, in addition to any others, until your next Command phase.",
-   "The Watchers": "This model has Feel No Pain 4+ against psychic attacks and mortal wounds."
+   "Master Strategist": "In your Command phase, pick one combat doctrine: it is active for this model, in addition to any others, until your next Command phase."
   },
   "sammael": {
    "Cut Off Their Escape": "When an enemy unit (excluding MONSTER and VEHICLE units) within Engagement Range of this unit Falls Back, it must make a desperate escape; if it is Battle-shocked, subtract 1 from those hazard rolls.",
@@ -167,7 +166,7 @@
    "Stasis Bomb": "At the end of your opponent's Fight phase, pick one enemy unit (excluding AIRCRAFT and units with Lone Operative) within 24\" of and visible to this model: it is slowed until the end of its next Movement phase. When a slowed unit is selected to move (unless it remains stationary), roll one D6: on a 1-4 it suffers D3 mortal wounds and subtract 2\" from its Move; on a 5-6 it suffers 2D3 mortal wounds and subtract 3\" from its Move."
   },
   "ravenwing-darkshroud": {
-   "Icon of Old Caliban (Aura)": "Friendly DARK ANGELS units within 6\" of this model have Stealth."
+   "Icon of Old Caliban (Aura)": "Friendly ADEPTUS ASTARTES units within 6\" of this model have Stealth."
   }
  }
 }

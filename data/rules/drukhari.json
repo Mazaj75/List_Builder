@@ -154,12 +154,13 @@
   }
  ],
  "army": {
-  "Power from Pain": "Pain abilities only work while a unit is Empowered. You gain 1 Pain token at the start of your Command phase, 1 for each enemy unit destroyed and 1 for each enemy unit that fails a Battle-shock test; spend a token to Empower a unit until the end of the phase. When an Attached unit is Empowered, the Pain abilities of its Leader and Bodyguard all apply.",
-  "Corsairs and Travelling Players": "Your army can include HARLEQUINS and ANHRATHE units up to 250 (Incursion), 500 (Strike Force) or 750 (Onslaught) points combined; they cannot be your Warlord or be given Enhancements."
+  "Power from Pain": "Pain abilities only work while a unit is Empowered. You gain 2 Pain tokens at the start of the battle, 1 at the start of your Command phase, 1 for each enemy unit destroyed and 1 for each enemy unit that fails a Battle-shock test; spend a token to Empower a unit until the end of the phase. When an Attached unit is Empowered, the Pain abilities of its Leader and Bodyguard all apply.",
+  "Corsairs and Travelling Players": "Your army can include HARLEQUINS and ANHRATHE units up to 250 (Incursion), 500 (Strike Force) or 750 (Onslaught) points combined; they cannot be your Warlord or be given Enhancements.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Dark Vitality": "DRUKHARI model only. The bearer's unit is always Empowered without spending Pain tokens.",
-  "Labyrinthine Cunning": "ARCHON model only. At the start of your Command phase, if the bearer is on the battlefield, spend 1 Pain token to gain 1CP, or roll one D6 and gain 1CP on a 4+.",
+  "Labyrinthine Cunning": "ARCHON model only. The bearer's unit's ranged weapons have [ASSAULT], and Advancing or Falling Back does not stop it from shooting, declaring a charge or starting an action that turn.",
   "Eye of Spite": "SUCCUBUS model only. Add 1 to the Attacks and Armour Penetration of the bearer's melee weapons; when its unit is selected to fight, you can spend 1 Pain token to make it 2 instead until the end of the phase.",
   "Crucible of Malediction": "HAEMONCULUS model only. Once per battle, in your Shooting phase, each enemy unit within 12\" takes a Battle-shock test (subtracting 1 if you spend 1 Pain token); each PSYKER unit that fails suffers 3 mortal wounds.",
   "Phantasmal Smoke": "DRUKHARI model only. While the bearer's unit is wholly within 6\" of a friendly DRUKHARI TRANSPORT, it has Stealth and the Benefit of Cover against ranged attacks.",
@@ -185,7 +186,8 @@
   "Hyperstimm Trafficker": "SUCCUBUS model only. Add 1 to the Toughness of models in the bearer's unit.",
   "Contempt for Rivals": "ARCHON model only. Attacks by the bearer's unit have [PRECISION].",
   "Gnarlskin Experimentor": "HAEMONCULUS model only. Subtract 1 from the Wound roll of attacks against the bearer's unit whose Strength exceeds its Toughness.",
-  "Elixir of the Corpse Courts (Upgrade)": "CRONOS or TALOS unit only. This unit has a 5+ invulnerable save."
+  "Elixir of the Corpse Courts (Upgrade)": "CRONOS or TALOS unit only. This unit has a 5+ invulnerable save.",
+  "Prelude Performer": "SUCCUBUS model only. The bearer's unit has Scouts 8\"."
  },
  "detachments": {
   "drukhari.realspace-raiders": {
@@ -207,13 +209,13 @@
    "Callous Competition": "DRUKHARI start the battle winning the wager; each time a DRUKHARI or HARLEQUINS unit destroys an enemy unit, its side becomes the winner. Winning units re-roll Hit rolls of 1; losing units re-roll Hit and Wound rolls of 1. You can include HARLEQUINS up to 500/1000/1500 points (they cannot be your Warlord), but not use Corsairs and Travelling Players."
   },
   "drukhari.exhibition-of-slaughter": {
-   "Exacting Cruelty": "Melee attacks of friendly WYCH CULT units against units (excluding MONSTERS and VEHICLES) have [LETHAL HITS]."
+   "Exacting Cruelty": "Melee attacks of friendly WYCH CULT units against units (excluding MONSTERS and VEHICLES) have [LETHAL HITS]. A friendly WYCH CULT unit that made a Charge move this turn adds 1 to the Strength of its melee attacks."
   },
   "drukhari.kabalite-agonysts": {
-   "Contracted Harvest": "Ranged attacks of friendly BLADES FOR HIRE and KABAL units against units (excluding MONSTERS and VEHICLES) have [SUSTAINED HITS 1]."
+   "Contracted Harvest": "Ranged attacks of friendly BLADES FOR HIRE and KABAL units against units (excluding MONSTERS and VEHICLES) have [SUSTAINED HITS 1]. A friendly BLADES FOR HIRE or KABAL unit that made a Charge move this turn adds 1 to the Strength of its melee attacks."
   },
   "drukhari.tools-of-torment": {
-   "Darkest Artifice": "Subtract 1 from the Wound roll of attacks against friendly CRONOS and TALOS units whose Strength exceeds their Toughness."
+   "Darkest Artifice": "Friendly CRONOS and TALOS units add 2 to their Toughness. A friendly HAEMONCULUS COVENS unit that made a Charge move this turn adds 1 to the Strength of its melee attacks."
   }
  },
  "stratagems": {
@@ -241,7 +243,7 @@
   "distillers-of-fear-covenite-coterie-drukhari": "2CP. Fight phase. Target one HAEMONCULUS COVENS unit that has not fought: its attacks against Battle-shocked units have [DEVASTATING WOUNDS].",
   "connoisseurs-of-pain-covenite-coterie-drukhari": "Your opponent's Shooting or Fight phase, after an enemy unit selects a DRUKHARI unit as a target. Spend 1 Pain token: worsen the Armour Penetration of attacks against it by 1; a surviving HAEMONCULUS COVENS unit regains that token at the end of the phase.",
   "enfolding-nightmare-covenite-coterie-drukhari": "Your opponent's Shooting phase, after an enemy unit has shot at a HAEMONCULUS COVENS unit. It can make a surge move of up to D6\".",
-  "double-cross-kabalite-cartel-drukhari": "Fight phase, after an enemy unit selects a KABAL or BLADES FOR HIRE unit as a target. Pick another friendly DRUKHARI unit (excluding VEHICLES): attacks from models within its Engagement Range are allocated to it instead, with no saving throw, as mortal wounds equal to their Damage.",
+  "double-cross-kabalite-cartel-drukhari": "Fight phase, after an enemy unit selects a KABAL or BLADES FOR HIRE unit as a target. Pick another friendly DRUKHARI unit engaged with that enemy unit. Until the end of the phase, at the end of the Wound roll step, your opponent resolves each wound against your target by ending its attack sequence, and your picked unit suffers mortal wounds equal to that attack's Damage instead, until no wounds are left or the picked unit is destroyed.",
   "taken-alive-kabalite-cartel-drukhari": "Fight phase. Target one DRUKHARI unit that has not fought: add 1 to the Hit roll of its attacks; if they destroy your Contract unit, every enemy unit takes a Battle-shock test (gaining at most 3 Pain tokens).",
   "tailored-toxins-kabalite-cartel-drukhari": "Your Shooting or Fight phase. Target one KABAL or BLADES FOR HIRE unit that has not shot or fought: its attacks against your Contract unit score a Critical Hit on an unmodified 5+.",
   "enemies-without-number-kabalite-cartel-drukhari": "Your Command phase, just after a Contract is completed. Target your ARCHON Warlord: pick a new Contract and a matching enemy unit.",
@@ -255,13 +257,13 @@
   "dance-macabre-reapers-wager-drukhari": "2CP. Your opponent's Movement phase, after an enemy unit ends a move. One DRUKHARI or HARLEQUINS INFANTRY unit within 8\" can make a Normal move of up to D6\" (6\" if losing the wager).",
   "planned-strikes-exhibition-of-slaughter-drukhari": "Fight phase, when a WYCH CULT unit is selected to fight. Its melee attacks have [LETHAL HITS].",
   "sculpting-the-stage-exhibition-of-slaughter-drukhari": "Your Movement phase, when a WYCH CULT unit Advances or Falls Back. It can still start an action this turn.",
-  "acrobatic-display-exhibition-of-slaughter-drukhari": "Your opponent's Shooting phase, when an enemy unit targets a WYCH CULT unit. It has a 5+ invulnerable save until the end of the phase.",
   "prioritised-victim-kabalite-agonysts-drukhari": "Your Shooting or Fight phase, when a BLADES FOR HIRE or KABAL unit targets a CHARACTER unit. Its attacks against CHARACTERS re-roll Hit and Wound rolls of 1.",
   "shadows-reach-kabalite-agonysts-drukhari": "Your Shooting phase, after a BLADES FOR HIRE or KABAL unit has shot. Its attacks do not stop it from being hidden.",
   "killers-from-the-dark-spires-kabalite-agonysts-drukhari": "Your Shooting phase, when a KABALITE WARRIORS unit is selected to shoot. Its ranged attacks have [IGNORES COVER].",
-  "salting-the-wound-tools-of-torment-drukhari": "Fight phase, when a CRONOS or TALOS unit is selected to fight. Its attacks against Battle-shocked units have [DEVASTATING WOUNDS].",
   "dividends-of-agony-tools-of-torment-drukhari": "Fight phase, when a HAEMONCULUS COVENS unit destroys an enemy unit. One visible enemy unit within 12\" takes a Battle-shock test, subtracting 1.",
-  "urgent-metamorphosis-tools-of-torment-drukhari": "Your Movement phase, when a HAEMONCULUS COVENS unit Falls Back. It can still declare a charge this turn."
+  "urgent-metamorphosis-tools-of-torment-drukhari": "Your Movement phase, when a HAEMONCULUS COVENS unit Falls Back. It can still shoot and declare a charge this turn.",
+  "archdisruptor-darts-exhibition-of-slaughter-drukhari": "Your Charge phase, when a friendly WYCH CULT unit ends a Charge move. Pick one enemy MONSTER or VEHICLE unit engaged with it and roll six D6: it suffers 1 mortal wound for each 4+.",
+  "sacrificial-sloughskin-tools-of-torment-drukhari": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly HAEMONCULUS COVENS unit. Worsen the Armour Penetration of attacks against your unit by 1 until that enemy unit has finished attacking."
  },
  "units": {
   "drazhar": {
@@ -286,10 +288,10 @@
   "archon": {
    "Hatred Eternal (Pain)": "In the Shooting or Fight phase, spend 1 Pain token to Empower this unit: its attacks can re-roll the Hit roll.",
    "Overlord": "Once per battle, at the start of any phase, one Battle-shocked friendly DRUKHARI unit within 12\" is no longer Battle-shocked.",
-   "Devious Mastermind": "Once per battle round, when this model's unit is targeted with a Stratagem, reduce its cost by 1CP.",
    "Shadowfield": "While this model has an invulnerable save, its unit cannot re-roll saving throws; the first time it loses a wound (not from mortal wounds), it loses its invulnerable save for the rest of the battle.",
    "Soul Trap": "Add 1 to the Attacks and Strength of the bearer's melee weapons; after it first destroys an enemy model in melee, add 1 more to each for the rest of the battle.",
-   "Hatred Eternal": "In the Shooting or Fight phase, spend 1 Pain token to Empower this unit: its attacks can re-roll the Hit roll."
+   "Hatred Eternal": "In the Shooting or Fight phase, spend 1 Pain token to Empower this unit: its attacks can re-roll the Hit roll.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "haemonculus": {
    "Fleshcraft (Pain)": "In your Command phase, spend 1 Pain token to Empower this unit: return up to D3+1 destroyed Bodyguard models to it.",

@@ -9,7 +9,7 @@
    "Anvil of Endurance": "In the Fight phase, when this model is destroyed, if its unit has not been selected to fight this phase, roll one D6: on a 4+ do not remove it yet. It is removed after its unit has fought or at the end of the phase, whichever comes first."
   },
   "logan-grimnar": {
-   "High King of Fenris": "Once per battle round, in your Movement phase, you can select one friendly SPACE WOLVES unit in Strategic Reserves. When that unit makes an ingress move, treat the battle round number as one higher than it is.",
+   "High King of Fenris": "Once per battle round, in your Movement phase, you can select one friendly ADEPTUS ASTARTES unit in Strategic Reserves. When that unit makes an ingress move, treat the battle round number as one higher than it is.",
    "Guile of the Wolf (Aura)": "At the start of each phase, the Assault, Devastator and Tactical Doctrines are all active for this unit."
   },
   "njal-stormcaller": {
@@ -35,9 +35,9 @@
    "Force of Untamed Destruction": "This model cannot be your WARLORD."
   },
   "iron-priest": {
-   "Gift of the Iron Wolf": "In your Movement phase, at the start or end of this unit's move, select up to one friendly SPACE WOLVES VEHICLE model within 3\". It heals D3 wounds, and until the start of your next Movement phase its attacks can ignore any or all modifiers to the Hit roll and the Wound roll. Each VEHICLE model can only be selected once per phase.",
-   "Iron Priest": "While this model is within 3\" of a friendly SPACE WOLVES VEHICLE unit, it has the Lone Operative ability.",
-   "Judgement of the Omnissiah": "This model's attacks that target an enemy unit engaged with a friendly SPACE WOLVES VEHICLE can re-roll the Wound roll."
+   "Gift of the Iron Wolf": "In your Movement phase, at the start or end of this unit's move, select up to one friendly ADEPTUS ASTARTES VEHICLE model within 3\". It heals D3 wounds, and until the start of your next Movement phase its attacks can ignore any or all modifiers to the Hit roll and the Wound roll. Each VEHICLE model can only be selected once per phase.",
+   "Iron Priest": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, it has the Lone Operative ability.",
+   "Judgement of the Omnissiah": "This model's attacks that target an enemy unit engaged with a friendly ADEPTUS ASTARTES VEHICLE can re-roll the Wound roll."
   },
   "wolf-guard-battle-leader": {
    "Tempered Ferocity": "This unit's attacks have [SUSTAINED HITS 1], and its attacks that target an enemy unit within 6\" can re-roll Hit rolls of 1.",
@@ -57,7 +57,7 @@
   },
   "fenrisian-wolves": {
    "Predatory Instinct": "Once per battle round, in your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged it can make a Normal move of up to D6\".",
-   "Hunting Hounds": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER (excluding WULFEN) and is not Battle-shocked, it has +1 Objective Control."
+   "Hunting Hounds": "While this unit is within 6\" of a friendly ADEPTUS ASTARTES CHARACTER (excluding WULFEN) and is not Battle-shocked, it has +1 Objective Control."
   },
   "wolf-guard-terminators": {
    "Rugged Resilience": "Subtract 1 from the Wound roll of attacks that target this unit if the attack's Strength is greater than this unit's Toughness.",
@@ -65,7 +65,7 @@
   },
   "wolf-scouts": {
    "Deadly Stalkers": "This unit's attacks that target an enemy unit more than 6\" from every other enemy unit get +1 to the Wound roll.",
-   "Hunting Hounds": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER (excluding WULFEN) and is not Battle-shocked, its Hunting Wolf models have +1 Objective Control.",
+   "Hunting Hounds": "While this unit is within 6\" of a friendly ADEPTUS ASTARTES CHARACTER (excluding WULFEN) and is not Battle-shocked, its Hunting Wolf models have +1 Objective Control.",
    "Haywire Mine": "Once per battle, in your Shooting phase, select up to one visible enemy unit within 6\" and roll one D6: on a 2+ it suffers D3 mortal wounds, or 2D3 mortal wounds if it is a VEHICLE unit."
   },
   "wulfen": {
@@ -83,11 +83,11 @@
   "wolf-guard-headtakers": {
    "Headhunters": "At the start of the first battle round, select up to one enemy unit as this unit's quarry. This unit's attacks against its quarry have [DEVASTATING WOUNDS] and [PRECISION]. Each time the quarry is destroyed, select a new enemy unit as the quarry.",
    "Let Loose the Wolves": "At the start of the Declare Battle Formations step, you can split this unit in two: one with all Wolf Guard Headtaker models and any Leader and Support models, the other with all Hunting Wolf models. Each new unit has its own Starting Strength.",
-   "Hunting Hounds": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER (excluding WULFEN) and is not Battle-shocked, its Hunting Wolf models have +1 Objective Control.",
+   "Hunting Hounds": "While this unit is within 6\" of a friendly ADEPTUS ASTARTES CHARACTER (excluding WULFEN) and is not Battle-shocked, its Hunting Wolf models have +1 Objective Control.",
    "Storm Shield": "This model has a 4+ invulnerable save."
   },
   "venerable-dreadnought": {
-   "Fervour of the Ancients (Aura)": "While this unit is on the battlefield, add 1 to Advance and Charge rolls made for friendly SPACE WOLVES units within 6\".",
+   "Fervour of the Ancients (Aura)": "While this unit is on the battlefield, add 1 to Advance and Charge rolls made for friendly ADEPTUS ASTARTES units within 6\".",
    "Blizzard Shield": "This model has a 4+ invulnerable save."
   },
   "wulfen-dreadnought": {
@@ -258,4 +258,4 @@
   "unbridled-feroicity-saga-of-the-beastslayer-space-wolves": "Target: a BLOOD CLAWS, THUNDERWOLF CAVALRY or WULFEN unit selected to fight. Its melee attacks have [LANCE].",
   "wolf-totems-saga-of-the-great-wolf-space-wolves": "Target: an INFANTRY or MOUNTED unit that would lose a wound to a mortal wound. It has Feel No Pain 5+ against mortal wounds."
  }
-}
+}

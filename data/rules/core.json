@@ -1,6 +1,6 @@
 {
  "about": "Core abilities and weapon abilities (11th edition), written in our own words.",
- "checked": "2026-11-26 against the 11th edition core rules",
+ "checked": "2026-12-10 against the 11th edition core rules, including the December 2026 update",
  "abilities": {
   "Deadly Demise": "Written as Deadly Demise X. When this model is destroyed (after any embarked units have made their emergency disembark moves), roll one D6. On a 6 it suffers a deadly demise: every unit within 6\" suffers X mortal wounds. If X is a random number, roll it separately for each unit.",
   "Deep Strike": "If every model in the unit has this ability, when the unit makes an ingress move it can be set up anywhere more than 8\" horizontally from every enemy unit, including inside the enemy deployment zone.",
@@ -12,8 +12,8 @@
   "Support": "In the Muster Armies step, before the battle, select one friendly bodyguard unit this unit can join. This unit joins it for the whole battle, forming one attached unit. A support unit must be attached to a bodyguard, and a bodyguard unit can normally have only one leader and one support unit attached.",
   "Lone Operative": "Written as Lone Operative X\". While the unit is not part of an attached unit, enemy models more than X\" away cannot see it, and [INDIRECT FIRE] weapons can only target it if the attacker is within X\". If the unit has this ability with more than one value, the highest value applies to the whole unit.",
   "Scouts": "Written as Scouts X\". If every model in the unit has this ability, in the Resolve Pre-battle Abilities step: a unit in Reserves can be set up anywhere wholly within your deployment zone, and a unit wholly within your deployment zone can make a scout move of up to X\". A scout move must end more than 8\" horizontally from every enemy unit.",
-  "Stealth": "If every model in the unit has this ability, each time a ranged attack targets the unit, the unit gets the Benefit of Cover against that attack.",
-  "Super-heavy Walker": "Each time the unit makes a Normal, Advance or Fall Back move, its models can move through other models (except TITANIC models) and horizontally through terrain 4\" tall or less. Before the move, all its models can also gain MOBILE for that move; if they do, roll one D6 after the move: on a 1 the unit is Battle-shocked.",
+  "Stealth": "If every model in the unit has this ability, each time a ranged attack targets the unit, the unit gets the Benefit of Cover against that attack. [IGNORES COVER] does not remove this cover.",
+  "Super-heavy Walker": "Each time the unit makes a Normal, Advance or Fall Back move, its models can move through enemy models (including MONSTER and VEHICLE models, but not TITANIC ones) and horizontally through terrain 4\" tall or less. Before the move, all its models can also gain MOBILE for that move; if they do, roll one D6 after the move: on a 1 the unit suffers D3 mortal wounds.",
   "Assault": "If the unit is unengaged and Advanced this turn, in the Shooting phase it can use assault shooting, attacking with its [ASSAULT] weapons only. For the rest of that phase it cannot start actions.",
   "Blast": "Each time you gather attack dice for this weapon, add 1 attack die for every 5 models in the target unit (rounding down). [BLAST X] adds X dice for every 5 models instead.",
   "Close-quarters": "A unit with [CLOSE-QUARTERS] weapons can use close-quarters shooting while it is engaged. Each non-MONSTER, non-VEHICLE model attacks with either its [CLOSE-QUARTERS] weapons or its other ranged weapons, not both.",
@@ -21,7 +21,7 @@
   "Extra Attacks": "When the unit fights, each model attacks with every [EXTRA ATTACKS] weapon it has, plus one other melee weapon if it has one. These attacks are made in addition to its other melee attacks.",
   "Hazardous": "After the unit has resolved all its attacks when it shoots or fights, make one hazard roll for each [HAZARDOUS] weapon that was selected: roll one D6, and on a 1-2 it fails. For each failure, the unit suffers 1 mortal wound, or 3 if every model in it is a MONSTER or VEHICLE.",
   "Heavy": "In the Shooting phase, add 1 to the Hit roll if the unit is unengaged, was not set up this turn and none of its models moved more than 3\" this turn.",
-  "Ignores Cover": "Each time an attack is made with this weapon, the target cannot have the Benefit of Cover against it, whatever rule would grant it.",
+  "Ignores Cover": "Each time an attack is made with this weapon, the target cannot have the Benefit of Cover against it, whatever rule would grant it. Exception: if the target unit has Stealth, [IGNORES COVER] does nothing against it.",
   "Indirect Fire": "If the unit is unengaged and did not Advance, in the Shooting phase it can target units that are not visible to it. The target gets the Benefit of Cover against these attacks, Hit rolls cannot be re-rolled, and unmodified Hit rolls of 1-5 fail. If the unit Remained Stationary and a friendly unit can see the target, only unmodified Hit rolls of 1-3 fail.",
   "Lance": "Each time an attack is made with this weapon, if the attacking unit made a Charge move this turn, add 1 to the Wound roll.",
   "Lethal Hits": "Each time an attack with this weapon scores a Critical Hit, you can choose to wound the target automatically, without making a Wound roll.",
@@ -59,7 +59,7 @@
   "Overcharge": "Subtract 2 from each Hazardous test made for this weapon profile.",
   "Psychic Assassin": "Each time this weapon targets a PSYKER unit, its Attacks characteristic is 6 instead.",
   "Harpooned": "When the bearer's unit declares a charge in a turn in which this weapon hit an enemy MONSTER or VEHICLE within 12\", you can add 2 to the Charge roll; if you do, the charge must end within Engagement Range of that target.",
-  "Benefit of Cover": "Each time a ranged attack targets a unit, the unit has the Benefit of Cover against it if every model in the unit is either an INFANTRY, BEASTS or SWARM model within a terrain area, or not fully visible to the attacking model because of terrain features or obscuring terrain areas in the way. While a unit has the Benefit of Cover, worsen the BS characteristic of that attack by 1 (so it needs a higher Hit roll). Stealth, Smokescreen and [INDIRECT FIRE] can also give it; [IGNORES COVER] stops it."
+  "Benefit of Cover": "Each time a ranged attack targets a unit, the unit has the Benefit of Cover against it if every model in the unit is either an INFANTRY, BEASTS or SWARM model within a terrain area that contains light or dense terrain, or not fully visible to the attacking model because of terrain features or obscuring terrain areas in the way. While a unit has the Benefit of Cover, worsen the BS characteristic of that attack by 1 (so it needs a higher Hit roll). Stealth, Smokescreen and [INDIRECT FIRE] can also give it; [IGNORES COVER] stops it, except against a unit with Stealth."
  },
  "terms": {
   "Critical Hit": "An unmodified Hit roll of 6. It always hits, and abilities such as Lethal Hits and Sustained Hits trigger on it.",
@@ -78,7 +78,7 @@
   "Battle-shocked": "A unit that failed a Battle-shock test. Until your next Command phase, its models have an Objective Control of 0 and it cannot be targeted by your Stratagems.",
   "Battle-shock step": "The part of the Command phase in which your units that are Below Half-strength take Battle-shock tests.",
   "Battle-shock": "The state of a unit that failed a Battle-shock test (see Battle-shocked).",
-  "Desperate Escape test": "A D6 rolled for models that Fall Back in certain situations, such as while Battle-shocked. Each failed test destroys one model.",
+  "Desperate Escape test": "A D6 rolled for models that Fall Back in certain situations, such as while Battle-shocked. Each failed test destroys one model. When a rule tells a unit to take a Desperate Escape test, it must Fall Back in desperate escape mode, makes one hazard roll per model and must also take a Battle-shock test.",
   "hazard roll": "A D6 rolled after using a [HAZARDOUS] weapon. On a 1-2 the unit suffers mortal wounds.",
   "Command phase": "The first phase of each turn. Both players gain CP, Command phase abilities are used, and Battle-shock tests are taken.",
   "Movement phase": "The phase in which your units move, and units in Reserves arrive in the Reinforcements step.",
@@ -105,7 +105,7 @@
   "Fell Back": "The unit made a Fall Back move this turn.",
   "Advanced": "The unit made an Advance move this turn.",
   "Engagement Range": "The distance within which models count as being in close combat with enemy models.",
-  "Benefit of Cover": "Each time a ranged attack targets a unit, the unit has the Benefit of Cover against it if every model in the unit is either an INFANTRY, BEASTS or SWARM model within a terrain area, or not fully visible to the attacking model because of terrain features or obscuring terrain areas in the way. While a unit has the Benefit of Cover, worsen the BS characteristic of that attack by 1 (so it needs a higher Hit roll). Stealth, Smokescreen and [INDIRECT FIRE] can also give it; [IGNORES COVER] stops it.",
+  "Benefit of Cover": "Each time a ranged attack targets a unit, the unit has the Benefit of Cover against it if every model in the unit is either an INFANTRY, BEASTS or SWARM model within a terrain area that contains light or dense terrain, or not fully visible to the attacking model because of terrain features or obscuring terrain areas in the way. While a unit has the Benefit of Cover, worsen the BS characteristic of that attack by 1 (so it needs a higher Hit roll). Stealth, Smokescreen and [INDIRECT FIRE] can also give it; [IGNORES COVER] stops it, except against a unit with Stealth.",
   "Strategic Reserves": "Units kept off the battlefield when it is set up, that arrive later from the edges of the battlefield.",
   "Reserves": "Units that are not set up on the battlefield at the start of the battle and arrive later.",
   "Starting Strength": "The number of models a unit has when it is added to your army.",

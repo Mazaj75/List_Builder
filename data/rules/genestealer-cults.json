@@ -51,20 +51,6 @@
    "auto": true
   },
   {
-   "rule": "Cult Demagogue",
-   "from": [
-    "primus"
-   ],
-   "when": "leading",
-   "ranged": {
-    "BS": 1
-   },
-   "melee": {
-    "WS": 1
-   },
-   "auto": true
-  },
-  {
    "rule": "Bodyguard",
    "from": [
     "locus"
@@ -215,7 +201,8 @@
   }
  ],
  "army": {
-  "Cult Ambush": "You start with 6 (Incursion), 10 (Strike Force) or 14 (Onslaught) Resurgence points. When a non-CHARACTER unit whose models all have this ability is destroyed, you can spend Resurgence points to add an identical unit to Cult Ambush at Starting Strength (cost by unit size: Aberrants 5/10 models = 4/8; Acolyte Hybrids and Hybrid Metamorphs 5/10 = 2/4; Atalan Jackals 5/10 = 2/6; Neophyte Hybrids 10/20 = 3/6; Purestrain Genestealers 5/10 = 2/6) and place a Cult Ambush marker more than 8\" from all enemy models. Enemy models ending a move within 8\" of a marker remove it. At the end of your opponent's Movement phase, each marker can bring in one Cult Ambush unit, set up within 3\" of it. Cult Ambush counts as Strategic Reserves but cannot use Rapid Ingress and its units are not destroyed at the end of battle round 3."
+  "Cult Ambush": "You start with 6 (Incursion), 10 (Strike Force) or 14 (Onslaught) Resurgence points. When a non-CHARACTER unit whose models all have this ability is destroyed, you can spend Resurgence points to add an identical unit to Cult Ambush at Starting Strength (cost by unit size: Aberrants 5/10 models = 3/6; Acolyte Hybrids and Hybrid Metamorphs 5/10 = 2/3; Atalan Jackals 5/9-10 = 2/5; Neophyte Hybrids 10/20 = 2/5; Purestrain Genestealers 5/10 = 2/5) and place a Cult Ambush marker more than 8\" from all enemy models. Enemy models ending a move within 8\" of a marker remove it. At the end of your opponent's Movement phase, each marker can bring in one Cult Ambush unit, set up within 3\" of it. Cult Ambush counts as Strategic Reserves: its units cannot use Rapid Ingress, but can arrive with a Cult Ambush marker or with the normal Strategic Reserves rules in a later turn (including your first turn), and its units are not destroyed at the end of battle round 3.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Prowling Agitant": "GENESTEALER CULTS model only. In your opponent's Movement phase, when an enemy unit ends a move within 8\" of the bearer's unit and it is not within Engagement Range, it can make a Normal move of up to D6\".",
@@ -245,7 +232,7 @@
   "Gene-tailored Toxins": "LOCUS or SANCTUS model only. Add 1 to the Damage of the bearer's attacks.",
   "Contraband Munitions": "KELERMORPH or REDUCTUS SABOTEUR model only. Add 2 to the Strength of the bearer's unit's ranged attacks.",
   "Mark of the Star Children (Upgrade)": "PURESTRAIN GENESTEALERS unit only. Add 1 to this unit's Toughness, it has a Save of 4+, and add 1 to the Strength of its melee attacks.",
-  "Talons of the Sire": "PATRIARCH model only. The bearer's unit re-rolls Wound rolls of 1.",
+  "Talons of the Sire": "PATRIARCH model only. The bearer's unit can re-roll Hit rolls of 1 and Wound rolls of 1.",
   "Inspired to Greatness": "MAGUS or PRIMUS model only. The bearer's unit can re-roll Damage rolls.",
   "Devious Disguises (Upgrade)": "NEOPHYTE HYBRIDS unit only. Subtract 3\" from this unit's detection range."
  },
@@ -257,7 +244,7 @@
    "Unquestioning Fanaticism": "Acolyte Hybrids, Hybrid Metamorphs and Neophyte Hybrids units led by a CHARACTER re-roll Advance and Charge rolls; a Magus, Primus or Acolyte Iconward leading such a unit has Feel No Pain 3+."
   },
   "genestealer-cults.biosanctic-broodsurge": {
-   "Hypermorphic Fury": "Add 1 to Charge rolls for Aberrants, Biophagus and Purestrain Genestealers units; when such a unit that charged this turn is selected to fight, add 1 to the Attacks of its melee weapons until the end of the phase."
+   "Hypermorphic Fury": "Add 1 to Charge rolls for Aberrants, Biophagus and Purestrain Genestealers units; when such a unit that made a Charge move this turn is picked to fight, its melee attacks have [SUSTAINED HITS 1] until the end of the phase."
   },
   "genestealer-cults.outlander-claw": {
    "Rapid Takeover": "Add 1 to the Objective Control of GENESTEALER CULTS MOUNTED and VEHICLE models that are not Battle-shocked. At the end of your Command phase, if Atalan Jackals are within range of an objective marker you control, it stays yours until your opponent's Level of Control is greater at the end of a phase."
@@ -282,7 +269,7 @@
  },
  "stratagems": {
   "coordinated-trap-host-of-ascension-genestealer-cults": "2CP. Start of your Shooting or Fight phase. Target two GENESTEALER CULTS units that have not shot or fought and pick one enemy unit (within Engagement Range of both in the Fight phase): they can only target it and add 1 to the Wound roll.",
-  "primed-and-readied-host-of-ascension-genestealer-cults": "2CP. Your Shooting or Fight phase. Target one GENESTEALER CULTS unit that has not shot or fought: its attacks score a Critical Hit on an unmodified 5+.",
+  "primed-and-readied-host-of-ascension-genestealer-cults": "1CP. Your Shooting phase or the Fight phase, when a GENESTEALER CULTS unit is picked to attack. Its attacks add 1 to their Strength.",
   "tunnel-crawlers-host-of-ascension-genestealer-cults": "Your Movement phase. Target one GENESTEALER CULTS unit arriving by Deep Strike: set it up more than 6\" from all enemy models; it cannot charge that turn.",
   "lying-in-wait-host-of-ascension-genestealer-cults": "Your opponent's Movement phase. Target one GENESTEALER CULTS BATTLELINE unit in Cult Ambush: when it arrives from a marker, set it up within 6\" of the marker and not within Engagement Range.",
   "return-to-the-shadows-host-of-ascension-genestealer-cults": "End of your opponent's Fight phase. Target one GENESTEALER CULTS INFANTRY unit not within Engagement Range: place it into Strategic Reserves.",
@@ -301,7 +288,7 @@
   "bio-horror-revelation-biosanctic-broodsurge-genestealer-cults": "Start of your opponent's Shooting phase. Target one Aberrants, Biophagus or Purestrain Genestealers unit: enemy units within 9\" selected to shoot take a Leadership test (subtracting 1); if failed, they subtract 1 from Hit rolls against your unit this phase.",
   "along-shadowed-trails-outlander-claw-genestealer-cults": "Any phase, after an enemy unit ends a move within 8\" of one of your Cult Ambush markers. Move that marker anywhere more than 8\" from all enemy models instead of removing it.",
   "devoted-crew-outlander-claw-genestealer-cults": "Your opponent's Shooting or Fight phase, after an enemy unit selects a Goliath Rockgrinder or Goliath Truck as a target. Subtract 1 from the Damage of attacks against it until the end of the phase.",
-  "close-range-shoot-out-outlander-claw-genestealer-cults": "Your Shooting phase. Target one GENESTEALER CULTS MOUNTED or VEHICLE unit that has not shot: its ranged weapons have [LETHAL HITS] against targets within 18\".",
+  "close-range-shoot-out-outlander-claw-genestealer-cults": "Your Shooting phase, when a GENESTEALER CULTS MOUNTED or VEHICLE unit is picked to shoot. Its ranged attacks against targets within 18\" have [LETHAL HITS] and [SUSTAINED HITS 1].",
   "rapid-feint-outlander-claw-genestealer-cults": "Your opponent's Movement phase, after an enemy unit ends a move. One Achilles Ridgerunners or Atalan Jackals unit within 8\" of it can make a Normal move of up to 6\".",
   "deft-manoeuvring-outlander-claw-genestealer-cults": "Your opponent's Shooting phase, after an enemy unit selects an Achilles Ridgerunners or Atalan Jackals unit as a target. Its models have a 4+ invulnerable save until the end of the phase.",
   "encircling-the-prey-outlander-claw-genestealer-cults": "End of your opponent's Fight phase. Target one GENESTEALER CULTS MOUNTED or VEHICLE unit wholly within 9\" of a battlefield edge and not within Engagement Range: place it into Strategic Reserves.",
@@ -366,8 +353,8 @@
    "Psychic Familiar": "Once per battle, at the start of your opponent's Shooting phase, add 6\" to the range of Mind Control until the end of the phase."
   },
   "nexos": {
-   "Battlefield Analysis": "Once per battle round, when this model's unit is targeted with a Stratagem, reduce its cost by 1CP.",
-   "Cult Infiltration": "At the start of each player's Command phase, while this model is on the battlefield, move one of your Cult Ambush markers up to 6\"."
+   "Cult Infiltration": "At the start of each player's Command phase, while this model is on the battlefield, move one of your Cult Ambush markers up to 6\".",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "patriarch": {
    "Might From Beyond": "While this model is leading a unit, melee weapons in that unit have [DEVASTATING WOUNDS].",
@@ -377,7 +364,7 @@
    "Supreme Commander": "If this model is in your army, it must be your Warlord."
   },
   "primus": {
-   "Cult Demagogue": "While this model is leading a unit, add 1 to the Hit roll of that unit's attacks.",
+   "Cult Demagogue": "While this model is leading a unit, that unit's attacks can re-roll the Hit roll.",
    "Decoys and Misdirection": "After both armies have deployed, redeploy up to three GENESTEALER CULTS units; they can be placed into Strategic Reserves regardless of the usual limits."
   },
   "reductus-saboteur": {
@@ -423,14 +410,14 @@
    "Demolition Run": "Once per turn, after this unit ends a Normal, Advance or Fall Back move, pick one visible enemy unit within 6\" and roll one D6 per Atalan Jackal: each 4+ inflicts 1 mortal wound (max 6)."
   },
   "achilles-ridgerunners": {
-   "Crossfire": "After this unit shoots, pick one enemy unit it hit: friendly GENESTEALER CULTS attacks against it improve Armour Penetration by 1 until the end of the turn (once per turn per enemy unit).",
+   "Crossfire": "In your Shooting phase, after this unit has shot, pick one enemy unit it targeted: until the end of the turn, friendly GENESTEALER CULTS attacks against it improve their Armour Penetration by 1 (each enemy unit can only be affected once per turn).",
    "Flare Launcher": "The bearer's unit has the SMOKE keyword and can be targeted with Smokescreen for 0CP.",
-   "Spotter": "The bearer's ranged weapons have a BS of 3+.",
-   "Survey Augur": "After the bearer's unit shoots, pick one enemy unit the bearer hit: friendly GENESTEALER CULTS attacks against it have [IGNORES COVER] until the end of the phase.",
+   "Spotter": "The bearer's ranged weapons have a BS of 3+. When this unit is picked to shoot, pick up to one enemy unit within 24\": it has +6\" detection range until this unit has shot.",
+   "Survey Augur": "In your Shooting phase, after this unit has shot, pick one enemy unit the bearer targeted: until the end of the phase, friendly GENESTEALER CULTS attacks against it have [IGNORES COVER].",
    "Flare launcher": "The bearer's unit has the SMOKE keyword and can be targeted with Smokescreen for 0CP."
   },
   "goliath-rockgrinder": {
-   "Grinding Line-breaker": "When an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of this model Falls Back, its models take Desperate Escape tests, subtracting 1 if it is Battle-shocked."
+   "Grinding Line-breaker": "Once per phase, you can use the Crushing Impact Stratagem on this unit even if it was already used this phase; that use costs 1CP less and does not stop other units using it this phase."
   }
  }
 }

@@ -100,7 +100,8 @@
   }
  ],
  "army": {
-  "Gate of Infinity": "At the end of your opponent's Fight phase, pick up to 2 (Incursion), 3 (Strike Force) or 4 (Onslaught) units with this ability that are not within Engagement Range: place them into Strategic Reserves. They can make an ingress move in your next Movement phase, even in the first battle round."
+  "Gate of Infinity": "At the end of your opponent's Fight phase, pick up to 2 (Incursion), 3 (Strike Force) or 4 (Onslaught) units with this ability that are not within Engagement Range: place them into Strategic Reserves. They can make an ingress move in your next Movement phase, even in the first battle round.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Banishing Wave (Psychic)": "GREY KNIGHTS model only. When the bearer's unit is set up using Deep Strike, roll one D6 for each enemy unit within 12\": on 2-5 it suffers 1 mortal wound, on a 6 D3 mortal wounds.",
@@ -241,12 +242,12 @@
    "Guardians of the Machine": "When an enemy unit ends a Charge move within Engagement Range of friendly GREY KNIGHTS VEHICLES within 6\", you can target this unit with Heroic Intervention for 1CP less, even if it was already used this phase."
   },
   "grand-master": {
-   "Warrior Strategist": "Once per battle round, when this model's unit is targeted with a Stratagem, reduce its cost by 1CP.",
-   "Might of Titan (Psychic)": "Once per battle, at the start of the Fight phase, add 3 to the Attacks and Strength of this model's melee weapons until the end of the phase."
+   "Might of Titan (Psychic)": "Once per battle, at the start of the Fight phase, add 3 to the Attacks and Strength of this model's melee weapons until the end of the phase.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "grand-master-in-nemesis-dreadknight": {
    "Surge of Wrath (Psychic)": "This model's melee attacks against MONSTER or VEHICLE units can re-roll Hit, Wound and Damage rolls.",
-   "Warrior Strategist": "Once per battle round, when this model's unit is targeted with a Stratagem, reduce its cost by 1CP."
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "venerable-dreadnought": {
    "Guidance of the Ancients (Psychic)": "After this model shoots, pick one enemy unit it hit: GREY KNIGHTS attacks against it add 1 to the Hit roll until the end of the phase."

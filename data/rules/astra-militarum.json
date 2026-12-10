@@ -156,7 +156,8 @@
    "addRule": [
     "Stealth"
    ],
-   "auto": true
+   "auto": true,
+   "beyond": 12
   },
   {
    "rule": "Eager Advance",
@@ -234,11 +235,12 @@
   }
  ],
  "army": {
-  "Voice of Command": "OFFICER models with this ability can issue Orders in your Command phase, and at the end of a phase in which they disembarked from a TRANSPORT or were set up on the battlefield. Each Order targets one eligible friendly unit within 6\"; a unit can only be affected by one Order at a time, Battle-shocked units cannot receive Orders, and only ASTRA MILITARUM models benefit. Orders: Move! Move! Move! (add 3\" to Move), Fix Bayonets! (improve melee WS by 1), Take Aim! (improve ranged BS by 1), First Rank, Fire! Second Rank, Fire! (add 1 to the Attacks of [RAPID FIRE] weapons), Take Cover! (improve Save by 1, to a maximum of 3+) and Duty and Honour! (add 1 to Leadership and Objective Control)."
+  "Voice of Command": "OFFICER models with this ability can issue Orders in your Command phase, and at the end of a phase in which they disembarked from a TRANSPORT or were set up on the battlefield. Each Order targets one eligible friendly unit within 6\"; an Order lasts until the start of your next Command phase and a unit can only be affected by one Order at a time (a new Order replaces the old one), Battle-shocked units cannot receive Orders, and only ASTRA MILITARUM models benefit. Orders: Move! Move! Move! (add 3\" to Move), Fix Bayonets! (improve melee WS by 1), Take Aim! (improve ranged BS by 1), First Rank, Fire! Second Rank, Fire! (add 1 to the Attacks of [RAPID FIRE] weapons), Take Cover! (improve Save by 1, to a maximum of 3+) and Duty and Honour! (add 1 to Leadership and Objective Control).",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Death Mask of Ollanius": "OFFICER model only. While the bearer's unit is Battle-shocked, subtract 1 from its Objective Control instead of it becoming 0.",
-  "Drill Commander": "OFFICER model only. While the bearer is leading a unit that Remained Stationary this turn, that unit's ranged attacks score a Critical Hit on an unmodified Hit roll of 5+.",
+  "Drill Commander": "OFFICER model only. The bearer can issue one extra Order, and it can issue Orders to REGIMENT, SQUADRON and TITANIC units.",
   "Grand Strategist": "OFFICER model only. In your Command phase, the bearer can issue one additional Order.",
   "Reactive Command": "OFFICER model only. Each time an enemy unit is set up within 8\" of the bearer's unit, the bearer can issue one Order (this does not count towards its limit).",
   "Eager Advance": "INFANTRY OFFICER model only. While the bearer is leading a REGIMENT unit, that unit has Scouts 6\".",
@@ -289,7 +291,7 @@
    "Iron Tread": "When a SQUADRON unit Advances, do not make an Advance roll; instead add 6\" to its Move until the end of the phase. It can move within Engagement Range during that move but cannot end there."
   },
   "astra-militarum.recon-element": {
-   "Masters of Camouflage": "Friendly ASTRA MILITARUM units (excluding TITANIC) have Stealth."
+   "Masters of Camouflage": "In your opponent's Shooting phase, when an enemy unit is picked to shoot, friendly ASTRA MILITARUM units (not TITANIC) more than 12\" away from that enemy unit have Stealth until it has finished shooting."
   },
   "astra-militarum.grizzled-company": {
    "Ruthless Discipline": "Each ASTRA MILITARUM OFFICER can issue one additional Order. Units affected by an Order can re-roll Hit rolls of 1."
@@ -302,13 +304,13 @@
    "Order": "On My Signal: once per turn, when an enemy unit ends a Normal or Advance move within 8\" of an ARMOURED SKIRMISHER unit affected by this Order, that unit can make a Normal move of up to D6\"."
   },
   "astra-militarum.abhuman-auxiliaries": {
-   "Absolutist Principles": "Friendly BULLGRYN SQUAD, OGRYN SQUAD and RATLINGS units gain the ABHUMAN keyword. Friendly COMMISSAR models can issue the Take Aim! Order, and one Order to a friendly ABHUMAN unit."
+   "Absolutist Principles": "Friendly BULLGRYN SQUAD, OGRYN SQUAD and RATLINGS units gain the ABHUMAN keyword. Friendly COMMISSAR models can issue the Take Aim! Order, and one Order to a friendly ABHUMAN unit. Friendly COMMISSAR and RATLINGS units also gain Enemy Position Identified: Once per phase (one use for your whole army): in your Shooting phase, pick one visible enemy unit within 18\" of this unit. Until the end of the phase, ranged attacks by friendly ASTRA MILITARUM units against that enemy unit have [IGNORES COVER]."
   },
   "astra-militarum.designation-force": {
-   "Designated Targets": "Friendly SCOUT SENTINEL and ASTRA MILITARUM INFANTRY SMOKE units have Signal Flares: in your Shooting phase, they can designate one visible enemy unit within 12\", adding 3\" to its detection range while it is designated."
+   "Designated Targets": "Friendly SCOUT SENTINEL units and ASTRA MILITARUM INFANTRY SMOKE units gain two abilities. Signal Flares: in your Shooting phase, this unit can pick one visible enemy unit within 24\"; that unit is designated, and while designated it has +3\" detection range. Enemy Position Identified: Once per phase (one use for your whole army): in your Shooting phase, pick one visible enemy unit within 18\" of this unit. Until the end of the phase, ranged attacks by friendly ASTRA MILITARUM units against that enemy unit have [IGNORES COVER]."
   },
   "astra-militarum.bridgehead-strike": {
-   "Fire Zone Purge": "If your Warlord is a MILITARUM TEMPESTUS OFFICER, TEMPESTUS SCIONS units gain BATTLELINE and add 1 to their Objective Control. When a MILITARUM TEMPESTUS unit that was set up this turn is selected to shoot, its ranged attacks add 1 to the Hit roll."
+   "Fire Zone Purge": "If your Warlord is a MILITARUM TEMPESTUS OFFICER, TEMPESTUS SCIONS units gain BATTLELINE and add 1 to their Objective Control. When a MILITARUM TEMPESTUS unit that was set up this turn is selected to shoot, its ranged attacks add 1 to the Hit roll. Friendly MILITARUM TEMPESTUS COMMAND SQUAD units also gain Enemy Position Identified: Once per phase (one use for your whole army): in your Shooting phase, pick one visible enemy unit within 18\" of this unit. Until the end of the phase, ranged attacks by friendly ASTRA MILITARUM units against that enemy unit have [IGNORES COVER]."
   }
  },
  "stratagems": {
@@ -375,14 +377,14 @@
    "Icon of Discipline": "A led unit can shoot and declare a charge in a turn in which it Fell Back.",
    "Brutal Disciplinarian": "Once per turn, at the start of any phase, destroy one model in a Battle-shocked ASTRA MILITARUM INFANTRY unit (not single-model) within 12\" to remove its Battle-shock.",
    "Orders": "This model can issue Orders (see Voice of Command): Move! Move! Move!, Fix Bayonets!, Take Aim!, First Rank, Fire! Second Rank, Fire!, Take Cover! and Duty and Honour!. The number of Orders it can issue each Command phase is shown on its datasheet.",
-   "Using Commissar Graves": "COMMISSAR GRAVES ON FOOT and COMMISSAR GRAVES are the same character; your army can include only one of them."
+   "Using Commissar Graves": "COMMISSAR GRAVES ON FOOT and COMMISSAR GRAVES are the same character; your army can include only one of them.",
+   "Rush Them!": "In your Movement phase, pick up to one visible friendly REGIMENT unit within 9\" of this model: it adds 1 to Advance and Charge rolls until the end of the turn."
   },
   "commissar-yarrick": {
    "Will of Iron": "The first time this model is destroyed, remove it; at the end of the phase, roll one D6: on a 2+ set it back up within 6\" of where it was destroyed with 3 wounds remaining, not within Engagement Range of enemy units.",
-   "Hero of Hades Hive": "In your Command phase, choose one Hero of Hades Hive ability, which lasts until your next Command phase.",
-   "Counterstrategist": "At the end of your opponent's Movement phase, one REGIMENT unit near this model can make a Normal move of up to D6\", shoot one selected enemy unit hitting only on 6s, or declare a charge against it (no Charge bonus).",
-   "Decisive Command": "The next Order this model issues can target one eligible friendly unit within 12\"; if it is the first Order this Command phase, it also affects eligible units within 6\" of that unit.",
-   "Inspiring Hero": "Friendly ASTRA MILITARUM units within 6\" can re-roll Battle-shock and Leadership tests.",
+   "Counterstrategist": "In your opponent's Movement phase, if this unit is not engaged, when an enemy unit ends a move within 8\" of it, this unit can make a Normal move of up to D3+3\", a surge move of up to D6\", or shoot that enemy unit with snap shooting.",
+   "Decisive Command": "Once per battle round (one use for your whole army): when this model issues an Order, that Order is also issued to every eligible unit within 6\" of the unit that received it.",
+   "Inspiring Hero": "(Aura) Friendly ASTRA MILITARUM units within 6\" of this model can re-roll Leadership rolls.",
    "Orders": "This model can issue Orders (see Voice of Command): Move! Move! Move!, Fix Bayonets!, Take Aim!, First Rank, Fire! Second Rank, Fire!, Take Cover! and Duty and Honour!. The number of Orders it can issue each Command phase is shown on its datasheet."
   },
   "gaunts-ghosts": {
@@ -402,8 +404,8 @@
   },
   "ursula-creed": {
    "Lord Castellan": "While this model is leading a unit, that unit can be affected by up to two different Orders at the same time.",
-   "Tactical Genius": "Once per battle round, a friendly REGIMENT unit within 12\" can be targeted with a Stratagem for 1CP less.",
-   "Orders": "This model can issue Orders (see Voice of Command): Move! Move! Move!, Fix Bayonets!, Take Aim!, First Rank, Fire! Second Rank, Fire!, Take Cover! and Duty and Honour!. The number of Orders it can issue each Command phase is shown on its datasheet."
+   "Orders": "This model can issue Orders (see Voice of Command): Move! Move! Move!, Fix Bayonets!, Take Aim!, First Rank, Fire! Second Rank, Fire!, Take Cover! and Duty and Honour!. The number of Orders it can issue each Command phase is shown on its datasheet.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "lord-marshal-dreir": {
    "Tough to Kill": "The first time this model is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up near where it was destroyed with D3 wounds remaining, not within Engagement Range of enemy units.",
@@ -413,16 +415,18 @@
    "Orders": "This model can issue Orders (see Voice of Command): Move! Move! Move!, Fix Bayonets!, Take Aim!, First Rank, Fire! Second Rank, Fire!, Take Cover! and Duty and Honour!. The number of Orders it can issue each Command phase is shown on its datasheet."
   },
   "lord-solar-leontus": {
-   "The Lord Solar": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
    "The Collegiate Astrolex": "After both armies have deployed, redeploy up to three ASTRA MILITARUM units, placing them into Strategic Reserves if you wish regardless of limits.",
    "Supreme Commander": "If this model is in your army, it must be your Warlord.",
-   "Orders": "This model can issue Orders (see Voice of Command): Move! Move! Move!, Fix Bayonets!, Take Aim!, First Rank, Fire! Second Rank, Fire!, Take Cover! and Duty and Honour!. The number of Orders it can issue each Command phase is shown on its datasheet."
+   "Orders": "This model can issue Orders (see Voice of Command): Move! Move! Move!, Fix Bayonets!, Take Aim!, First Rank, Fire! Second Rank, Fire!, Take Cover! and Duty and Honour!. The number of Orders it can issue each Command phase is shown on its datasheet.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "commissar-graves": {
-   "Mechanised Spearhead": "When a friendly REGIMENT unit disembarks from a TRANSPORT within 6\" of this model, after it is set up this model can issue it 1 Order, regardless of Orders already issued.",
+   "Mechanised Spearhead": "When a friendly REGIMENT unit disembarks from a TRANSPORT within 12\" of this model, after it is set up this model can issue it 1 Order, regardless of Orders already issued.",
    "Brutal Disciplinarian": "Once per turn, destroy one model in a Battle-shocked ASTRA MILITARUM INFANTRY unit (not single-model) within 24\" of and visible to this model to remove its Battle-shock.",
    "Aquiline Prow": "After this unit ends a Charge move, select one enemy unit within Engagement Range and roll one D6: on a 2-3 it suffers D3 mortal wounds, on a 4-5 3 mortal wounds, on a 6 D3+3 mortal wounds.",
-   "Orders": "This model can issue Orders (see Voice of Command): Move! Move! Move!, Fix Bayonets!, Take Aim!, First Rank, Fire! Second Rank, Fire!, Take Cover! and Duty and Honour!. The number of Orders it can issue each Command phase is shown on its datasheet."
+   "Orders": "This model can issue Orders (see Voice of Command): Move! Move! Move!, Fix Bayonets!, Take Aim!, First Rank, Fire! Second Rank, Fire!, Take Cover! and Duty and Honour!. The number of Orders it can issue each Command phase is shown on its datasheet.",
+   "Rush Them!": "In your Movement phase, pick up to one visible friendly REGIMENT unit within 9\" of this model: it adds 1 to Advance and Charge rolls until the end of the turn.",
+   "Vox-net": "Each time this model issues an Order, it can issue it to an eligible unit up to 12\" away."
   },
   "cadian-castellan": {
    "Senior Officer": "While this model is leading a unit, that unit's ranged weapons have [SUSTAINED HITS 1].",

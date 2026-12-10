@@ -107,7 +107,8 @@
  ],
  "army": {
   "Nurgle's Gift (Aura)": "While an enemy unit is within Contagion Range of one or more DEATH GUARD models from your army, it is Afflicted. Contagion Range changes during the battle but cannot exceed 12\" after modifiers. In the Declare Battle Formations step, choose one Plague. While an enemy unit is Afflicted, subtract 1 from the Toughness of its models and it suffers the chosen Plague's effect. Skullsquirm Blight: targets of its ranged attacks have the Benefit of Cover, and its melee attacks subtract 1 from the Hit roll. Rattlejoint Ague: worsen the Save of its models by 1. Scabrous Soulrot: subtract 1 from the Move, Leadership and Objective Control of its models (Objective Control cannot drop below 1).",
-  "Pact of Decay": "Unless a rule says otherwise, you cannot select PLAGUE LEGIONS as your Army Faction."
+  "Pact of Decay": "Unless a rule says otherwise, you cannot select PLAGUE LEGIONS as your Army Faction.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Daemon Weapon of Nurgle": "DEATH GUARD model only. The bearer's melee attacks score a Critical Hit on an unmodified Hit roll of 5+.",
@@ -200,7 +201,7 @@
   "gnawing-hunger-shamblerot-vectorium-death-guard": "Your Command phase. Target one POXWALKERS unit: until the end of the turn, add 1 to its Move and to the Attacks and Strength of its melee weapons.",
   "hidden-amongst-the-dead-shamblerot-vectorium-death-guard": "Reinforcements step of your Movement phase. Target one POXWALKERS unit in Strategic Reserves that is not an Attached unit: its models have Deep Strike until the end of the phase.",
   "shock-and-horror-shamblerot-vectorium-death-guard": "Your Charge phase, after a DEATH GUARD unit ends a Charge move. Each enemy unit within Engagement Range of it must take a Battle-shock test, subtracting 1.",
-  "shambling-wall-shamblerot-vectorium-death-guard": "Your opponent's Shooting phase, after an enemy unit selects a DEATH GUARD unit as a target. Pick a POXWALKERS unit within 3\" of it and visible to both: until the end of the phase, instead of allocating an attack to a DEATH GUARD model, destroy a number of POXWALKERS models equal to its Damage (no saving throw).",
+  "shambling-wall-shamblerot-vectorium-death-guard": "Your opponent's Shooting phase, after an enemy unit selects a DEATH GUARD unit as a target. Pick a POXWALKERS unit within 3\" of it. Until the end of the phase, at the end of the Wound roll step, if the attacks target that DEATH GUARD unit and the POXWALKERS are visible to the attacker, your opponent resolves each wound by ending its attack sequence and destroying a number of POXWALKERS models equal to that attack's Damage, until no wounds are left or the POXWALKERS are destroyed (any remaining attacks then continue as normal).",
   "blooming-pestilence-death-lords-chosen-death-guard": "Start of any phase. Target one TERMINATOR unit: add 3\" to the Contagion Range of its models until the end of the phase.",
   "grim-reapers-death-lords-chosen-death-guard": "Fight phase. Target one TERMINATOR unit that has not fought: its attacks against units other than MONSTERS and VEHICLES can re-roll the Hit roll.",
   "undying-spite-death-lords-chosen-death-guard": "Fight phase, after an enemy unit selects a TERMINATOR unit as a target. Each time a model in it that has not fought is destroyed, roll one D6: on a 4+ it is not removed until it has fought.",
@@ -248,7 +249,7 @@
   },
   "lord-of-contagion": {
    "Vector of Disease": "While this model is leading a unit, that unit's melee weapons have [SUSTAINED HITS 1] and [LANCE].",
-   "Unholy Resilience": "Once per battle, when this model is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up near where it was destroyed, not within Engagement Range, with 3 wounds remaining."
+   "Unholy Resilience": "Once per battle per unit, when a model with this ability is destroyed, roll one D6 at the end of the phase: on a 2+ set it back up as close as possible to where it was destroyed, not engaged, with 3 wounds remaining."
   },
   "lord-of-poxes": {
    "Gift of Poxes": "Add 3\" to this model's Contagion Range.",
@@ -276,8 +277,8 @@
   },
   "daemon-prince-of-nurgle": {
    "Death Guard Defenders": "While this model is within 3\" of a friendly DEATH GUARD INFANTRY unit, it has Lone Operative.",
-   "Fevered Strategist": "Once per battle round, when a friendly DEATH GUARD unit within 12\" is targeted with a Stratagem, reduce that use's CP cost by 1CP.",
-   "Miasma of Pestilence": "Friendly DEATH GUARD units within 6\" of this model have the Benefit of Cover against ranged attacks."
+   "Miasma of Pestilence": "Friendly DEATH GUARD units within 6\" of this model have the Benefit of Cover against ranged attacks.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "daemon-prince-of-nurgle-with-wings": {
    "Horrifying Visage": "After this model ends a Charge move, one enemy unit within Engagement Range must take a Battle-shock test, subtracting 1.",

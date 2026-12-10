@@ -19,7 +19,8 @@
    "addRule": [
     "Stealth"
    ],
-   "auto": true
+   "auto": true,
+   "beyond": 12
   },
   {
    "rule": "Blackwing Shroud",
@@ -57,7 +58,7 @@
  },
  "detachments": {
   "raven-guard.shadowmark-talon": {
-   "Shadow Tactics": "Friendly ADEPTUS ASTARTES units have Stealth. Subtract 3\" from the detection range of friendly PHOBOS and SCOUT SQUAD units. Friendly AETHON SHAAN units gain Unparalleled Tactician: once per battle round, the Into Darkness Stratagem costs 1CP less for your army."
+   "Shadow Tactics": "In your opponent's Shooting phase, when an enemy unit is picked to shoot, friendly ADEPTUS ASTARTES units more than 12\" away from it have Stealth until it has shot. Subtract 3\" from the detection range of friendly PHOBOS and SCOUT SQUAD units. Friendly AETHON SHAAN units gain Unparalleled Tactician: once per battle round, the Into Darkness Stratagem costs 1CP less for your army."
   }
  },
  "stratagems": {

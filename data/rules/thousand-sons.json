@@ -177,12 +177,13 @@
  ],
  "army": {
   "Cabal of Sorcerers": "At the start of your Shooting phase, models with this ability can attempt Rituals. Pick one such model that has not attempted a Ritual this turn and a Ritual no model in your army has attempted this turn, then roll 2D6 for a Psychic test. You can Channel the Warp by rolling an extra D6; if any doubles or triples are rolled, that model's unit suffers D3 mortal wounds. If the model survives, the dice total is the result; if it equals or beats the Ritual's Warp Charge, the Ritual is manifested.",
-  "Pact of Sorcery": "Unless a rule says otherwise, you cannot select SCINTILLATING LEGIONS as your Army Faction."
+  "Pact of Sorcery": "Unless a rule says otherwise, you cannot select SCINTILLATING LEGIONS as your Army Faction.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Lord of Forbidden Lore": "THOUSAND SONS model only. When the bearer manifests a Ritual, add 6\" to that Ritual's range.",
   "Incandaeum": "EXALTED SORCERER model only. Once per battle, the bearer can attempt Doombolt even if another model in your army already attempted it this phase.",
-  "Umbralefic Crystal": "THOUSAND SONS model only. Once per battle, in your Command phase, if the bearer's unit is not within Engagement Range, place it into Strategic Reserves; it has Deep Strike until the start of your next Shooting phase and must make an ingress move in your next Movement phase (even in your first turn).",
+  "Umbralefic Crystal": "THOUSAND SONS model only. Once per battle, in your Command phase, if the bearer's unit is not engaged, it can be placed into Strategic Reserves (if it is on the battlefield); it has Deep Strike until the start of your next Shooting phase and must make an ingress move in your next Movement phase (even in your first turn).",
   "Eldritch Vortex of E'Taph": "THOUSAND SONS model only. Add 1 to the Strength and Damage of the bearer's [PSYCHIC] weapons.",
   "Nethershriek Mind-Eater": "THOUSAND SONS or LORD OF CHANGE model only. At the start of your Shooting phase, pick one enemy unit within 12\" of and visible to the bearer: it must take a Battle-shock test, and if it fails it suffers 3 mortal wounds.",
   "Diabolic Savant": "THOUSAND SONS INFANTRY model only. While the bearer is within 6\" of a friendly SCINTILLATING LEGIONS unit, add 1 to its Psychic test result when it Channels the Warp.",
@@ -237,7 +238,7 @@
    "All-Seeing Mutant Hordes": "Friendly TZAANGORS units have BATTLELINE. In your Shooting phase, while a friendly MUTANT unit is shooting, add 6\" to the detection range of enemy units."
   },
   "thousand-sons.hexwarp-thrallband": {
-   "Flow of Magic": "Your deployment zone is always within your army's Flow of Magic; at the start of any phase, No Man's Land and your opponent's deployment zone are too, until the end of the phase, if you control at least half the objective markers in them. When a THOUSAND SONS model makes a psychic attack, re-roll a Wound roll of 1; if it is wholly within your Flow of Magic, add 1 to the Wound roll instead."
+   "Flow of Magic": "Your deployment zone is always within your army's Flow of Magic; at the start of any phase, No Man's Land and your opponent's deployment zone are too, until the end of the phase, if you control at least half the objective markers in them. When a THOUSAND SONS model makes a psychic attack, re-roll a Wound roll of 1; if it is wholly within your Flow of Magic, add 1 to the Wound roll instead. Each time a THOUSAND SONS model makes a Psychic Attack, re-roll a Wound roll of 1; if the model (not a VEHICLE) is wholly within your Flow of Magic, add 1 to the Wound roll instead."
   }
  },
  "stratagems": {
@@ -332,7 +333,7 @@
   "daemon-prince-of-tzeentch": {
    "Servile Pawns": "While this model is within 3\" of a friendly THOUSAND SONS INFANTRY unit, it has Lone Operative.",
    "Spirit Snare": "When a friendly model with Cabal of Sorcerers within 9\" is destroyed, pick another such model within 9\" of this one: it adds 1 to its Ritual tests for the rest of the battle (max +2).",
-   "Glamour of Tzeentch (Aura, Psychic)": "Friendly THOUSAND SONS INFANTRY units within 6\" of this model have Stealth."
+   "Glamour of Tzeentch": "While a friendly THOUSAND SONS INFANTRY unit is within 6\" of this model it is shrouded: when an enemy unit is picked to shoot, shrouded units more than 12\" away from it have Stealth until it has shot."
   },
   "daemon-prince-of-tzeentch-with-wings": {
    "Hunter of Souls": "This model's attacks against CHARACTER units can re-roll Hit rolls of 1 and Wound rolls of 1 (the Hit roll and the Wound roll against PSYKER CHARACTERS); when it destroys a CHARACTER unit, it regains up to D3 lost wounds (3 against PSYKERS).",
@@ -409,7 +410,7 @@
   },
   "defiler": {
    "Scuttling Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain, and within Engagement Range but cannot end there; it automatically passes desperate escape tests.",
-   "Destroyer of Futures": "Once per phase, this unit can be targeted with Counter-offensive even if another unit was already targeted with it this phase; that use costs 1CP less."
+   "Destroyer of Futures": "When you use the Fire Overwatch or Counter-offensive Stratagem on this unit, that use costs 1CP less."
   },
   "forgefiend": {
    "Blazing Salvoes": "After this model has shot, pick one enemy unit hit: until the start of your next turn it is suppressed, subtracting 1 from the Hit roll of its attacks."

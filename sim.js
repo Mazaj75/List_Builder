@@ -539,7 +539,8 @@ if (document.getElementById('SimRoot')) {
         if (svm) add('sv', +svm[1], d);
         const inv = /(\d)\+ invulnerable save/.exec(s);
         if (inv) add('inv', +inv[1], d);
-        if (/\bstealth\b/.test(s)) add('stealth', 1, d);
+        // "units more than 12" from that enemy unit have Stealth" (December 2026 wording): only against distant shooters
+        if (/\bstealth\b/.test(s)) { const far = /more than (\d+)" (?:away|from)/.exec(s); add('stealth', 1, far ? Object.assign({}, d, { cond: Object.assign({}, d.cond, { beyond: +far[1] }) }) : d); }
         if (/benefit of cover/.test(s) && !/(?:cannot|can't|does not|do not) (?:have|get|receive) the benefit of cover|ignores? (?:the )?benefit of cover/.test(s)) add('cover', 1, d);
         return;
       }
@@ -846,6 +847,7 @@ if (document.getElementById('SimRoot')) {
     if (e.cond.belowHalf) c.push('target below Half-strength');
     if (e.cond.shocked) c.push('Battle-shocked target');
     if (e.cond.enemyRange) c.push('enemy within ' + e.cond.enemyRange + '"');
+    if (e.cond.beyond) c.push('shooter more than ' + e.cond.beyond + '" away');
     if (e.cond.within) c.push('target within ' + e.cond.within + '"');
     if (e.cond.ledBy) c.push('if a ' + e.cond.ledBy + ' leads it');
     // MONSTERS and MONSTER are the same keyword
@@ -1180,6 +1182,7 @@ if (document.getElementById('SimRoot')) {
     if (c.belowHalf && !ctx.belowHalf) return false;
     if (c.shocked && !ctx.shocked) return false;
     if (c.enemyRange && ctx.phase === 'ranged' && ctx.range > c.enemyRange) return false;
+    if (c.beyond && (ctx.phase !== 'ranged' || !(ctx.range > c.beyond))) return false;
     if (c.within && ctx.phase === 'ranged' && ctx.range > c.within) return false;
     if (oppKws && e.tgt && !kwFilterOk(e.tgt, oppKws.concat(oppKws.map((k) => k + 'S')))) return false;
     return true;
@@ -1301,6 +1304,7 @@ if (document.getElementById('SimRoot')) {
       if (!ruleOn(side, r)) return;
       r.mods.forEach(({ m, members }) => {
         if (!members.includes(g.u.id)) return;
+        if (m.beyond && !(ctx.phase === 'ranged' && ctx.range > m.beyond)) return;
         [].concat(m.addRule || []).forEach((a) => {
           const f = /feel no pain (\d)\+(\*)?/i.exec(a);
           // "Feel No Pain 4+ (Psychic attacks)" / "(mortal wounds)" only works against those
@@ -2135,10 +2139,11 @@ if (document.getElementById('SimRoot')) {
     const attacks = R(A * x.n);
     const torrent = has(w, 'torrent');
     // Benefit of Cover (terrain, Stealth, Indirect Fire...): worsen the BS of the ranged attack by 1, unless [IGNORES COVER]
+    // (since the December 2026 update [IGNORES COVER] does nothing against a unit with Stealth)
     const indirect = !melee && ctx.indirect && has(w, 'indirect fire');
     // [PSYCHIC]: modifiers to its BS/WS and Hit roll can be ignored (so cover and -1 to Hit do not hurt it)
     const psychic = has(w, 'psychic');
-    const coverOn = !melee && !ctx.snap && !psychic && (def.cover || def.stealth || ctx.targetCover || indirect) && !has(w, 'ignores cover');
+    const coverOn = !melee && !ctx.snap && !psychic && (def.cover || def.stealth || ctx.targetCover || indirect) && (!has(w, 'ignores cover') || def.stealth);
     // "attacks fail on an unmodified Hit roll of 1-3": nothing below 4+ hits
     const skill = Math.max(def.hitFloor || 0, Math.min(7, (plus(melee ? w.WS : w.BS) || 7) + (coverOn ? 1 : 0)));
     const susK = kwOf(w, 'sustained hits');
@@ -2573,7 +2578,7 @@ if (document.getElementById('SimRoot')) {
       const notes = [];
       if (st.engaged) notes.push('In Engagement Range: only Close-Quarters weapons, except MONSTER and VEHICLE models, which can fire their other ranged weapons (not Blast) at -1 to Hit.');
       if (st.indirect) notes.push('Target not visible: only [INDIRECT FIRE] weapons, which hit only on an unmodified ' + (st.stationary && st.spotted ? '4+' : '6') + ', cannot re-roll Hit rolls and give the target the Benefit of Cover.');
-      if (rows.some((r) => r.cover) && !st.indirect) notes.push('Benefit of Cover: the BS of the attacks is worsened by 1 ([IGNORES COVER] weapons excepted).');
+      if (rows.some((r) => r.cover) && !st.indirect) notes.push('Benefit of Cover: the BS of the attacks is worsened by 1 ([IGNORES COVER] weapons excepted, unless the target has Stealth).');
       if (cqNote.length) notes.push('Close-Quarters weapons do more damage here than the other guns, so ' + cqNote.join(', ') + ' fire' + (cqNote.length === 1 && !/s$/i.test(cqNote[0]) ? 's' : '') + ' those.');
       const r = phase('Shooting (' + st.range + '")', rows, DR, notes.join(' ') + hazNote(hz), shootKills, dmgTotal(dDmg));
       out.appendChild(r.el); shootDmg = r.damage;

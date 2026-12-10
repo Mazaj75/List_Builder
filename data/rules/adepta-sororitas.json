@@ -151,7 +151,8 @@
   }
  ],
  "army": {
-  "Acts of Faith": "Units with this ability can perform one Act of Faith per phase using Miracle dice. You gain 1 Miracle die at the start of each turn and each time an ADEPTA SORORITAS unit from your army is destroyed; roll it and keep its value (it cannot be changed or re-rolled unless a rule says so). Before an Advance, Battle-shock, Charge, Damage, Hit, saving or Wound roll, an eligible unit can replace one die of that roll with a Miracle die from your pool, which is then discarded (only one die per roll, even for multi-dice rolls). A substituted die that is later re-rolled does not return the Miracle die."
+  "Acts of Faith": "Units with this ability can perform one Act of Faith per phase using Miracle dice. You gain 1 Miracle die at the start of each turn and each time an ADEPTA SORORITAS unit from your army is destroyed; roll it and keep its value (it cannot be changed or re-rolled unless a rule says so). Before an Advance, Battle-shock, Charge, Damage, Hit, saving or Wound roll, an eligible unit can replace one die of that roll with a Miracle die from your pool, which is then discarded (only one die per roll, even for multi-dice rolls). A substituted die that is later re-rolled does not return the Miracle die.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Saintly Example": "ADEPTA SORORITAS model only. When the bearer is destroyed, you gain D3 additional Miracle dice.",
@@ -264,7 +265,7 @@
   },
   "junith-eruita": {
    "The Pulpit of Saint Holline's Basilica": "This model has Stealth, and melee attacks against it subtract 1 from the Hit roll.",
-   "Fiery Conviction": "At the start of your Command phase, if this model is on the battlefield, either discard 1 Miracle die to gain 1CP, or take a Leadership test and gain 1CP if it is passed."
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "intranzia-fraye": {
    "Righteous Denunciation": "At the start of the Fight phase, each enemy unit within 6\" takes a Battle-shock test, subtracting 1.",
@@ -276,14 +277,14 @@
    "Supreme Commander": "If this model is in your army, it must be your Warlord."
   },
   "canoness": {
-   "Sacred Command": "Once per battle round, when this model's unit is targeted with a Stratagem, reduce its cost by 1CP.",
    "The Emperor's Grace": "Once per battle, at the start of any phase, this model has a 2+ invulnerable save until the end of the phase.",
    "Null Rod": "Models in the bearer's unit have Feel No Pain 4+ against mortal wounds and Psychic Attacks.",
-   "Rod of Office": "Models in the bearer's unit re-roll Hit rolls of 1."
+   "Rod of Office": "Models in the bearer's unit re-roll Hit rolls of 1.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "canoness-with-jump-pack": {
-   "Sacred Command": "Once per battle round, when this model's unit is targeted with a Stratagem, reduce its cost by 1CP.",
-   "Divine Deliverance": "Once per battle, at the start of the Fight phase, add 3 to the Attacks of this model's melee weapons and they have [DEVASTATING WOUNDS] until the end of the phase."
+   "Divine Deliverance": "Once per battle, at the start of the Fight phase, add 3 to the Attacks of this model's melee weapons and they have [DEVASTATING WOUNDS] until the end of the phase.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "dialogus": {
    "Laud Hailer": "Once per battle, at the start of any phase, one Battle-shocked friendly ADEPTA SORORITAS unit within 12\" is no longer Battle-shocked.",

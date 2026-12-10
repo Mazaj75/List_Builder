@@ -63,7 +63,7 @@
    "Mission Tactics": "Each friendly KILL TEAM unit with this ability gains a tactic based on its active doctrine: devastator doctrine - its attacks have [SUSTAINED HITS 1]; tactical doctrine - its attacks have [LETHAL HITS]; assault doctrine - its attacks that target enemy units within 9\" have [PRECISION]."
   },
   "deathwatch.deathwatch-support": {
-   "Mission Tactics": "Each friendly KILL TEAM unit with this ability gains a tactic based on its active doctrine: devastator doctrine - its attacks have [SUSTAINED HITS 1]; tactical doctrine - its attacks have [LETHAL HITS]; assault doctrine - its attacks that target enemy units within 9\" have [PRECISION]."
+   "Mission Tactics": "Each friendly KILL TEAM unit with this ability gains a tactic based on its active doctrine: devastator doctrine - its attacks have [SUSTAINED HITS 1]; tactical doctrine - its attacks have [LETHAL HITS]; assault doctrine - its attacks that target enemy units within 9\" have [PRECISION]. Deathwatch Allies: you can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit even though they lack your Chapter keyword. A DEATHWATCH model cannot be your WARLORD unless a rule says so, and DEATHWATCH units can only take Enhancements from this Detachment."
   }
  },
  "stratagems": {

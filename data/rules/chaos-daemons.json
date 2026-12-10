@@ -235,7 +235,8 @@
  ],
  "army": {
   "The Shadow of Chaos": "Your deployment zone is always within your Shadow of Chaos. If at the start of a phase you control at least half the objective markers in No Man's Land (or in your opponent's deployment zone), that area is also within your Shadow until the end of the phase. Daemonic Manifestation: friendly LEGIONES DAEMONICA units within your Shadow add 1 to Battle-shock tests; when passed, one model regains up to D3 lost wounds (BATTLELINE units instead return up to D3 destroyed non-CHARACTER models). Daemonic Terror: enemy units within your Shadow, or within 6\" of a friendly Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane or Skarbrand, subtract 1 from Battle-shock tests and suffer D3 mortal wounds when they fail one.",
-  "Daemonic Pact": "If every model in your army is CHAOS KNIGHTS or HERETIC ASTARTES, you can include LEGIONES DAEMONICA units up to 250/500/750 points (Incursion/Strike Force/Onslaught). They cannot be your Warlord or take Enhancements, and every KHORNE, TZEENTCH, NURGLE or SLAANESH non-BATTLELINE unit needs a BATTLELINE unit of the same god."
+  "Daemonic Pact": "If every model in your army is CHAOS KNIGHTS or HERETIC ASTARTES, you can include LEGIONES DAEMONICA units up to 250/500/750 points (Incursion/Strike Force/Onslaught). They cannot be your Warlord or take Enhancements, and every KHORNE, TZEENTCH, NURGLE or SLAANESH non-BATTLELINE unit needs a BATTLELINE unit of the same god.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "A'rgath, The King of Blades": "KHORNE LEGIONES DAEMONICA model only. Add 1 to the Attacks and Strength of the bearer's melee weapons (2 instead while within your Shadow of Chaos).",
@@ -273,7 +274,7 @@
    "Warp Rifts": "LEGIONES DAEMONICA units arriving by Deep Strike wholly within your Shadow of Chaos, or within 6\" of certain matching DAEMON leaders, can be set up more than 6\" instead of more than 8\" from enemy models."
   },
   "chaos-daemons.shadow-legion": {
-   "First Prince of Chaos": "Shadow Legion units gain a bonus by god: KHORNE units can charge in a turn they Advanced; TZEENTCH units have Stealth against melee attacks; NURGLE units subtract 1 from the Wound roll of attacks whose Strength exceeds their Toughness; SLAANESH units cannot be targeted by Fire Overwatch; UNDIVIDED HERETIC ASTARTES units gain Dark Pacts and Deep Strike. You cannot include Daemon Princes or Epic Heroes other than Be'lakor, but can include some HERETIC ASTARTES units up to a points limit."
+   "First Prince of Chaos": "Shadow Legion units gain a bonus by god: KHORNE units can charge in a turn they Advanced; TZEENTCH units have Stealth in your opponent's Shooting phase against enemy units more than 12\" away, and melee attacks against them subtract 1 from the Hit roll; NURGLE units subtract 1 from the Wound roll of attacks whose Strength exceeds their Toughness; SLAANESH units cannot be targeted by Fire Overwatch; UNDIVIDED HERETIC ASTARTES units gain Dark Pacts and Deep Strike. You cannot include Daemon Princes or Epic Heroes other than Be'lakor, but can include some HERETIC ASTARTES units up to a points limit."
   },
   "chaos-daemons.blood-legion": {
    "Murdercall": "In your opponent's Movement phase, when an enemy unit (excluding AIRCRAFT) ends a move within 8\" of one or more friendly KHORNE units, one of those units can make a surge move of up to D6\".",
@@ -376,8 +377,8 @@
   },
   "kairos-fateweaver": {
    "Greater Daemon of Tzeentch (Aura)": "Friendly TZEENTCH LEGIONES DAEMONICA units within 6\" count as being within your army's Shadow of Chaos.",
-   "One Head Looks Forward": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for it: if passed, you gain 1CP.",
-   "One Head Looks Back (Aura)": "Once per turn, when your opponent targets a unit within 12\" with a Stratagem, you can increase the cost of that use by 1CP."
+   "One Head Looks Back (Aura)": "Once per turn, when your opponent targets a unit within 12\" with a Stratagem, you can increase the cost of that use by 1CP.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "rotigus": {
    "Greater Daemon of Nurgle (Aura)": "Friendly NURGLE LEGIONES DAEMONICA units within 6\" count as being within your army's Shadow of Chaos.",
@@ -451,8 +452,8 @@
   "daemon-prince-of-chaos": {
    "Daemonic Allegiance": "Pick KHORNE (add 2 to the Strength of hellforged weapons), TZEENTCH (add 3 to the Attacks of the infernal cannon), NURGLE (add 1 to Toughness) or SLAANESH (add 2\" to Move); the model gains that keyword.",
    "Daemonic Lord": "While within 3\" of one or more friendly LEGIONES DAEMONICA INFANTRY units, this model has the Lone Operative ability.",
-   "Prince of Darkness (Aura)": "Models in friendly LEGIONES DAEMONICA units within 6\" have Stealth.",
-   "Unholy Vigour": "Once per battle, at the start of any phase, this model gains a 3+ invulnerable save until the end of the phase."
+   "Unholy Vigour": "Once per battle, at the start of any phase, this model gains a 3+ invulnerable save until the end of the phase.",
+   "Prince of Darkness": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this model it is shrouded: when an enemy unit is picked to shoot, shrouded units more than 12\" away from it have Stealth until it has shot."
   },
   "daemon-prince-of-chaos-with-wings": {
    "Daemonic Allegiance": "Pick KHORNE (add 2 to the Strength of hellforged weapons), TZEENTCH (add 3 to the Attacks of the infernal cannon), NURGLE (add 1 to Toughness) or SLAANESH (add 2\" to Move); the model gains that keyword.",

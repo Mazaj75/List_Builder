@@ -225,7 +225,8 @@
  ],
  "army": {
   "Assigned Agents": "If your Army Faction is AGENTS OF THE IMPERIUM, you can pick any detachment from this book. Otherwise, if every model in your army is IMPERIUM, you can include AGENTS OF THE IMPERIUM units up to: Incursion 1 RETINUE, 1 CHARACTER, 1 REQUISITIONED; Strike Force 2 RETINUE, 2 CHARACTER, 1 REQUISITIONED; Onslaught 3 RETINUE, 3 CHARACTER, 2 REQUISITIONED. DEDICATED TRANSPORTS must start the battle with a unit embarked, or they count as destroyed in the first battle round.",
-  "Kill Team": "When attacking a unit with mixed Toughness, use the Toughness of the majority of its models (the highest if tied). Terminator, Outrider, Biker and jump pack models count as 2 models for transport capacity, and all models in these units count as INFANTRY for terrain."
+  "Kill Team": "When attacking a unit with mixed Toughness, use the Toughness of the majority of its models (the highest if tied). Terminator, Outrider, Biker and jump pack models count as 2 models for transport capacity, and all models in these units count as INFANTRY for terrain.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Amulet of Auto-chastisement": "WATCH MASTER model only. At the start of your opponent's Shooting phase, one visible enemy VEHICLE (excluding TITANIC) within 12\" takes a Leadership test: if passed, subtract 1 from its Hit rolls this phase; if failed, it cannot shoot this phase.",
@@ -324,10 +325,10 @@
   "inquisitor-coteaz": {
    "Authority of the Inquisition": "While this model is leading a unit, it can embark in any TRANSPORT its Bodyguard unit can.",
    "Malefic Wardings": "While this model is leading a unit, models in that unit have a 6+ invulnerable save (4+ against Psychic Attacks and attacks by DAEMONS).",
-   "Spy Network": "Each time your opponent gains CP from an ability, roll one D6: on a 2+ you also gain 1CP.",
    "Glovodan Psyber-eagle": "In your Command phase, one enemy unit within 18\" cannot have the Benefit of Cover until the start of your next Command phase.",
    "Malefic Wardings (Psychic)": "While this model is leading a unit, models in that unit have a 6+ invulnerable save (4+ against Psychic Attacks and attacks by DAEMONS).",
-   "Glovodan Psyber‐eagle": "In your Command phase, one enemy unit within 18\" cannot have the Benefit of Cover until the start of your next Command phase."
+   "Glovodan Psyber‐eagle": "In your Command phase, one enemy unit within 18\" cannot have the Benefit of Cover until the start of your next Command phase.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "inquisitor-draxus": {
    "Authority of the Inquisition": "While this model is leading a unit, it can embark in any TRANSPORT its Bodyguard unit can.",
@@ -350,9 +351,9 @@
   },
   "inquisitor": {
    "Authority of the Inquisition": "While this model is leading a unit, it can embark in any TRANSPORT its Bodyguard unit can.",
-   "Power of the Rosette": "Each time you target this model's unit with a Stratagem, roll one D6: on a 3+ gain 1CP.",
    "Blessed Wardings": "While the bearer is leading a unit, models in that unit have a 6+ invulnerable save.",
-   "Psychic Gifts": "The bearer has the PSYKER keyword."
+   "Psychic Gifts": "The bearer has the PSYKER keyword.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "watch-master": {
    "Watch Master": "This model's attacks against CHARACTER units re-roll Hit and Wound rolls of 1.",

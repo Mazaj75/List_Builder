@@ -38,10 +38,11 @@
   }
  ],
  "army": {
-  "Code Chivalric": "At the end of the Read Mission Objectives step, pick or roll (D6) one Deed and one Quality as your Oath. The first time you complete the Deed your army becomes Honoured and gains 2CP (3CP if any part was rolled), ignoring the usual 1CP per battle round limit. Deeds: destroy a chosen enemy CHARACTER by the end of a turn; control more objective markers than your opponent at the end of their turn; at the end of a battle round, have destroyed more enemy units that round than the battle round number. Qualities, for models with this ability while Honoured: re-roll one Hit roll and one Wound roll each time it is selected to shoot or fight; add 2\" to Move and 1 to Advance and Charge rolls; add 2 to Objective Control and 1 to Leadership.",
+  "Code Chivalric": "At the end of the Read Mission Objectives step, pick or roll (D6) one Deed and one Quality as your Oath. The first time you complete the Deed your army becomes Honoured and gains 1CP (2CP if you rolled the Deed and/or the Quality), ignoring the usual 1CP per battle round limit. Deeds: destroy a chosen enemy CHARACTER by the end of a turn; control more objective markers than your opponent at the end of their turn; at the end of a battle round, have destroyed more enemy units that round than the battle round number. Qualities, for models with this ability while Honoured: re-roll one Hit roll and one Wound roll each time it is selected to shoot or fight; add 2\" to Move and 1 to Advance and Charge rolls; add 2 to Objective Control and 1 to Leadership.",
   "Bondsman": "In your Command phase, each model with this ability can pick one friendly ARMIGER model within 12\" that is not already affected by a Bondsman ability; that model gains the listed effect until the start of your next Command phase.",
-  "Super-heavy Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC) and terrain 4\" or less in height, and within Engagement Range but cannot end there. If it crosses taller terrain, roll one D6 afterwards: on a 1 it becomes Battle-shocked.",
-  "Freeblades": "If every model in your army is IMPERIAL, you can include one TITANIC IMPERIAL KNIGHTS model or up to three ARMIGER models even without your Army Faction keyword; they cannot be your Warlord or be given Enhancements."
+  "Super-heavy Walker": "When this model makes a Normal, Advance or Fall Back move, it can move through enemy models (including MONSTER and VEHICLE models, but not TITANIC ones) and horizontally through terrain 4\" tall or less. Before the move, all its models can gain MOBILE for that move; if they do, roll one D6 after the move: on a 1 the unit suffers D3 mortal wounds.",
+  "Freeblades": "If every model in your army is IMPERIAL, you can include one TITANIC IMPERIAL KNIGHTS model or up to three ARMIGER models even without your Army Faction keyword; they cannot be your Warlord or be given Enhancements.",
+  "Strategic Commander": "At the start of each battle round, if this model is your WARLORD (and is still alive), you gain 1CP."
  },
  "abilities": {
   "Bearer of the Iron Chalice": "IMPERIAL KNIGHTS model only. At the end of your Movement phase, one visible IMPERIAL KNIGHTS model within 12\" regains up to D3 lost wounds (up to 3 while Honoured).",
@@ -141,9 +142,9 @@
  },
  "units": {
   "canis-rex": {
-   "Using Sir Hekhtur": "When this model is destroyed, Sir Hekhtur is set up as if disembarking from a destroyed Transport (Emergency Disembarkation). Only Core Stratagems can target him, and the unit is not destroyed until he is too.",
-   "Legendary Freeblade": "Once per turn, when you target this model with a Stratagem, reduce the cost of that use by 1CP.",
-   "Chainbreaker": "Once per battle, at the start of any phase, one Battle-shocked friendly IMPERIUM unit within 12\" is no longer Battle-shocked."
+   "Using Sir Hekhtur": "If Canis Rex is destroyed, Sir Hekhtur is set up as if disembarking from a destroyed TRANSPORT (emergency disembark). Only Core Stratagems can target him, and Canis Rex does not count as destroyed or as having left the battlefield until Sir Hekhtur is destroyed too.",
+   "Chainbreaker": "Once per battle, at the start of any phase, one Battle-shocked friendly IMPERIUM unit within 12\" is no longer Battle-shocked.",
+   "Tactical Leader": "Once per battle round (one use for your whole army): when you use a Core Stratagem on this model's unit, it costs 1CP less."
   },
   "knight-destrier": {
    "Ram Jets": "When this model is selected to make a Normal or Advance move, add D3\" to its Move until the end of the phase.",
@@ -151,7 +152,7 @@
    "Saturation Fire": "This model's ranged attacks against units within range of an objective marker have [IGNORES COVER]."
   },
   "knight-castellan": {
-   "Ion Aegis (Aura)": "Friendly ARMIGER models within 6\" have the Benefit of Cover against ranged attacks.",
+   "Ion Aegis (Aura)": "Friendly ARMIGER units within 6\" of this model have Feel No Pain 6+.",
    "Titan Hunter": "Each time this model's ranged attack is allocated to a MONSTER or VEHICLE, you can re-roll the Damage roll."
   },
   "knight-crusader": {
@@ -179,7 +180,7 @@
    "Exemplar of the Code": "At the start of the battle, pick one enemy unit as quarry: this model can re-roll Wound rolls against it. When the quarry is destroyed, pick a new one."
   },
   "knight-valiant": {
-   "Ion Aegis (Aura)": "Friendly ARMIGER models within 6\" have the Benefit of Cover against ranged attacks.",
+   "Ion Aegis (Aura)": "Friendly ARMIGER units within 6\" of this model have Feel No Pain 6+.",
    "Thundershock": "When this model shoots its thundercoil harpoon, roll one D6 for the target and each other enemy unit within 6\" of it: on a 4+ that unit suffers D3 mortal wounds after the attack is resolved."
   },
   "knight-warden": {
@@ -211,10 +212,12 @@
    "Grav-pinned": "After this model shoots, one INFANTRY unit hit by its graviton crusher is pinned until the end of your opponent's next turn: subtract 2\" from its Move and 2 from its Charge rolls."
   },
   "acastus-knight-asterius": {
-   "Sunderer of Fortresses": "Add 1 to the Strength and Damage of this model's attacks against VEHICLE units, or 2 against FORTIFICATIONS."
+   "Sunderer of Fortresses": "Add 1 to the Strength and Damage of this model's attacks against VEHICLE units, or 2 against FORTIFICATIONS.",
+   "A Class of Their Own": "This unit cannot be given an Enhancement unless a rule says otherwise."
   },
   "acastus-knight-porphyrion": {
-   "Bastion of Firepower": "In a turn in which this model Remained Stationary, its ranged weapons have [LETHAL HITS]."
+   "Bastion of Firepower": "In a turn in which this model Remained Stationary, its ranged weapons have [LETHAL HITS].",
+   "A Class of Their Own": "This unit cannot be given an Enhancement unless a rule says otherwise."
   },
   "armiger-helverin": {
    "Suppression Protocols": "After this model shoots, one hit enemy unit (excluding MONSTERS and VEHICLES) is suppressed until your next turn: subtract 1 from its Hit rolls."
