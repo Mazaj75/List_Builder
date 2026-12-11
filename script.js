@@ -2958,6 +2958,11 @@ async function initEditor() {
     const k = Object.keys(obj).find((x) => normName(x) === normName(name));
     return k ? obj[k] : '';
   }
+  // a datasheet ability that says "this model cannot be your Warlord" (Enslaved Star God, Loner, Path of Damnation...)
+  function cantBeWarlord(unit) {
+    const p = (unit && unit.profile) || {};
+    return [].concat(p.datasheet || [], p.wargearAb || []).some((n) => /\b(?:cannot|can['\u2019]?t|can not) be (?:selected as )?your warlord\b/i.test(ruleText(unit.id, n)));
+  }
   function ruleText(unitId, name) {
     const fr = factionRules || {};
     const slug = String(unitId).split('.').slice(1).join('.');   // shared rules files use the bare unit name
@@ -3710,7 +3715,7 @@ async function initEditor() {
     }
     // Warlord: any CHARACTER in the list can be it, one per army
     const inList = list.units.includes(inst);
-    if (p.keywords.includes('CHARACTER')) {
+    if (p.keywords.includes('CHARACTER') && !cantBeWarlord(unit)) {
       const wl = checkRow('Warlord', !!inst.warlord, (on) => {
         if (!inList) return;
         list.units.forEach((u) => { delete u.warlord; });
@@ -5582,6 +5587,7 @@ table{border-collapse:collapse;width:100%}th,td{padding:3px 6px;text-align:left;
     state.units.forEach((x) => {
       const e = enhOf(x.inst);
       if (e && e.notWarlord && x.inst.warlord) enhErrors.push({ lead: x.info.unit.name, text: ' cannot be the Warlord while it has ' + e.name });
+      if (x.inst.warlord && cantBeWarlord(x.info.unit)) enhErrors.push({ lead: x.info.unit.name, text: ' cannot be your Warlord' });
     });
     return {
       'list': [...(noWarlord ? [['Roster', 'Warlord']] : []), ...missing, ...(state.characterOk ? [] : [CHARACTER]), ...tooMany, ...colloseum, ...enhErrors],   // next to the list name
