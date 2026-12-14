@@ -1,4 +1,5 @@
 :root {
+  --ring: #00bcd4;          /* outline of buttons on hover */
   --gap: 6px;               /* same space between buttons AND between buttons and screen sides */
   --border: #cfcfcf;
   --bg: #fafafa;
@@ -32,6 +33,7 @@ html[data-theme="dark"] {
   --accent-hover: #e53935;
   --accent-soft: #4a1517;
   --accent-text: #ff6b6b;
+  --ring: #e53935;          /* red outline on hover in dark mode */
 }
 
 * { box-sizing: border-box; }
@@ -256,8 +258,8 @@ html[data-theme="dark"] .list-row.selected {
 }
 
 .action-btn:hover {
-  border-color: #00bcd4;
-  box-shadow: 0 0 0 1px #00bcd4;
+  border-color: var(--ring);
+  box-shadow: 0 0 0 1px var(--ring);
 }
 
 .action-btn .ico {
@@ -487,7 +489,7 @@ html[data-theme="dark"] .faction-sub { color: #aaa; }
 
 .next-btn.small { min-width: 0; padding: 6px 10px; border-radius: 8px; }
 .next-btn:disabled { color: var(--muted); cursor: default; }
-.next-btn:not(:disabled):hover { border-color: #00bcd4; box-shadow: 0 0 0 1px #00bcd4; }
+.next-btn:not(:disabled):hover { border-color: var(--ring); box-shadow: 0 0 0 1px var(--ring); }
 
 /* no top/bottom padding here: sticky items stop at the padding edge, so list rows
    could otherwise scroll through the gap above the sticky header */
@@ -872,7 +874,7 @@ html[data-theme="dark"] .faction-sub { color: #aaa; }
   cursor: pointer;
 }
 
-.save-list-btn:hover { border-color: #00bcd4; box-shadow: 0 0 0 1px #00bcd4; }
+.save-list-btn:hover { border-color: var(--ring); box-shadow: 0 0 0 1px var(--ring); }
 .save-list-btn .i { width: 18px; height: 18px; }
 .save-list-btn.saved { color: #2e9e4f; }
 
@@ -975,7 +977,7 @@ html[data-theme="dark"] .err-link { color: #6ea8ff; }
   cursor: pointer;
 }
 
-.save-btn:hover { border-color: #00bcd4; box-shadow: 0 0 0 1px #00bcd4; }
+.save-btn:hover { border-color: var(--ring); box-shadow: 0 0 0 1px var(--ring); }
 
 /* left sidebar: categories and units */
 .cat-item.collapsed .cat-body { display: none; }
@@ -1734,7 +1736,7 @@ body.home .list-row .list-name { padding: 10px 0; }
   font-weight: bold;
   cursor: pointer;
 }
-.cd-btn:hover, .cd-btn:focus-visible { border-color: #00bcd4; box-shadow: 0 0 0 1px #00bcd4; outline: none; }
+.cd-btn:hover, .cd-btn:focus-visible { border-color: var(--ring); box-shadow: 0 0 0 1px var(--ring); outline: none; }
 
 /* saved / not saved text next to Save List */
 .save-state { margin-left: 8px; font-size: 14px; font-weight: bold; color: #d33; white-space: nowrap; }
@@ -1765,7 +1767,7 @@ html[data-theme="dark"] .save-state.ok { color: #4cd08f; }
   cursor: pointer;
 }
 .em-btn svg { width: 28px; height: 28px; }
-.em-btn:hover:not(:disabled) { border-color: #00bcd4; box-shadow: 0 0 0 1px #00bcd4; }
+.em-btn:hover:not(:disabled) { border-color: var(--ring); box-shadow: 0 0 0 1px var(--ring); }
 .em-btn:disabled { opacity: 0.45; cursor: default; }
 
 /* Text Export window */
@@ -1833,7 +1835,7 @@ html[data-theme="dark"] .save-state.ok { color: #4cd08f; }
   font-size: 12px;
   cursor: pointer;
 }
-.te-part-copy:hover { border-color: #00bcd4; }
+.te-part-copy:hover { border-color: var(--ring); }
 .te-foot { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
 .te-count { margin-right: auto; color: var(--muted); font-size: 12px; }
 .te-btn {
@@ -1852,7 +1854,7 @@ html[data-theme="dark"] .save-state.ok { color: #4cd08f; }
   cursor: pointer;
 }
 .te-btn .i { width: 16px; height: 16px; }
-.te-btn:hover { border-color: #00bcd4; }
+.te-btn:hover { border-color: var(--ring); }
 .te-btn.primary { background: #1a73e8; border-color: #1a73e8; color: #fff; }
 .te-btn.primary:hover { background: #1765cc; }
 @media (max-width: 760px) {
@@ -2313,7 +2315,7 @@ html[data-theme="dark"] select option:disabled { color: #888; }
 .lb-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
 .tpl-list { display: flex; flex-direction: column; gap: 6px; }
 .tpl-item { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
-.tpl-item:hover { border-color: #00bcd4; }
+.tpl-item:hover { border-color: var(--ring); }
 .tpl-item strong { font-size: 16px; }
 .tpl-item span { color: var(--muted); font-size: 13px; }
 
