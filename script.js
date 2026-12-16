@@ -355,8 +355,8 @@ const TERMS = [
   'Move characteristic', 'Strength characteristic', 'Damage characteristic', 'Attacks characteristic', 'Leadership characteristic',
   'Armour Penetration', 'Toughness', 'Wounds Remaining',
   'Stratagems?', 'Fire Overwatch', 'Heroic Intervention', 'Smokescreen', 'Rapid Ingress', 'Command Re-roll', 'Counter-offensive', 'Epic Challenge', 'Insane Bravery', 'Crushing Impact', 'snap shooting', 'Warlord', 'attached units?', 'bodyguard units?', 'Bodyguard',
-  'Reanimation Protocols', 'Feel No Pain(?: \\d\\+)?', 'Deep Strike', 'Deadly Demise', 'Fights First', 'Lone Operative',
-  'Stealth', 'Scouts(?: \\d+")?', 'Infiltrators', 'Leader', 'Hover', 'Super-heavy Walker', 'Aura', 'Epic Hero',
+  'Reanimation Protocols', 'Feel No Pain(?: \\d\\+)?', 'Deep Strike', 'Deadly Demise', 'Fights First', 'Lone Operative(?: \\d+")?',
+  'Stealth', 'Scouts(?: \\d+")?', 'Infiltrators', 'Leader', 'Hover', '(?:take|takes|taken|taking|took) to the skies', 'Super-heavy Walker', 'Aura', 'Epic Hero',
   'once per battle round', 'once per battle', 'once per turn', 'CP'
 ];
 const TERM_RE = new RegExp('\\[[^\\]]+\\]|\\b(?:' + TERMS.join('|') + ')(?![\\w-])', 'gi');
@@ -3003,6 +3003,7 @@ async function initEditor() {
     const tries = [low, low.replace(/s$/, ''), low.replace(/s(?= \w+$)/, ''), low.replace(/(s|es)$/, ''), low.replace(/ tests?$/, ' test')];
     if (/^advances?$/.test(low)) tries.push('advanced');
     if (/^battle-shocked$/.test(low)) tries.push('battle-shocked');
+    if (/^(?:take|takes|taken|taking|took) to the skies$/.test(low)) tries.push('take to the skies');
     for (const t of tries) {
       const k = keys.find((x) => x.toLowerCase() === t);
       if (k) return { title: k, text: terms[k], source: 'Core Rules' };
