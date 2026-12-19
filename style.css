@@ -2812,3 +2812,8 @@ html[data-theme="dark"] .rb-ban { background: rgba(255,107,107,.16); color: #ff6
 @media (max-width: 700px) { .rb-missions2 { grid-template-columns: 1fr; } }
 .rb-missions2 .rb-mission { margin: 0; border: 1px solid var(--border); border-radius: 10px; padding: 10px; }
 .rb-finder-lab { min-width: 0; } .rb-finder-lab select { width: 100%; max-width: 100%; box-sizing: border-box; }
+/* phones: the scrolling page area ends exactly at the bottom bar, whatever the browser's toolbars do */
+@media (max-width: 800px), (max-width: 1100px) and (orientation: portrait) {
+  .sim-main { position: fixed; top: 0; left: 0; right: 0; bottom: calc(60px + env(safe-area-inset-bottom)); height: auto !important; padding-bottom: 32px; overscroll-behavior: contain; }
+  .sim-main::after { content: ''; display: block; height: 1px; }
+}
