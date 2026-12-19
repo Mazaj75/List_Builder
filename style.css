@@ -2654,3 +2654,11 @@ html[data-theme="dark"] .cp-page { --mod: var(--ring); }
 .cp-reset:hover:not(:disabled) { border-color: var(--ring); }
 .cp-reset:disabled { opacity: .45; cursor: default; }
 .cp-choices[hidden] { display: none; }
+/* where to put a unit in the Combat Simulation */
+.place-pop { max-width: 440px; }
+.place-btns { display: flex; gap: 10px; padding: 4px 14px 14px; }
+.place-btn { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 12px; font: inherit; text-align: left;
+  border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; }
+.place-btn b { font-size: 17px; }
+.place-btn span { font-size: 13px; color: var(--muted); }
+.place-btn:hover, .place-btn:focus-visible { border-color: var(--ring); outline: none; }

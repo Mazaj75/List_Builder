@@ -27,6 +27,58 @@ if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
   });
 }
 
+// Send one side (unit, faction, leaders...) to the Combat Simulation: it takes the free side,
+// the attacker first; with both sides taken a small window asks which one to replace.
+function placeInSim(side) {
+  let saved = null;
+  try { saved = JSON.parse(sessionStorage.getItem('combatSim') || 'null'); } catch (e) { saved = null; }
+  if (!saved || saved.v !== 1) saved = { v: 1, att: {}, def: {}, st: {}, hist: '' };
+  const taken = (x) => !!(x && x.fac && x.unit);
+  const go = (role) => {
+    saved[role] = side;
+    saved.hist = '';
+    saved.st = Object.assign({}, saved.st || {}, { round: 1 });
+    delete saved.st.fight1;
+    try { sessionStorage.setItem('combatSim', JSON.stringify(saved)); } catch (e) {}
+    location.href = 'combatsimulation.html';
+  };
+  if (!taken(saved.att)) return go('att');
+  if (!taken(saved.def)) return go('def');
+  // both taken: ask
+  const nameOf = (x) => (x && x.name) || String((x && x.unit) || '').split('.').pop().replace(/-/g, ' ').replace(/\b[a-z]/g, (m) => m.toUpperCase()).replace(/ (Of|The|And|With) /g, (m) => m.toLowerCase());
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+  const ov = el('div', 'term-overlay');
+  const box = el('div', 'term-pop place-pop');
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  const head = el('div', 'term-pop-head');
+  head.appendChild(el('div', 'term-pop-title', 'Attacker or defender?'));
+  const x = el('button', 'term-pop-close');
+  x.type = 'button';
+  x.setAttribute('aria-label', 'Close');
+  x.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg>';
+  head.appendChild(x);
+  box.appendChild(head);
+  box.appendChild(el('p', 'term-pop-text', 'Both sides of the Combat Simulation already have a unit. Which one should ' + nameOf(side) + ' replace?'));
+  const row = el('div', 'place-btns');
+  [['att', 'Attacker'], ['def', 'Defender']].forEach(([role, label]) => {
+    const b = el('button', 'place-btn');
+    b.type = 'button';
+    b.innerHTML = '<b>' + label + '</b><span>replaces ' + nameOf(saved[role]).replace(/[<>&]/g, '') + '</span>';
+    b.addEventListener('click', () => { close(); go(role); });
+    row.appendChild(b);
+  });
+  box.appendChild(row);
+  ov.appendChild(box);
+  const close = () => { ov.remove(); document.removeEventListener('keydown', onKey); };
+  const onKey = (e) => { if (e.key === 'Escape') close(); };
+  x.addEventListener('click', close);
+  ov.addEventListener('click', (e) => { if (e.target === ov) close(); });
+  document.addEventListener('keydown', onKey);
+  document.body.appendChild(ov);
+  row.querySelector('button').focus();
+}
+
 // Any element with a data-href attribute works as a link button.
 document.querySelectorAll('[data-href]').forEach((el) => {
   el.addEventListener('click', () => {
@@ -3789,9 +3841,6 @@ async function initEditor() {
   }
 
   function sendToSim(inst, info) {
-    let saved = null;
-    try { saved = JSON.parse(sessionStorage.getItem('combatSim') || 'null'); } catch (e) { saved = null; }
-    if (!saved || saved.v !== 1) saved = { v: 1, att: {}, def: {}, st: {}, hist: '' };
     // the unit a leader joined is the one that fights; the leaders come along attached
     const inList = list.units.includes(inst);
     const group = inList ? groupOf(inst) : [inst];
@@ -3799,18 +3848,13 @@ async function initEditor() {
     const infoOf = (x) => (x === inst ? info : unitIndex[x.unit]) || null;
     const countsOf = (x) => { const c = {}; const i2 = infoOf(x); if (i2) modelCounts(x, i2).forEach((m) => { c[m.name] = m.n; }); return c; };
     const att = { fac: list.factionId, det: ((state.picked || [])[0] || {}).id || '', extra: (state.picked || []).slice(1).map((d) => d.id),
-      unit: host.unit, counts: countsOf(host), attached: [], attCounts: {}, enh: {}, loadouts: {} };
+      unit: host.unit, name: ((infoOf(host) || {}).unit || {}).name || '', counts: countsOf(host), attached: [], attCounts: {}, enh: {}, loadouts: {} };
     group.forEach((x) => {
       if (x !== host) { att.attached.push(x.unit); att.attCounts[x.unit] = countsOf(x); }
       if (x.enh && enhOf(x)) att.enh[x.unit] = x.enh;
       if (x.wg) att.loadouts[x.unit] = { many: {}, single: {}, wg: x.wg };
     });
-    saved.att = att;
-    saved.hist = '';
-    saved.st = Object.assign({}, saved.st || {}, { round: 1 });
-    delete saved.st.fight1;
-    try { sessionStorage.setItem('combatSim', JSON.stringify(saved)); } catch (e) {}
-    location.href = 'combatsimulation.html';
+    placeInSim(att);
   }
 
   let shownUnit = null;   // { inst, info } of the unit in the panel (may be a preview)

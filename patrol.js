@@ -210,25 +210,18 @@ if (document.getElementById('PatrolRoot')) {
     const sim = mk('button', 'sim-addbtn cp-simbtn', '⚔ Use in Combat Simulation');
     sim.type = 'button';
     sim.addEventListener('click', () => {
-      let saved = null;
-      try { saved = JSON.parse(sessionStorage.getItem('combatSim') || 'null'); } catch (e) { saved = null; }
-      if (!saved || saved.v !== 1) saved = { v: 1, att: {}, def: {}, st: {}, hist: '' };
       // a leader that joined a unit goes in as that unit with the leader attached
       const host = leadsTo || u;
       const leaders = leadsTo ? [u] : ledBy;
       const countsOf = (x) => { const c = {}; (x.profile.counts || []).forEach((k) => { c[k.name] = k.min; }); return c; };
       const attCounts = {};
       leaders.forEach((l) => { attCounts[l.id] = countsOf(l); });
-      saved.att = { fac: P.f.id, det: (P.data.detachments[0] || {}).id || '', extra: [], unit: host.id, counts: countsOf(host), attached: leaders.map((l) => l.id), attCounts, enh: {} };
+      const side = { fac: P.f.id, det: (P.data.detachments[0] || {}).id || '', extra: [], unit: host.id, name: host.name, counts: countsOf(host), attached: leaders.map((l) => l.id), attCounts, enh: {} };
       const pickedName = chosenEnh(slugA);
       const pe = pickedName && (P.data.enhancements || []).find((e) => e.name.replace(/ \(Upgrade\)$/, '') === pickedName);
       const meta = ((P.data.patrol || {}).enhancements || []).find((e) => e.name === pickedName);
-      [host].concat(leaders).forEach((x) => { if (pe && !pe.nonCharacter && meta && (meta.fits || []).includes(x.name)) saved.att.enh[x.id] = pe.id; });
-      saved.hist = '';
-      saved.st = Object.assign({}, saved.st || {}, { round: 1 });
-      delete saved.st.fight1;
-      try { sessionStorage.setItem('combatSim', JSON.stringify(saved)); } catch (e) {}
-      location.href = 'combatsimulation.html';
+      [host].concat(leaders).forEach((x) => { if (pe && !pe.nonCharacter && meta && (meta.fits || []).includes(x.name)) side.enh[x.id] = pe.id; });
+      placeInSim(side);
     });
     body.appendChild(sim);
     return b.card;
