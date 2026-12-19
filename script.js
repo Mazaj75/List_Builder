@@ -3781,6 +3781,36 @@ async function initEditor() {
     const gearWrap = make('div', 'gear-box', '<div class="gear-head">Wargear</div>');
     gearWrap.appendChild(gearBox);
     panelBody.append(...top, ...(lo ? [] : [gearWrap]), section('Stratagems', false, stratagemBox(info, inst)), section('Profiles', true, prof));
+    // open this unit (with its leaders, wargear and Enhancements) as the attacker in the Combat Simulation
+    const simBtn = make('button', 'sim-addbtn cp-simbtn', '⚔ Use in Combat Simulation');
+    simBtn.type = 'button';
+    simBtn.addEventListener('click', () => sendToSim(inst, info));
+    panelBody.appendChild(simBtn);
+  }
+
+  function sendToSim(inst, info) {
+    let saved = null;
+    try { saved = JSON.parse(sessionStorage.getItem('combatSim') || 'null'); } catch (e) { saved = null; }
+    if (!saved || saved.v !== 1) saved = { v: 1, att: {}, def: {}, st: {}, hist: '' };
+    // the unit a leader joined is the one that fights; the leaders come along attached
+    const inList = list.units.includes(inst);
+    const group = inList ? groupOf(inst) : [inst];
+    const host = group[0];
+    const infoOf = (x) => (x === inst ? info : unitIndex[x.unit]) || null;
+    const countsOf = (x) => { const c = {}; const i2 = infoOf(x); if (i2) modelCounts(x, i2).forEach((m) => { c[m.name] = m.n; }); return c; };
+    const att = { fac: list.factionId, det: ((state.picked || [])[0] || {}).id || '', extra: (state.picked || []).slice(1).map((d) => d.id),
+      unit: host.unit, counts: countsOf(host), attached: [], attCounts: {}, enh: {}, loadouts: {} };
+    group.forEach((x) => {
+      if (x !== host) { att.attached.push(x.unit); att.attCounts[x.unit] = countsOf(x); }
+      if (x.enh && enhOf(x)) att.enh[x.unit] = x.enh;
+      if (x.wg) att.loadouts[x.unit] = { many: {}, single: {}, wg: x.wg };
+    });
+    saved.att = att;
+    saved.hist = '';
+    saved.st = Object.assign({}, saved.st || {}, { round: 1 });
+    delete saved.st.fight1;
+    try { sessionStorage.setItem('combatSim', JSON.stringify(saved)); } catch (e) {}
+    location.href = 'combatsimulation.html';
   }
 
   let shownUnit = null;   // { inst, info } of the unit in the panel (may be a preview)
