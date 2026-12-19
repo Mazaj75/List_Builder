@@ -2573,9 +2573,9 @@ body.play-mode .editor-body.has-details, body.play-mode .editor-body.collapsed.h
   .cp-weapons td, .cp-weapons th { padding: 3px 2px; }
 }
 @media (max-width: 800px), (max-width: 1100px) and (orientation: portrait) {
-  body.cp-page #CombatPatrolButton { color: #1a73e8; }
+  body.cp-page:not(.rules-page) #CombatPatrolButton, body.rules-page #RulesButton { color: #1a73e8; }
 }
-html[data-theme="dark"] body.cp-page #CombatPatrolButton { color: var(--accent-text); }
+html[data-theme="dark"] body.cp-page:not(.rules-page) #CombatPatrolButton, html[data-theme="dark"] body.rules-page #RulesButton { color: var(--accent-text); }
 .cp-back { margin: 4px 0 2px; padding: 6px 10px; font: inherit; font-size: 16px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; }
 .cp-back:hover { border-color: var(--ring); }
 .cp-ghead { display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none; padding: 6px 0; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
@@ -2662,3 +2662,76 @@ html[data-theme="dark"] .cp-page { --mod: var(--ring); }
 .place-btn b { font-size: 17px; }
 .place-btn span { font-size: 13px; color: var(--muted); }
 .place-btn:hover, .place-btn:focus-visible { border-color: var(--ring); outline: none; }
+
+/* ----- Rules page: two sides to pick from, each with its own picture ----- */
+.rules-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; height: 100%; min-height: 360px; padding: 6px 0; box-sizing: border-box; }
+.rules-side { position: relative; display: flex; align-items: flex-end; padding: 0; border: 2px solid var(--border); border-radius: 10px; overflow: hidden; cursor: pointer;
+  background: #111 center bottom / cover no-repeat; color: #fff; font: inherit; text-align: left; transition: transform .15s, border-color .15s; }
+.rules-side.rules-40k { background-image: url("images/rules-40k-ba.jpg"); }
+.rules-side.rules-cp { background-image: url("images/rules-cp-necrons.jpg"); }
+.rules-side::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.85) 0%, rgba(0,0,0,.35) 40%, rgba(0,0,0,0) 70%); }
+.rules-side:hover, .rules-side:focus-visible { border-color: var(--ring); outline: none; transform: scale(1.01); }
+.rules-side-text { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; }
+.rules-side-text b { font-size: 34px; line-height: 1.1; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+.rules-side-text span { font-size: 17px; opacity: .92; }
+.rules-search { width: 100%; max-width: 520px; font-size: 17px; margin: 0 0 10px; }
+.rules-page .cp-box { margin-bottom: 10px; }
+.rules-steps { margin: 4px 0; padding-left: 24px; }
+.rules-steps li { margin: 0 0 8px; }
+.rules-steps li::marker { font-weight: bold; }
+.rules-steps .rule-text { margin: 2px 0 0; }
+.rules-go { margin: 6px 0 20px; }
+@media (max-width: 800px) {
+  .rules-pick { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+  .rules-side-text b { font-size: 26px; }
+  .rules-side-text span { font-size: 15px; }
+}
+.rules-page #RulesRoot:has(.rules-pick) { box-sizing: border-box; }
+
+/* the pictures carry their own titles: keep their 16:9 shape so the title shows, and only add the short line under it */
+.rules-pick { height: auto; min-height: 0; align-content: center; }
+.rules-page #RulesRoot:has(.rules-pick) { display: flex; flex-direction: column; justify-content: center; }
+.rules-side { aspect-ratio: 1344 / 756; background-position: center top; }
+.rules-side .rules-side-text b { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.rules-side::before { background: linear-gradient(to top, rgba(0,0,0,.8) 0%, rgba(0,0,0,0) 30%); }
+.rules-side-text { padding: 14px 18px; }
+@media (max-width: 800px) { .rules-pick { grid-template-rows: none; } }
+.rules-page #RulesRoot:has(.rules-pick) { padding-left: 24px; padding-right: 24px; }
+@media (max-width: 800px) {
+  .rules-page #RulesRoot:has(.rules-pick) { padding-left: 8px; padding-right: 8px; }
+  .rules-side-text { padding: 8px 12px; }
+  .rules-side-text span { font-size: 13px; }
+}
+/* the two sides fill the whole page edge to edge, split by a thin line */
+.rules-page #RulesRoot.rules-split { padding: 0 !important; display: block; overflow: hidden; }
+.rules-split .rules-pick { height: 100%; gap: 0; padding: 0; grid-template-rows: 1fr; }
+.rules-split .rules-side { aspect-ratio: auto; height: 100%; border: 0; border-radius: 0; background-size: cover; background-position: center top; transform: none; }
+.rules-split .rules-side.rules-40k { border-right: 2px solid rgba(255,255,255,.55); }
+.rules-split .rules-side:hover, .rules-split .rules-side:focus-visible { transform: none; filter: brightness(1.12); box-shadow: inset 0 0 0 3px var(--ring); }
+.rules-split .rules-side-text { padding: 22px 26px; }
+.rules-split .rules-side-text span { font-size: 18px; text-shadow: 0 1px 6px rgba(0,0,0,.8); }
+@media (max-width: 800px) {
+  .rules-split .rules-pick { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+  .rules-split .rules-side.rules-40k { border-right: 0; border-bottom: 2px solid rgba(255,255,255,.55); }
+  .rules-split .rules-side-text { padding: 12px 14px; }
+  .rules-split .rules-side-text span { font-size: 14px; }
+}
+/* darker pictures, the game's name big in the middle, the short line under it */
+.rules-split .rules-side { align-items: center; justify-content: center; }
+.rules-split .rules-side::before { background: rgba(0,0,0,.55); transition: background .15s; }
+.rules-split .rules-side:hover::before, .rules-split .rules-side:focus-visible::before { background: rgba(0,0,0,.38); }
+.rules-split .rules-side:hover, .rules-split .rules-side:focus-visible { filter: none; }
+.rules-split .rules-side-text { align-items: center; text-align: center; gap: 10px; padding: 20px; }
+.rules-split .rules-side-text b { position: static; width: auto; height: auto; overflow: visible; clip: auto;
+  font-size: clamp(34px, 4.6vw, 72px); font-weight: 800; letter-spacing: .02em; text-transform: uppercase; line-height: 1.05; text-shadow: 0 3px 14px rgba(0,0,0,.9); }
+.rules-split .rules-side-text span { font-size: clamp(15px, 1.3vw, 20px); }
+html[data-theme="dark"] .rules-split .rules-side.rules-40k { border-right-color: var(--ring); }
+@media (max-width: 800px) {
+  .rules-split .rules-side-text b { font-size: 30px; }
+  html[data-theme="dark"] .rules-split .rules-side.rules-40k { border-bottom-color: var(--ring); }
+}
+/* the line between the two sides: the site's black (#111111, the dark mode background) in both themes */
+.rules-split .rules-side.rules-40k, html[data-theme="dark"] .rules-split .rules-side.rules-40k { border-right: 3px solid #111111; }
+@media (max-width: 800px) {
+  .rules-split .rules-side.rules-40k, html[data-theme="dark"] .rules-split .rules-side.rules-40k { border-right: 0; border-bottom: 3px solid #111111; }
+}
