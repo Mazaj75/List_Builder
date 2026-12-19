@@ -1,0 +1,35 @@
+{
+ "about": "Combat Patrol rules for Claw of Ascension, in our own words.",
+ "army": {},
+ "abilities": {
+  "Practiced Eye": "CLAW OF ASCENSION JACKAL ALPHUS model only. At the start of your Shooting phase, pick one enemy unit: attacks by friendly CLAW OF ASCENSION units against it get +1 to the Hit roll.",
+  "Heavy Munitions (Upgrade)": "CLAW OF ASCENSION ACHILLES RIDGERUNNERS unit only. This unit's Achilles missile launcher gets +1 Attacks, +1 Strength and +1 AP."
+ },
+ "units": {
+  "shanus-daskovian": {
+   "Priority Target": "In your Shooting phase, after this unit has shot, pick one enemy unit its cult sniper rifle hit: attacks by friendly GENESTEALER CULTS units against it can re-roll Hit rolls of 1.",
+   "Master Outrider": "In your Shooting phase, after this unit has shot, it can make a Normal move of up to 6\", but then cannot declare a charge this turn."
+  },
+  "claw-of-ascension-achilles-ridgerunner": {
+   "Survey Augur": "In your Shooting phase, after this unit has shot, pick one enemy unit it hit: attacks by friendly GENESTEALER CULTS units against it have [IGNORES COVER].",
+   "Crossfire": "In your Shooting phase, after this unit has shot, pick one enemy unit it hit that was not picked for this ability this turn: attacks by friendly GENESTEALER CULTS units against it get +1 AP until the end of the turn."
+  },
+  "claw-of-ascension-atalan-jackals": {
+   "Adaptable Fighters": "When this unit is picked to attack, its attacks gain your choice of [SUSTAINED HITS 1] or [LETHAL HITS]."
+  },
+  "claw-of-ascension-hybrid-metamorphs": {
+   "Brood Claim": "At the end of your Movement phase, an objective this unit controls becomes secured."
+  }
+ },
+ "detachments": {
+  "claw-of-ascension.patrol": {
+   "Xenos Resilience": "Subtract 1 from the Wound roll of ranged attacks against friendly CLAW OF ASCENSION units whose Strength is higher than the unit's Toughness."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "cult-zealotry": "Fight phase, when a friendly CLAW OF ASCENSION unit is picked to fight. Target: That unit. Effect: Its melee attacks can re-roll the Wound roll.",
+  "dedicated-to-the-end": "Fight phase, when an enemy unit targets a friendly CLAW OF ASCENSION unit. Target: That unit. Effect: Each time one of its models is destroyed before the unit has fought this phase, roll a D6: on a 3+ the model stays and is removed after the unit has fought or at the end of the phase, whichever comes first.",
+  "guerrilla-warriors": "Your Movement phase, when a friendly CLAW OF ASCENSION unit is picked to Fall Back. Target: That unit. Effect: It can still shoot and declare a charge this turn."
+ }
+}

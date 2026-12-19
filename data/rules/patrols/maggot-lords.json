@@ -1,0 +1,35 @@
+{
+ "about": "Combat Patrol rules for Maggot Lords, in our own words.",
+ "army": {},
+ "abilities": {
+  "Noisome Veil": "MAGGOT LORDS TALLYMAN model only. Once per battle, in your opponent's Shooting phase, when an enemy unit targets this unit, it gains Stealth.",
+  "Bountiful Regeneration": "MAGGOT LORDS LORD OF VIRULENCE model only. In your Command phase, this model heals 1 wound."
+ },
+ "units": {
+  "septimol-fulg-maggot-lords-tallyman": {
+   "Sevenfold Chant": "In your Command phase, if this model is on the battlefield, roll 2D6: on a 7+, gain 1CP.",
+   "Malicious Calculations": "This unit's attacks ignore all modifiers to BS, WS and the Hit roll."
+  },
+  "sholgor-the-putrid": {
+   "Enemy Spotted": "At the start of your Shooting phase, pick one enemy unit within 18\" of this model: it has +6\" detection range."
+  },
+  "maggot-lords-chaos-rhino": {},
+  "maggot-lords-deathshroud-terminators": {
+   "Obstinate Resistance": "While this unit is engaged, it has +1 OC."
+  },
+  "maggot-lords-plague-marines": {
+   "Infused with the Blessings of Nurgle": "In your Shooting phase, after this unit has shot, pick one enemy unit it hit: that unit is Afflicted until the start of your next turn."
+  }
+ },
+ "detachments": {
+  "maggot-lords.patrol": {
+   "Creeping Rot": "Friendly MAGGOT LORDS TERMINATOR units have Scouts 3\"."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "inexorable-executioners": "Your Charge phase, when a friendly MAGGOT LORDS DEATHSHROUD TERMINATORS unit starts a charge move. Target: That unit. Effect: It can move through models other than MONSTERS and VEHICLES.",
+  "vomitous-salvoes": "Your Shooting phase, when a friendly MAGGOT LORDS PLAGUE MARINES unit is picked to shoot. Target: That unit. Effect: Its ranged weapons with [LETHAL HITS] gain [RAPID FIRE 1].",
+  "sickening-horror": "Start of the Fight phase. Target: One friendly MAGGOT LORDS INFANTRY unit. Effect: Pick one enemy unit engaged with it: that unit takes a battle-shock test."
+ }
+}

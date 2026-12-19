@@ -1,0 +1,36 @@
+{
+ "about": "Combat Patrol rules for Inquisitor's Hand, in our own words.",
+ "army": {},
+ "abilities": {
+  "Killer Reflexes": "INQUISITOR'S HAND EVERSOR ASSASSIN model only. In the Fight phase, if this model is destroyed before its unit has fought, roll a D6: on a 2+ it stays on the battlefield and is removed after its unit has fought or at the end of the phase, whichever comes first.",
+  "Sanctic Slayers": "INQUISITOR'S HAND MINISTORUM PRIEST model only. Once per turn, when a friendly INQUISITOR'S HAND unit is picked to attack, add 1 to the Wound roll of its attacks against a unit whose Toughness is equal to or higher than the attack's Strength."
+ },
+ "units": {
+  "inquisitors-hand-eversor-assassin": {
+   "Overkill": "Once per battle, when this unit is picked to attack, its melee attacks get -4 AP."
+  },
+  "preacher-teguen": {
+   "Zealot": "Once per battle, when this unit is picked to fight, this model's melee weapons get +3 Attacks and +3 Strength.",
+   "Holy Hatred": "While this model leads a unit, that unit's melee attacks have [SUSTAINED HITS 1]."
+  },
+  "inquisitors-hand-inquisitorial-agents": {
+   "Tome Skull": "Once per battle, at the start of any phase, pick either a battle-shocked friendly AGENTS OF THE IMPERIUM unit within 6\" (it is no longer battle-shocked) or an enemy unit within 6\" (it takes a battle-shock test).",
+   "Loyal To The Cause": "While this unit is within range of an objective, subtract 1 from the Wound roll of attacks that target it."
+  },
+  "inquisitors-hand-vigilant-squad": {
+   "Merciless Judgement": "This unit's ranged attacks against a unit below half-strength get +1 to the Wound roll.",
+   "Nuncio-Aquila": "At the start of the Command phase, pick one objective within 6\" of this model not yet picked this turn: enemy units (not MONSTERS or VEHICLES) in range of it take a battle-shock test."
+  }
+ },
+ "detachments": {
+  "inquisitor-s-hand.patrol": {
+   "Marked for Death": "In your Command phase, you can pick one enemy unit: attacks by friendly INQUISITOR'S HAND units against it have [IGNORES COVER], [LETHAL HITS] and [PRECISION]."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "urban-enforcers": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly INQUISITOR'S HAND unit with every model within a terrain area. Target: That unit. Effect: Attacks that target it get -1 AP.",
+  "superior-weaponry": "Your Shooting phase or the Fight phase, when a friendly INQUISITOR'S HAND unit (not an EVERSOR ASSASSIN) is picked to attack. Target: That unit. Effect: Its attacks get +1 AP.",
+  "inquisitorial-mandate": "End of your Movement phase. Target: One friendly INQUISITOR'S HAND unit (not an EVERSOR ASSASSIN). Effect: Pick one objective it controls: that objective becomes secured."
+ }
+}

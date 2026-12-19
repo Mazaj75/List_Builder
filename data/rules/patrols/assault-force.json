@@ -1,0 +1,35 @@
+{
+ "about": "Combat Patrol rules for Assault Force, in our own words.",
+ "army": {},
+ "abilities": {
+  "Blade Masters (Upgrade)": "ASSAULT FORCE VANGUARD VETERAN SQUAD WITH JUMP PACKS unit only. When an enemy unit ends a charge move engaged with this unit, subtract 1 from the Wound roll of that enemy unit's melee attacks until the end of the turn.",
+  "Battle-line Veterans (Upgrade)": "ASSAULT FORCE INTERCESSOR SQUAD unit only. This unit's bolt rifles have [RAPID FIRE 1]."
+ },
+ "units": {
+  "assault-force-captain": {
+   "Relic Shield": "This model has +1 Wounds (already in its profile).",
+   "Master of War": "At the end of your opponent's Charge phase, if this unit is not engaged and is within 6\" of an enemy unit, it can make a charge; a charge roll above 6 counts as 6."
+  },
+  "assault-force-librarian": {
+   "Empyric Insight": "This unit's ranged attacks ignore all modifiers to BS, the Hit roll and the Wound roll."
+  },
+  "assault-force-intercessor-squad": {
+   "Stalwart Defenders": "While every model in this unit is within range of an objective, attacks that target it get -1 AP."
+  },
+  "assault-force-land-speeder": {},
+  "assault-force-vanguard-veteran-squad-with-jump-packs": {
+   "Rapid Reactions": "Once per turn, in your opponent's Shooting phase, after an enemy unit has shot at this unit, this unit can make a Normal move of up to D6+1\"."
+  }
+ },
+ "detachments": {
+  "assault-force.patrol": {
+   "Indomitable Resolve": "Friendly ASSAULT FORCE units have +1 OC."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "relentless-aggression": "Fight phase, when a friendly ASSAULT FORCE unit is picked to Consolidate. Target: That unit. Effect: It can Consolidate up to 6\".",
+  "decapitating-strike": "Fight phase, when a friendly ASSAULT FORCE unit is picked to fight. Target: That unit. Effect: Its melee attacks have [PRECISION].",
+  "terrifying-charge": "Your Charge phase, when a friendly ASSAULT FORCE unit ends a charge move. Target: That unit. Effect: Pick one enemy unit engaged with it: that unit takes a battle-shock test with a -1 modifier."
+ }
+}

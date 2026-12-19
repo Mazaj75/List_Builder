@@ -1,0 +1,204 @@
+{
+ "version": "1",
+ "groups": [
+  {
+   "id": "patrol-imperium-adeptus-astartes",
+   "name": "Imperium - Adeptus Astartes",
+   "factions": [
+    {
+     "id": "patrol.vow-sworn-of-vedrenn",
+     "name": "Vow-Sworn of Vedrenn",
+     "file": "factions/patrols/vow-sworn-of-vedrenn.json",
+     "faction": "Black Templars",
+     "group": "Imperium - Adeptus Astartes"
+    },
+    {
+     "id": "patrol.sanguinary-spearhead",
+     "name": "Sanguinary Spearhead",
+     "file": "factions/patrols/sanguinary-spearhead.json",
+     "faction": "Blood Angels",
+     "group": "Imperium - Adeptus Astartes"
+    },
+    {
+     "id": "patrol.the-vengeful-brethren",
+     "name": "The Vengeful Brethren",
+     "file": "factions/patrols/the-vengeful-brethren.json",
+     "faction": "Dark Angels",
+     "group": "Imperium - Adeptus Astartes"
+    },
+    {
+     "id": "patrol.assault-force",
+     "name": "Assault Force",
+     "file": "factions/patrols/assault-force.json",
+     "faction": "Space Marines",
+     "group": "Imperium - Adeptus Astartes"
+    },
+    {
+     "id": "patrol.askar-s-wolfpack",
+     "name": "Askar's Wolfpack",
+     "file": "factions/patrols/askar-s-wolfpack.json",
+     "faction": "Space Wolves",
+     "group": "Imperium - Adeptus Astartes"
+    }
+   ]
+  },
+  {
+   "id": "patrol-imperium",
+   "name": "Imperium",
+   "factions": [
+    {
+     "id": "patrol.sanctuary-guardians",
+     "name": "Sanctuary Guardians",
+     "file": "factions/patrols/sanctuary-guardians.json",
+     "faction": "Adepta Sororitas",
+     "group": "Imperium"
+    },
+    {
+     "id": "patrol.tristraen-s-gilded-blades",
+     "name": "Tristraen's Gilded Blades",
+     "file": "factions/patrols/tristraen-s-gilded-blades.json",
+     "faction": "Adeptus Custodes",
+     "group": "Imperium"
+    },
+    {
+     "id": "patrol.purge-corps-deltic-9",
+     "name": "Purge Corps Deltic-9",
+     "file": "factions/patrols/purge-corps-deltic-9.json",
+     "faction": "Adeptus Mechanicus",
+     "group": "Imperium"
+    },
+    {
+     "id": "patrol.drayden-s-lance",
+     "name": "Drayden's Lance",
+     "file": "factions/patrols/drayden-s-lance.json",
+     "faction": "Astra Militarum",
+     "group": "Imperium"
+    },
+    {
+     "id": "patrol.crowe-s-sanctifiers",
+     "name": "Crowe's Sanctifiers",
+     "file": "factions/patrols/crowe-s-sanctifiers.json",
+     "faction": "Grey Knights",
+     "group": "Imperium"
+    },
+    {
+     "id": "patrol.inquisitor-s-hand",
+     "name": "Inquisitor's Hand",
+     "file": "factions/patrols/inquisitor-s-hand.json",
+     "faction": "Agents of the Imperium",
+     "group": "Imperium"
+    }
+   ]
+  },
+  {
+   "id": "patrol-chaos",
+   "name": "Chaos",
+   "factions": [
+    {
+     "id": "patrol.zarkan-s-daemonkin",
+     "name": "Zarkan's Daemonkin",
+     "file": "factions/patrols/zarkan-s-daemonkin.json",
+     "faction": "Chaos Space Marines",
+     "group": "Chaos"
+    },
+    {
+     "id": "patrol.maggot-lords",
+     "name": "Maggot Lords",
+     "file": "factions/patrols/maggot-lords.json",
+     "faction": "Death Guard",
+     "group": "Chaos"
+    },
+    {
+     "id": "patrol.callous-blades",
+     "name": "Callous Blades",
+     "file": "factions/patrols/callous-blades.json",
+     "faction": "Emperor's Children",
+     "group": "Chaos"
+    },
+    {
+     "id": "patrol.prism-of-zadophon",
+     "name": "Prism of Zadophon",
+     "file": "factions/patrols/prism-of-zadophon.json",
+     "faction": "Thousand Sons",
+     "group": "Chaos"
+    },
+    {
+     "id": "patrol.frenzied-reavers",
+     "name": "Frenzied Reavers",
+     "file": "factions/patrols/frenzied-reavers.json",
+     "faction": "World Eaters",
+     "group": "Chaos"
+    }
+   ]
+  },
+  {
+   "id": "patrol-xenos",
+   "name": "Xenos",
+   "factions": [
+    {
+     "id": "patrol.kygharil-s-protectors",
+     "name": "Kygharil's Protectors",
+     "file": "factions/patrols/kygharil-s-protectors.json",
+     "faction": "Aeldari",
+     "group": "Xenos"
+    },
+    {
+     "id": "patrol.coven-of-agonies",
+     "name": "Coven of Agonies",
+     "file": "factions/patrols/coven-of-agonies.json",
+     "faction": "Drukhari",
+     "group": "Xenos"
+    },
+    {
+     "id": "patrol.claw-of-ascension",
+     "name": "Claw of Ascension",
+     "file": "factions/patrols/claw-of-ascension.json",
+     "faction": "Genestealer Cults",
+     "group": "Xenos"
+    },
+    {
+     "id": "patrol.bane-slayer-s-bulwark",
+     "name": "Bane-slayer's Bulwark",
+     "file": "factions/patrols/bane-slayer-s-bulwark.json",
+     "faction": "Leagues of Votann",
+     "group": "Xenos"
+    },
+    {
+     "id": "patrol.amonhotekh-s-guard",
+     "name": "Amonhotekh's Guard",
+     "file": "factions/patrols/amonhotekh-s-guard.json",
+     "faction": "Necrons",
+     "group": "Xenos"
+    },
+    {
+     "id": "patrol.ardmob",
+     "name": "'Ardmob",
+     "file": "factions/patrols/ardmob.json",
+     "faction": "Orks",
+     "group": "Xenos"
+    },
+    {
+     "id": "patrol.sudden-dawn-cadre",
+     "name": "Sudden Dawn Cadre",
+     "file": "factions/patrols/sudden-dawn-cadre.json",
+     "faction": "T'au Empire",
+     "group": "Xenos"
+    },
+    {
+     "id": "patrol.assault-brood",
+     "name": "Assault Brood",
+     "file": "factions/patrols/assault-brood.json",
+     "faction": "Tyranids",
+     "group": "Xenos"
+    },
+    {
+     "id": "patrol.the-vardenghast-swarm",
+     "name": "The Vardenghast Swarm",
+     "file": "factions/patrols/the-vardenghast-swarm.json",
+     "faction": "Tyranids",
+     "group": "Xenos"
+    }
+   ]
+  }
+ ]
+}

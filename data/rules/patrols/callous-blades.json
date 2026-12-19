@@ -1,0 +1,31 @@
+{
+ "about": "Combat Patrol rules for Callous Blades, in our own words.",
+ "army": {},
+ "abilities": {
+  "Invigorating Agonies": "CALLOUS BLADES LORD EXULTANT model only. Once per battle, in your opponent's Shooting phase, after an enemy unit's attacks have hit this unit, it can make a surge move of up to D3+1\".",
+  "Martial Perfection (Upgrade)": "CALLOUS BLADES INFRACTORS unit only. Once per battle, in the Fight phase, when an enemy unit targets this unit, subtract 1 from the Hit roll of attacks that target it."
+ },
+ "units": {
+  "lord-kaphrael-of-the-callous-blades": {
+   "Peerless Killer": "This unit's attacks have [LETHAL HITS]."
+  },
+  "callous-blades-flawless-blades": {
+   "Daemonic Patrons": "When this unit is picked to fight, you can call on its patrons: its melee attacks score a Critical Wound on an unmodified 3+, but if they destroy no enemy model, one model in this unit is destroyed after it has fought."
+  },
+  "callous-blades-infractors": {
+   "Icon of Excess": "At the end of your Shooting phase or the Fight phase, if this unit destroyed an enemy unit that phase, it takes a Leadership test: if passed, gain 1CP.",
+   "Excessive Assault": "Choose one for this unit's melee attacks: they can re-roll Wound rolls of 1, or, against a unit within range of an objective, they can re-roll the Wound roll."
+  }
+ },
+ "detachments": {
+  "callous-blades.patrol": {
+   "Nimble Strikes": "Friendly CALLOUS BLADES units can move through models other than MONSTERS and VEHICLES when they make a Normal, Advance or charge move."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "duellists-death": "Fight phase, when an enemy unit targets a friendly CALLOUS BLADES unit. Target: That unit. Effect: Each time one of its models is destroyed before the unit has fought this phase, roll a D6 (+1 if it is FLAWLESS BLADES): on a 4+ the model stays and is removed after the unit has fought or at the end of the phase, whichever comes first.",
+  "shatter-strike": "Fight phase, when a friendly CALLOUS BLADES FLAWLESS BLADES unit is picked to fight. Target: That unit. Effect: Its melee attacks have +1 Damage.",
+  "profane-desecration": "End of your Movement phase. Target: One friendly CALLOUS BLADES unit. Effect: Pick one objective it controls: that objective becomes secured."
+ }
+}

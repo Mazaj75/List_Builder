@@ -1,0 +1,36 @@
+{
+ "about": "Combat Patrol rules for Drayden's Lance, in our own words.",
+ "army": {},
+ "abilities": {
+  "Call Up the Reserves": "DRAYDEN'S LANCE OFFICER model only. Once per battle, at the start of any phase, pick one friendly DRAYDEN'S LANCE unit: it heals D3+2 wounds.",
+  "Drayden's Drill (Upgrade)": "DRAYDEN'S LANCE KASRKIN unit only. This unit's snap shooting attacks hit on an unmodified Hit roll of 4+."
+ },
+ "units": {
+  "draydens-lance-command-squad": {
+   "Medi-pack": "This unit has Feel No Pain 6+.",
+   "Orders": "This unit's OFFICER can issue up to 2 Orders to DRAYDEN'S LANCE units.",
+   "Over There": "At the start of your Shooting phase, pick one enemy unit within 24\" of this unit: it has +3\" detection range.",
+   "Regimental Standard": "This unit has +1 OC.",
+   "Master Vox": "This unit's OFFICER can issue an Order to any eligible unit within 24\"."
+  },
+  "draydens-lance-attilan-rough-riders": {
+   "Horsemasters": "This unit can shoot and declare a charge in a turn in which it Fell Back."
+  },
+  "draydens-lance-kasrkin": {
+   "Warrior Elite": "Once per battle round, at the start of any phase, pick one Order: it also affects this unit until the start of your next Command phase, on top of any other Orders.",
+   "Melta Mine": "Once per battle, at the start of any phase, pick one enemy unit within 3\" of this model and roll a D6: on a 2+ it suffers D3 mortal wounds, or 2D3 if it is a VEHICLE.",
+   "Vox-caster": "When you use a Stratagem on this unit, roll a D6 (+1 if a friendly OFFICER is within 6\"): on a 5+, gain 1CP."
+  }
+ },
+ "detachments": {
+  "drayden-s-lance.patrol": {
+   "Experienced Veterans": "Friendly DRAYDEN'S LANCE units can re-roll the dice that set a weapon's Attacks and an attack's Damage."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "focus-attacks": "Your Command phase. Target: One friendly DRAYDEN'S LANCE OFFICER unit. Effect: Pick one enemy unit. Until the start of your next turn, attacks by friendly DRAYDEN'S LANCE units against it have [LETHAL HITS], and their ranged attacks also have [IGNORES COVER].",
+  "first-wave": "End of your Movement phase. Target: One friendly DRAYDEN'S LANCE unit. Effect: Pick one objective it controls: that objective becomes secured.",
+  "veteran-skirmishers": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a friendly DRAYDEN'S LANCE unit that is not engaged. Target: That unit. Effect: It can make a Normal move of up to D3+1\"."
+ }
+}

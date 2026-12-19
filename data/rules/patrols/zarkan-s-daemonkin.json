@@ -1,0 +1,39 @@
+{
+ "about": "Combat Patrol rules for Zarkan's Daemonkin, in our own words.",
+ "army": {
+  "Cults of the Dark Gods": "A HERETIC ASTARTES army can include Khorne Berzerkers, Rubric Marines, Plague Marines and Noise Marines as HERETIC ASTARTES units, up to 250 pts in Incursion, 500 pts in Strike Force and 750 pts in Onslaught."
+ },
+ "abilities": {
+  "Infernal Infusion": "ZARKAN'S DAEMONKIN MASTER OF POSSESSION model only. This unit's attacks get +1 Strength.",
+  "Prey on the Weak (Upgrade)": "ZARKAN'S DAEMONKIN POSSESSED unit only. This unit has Scouts 6\"."
+ },
+ "units": {
+  "aranis-zarkan": {
+   "Sacrificial Dagger": "Once per phase, when this unit is picked to attack, it can suffer 1 mortal wound; if it does, its Psychic attacks get +1 to the Hit roll and +1 to the Wound roll.",
+   "Daemonkin (Psychic)": "While this unit has a Bodyguard model, add 1 to its Advance and charge rolls."
+  },
+  "zarkans-daemonkin-cultist-mob": {
+   "For the Dark Gods": "At the end of your Command phase, an objective this unit controls becomes secured."
+  },
+  "zarkans-daemonkin-legionaries": {
+   "Combat Squad": "At the start of the Declare Battle Formations step, you can split this unit into two units of five models.",
+   "Chaos Icon": "When this unit makes a Dark Pact, it can re-roll the Leadership test.",
+   "Veterans of the Long War": "Choose one for this unit's melee attacks: they can re-roll Wound rolls of 1, or, against a unit within range of an objective, they can re-roll the Wound roll."
+  },
+  "zarkans-daemonkin-possessed": {
+   "Chaos Icon": "When this unit makes a Dark Pact, it can re-roll the Leadership test.",
+   "Unholy Bloodshed": "Once per battle, when this unit makes a Dark Pact, its attacks also gain [DEVASTATING WOUNDS]."
+  }
+ },
+ "detachments": {
+  "zarkan-s-daemonkin.patrol": {
+   "Abject Fear": "Friendly ZARKAN'S DAEMONKIN units have Terrifying Presence (Aura): enemy units within 3\" of them have -1 Leadership."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "vindictive-strategy": "Your Shooting phase or the Fight phase, when a friendly ZARKAN'S DAEMONKIN LEGIONARIES unit is picked to attack. Target: That unit. Effect: Its attacks can re-roll Hit rolls of 1 and Wound rolls of 1.",
+  "daemonic-frenzy": "Your opponent's Movement phase, when an enemy unit engaged with a friendly ZARKAN'S DAEMONKIN POSSESSED unit is picked to Fall Back. Target: That POSSESSED unit. Effect: Enemy units engaged with it must use the desperate escape mode to Fall Back, with -1 to those hazard rolls if they are battle-shocked.",
+  "alert-to-danger": "Your opponent's Movement phase, when an enemy unit ends a move within 8\" of a friendly ZARKAN'S DAEMONKIN CULTIST MOB unit that is not engaged. Target: That unit. Effect: It can make a Normal move of up to D3+1\"."
+ }
+}

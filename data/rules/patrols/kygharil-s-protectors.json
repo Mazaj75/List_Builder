@@ -1,0 +1,40 @@
+{
+ "about": "Combat Patrol rules for Kygharil's Protectors, in our own words.",
+ "army": {},
+ "abilities": {
+  "Seer's Hand": "KYGHARIL'S PROTECTORS SPIRITSEER model only. At the end of your Movement phase, pick one friendly KYGHARIL'S PROTECTORS WRAITHBLADES unit within 12\": it heals D3 wounds and its attacks have [PRECISION] until the start of your next Movement phase.",
+  "Guided Jump (Upgrade)": "KYGHARIL'S PROTECTORS WARP SPIDERS unit only. This unit has Scouts 6\"."
+ },
+ "units": {
+  "spiritseer-kygharil": {
+   "Spiritseer": "While this unit is within 3\" of a friendly WRAITH CONSTRUCT unit, it has Lone Operative.",
+   "Spirit Mark (Psychic)": "Once per turn, when this unit starts or ends a move, pick one friendly WRAITH CONSTRUCT unit (not TITANIC) within 6\" and one enemy unit visible to this model: until the start of your next Movement phase, that friendly unit's attacks against that enemy have [SUSTAINED HITS 1].",
+   "Tears of Isha (Psychic)": "In your Command phase, pick one friendly WRAITH CONSTRUCT unit within 6\" not yet picked this turn: return one destroyed model to it, or, if none of its models are destroyed, one model heals D3 wounds."
+  },
+  "kygharils-protectors-dire-avengers": {
+   "Aspect Shrine Token": "Once per battle, when this unit makes Hit or Wound rolls, change one of them to an unmodified 6.",
+   "Bladestorm": "This unit's ranged attacks against a unit within half range have [SUSTAINED HITS 1].",
+   "Shimmershield": "This model has a 4+ invulnerable save."
+  },
+  "kygharils-protectors-warp-spiders": {
+   "Aspect Shrine Token": "When this unit makes Hit or Wound rolls, change one of them to an unmodified 6.",
+   "Engulfing Flames": "Once per battle, when this unit is picked to shoot, its ranged attacks have [ANTI-INFANTRY 3+]."
+  },
+  "kygharils-protectors-wraithblades": {
+   "Psychic Guidance": "While this unit is within 12\" of a friendly AELDARI PSYKER model, it has Leadership 6+ and its attacks get +1 to the Hit roll.",
+   "Forceshield": "This model has a 4+ invulnerable save.",
+   "Malevolent Souls": "When a model in this unit is destroyed before the unit has fought this phase, roll a D6: on a 3+ it stays on the battlefield and is removed after the unit has fought or at the end of the phase, whichever comes first."
+  }
+ },
+ "detachments": {
+  "kygharil-s-protectors.patrol": {
+   "Graceful Warriors": "Friendly KYGHARIL'S PROTECTORS units other than the Wraithblades have Stealth and -3\" detection range."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "fading-fusillade": "Your Movement phase, when a friendly KYGHARIL'S PROTECTORS unit is picked to Fall Back. Target: That unit. Effect: It can still shoot this turn.",
+  "suppressing-storm": "Your Shooting phase, after a friendly KYGHARIL'S PROTECTORS unit (not a CHARACTER) has shot. Target: That unit. Effect: Pick one enemy unit it hit: until the start of your next turn, that unit is suppressed and its attacks get -1 to the Hit roll.",
+  "focused-strikes": "Start of your Shooting phase. Target: One or more friendly KYGHARIL'S PROTECTORS units. Effect: Pick one enemy unit: ranged attacks by those units against it can re-roll Wound rolls of 1."
+ }
+}

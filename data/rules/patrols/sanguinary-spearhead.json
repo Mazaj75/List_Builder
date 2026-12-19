@@ -1,0 +1,32 @@
+{
+ "about": "Combat Patrol rules for Sanguinary Spearhead, in our own words.",
+ "army": {
+  "The Sons of Sanguinius": "An ADEPTUS ASTARTES unit's second Faction keyword is its Chapter, and an army can only hold units from one Chapter. The rules assume your Blood Angels units come from that Chapter or one of its successors."
+ },
+ "abilities": {
+  "Masterful Fighter": "SANGUINARY SPEARHEAD CAPTAIN model only. This model's melee attacks get +2 Strength and +1 AP.",
+  "Overwhelming Charge (Upgrade)": "SANGUINARY SPEARHEAD ASSAULT INTERCESSOR SQUAD unit only. When this unit piles in, it can move up to D3+3\"."
+ },
+ "units": {
+  "captain-raldeo": {
+   "Targeted Intercession": "Choose one for this unit's melee attacks: they can re-roll Wound rolls of 1, or, against a unit within range of an objective, they can re-roll the Wound roll."
+  },
+  "sanguinary-spearhead-assault-intercessor-squad": {
+   "Targeted Intercession": "Choose one for this unit's melee attacks: they can re-roll Wound rolls of 1, or, against a unit within range of an objective, they can re-roll the Wound roll."
+  },
+  "sanguinary-spearhead-sanguinary-guard": {
+   "Born To Fight": "While this unit is engaged, it has +2 OC."
+  }
+ },
+ "detachments": {
+  "sanguinary-spearhead.patrol": {
+   "Rapid Manoeuvres": "Friendly SANGUINARY SPEARHEAD units can re-roll Advance rolls."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "angelic-terror": "Your Command phase. Target: One friendly SANGUINARY SPEARHEAD SANGUINARY GUARD unit. Effect: Pick one enemy unit within 3\" of it: that unit takes a battle-shock test with a -1 modifier.",
+  "dauntless-bravery": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly SANGUINARY SPEARHEAD unit within 3\" of the centre of the battlefield. Target: That unit. Effect: Subtract 1 from the Wound roll of attacks against it whose Strength is higher than its Toughness.",
+  "show-no-mercy": "Your opponent's Movement phase, when an enemy unit engaged with a friendly SANGUINARY SPEARHEAD unit is picked to Fall Back. Target: That SANGUINARY SPEARHEAD unit. Effect: Enemy units engaged with it must use the desperate escape mode to Fall Back, with -1 to those hazard rolls if they are battle-shocked."
+ }
+}

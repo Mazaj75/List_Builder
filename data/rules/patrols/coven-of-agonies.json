@@ -1,0 +1,38 @@
+{
+ "about": "Combat Patrol rules for Coven of Agonies, in our own words.",
+ "army": {},
+ "abilities": {
+  "Toxin-laced Blades": "COVEN OF AGONIES HAEMONCULUS model only. This unit's melee attacks get +1 AP.",
+  "Superior Soulcraft (Upgrade)": "COVEN OF AGONIES CRONOS unit only. This unit can re-roll the dice that set a weapon's Attacks."
+ },
+ "units": {
+  "xatrophos-nuul": {
+   "Pain Adept": "In your Command phase, if a model with this ability is on the battlefield, roll a D6: on a 4+, gain 1 Pain token.",
+   "Fear Incarnate (Aura)": "Enemy units within 6\" of this model have -1 Leadership, and in your opponent's Command phase they take a battle-shock test if they are below starting strength.",
+   "Vile Weaponry": "In the Fight phase, when this unit is picked to fight, you can spend 1 Pain token to Empower it: this model's attacks have Damage 3."
+  },
+  "coven-of-agonies-cronos": {
+   "Empowered Engines": "When this unit makes a Normal, Advance or Fall Back move, you can spend 1 Pain token to Empower it: it has +2\" Move.",
+   "Pain Engine (Aura)": "When you spend a Pain token to Empower a friendly unit within 9\" of this unit, roll a D6 (+1 if a model in this unit has no spirit vortex): on a 5+, gain 1 Pain token."
+  },
+  "coven-of-agonies-talos": {
+   "Mindless Killing Machines": "At the start of the Fight phase, you can spend 1 Pain token to Empower this unit: each time one of its models is destroyed before it has fought, roll a D6; on a 2+ the model stays and is removed after the unit has fought or at the end of the phase, whichever comes first.",
+   "Torture Device": "When this unit destroys an enemy unit, gain 1 Pain token."
+  },
+  "coven-of-agonies-wracks": {
+   "Torturer's Craft": "In your Shooting phase or the Fight phase, after this unit has attacked, pick one enemy unit (not a VEHICLE) it hit: that unit takes a battle-shock test.",
+   "Experimental Enhancements": "In the Fight phase, when this unit is picked to fight, you can spend 1 Pain token to Empower it: its melee weapons (not on CHARACTER models) have either 3 Attacks, or 4 Attacks and [HAZARDOUS]."
+  }
+ },
+ "detachments": {
+  "coven-of-agonies.patrol": {
+   "Pain Enlivens": "When a friendly COVEN OF AGONIES unit is destroyed, gain 1 Pain token."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "hardened-physiology": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly COVEN OF AGONIES WRACKS unit. Target: That unit. Effect: Subtract 1 from the Wound roll of attacks that target it.",
+  "powerful-creations": "Fight phase, when a friendly COVEN OF AGONIES MONSTER unit is picked to fight. Target: That unit. Effect: Its attacks against MONSTER or VEHICLE units get +1 to the Wound roll and +1 AP.",
+  "agonising-onslaught": "Your Shooting phase or the Fight phase, when a friendly COVEN OF AGONIES unit is picked to attack. Target: That unit. Effect: Its attacks can re-roll Hit rolls of 1, or, if you spend 1 Pain token, they can re-roll the Hit roll."
+ }
+}

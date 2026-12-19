@@ -1,0 +1,37 @@
+{
+ "about": "Combat Patrol rules for Sudden Dawn Cadre, in our own words.",
+ "army": {
+  "Drones": "Drones bought for a model are marked with a token next to it; the token is not a model for any rule. Shield Drone: the bearer has +1 Wounds."
+ },
+ "abilities": {
+  "Earth Caste Modifications": "SUDDEN DAWN CADRE COMMANDER IN ENFORCER BATTLESUIT model only. After this unit has shot, pick one enemy unit it hit: until the start of your next turn it is suppressed and its attacks get -1 to the Hit roll. When this unit makes an ingress move it can be set up more than 6\" (instead of 8\") horizontally from enemy units, but if it does it cannot declare a charge that turn.",
+  "Proximity Scanners (Upgrade)": "SUDDEN DAWN CADRE DEVILFISH unit only. When a unit disembarks from this model, its pulse blasters and pulse carbines get +1 Attacks."
+ },
+ "units": {
+  "commander-cloudspear": {
+   "Shield Drone": "This model has +1 Wounds.",
+   "Superior Weapon Support System": "This model's ranged attacks ignore all modifiers to BS and the Hit roll."
+  },
+  "sudden-dawn-cadre-breacher-team": {
+   "Breach and Clear": "This unit's ranged attacks against a unit within range of an objective can re-roll the Wound roll."
+  },
+  "sudden-dawn-cadre-devilfish": {
+   "Rapid Disembark": "Units disembarking from this model with the rapid or tactical disembark mode use a set-up distance of 6\"."
+  },
+  "sudden-dawn-cadre-pathfinder-team": {
+   "Grav-inhibitor Drone": "An enemy unit that picks this unit as a charge target gets -2 to that charge roll.",
+   "Target Uploaded": "This unit's attacks against its Spotted unit get +1 BS and [IGNORES COVER]."
+  }
+ },
+ "detachments": {
+  "sudden-dawn-cadre.patrol": {
+   "Co-ordinated Eradication": "Once per battle, when a friendly SUDDEN DAWN CADRE unit is picked to shoot, pick one enemy unit: attacks by friendly SUDDEN DAWN CADRE units against it get +1 AP for the rest of the battle."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "suppressing-fire": "Your Shooting phase, after a friendly SUDDEN DAWN CADRE INFANTRY unit has shot. Target: That unit. Effect: Pick one enemy unit it hit: until the start of your next Command phase it is pinned, with -2\" Move.",
+  "rapid-acquisition": "End of your Movement phase. Target: One friendly SUDDEN DAWN CADRE unit. Effect: Pick one objective it controls: that objective becomes secured.",
+  "swift-embarkation": "End of your opponent's Fight phase. Target: One friendly SUDDEN DAWN CADRE INFANTRY unit that is not engaged, was eligible to fight this phase, and is wholly within 6\" of a friendly SUDDEN DAWN CADRE TRANSPORT it can embark in. Effect: It embarks within that TRANSPORT."
+ }
+}

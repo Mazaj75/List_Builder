@@ -1,0 +1,38 @@
+{
+ "about": "Combat Patrol rules for The Vardenghast Swarm, in our own words.",
+ "army": {},
+ "abilities": {
+  "Adapted Organism": "VARDENGHAST SWARM WINGED TYRANID PRIME model only. This model has a 4+ invulnerable save and its melee attacks get +2 AP.",
+  "Psychoclastic Overload (Upgrade)": "VARDENGHAST SWARM PSYCHOPHAGE unit only. This unit can re-roll the dice that set a weapon's Attacks."
+ },
+ "units": {
+  "terror-of-vardenghast": {
+   "Death Blow": "In the Fight phase, if this model is destroyed before its unit has fought, roll a D6: on a 4+ it stays on the battlefield and is removed after its unit has fought or at the end of the phase, whichever comes first.",
+   "Bio-Reserves": "Once per battle, at the start or end of your Movement phase, pick a friendly VARDENGHAST SWARM TERMAGANTS unit that is not engaged (it heals 2D6 wounds) or one that was destroyed (it comes back with 10 wounds healed and goes into strategic reserves)."
+  },
+  "vardenghast-swarm-barbgaunts": {
+   "Disruption Bombardment": "In your Shooting phase, after this unit has shot, pick one enemy unit it hit: until the start of your next turn it is pinned, with -2\" Move and -2 to its Advance and charge rolls."
+  },
+  "vardenghast-swarm-psychophage": {
+   "Feeding Frenzy": "This model's melee attacks get +1 to the Hit roll against a unit below starting strength, and +1 to the Wound roll against a unit below half-strength.",
+   "Bio-stimulus (Aura)": "Friendly TYRANIDS units within 6\" of this model have Feel No Pain 6+."
+  },
+  "vardenghast-swarm-termagants": {
+   "Skulking Horrors": "Once per phase, in your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and this unit is not engaged, it can make a Normal move of up to D6\"."
+  },
+  "vardenghast-swarm-von-ryans-leapers": {
+   "Pouncing Leap": "Once per turn, you can use Heroic Intervention on this unit even if it was already used this phase; that use costs 1CP less and does not stop it being used on other units this phase."
+  }
+ },
+ "detachments": {
+  "the-vardenghast-swarm.patrol": {
+   "Skittering Hordes": "Enemy ranged attacks against a friendly VARDENGHAST SWARM INFANTRY unit from more than 12\" away get -1 to the Hit roll."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "swarm-marked": "End of your Movement phase. Target: One friendly VARDENGHAST SWARM TERMAGANTS unit. Effect: Pick one objective it controls: that objective becomes secured.",
+  "skulking-hunters": "Start of your opponent's Shooting phase. Target: One friendly VARDENGHAST SWARM INFANTRY unit. Effect: Its detection range is reduced by 6\".",
+  "brute-speed": "Your Movement phase, when a friendly VARDENGHAST SWARM unit Advances. Target: That unit. Effect: Its Advance roll counts as a 6."
+ }
+}

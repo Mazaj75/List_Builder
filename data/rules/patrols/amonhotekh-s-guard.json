@@ -1,0 +1,35 @@
+{
+ "about": "Combat Patrol rules for Amonhotekh's Guard, in our own words.",
+ "army": {},
+ "abilities": {
+  "Metalline Might": "AMONHOTEKH'S GUARD OVERLORD model only. This model's melee attacks get +2 Strength.",
+  "Unblemished Legions (Upgrade)": "AMONHOTEKH'S GUARD NECRON WARRIORS unit only. This unit has +1\" Move and its ranged weapons have [ASSAULT]."
+ },
+ "units": {
+  "overlord-amonhotekh": {
+   "Iron Will": "In the Fight phase, if this model is destroyed before its unit has fought, roll a D6: on a 2+ it stays on the battlefield and is removed after its unit has fought or at the end of the phase, whichever comes first."
+  },
+  "amonhotekhs-guard-canoptek-doomstalker": {},
+  "amonhotekhs-guard-canoptek-scarab-swarms": {
+   "Scarab Interference": "Enemy units engaged with this unit get -1 to the Hit roll of their attacks."
+  },
+  "amonhotekhs-guard-necron-warriors": {
+   "Their Number is Legion": "When this unit's Reanimation Protocols activate, it can re-roll the dice for how many wounds come back."
+  },
+  "amonhotekhs-guard-skorpekh-destroyers": {
+   "Plasmacyte": "Once per battle, when this unit is picked to fight, its attacks have [DEVASTATING WOUNDS].",
+   "Whirling Onslaught": "This unit's melee attacks can re-roll Hit rolls of 1, or the whole Hit roll if it charged this turn."
+  }
+ },
+ "detachments": {
+  "amonhotekh-s-guard.patrol": {
+   "Territorial Imperatives": "At the end of your Command phase, you can pick one friendly AMONHOTEKH'S GUARD unit: it has +1 OC until the start of your next Command phase."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "aggression-protocols": "Your Movement phase, when a friendly AMONHOTEKH'S GUARD unit (not a MONSTER or VEHICLE) is picked to Fall Back. Target: That unit. Effect: It can still shoot and declare a charge this turn.",
+  "reinforced-resilience": "Your opponent's Shooting phase, when an enemy unit targets a friendly AMONHOTEKH'S GUARD unit (not a MONSTER or VEHICLE) with every model within a terrain area. Target: That unit. Effect: Improve its Save by 1.",
+  "gauss-storm": "Your Shooting phase, when a friendly AMONHOTEKH'S GUARD NECRON WARRIORS unit is picked to shoot. Target: That unit. Effect: Its attacks get +1 to the Hit roll."
+ }
+}

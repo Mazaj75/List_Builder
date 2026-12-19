@@ -1,0 +1,36 @@
+{
+ "about": "Combat Patrol rules for Tristraen's Gilded Blades, in our own words.",
+ "army": {},
+ "abilities": {
+  "Shattering Charge": "TRISTRAEN'S GILDED BLADES BLADE CHAMPION model only. When this unit ends a charge move, pick one enemy unit engaged with it: that unit takes a battle-shock test with a -1 modifier.",
+  "Comrades in Wrath (Upgrade)": "GILDED BLADES ALLARUS CUSTODIANS unit only. Add 1 to this unit's charge rolls."
+ },
+ "units": {
+  "tristraen-of-the-gilded-blades": {
+   "Rapid Strike": "This unit can re-roll Advance rolls."
+  },
+  "gilded-blades-allarus-custodians": {
+   "Slayers of Tyrants": "This unit's attacks against CHARACTER, MONSTER or VEHICLE units can re-roll the Wound roll.",
+   "From Golden Light": "Once per battle, at the end of your opponent's turn, if this unit is not engaged, you can put it back into strategic reserves."
+  },
+  "gilded-blades-custodian-guard": {
+   "Sentinel Storm": "Once per battle, in your Shooting phase, after this unit has shot, it can shoot again.",
+   "Stand Vigil": "Choose one for this unit's melee attacks: they can re-roll Wound rolls of 1, or, against a unit within range of an objective, they can re-roll the Wound roll.",
+   "Praesidium Shield": "The bearer has +1 Wounds."
+  },
+  "gilded-blades-custodian-wardens": {
+   "Divine Protection": "This unit has Feel No Pain 4+ against mortal wounds."
+  }
+ },
+ "detachments": {
+  "tristraen-s-gilded-blades.patrol": {
+   "Fearless and Unrelenting": "Once per turn, one friendly TRISTRAEN'S GILDED BLADES unit can re-roll a battle-shock test."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "gilded-spear": "Fight phase, when a friendly TRISTRAEN'S GILDED BLADES unit is picked to Consolidate. Target: That unit. Effect: It can Consolidate up to D3+3\".",
+  "inevitable-wrath": "Your opponent's Shooting phase, after an enemy unit has shot. Target: One friendly TRISTRAEN'S GILDED BLADES BLADE CHAMPION unit that is not engaged and lost a wound to those attacks. Effect: It can make a surge move of up to D6+1\".",
+  "never-outmatched": "Fight phase, when a friendly TRISTRAEN'S GILDED BLADES unit that is below its starting strength is picked to fight. Target: That unit. Effect: Its melee weapons have +1 Attacks."
+ }
+}

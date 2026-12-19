@@ -62,7 +62,10 @@ if (document.getElementById('SimRoot')) {
       out.push({ id: st.id, name: String(st.name).toUpperCase(), cp: st.cp, phases: st.phases || [], text, core: false });
     });
     // core stratagems that are used in the Shooting or Fight phase
+    // Combat Patrol battles do not allow Crushing Impact, Explosives or Rapid Ingress
+    const patrol = /^patrol\./.test((side.fac.f || {}).id || '');
     Object.keys(coreRules.stratagems || {}).forEach((n) => {
+      if (patrol && /^(?:crushing impact|explosives|rapid ingress)$/i.test(n.trim())) return;
       const text = coreRules.stratagems[n];
       const lo = text.toLowerCase();
       const mine = role === 'att' ? /\byour (shooting|fight|charge|command) phase|\bany phase|(?<!opponent'?s )\bfight phase/ : /opponent'?s (shooting|fight|charge) phase|\bany phase|(?<!your )\bfight phase/;
@@ -1164,7 +1167,8 @@ if (document.getElementById('SimRoot')) {
     if (e.cond.leads && !group.some((x) => (!r.owner || x.u.id !== r.owner.u.id) && phraseFits(e.cond.leads, kwsOf(x.u).concat(kwsOf(x.u).map((k) => k + 'S'))))) return false;
     if (r.owner) {
       // "the bearer" / "this model" is only that model; "that unit", "the bearer's unit", auras and friendly units reach the whole group
-      const wide = r.aura || /leading|bearer'?s unit|models in (?:that|his|her|its|the bearer'?s) unit|this model'?s unit|that unit\b|friendly/i.test(text || '');
+      // (core rules: a rule for "this/that unit" covers every model of an attached unit, e.g. Plasmacyte also arms an attached Skorpekh Lord)
+      const wide = r.aura || /leading|bearer'?s unit|models in (?:that|his|her|its|the bearer'?s|this|the) unit|this model'?s unit|(?:that|this|the) unit\b|friendly/i.test(text || '');
       if (!wide && g.u.id !== r.owner.u.id) return false;
     }
     return kwFilterOk(e.subj, kws.concat(kws.map((k) => k + 'S')));
@@ -2835,8 +2839,9 @@ if (document.getElementById('SimRoot')) {
     out.appendChild(mk('p', 'sim-note', 'Averages with the buffed profiles: army, detachment, leader, enhancement and unit rules ticked under Rules in effect are counted, with Hit and Wound modifiers capped at +1/-1. Dice use their average result (6 D6 count as 1+2+3+4+5+6 = 21), and every step is rounded to whole dice and whole wounds. After all the shooting, all the fighting and the fight back, the damage is rounded to whole wounds and only whole models are destroyed; a model that is not destroyed keeps its lost wounds. Tick or untick Charge made to say whether the charge happened (a charge over 12" is impossible). Damage goes to the defender’s models in the order set under Damage allocation; the defender fights back with the models left.'));
   }
 
-  loadJson('index.json').then((idx) => {
-    index = idx;
+  // the factions, then the Combat Patrols (data/patrols.json) as their own groups at the end
+  Promise.all([loadJson('index.json'), loadJson('patrols.json').catch(() => ({ groups: [] }))]).then(([idx, cp]) => {
+    index = { groups: idx.groups.concat((cp.groups || []).map((g) => Object.assign({}, g, { name: 'Combat Patrol: ' + g.name.replace(/^Imperium - /, '') }))) };
     root.innerHTML = '';
     const att = makeSide('att');
     const def = makeSide('def');
