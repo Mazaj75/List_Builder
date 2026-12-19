@@ -2735,3 +2735,80 @@ html[data-theme="dark"] .rules-split .rules-side.rules-40k { border-right-color:
 @media (max-width: 800px) {
   .rules-split .rules-side.rules-40k, html[data-theme="dark"] .rules-split .rules-side.rules-40k { border-right: 0; border-bottom: 3px solid #111111; }
 }
+
+/* ----- Rules: full 40K rulebook ----- */
+.rb-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 14px; }
+.rb-navlink { font-size: 12.5px; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; color: var(--text); text-decoration: none; background: var(--surface); }
+.rb-navlink:hover { border-color: var(--ring); background: var(--hover); }
+html[data-theme="dark"] .rb-navlink { border-color: #3a3a3a; }
+html[data-theme="dark"] .rb-navlink:hover { border-color: var(--ring); }
+.rb-item .rule-text { margin: 4px 0; }
+.rb-steps, .rb-list { margin: 6px 0 4px; padding-left: 22px; line-height: 1.5; }
+.rb-steps li, .rb-list li { margin: 3px 0; }
+.rb-steps li::marker { font-weight: 700; color: #1a73e8; }
+html[data-theme="dark"] .rb-steps li::marker { color: #6ea8ff; }
+.rb-tablewrap { overflow-x: auto; margin: 8px 0 4px; }
+.rb-table { border-collapse: collapse; font-size: 13.5px; min-width: 100%; }
+.rb-table th, .rb-table td { border: 1px solid var(--border, #d0d0d0); padding: 6px 9px; text-align: left; vertical-align: top; }
+.rb-table tr:first-child th { background: rgba(26,115,232,.10); font-weight: 700; }
+.rb-table th[scope="row"] { font-weight: 600; white-space: nowrap; }
+html[data-theme="dark"] .rb-table th, html[data-theme="dark"] .rb-table td { border-color: #3a3a3a; }
+html[data-theme="dark"] .rb-table tr:first-child th { background: rgba(110,168,255,.14); }
+.rb-vs td { font-size: 12.5px; }
+.cp-tag { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 8px; margin-left: 6px; border-radius: 999px; background: rgba(26,115,232,.12); color: #1a73e8; vertical-align: middle; }
+html[data-theme="dark"] .cp-tag { background: rgba(110,168,255,.16); color: #6ea8ff; }
+.rb-finder { border: 1px solid rgba(26,115,232,.35); border-radius: 10px; padding: 10px 12px; }
+.rb-finder-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 10px; }
+.rb-finder-lab { display: flex; flex-direction: column; gap: 3px; font-size: 12.5px; flex: 1 1 180px; }
+.rb-finder-res .rb-mission { margin: 0; }
+/* deployment maps */
+.rb-mapwrap { margin: 8px 0 4px; max-width: 560px; }
+.rb-map { width: 100%; height: auto; display: block; }
+.dm-board { fill: #ece8df; stroke: #888; stroke-width: 2; }
+.dm-grid { stroke: rgba(0,0,0,.07); stroke-width: 1; }
+.dm-att { fill: rgba(224,49,49,.30); stroke: #e03131; stroke-width: 2; }
+.dm-def { fill: rgba(26,115,232,.28); stroke: #1a73e8; stroke-width: 2; }
+.dm-line { stroke: #444; stroke-width: 2; stroke-dasharray: 10 7; }
+.dm-home { fill: #fff; stroke: #333; stroke-width: 2; }
+.dm-exp { fill: #fff3bf; stroke: #a07800; stroke-width: 2; }
+.dm-cen { fill: #fff; stroke: #333; stroke-width: 2; }
+.dm-lab { font: 700 15px system-ui, sans-serif; text-anchor: middle; fill: #222; }
+.dm-edge { font: 600 16px system-ui, sans-serif; text-anchor: middle; }
+.dm-edge-att { fill: #e03131; }
+.dm-edge-def { fill: #1a73e8; }
+html[data-theme="dark"] .dm-board { fill: #23272e; stroke: #666; }
+html[data-theme="dark"] .dm-grid { stroke: rgba(255,255,255,.06); }
+html[data-theme="dark"] .dm-line { stroke: #ccc; }
+html[data-theme="dark"] .dm-edge-def { fill: #6ea8ff; }
+html[data-theme="dark"] .dm-edge-att { fill: #ff6b6b; }
+.rb-legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12.5px; margin: 4px 0; }
+/* terrain on deployment maps */
+.dm-area { fill: rgba(140,140,140,.55); stroke: #555; stroke-width: 1.5; }
+.dm-dense { fill: #23856a; stroke: #23856a; stroke-width: 0.6; }
+.dm-light { fill: #e0a800; stroke: #e0a800; stroke-width: 0.6; }
+html[data-theme="dark"] .dm-area { fill: rgba(170,170,170,.35); stroke: #888; }
+html[data-theme="dark"] .dm-dense { fill: #36b38c; stroke: #36b38c; }
+.dm-key { display: inline-block; width: 14px; height: 10px; vertical-align: middle; border-radius: 2px; }
+.dm-key-area { background: rgba(140,140,140,.55); border: 1px solid #555; }
+.dm-key-dense { background: #23856a; }
+.dm-key-light { background: #e0a800; }
+.rb-layouts { margin-top: 10px; }
+.rb-laytabs { display: flex; gap: 6px; margin: 6px 0; }
+.rb-laytab { min-width: 40px; padding: 5px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); font-weight: 600; cursor: pointer; }
+.rb-laytab:hover { border-color: var(--ring); }
+.rb-laytab.on { background: #1a73e8; border-color: #1a73e8; color: #fff; }
+html[data-theme="dark"] .rb-laytab.on { background: var(--accent); border-color: var(--accent); }
+.rb-muted { color: var(--muted); font-style: italic; }
+.rb-layhold .rb-mapwrap { max-width: 760px; }
+.rb-layimg { display: block; max-width: 520px; margin: 6px 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+.rb-layimg img { display: block; width: 100%; height: auto; }
+.rb-layimg:hover { border-color: var(--ring); }
+.rb-banned { opacity: .7; }
+.rb-banned .rule-text { text-decoration: line-through; text-decoration-thickness: 1px; }
+.rb-ban { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 8px; margin-left: 6px; border-radius: 999px; background: rgba(224,49,49,.14); color: #c92a2a; vertical-align: middle; }
+html[data-theme="dark"] .rb-ban { background: rgba(255,107,107,.16); color: #ff6b6b; }
+.rb-roll { margin-left: 6px; }
+.rb-missions2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 700px) { .rb-missions2 { grid-template-columns: 1fr; } }
+.rb-missions2 .rb-mission { margin: 0; border: 1px solid var(--border); border-radius: 10px; padding: 10px; }
+.rb-finder-lab { min-width: 0; } .rb-finder-lab select { width: 100%; max-width: 100%; box-sizing: border-box; }

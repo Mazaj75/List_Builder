@@ -2,7 +2,7 @@
 // VERSION changes on every deploy (the deploy also changes the ?v= in the pages) so phones pick up the new code.
 // The data files are kept apart from that: each is saved under its own content hash, so an update only
 // downloads the data files that really changed, not all 36 factions again.
-const VERSION = '1797684978';
+const VERSION = '1797698396';
 const SHELL = 'shell-' + VERSION;
 const DATA = 'data';   // never renamed: it lives across updates
 const SHELL_FILES = [
@@ -14,11 +14,11 @@ const SHELL_FILES = [
   "rules.html",
   "images/rules-40k-ba.jpg",
   "images/rules-cp-necrons.jpg",
-  "style.css?v=1797684978",
-  "script.js?v=1797684978",
-  "sim.js?v=1797684978",
-  "patrol.js?v=1797684978",
-  "rules.js?v=1797684978",
+  "style.css?v=1797698396",
+  "script.js?v=1797698396",
+  "sim.js?v=1797698396",
+  "patrol.js?v=1797698396",
+  "rules.js?v=1797698396",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/icon-512.png"
@@ -112,6 +112,7 @@ const DATA_HASH = {
   "data/rules/imperial-fists.json": "5bb5fdec7e",
   "data/rules/imperial-knights.json": "5af86f8327",
   "data/rules/iron-hands.json": "b9fce69a95",
+  "data/rules/layout-maps-40k.json": "e9016f6d8f",
   "data/rules/leagues-of-votann.json": "b87a67bf1b",
   "data/rules/necrons.json": "861ff8a6d1",
   "data/rules/orks.json": "54713cd892",
@@ -141,6 +142,7 @@ const DATA_HASH = {
   "data/rules/patrols/vow-sworn-of-vedrenn.json": "17dc847bd2",
   "data/rules/patrols/zarkan-s-daemonkin.json": "2a2336560d",
   "data/rules/raven-guard.json": "ad6867c483",
+  "data/rules/rulebook-40k.json": "36226c2a23",
   "data/rules/salamanders.json": "4f1de599db",
   "data/rules/space-marines.json": "f96bdf0a84",
   "data/rules/space-wolves.json": "05776626b2",

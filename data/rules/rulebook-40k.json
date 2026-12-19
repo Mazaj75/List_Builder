@@ -1,0 +1,3170 @@
+{
+ "about": "Warhammer 40,000 11th edition rules (Core Rules and Chapter Approved 2026-27 mission deck), summarised in our own words.",
+ "sections": [
+  {
+   "id": "quick",
+   "title": "Quick reference",
+   "open": true,
+   "items": [
+    {
+     "t": "A battle round",
+     "s": [
+      "Start of the battle round: rules that trigger now are resolved.",
+      "The player going first takes a whole turn, then the other player takes theirs.",
+      "End of the battle round: other rules first, then both players check their missions."
+     ],
+     "p": "The same player goes first in every battle round. A normal battle lasts five battle rounds."
+    },
+    {
+     "t": "One player turn",
+     "s": [
+      "Start of turn step",
+      "Command phase: both players gain 1CP, then battle-shock tests",
+      "Movement phase: move units, reserves arrive",
+      "Shooting phase: ranged attacks",
+      "Charge phase: charge moves into combat",
+      "Fight phase: both players fight, with charging units and other Fights First units going first",
+      "End of turn step: other rules first, then mission scoring"
+     ]
+    },
+    {
+     "t": "Distances to remember",
+     "tb": {
+      "h": [
+       "What",
+       "Distance"
+      ],
+      "r": [
+       [
+        "Engagement range",
+        "2\" horizontally and 5\" vertically"
+       ],
+       [
+        "Coherency",
+        "each model within 2\" (5\" up) of another model, and within 9\" of every model in the unit"
+       ],
+       [
+        "In range of an objective marker",
+        "3\" horizontally and 5\" vertically"
+       ],
+       [
+        "Arriving from reserves",
+        "within 6\" of a battlefield edge and more than 8\" from every enemy unit"
+       ],
+       [
+        "Deep Strike / Infiltrators",
+        "more than 8\" from every enemy unit"
+       ],
+       [
+        "Declaring a charge",
+        "an enemy unit within 12\""
+       ],
+       [
+        "Hidden models (detection range)",
+        "seen only from within 15\" (12\" if gone to ground)"
+       ],
+       [
+        "Pile in / consolidate",
+        "up to 3\""
+       ],
+       [
+        "Snap shooting (Fire Overwatch)",
+        "one target within 24\", hits only on 6s"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Wound roll",
+     "tb": {
+      "h": [
+       "Strength compared with Toughness",
+       "Wounds on"
+      ],
+      "r": [
+       [
+        "S is at least double T",
+        "2+"
+       ],
+       [
+        "S is higher than T",
+        "3+"
+       ],
+       [
+        "S equals T",
+        "4+"
+       ],
+       [
+        "S is lower than T",
+        "5+"
+       ],
+       [
+        "S is half of T or less",
+        "6+"
+       ]
+      ]
+     },
+     "p": "An unmodified 1 always fails and an unmodified 6 is always a critical wound."
+    },
+    {
+     "t": "Who fights first",
+     "s": [
+      "Fights First units go first: starting with the player whose turn it is, players take turns picking one of their Fights First units to fight. Every unit that charged this turn is a Fights First unit.",
+      "When one player has no Fights First units left, the other player keeps picking theirs, one at a time, until none are left.",
+      "Then all remaining units fight: the player who ran out of Fights First units first picks first, and players keep taking turns.",
+      "If a unit becomes a Fights First unit later (for example through Counteroffensive), it is picked before the remaining units again."
+     ],
+     "p": "Every unit that can fight must fight. Piling in and consolidating are optional."
+    }
+   ]
+  },
+  {
+   "id": "basics",
+   "title": "Basic concepts",
+   "items": [
+    {
+     "t": "Armies, units and models",
+     "p": [
+      "Each player commands an army made of units, and a unit is one or more models that move and fight as a group. A model's base counts as part of the model.",
+      "\"Friendly\" means from your army and \"enemy\" means from your opponent's army. A rule that says neither affects every unit. A rule that affects a unit affects every model in it."
+     ]
+    },
+    {
+     "t": "Active and opposing player",
+     "p": [
+      "The player whose turn it is, is the active player. While a unit is being moved, or is shooting or fighting, its owner counts as the active player until that move or those attacks are done. Outside of turns (start or end of a battle round), the player who goes first in the round is the active player.",
+      "When both players have rules that happen at the same time, the active player first uses the rules they must use, then the ones they want to use; then the opposing player does the same."
+     ]
+    },
+    {
+     "t": "Measuring",
+     "p": "Distances are in inches and you can measure at any time. Measure to and from the closest part of a model's base (models with the FRAME keyword measure from the closest part of the model itself).",
+     "l": [
+      "Within X\": any part of the base is X\" or less away. A unit is within if at least one of its models is.",
+      "Wholly within X\": every part of the base is within X\". A unit is wholly within if every model is.",
+      "Table quarters: split the battlefield into four equal rectangles through its centre."
+     ]
+    },
+    {
+     "t": "Dice",
+     "l": [
+      "D6 is a normal six-sided dice; D3 is a D6 halved and rounded up.",
+      "2+, 3+ … means that result or higher; 2D6 means roll two dice and add them; D6+1 means add 1.",
+      "Re-rolls: you can never re-roll a dice more than once, and re-rolls happen before modifiers. Re-rolling 2D6 (like a charge) re-rolls both dice.",
+      "Roll off: both players roll a D6, highest wins, roll again on a tie.",
+      "Automatically passes/hits/wounds: no dice is rolled; carry on as if the needed result came up."
+     ]
+    },
+    {
+     "t": "Modifiers",
+     "p": [
+      "Modifiers add up. Apply them in this order: set to a value, multiply, add, divide, subtract, then round up. A characteristic of \"-\", \"*\" or \"N/A\" can't be changed. Rules that let you ignore modifiers let you pick which ones to ignore, so you can keep the good ones.",
+      "Improving BS, WS, Sv or Ld lowers the number (3+ becomes 2+). Improving AP makes it more negative (-1 becomes -2); worsening AP can never go past 0."
+     ],
+     "l": [
+      "BS and WS can never be better than 2+ or worse than 6+.",
+      "Sv and InSv can never be better than 2+.",
+      "Ld stays between 5+ and 8+.",
+      "M at least 1\", T, A, S and D at least 1, OC at least 0."
+     ]
+    },
+    {
+     "t": "Starting strength and half-strength",
+     "p": [
+      "A unit's starting strength is how many models it has at the start of the first battle round (an attached unit counts all of its models).",
+      "Below starting strength: it has lost a model (a single-model unit: it has lost a wound). At half-strength: exactly half of its models are left (or half of its wounds for a single model). Below half-strength: fewer than half are left. A unit with an odd number of models can never be exactly at half-strength."
+     ]
+    },
+    {
+     "t": "Leadership and battle-shock",
+     "p": [
+      "Leadership roll (also called Leadership test): roll 2D6; it passes if the result equals or beats the Ld characteristic of at least one model in the unit.",
+      "Battle-shock roll: a Leadership roll. If it fails, the unit is battle-shocked until it passes a later battle-shock roll."
+     ],
+     "l": [
+      "Its OC becomes \"-\", so it can't control objectives.",
+      "Its owner can't use Stratagems on it.",
+      "It can't start actions, and any action it started can't be completed.",
+      "It must use desperate escape if it falls back."
+     ]
+    },
+    {
+     "t": "Persisting effects",
+     "p": "An effect that lasts for a set time (for example \"until the start of your next turn\") keeps going if the unit goes into reserves or into a TRANSPORT and comes back while that time lasts. A rule that only names when it triggers (\"in the Shooting phase\") lasts only for that phase."
+    },
+    {
+     "t": "Destroyed models",
+     "p": "A model with 0 wounds left is destroyed and removed. If it was destroyed by an attack, any \"when destroyed\" rules and its removal happen after the attacking unit has finished all of its attacks. A unit is destroyed when all of its models are."
+    },
+    {
+     "t": "Healing and returning models",
+     "p": "Healing gives back lost wounds one at a time to a wounded model; if none is wounded, each healed wound brings back a destroyed model (not a CHARACTER) with 1 wound. Returned models come back in coherency, with their wargear, and a unit can never grow past its starting strength."
+    }
+   ]
+  },
+  {
+   "id": "datasheets",
+   "title": "Datasheets",
+   "items": [
+    {
+     "t": "Model characteristics",
+     "tb": {
+      "h": [
+       "",
+       "Meaning"
+      ],
+      "r": [
+       [
+        "M (Move)",
+        "How far the model can move. \"-\" means it can be set up but never moves."
+       ],
+       [
+        "T (Toughness)",
+        "How hard it is to wound."
+       ],
+       [
+        "Sv (Save)",
+        "The armour save, for example 3+."
+       ],
+       [
+        "InSv (Invulnerable save)",
+        "A save that AP doesn't change. Not every model has one."
+       ],
+       [
+        "W (Wounds)",
+        "How much damage it can take before it is destroyed."
+       ],
+       [
+        "Ld (Leadership)",
+        "Used for Leadership and battle-shock rolls, for example 6+."
+       ],
+       [
+        "OC (Objective Control)",
+        "How much it counts when controlling objectives. \"-\" means it can't control them."
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Weapon characteristics",
+     "tb": {
+      "h": [
+       "",
+       "Meaning"
+      ],
+      "r": [
+       [
+        "Range",
+        "How far a ranged weapon reaches; \"Melee\" for close combat weapons."
+       ],
+       [
+        "A (Attacks)",
+        "How many attack dice each use of the weapon makes."
+       ],
+       [
+        "BS / WS",
+        "The roll needed to hit with ranged (BS) or melee (WS) attacks."
+       ],
+       [
+        "S (Strength)",
+        "Compared with the target's Toughness for the wound roll."
+       ],
+       [
+        "AP (Armour Penetration)",
+        "Makes the target's save roll worse, for example -1."
+       ],
+       [
+        "D (Damage)",
+        "How many wounds each unsaved attack takes off."
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Keywords",
+     "p": "Keywords are written in capitals (INFANTRY, VEHICLE …). Faction keywords decide which units can join your army; otherwise all keywords work the same way. Singular and plural forms count as the same keyword."
+    },
+    {
+     "t": "Abilities, composition and wargear",
+     "p": "The datasheet lists the unit's abilities, how many models it has, what each model carries by default, what it can swap through wargear options, which units its leader can join and, for TRANSPORTS, what it can carry."
+    },
+    {
+     "t": "Weapons with several profiles",
+     "p": "Pick one profile each time the weapon attacks. Different models in the unit can pick different profiles. Hunter profiles can only target units with the keywords they name."
+    }
+   ]
+  },
+  {
+   "id": "moving",
+   "title": "Moving",
+   "items": [
+    {
+     "t": "How a move works",
+     "p": "Move models one at a time in straight lines and turns, as many times as you like, up to the move's maximum distance. Turning on the spot is free. Count horizontal distance and any climbing (see Terrain).",
+     "l": [
+      "You can move through friendly models and any gap the base fits through.",
+      "You can't move through enemy models or off the battlefield.",
+      "When the unit finishes, it must be in coherency, no model can be standing on another model or stuck in a wall, and the move's own \"after moving\" rules must be met. If not, put everything back: the move never happened."
+     ]
+    },
+    {
+     "t": "Move types",
+     "tb": {
+      "h": [
+       "Move",
+       "Used for"
+      ],
+      "r": [
+       [
+        "Remain stationary",
+        "Not moving at all (Movement phase)"
+       ],
+       [
+        "Normal move",
+        "Moving up to M (Movement phase)"
+       ],
+       [
+        "Advance move",
+        "M + D6 (Movement phase)"
+       ],
+       [
+        "Fall-back move",
+        "Leaving combat (Movement phase)"
+       ],
+       [
+        "Charge move",
+        "Getting into combat (Charge phase)"
+       ],
+       [
+        "Pile-in and consolidation",
+        "Up to 3\" (Fight phase)"
+       ],
+       [
+        "Disembark / emergency disembark",
+        "Leaving a TRANSPORT"
+       ],
+       [
+        "Ingress move",
+        "Arriving from strategic reserves"
+       ],
+       [
+        "Scout move",
+        "Before the battle (Scouts ability)"
+       ],
+       [
+        "Surge move",
+        "When a rule allows one"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Setting up a unit",
+     "p": "When a unit is set up (deployment, reserves, disembarking …), it must be in coherency, not engaged, and follow any other rules for that set-up. If it can't be set up completely, it goes back where it came from and counts as not having moved, so it can try again later."
+    },
+    {
+     "t": "Coherency",
+     "p": "A unit with more than one model must be set up and end every move so that each model is within 2\" horizontally (and 5\" vertically) of at least one other model in its unit, and within 9\" horizontally of every other model in its unit.",
+     "l": [
+      "At the end of every turn, any unit out of coherency removes models one at a time until it is in coherency again. Those models are destroyed, but don't trigger \"when destroyed\" rules."
+     ]
+    },
+    {
+     "t": "Engagement",
+     "p": "A model's engagement range is everything within 2\" horizontally and 5\" vertically of it. Models within each other's engagement range, and their units, are engaged. A unit with no engaged models is unengaged."
+    }
+   ]
+  },
+  {
+   "id": "attacks",
+   "title": "Making attacks",
+   "items": [
+    {
+     "t": "Shooting or fighting, step by step",
+     "s": [
+      "Select weapons. Shooting: pick any of each model's ranged weapons. Fighting: each model must pick one melee weapon (plus any [EXTRA ATTACKS] weapons).",
+      "Select targets. Shooting: each weapon picks one enemy unit that is visible, in range and unengaged (some exceptions below). Fighting: each weapon picks enemy units engaged with its model; it can split its attacks over up to as many units as it has Attacks, saying how many go into each.",
+      "Resolve attacks: pick a target unit, gather the attack dice of one weapon aimed at it together with every weapon making identical attacks (same BS/WS, S, AP, D and the same abilities), roll the attack sequence, and repeat until every weapon has attacked."
+     ],
+     "p": "You can pick a different target for every weapon. A ranged weapon you don't give a target simply doesn't fire. If a target stops being eligible part way through, you can pick a new one."
+    },
+    {
+     "t": "Attack sequence",
+     "s": [
+      "Hit roll: one D6 per attack. An unmodified 1 fails, an unmodified 6 is a critical hit, otherwise it hits on BS/WS or higher.",
+      "Wound roll: one D6 per hit, compare Strength with Toughness (see the table in Quick reference). An unmodified 1 fails, an unmodified 6 is a critical wound.",
+      "Save roll: the defender makes one save per wound (see allocation below).",
+      "Inflict damage: each failed save takes D wounds off a model."
+     ],
+     "p": "Roll all dice of a step at the same time. If some attacks change part way (for example some hits become lethal), split them into groups and resolve each group."
+    },
+    {
+     "t": "Critical hits and wounds",
+     "p": "Critical hits and critical wounds still count as normal hits and wounds; they also trigger abilities such as [LETHAL HITS], [SUSTAINED HITS] and [DEVASTATING WOUNDS]."
+    },
+    {
+     "t": "Saves and who takes the damage",
+     "s": [
+      "The defender splits the target unit into groups: one group for each CHARACTER model, and one group for each set of other models with the same W, Sv and InSv.",
+      "They choose the order the groups take attacks. A non-CHARACTER group with a wounded model must go first; CHARACTER groups always come after the other groups; wounded CHARACTERS before unwounded ones.",
+      "Roll all the saves together and resolve them from lowest to highest. Each attack goes to a model in the current group (a wounded one if possible).",
+      "An unmodified 1 always fails. Otherwise the save works if the roll equals or beats the InSv, or if the roll modified by AP equals or beats Sv. Otherwise the model loses wounds equal to D.",
+      "When every model in the group is destroyed, the next group in the order takes the rest. Damage left over when the unit is wiped out is lost."
+     ]
+    },
+    {
+     "t": "Visibility",
+     "p": [
+      "A model can see another if a 1 mm line can be drawn from any part of it to any part of the other, ignoring models in both units. A unit is visible if any of its models is visible.",
+      "Fully visible: every part of the model facing the viewer can be seen. A unit is fully visible if all of its models are. Terrain adds its own rules (see Terrain).",
+      "When a rule says \"a visible unit\" without saying to whom, it means visible to the unit using the rule."
+     ]
+    },
+    {
+     "t": "Mortal wounds",
+     "p": "Each mortal wound takes 1 wound off a model, with no save: first a wounded non-CHARACTER model, then any non-CHARACTER model, then a wounded CHARACTER, then any CHARACTER. If an attack causes both normal damage and mortal wounds, the normal damage is resolved first."
+    },
+    {
+     "t": "Hazard rolls",
+     "p": "Roll a D6: on a 1–2 the unit suffers 1 mortal wound (3 mortal wounds if every model in it is a MONSTER or VEHICLE). \"Hazardous test\" means the same thing. Several hazard rolls are rolled together."
+    },
+    {
+     "t": "Suffered damage",
+     "p": "A model has suffered damage once an attack reaches the damage step, even if a rule like Feel No Pain then stops the wounds."
+    }
+   ]
+  },
+  {
+   "id": "command",
+   "title": "Command phase",
+   "items": [
+    {
+     "t": "Steps",
+     "s": [
+      "Start of the Command phase: rules that trigger now.",
+      "Gain Core CP: both players gain 1CP.",
+      "Battle-shock step: the active player makes a battle-shock roll for every unit of theirs that is battle-shocked or at or below half-strength. A battle-shocked unit that passes is no longer battle-shocked.",
+      "Command abilities: rules that happen \"in the Command phase\".",
+      "End of the Command phase: other rules first, then missions that score here."
+     ]
+    },
+    {
+     "t": "Command points",
+     "p": "CP pay for Stratagems. Both players gain 1CP in every Command phase (called Core CP), so you gain CP in your opponent's turn too. Insane Bravery can make a battle-shock roll pass automatically once per battle."
+    }
+   ]
+  },
+  {
+   "id": "movement",
+   "title": "Movement phase",
+   "items": [
+    {
+     "t": "Steps",
+     "s": [
+      "Start of the Movement phase.",
+      "Move units: pick your units one at a time, including units in reserves and inside TRANSPORTS, and give each a move type. Every unit must be picked before the phase ends, even if it only remains stationary.",
+      "End of the Movement phase (Fire Overwatch and Rapid Ingress happen here, in the opponent's turn)."
+     ]
+    },
+    {
+     "t": "Remain stationary",
+     "p": "The unit doesn't move or turn at all. It doesn't trigger \"start or end of a move\" rules, and it helps [HEAVY] weapons and indirect fire."
+    },
+    {
+     "t": "Normal move",
+     "p": "Up to the unit's M. Only for units on the battlefield that are unengaged, and it must end unengaged. A unit can make only one normal move per phase."
+    },
+    {
+     "t": "Advance move",
+     "p": "Roll a D6 first (the advance roll) and move up to M plus that roll. The unit must start and end unengaged. For the rest of the turn it can't declare a charge or start an action, and it can only shoot with [ASSAULT] weapons."
+    },
+    {
+     "t": "Fall-back move",
+     "p": "For an engaged unit: move up to M and end unengaged. For the rest of the turn it can't shoot, declare a charge or start an action. Choose a mode first:",
+     "l": [
+      "Ordered retreat: only if the unit is not battle-shocked. Nothing else happens.",
+      "Desperate escape: must be used by a battle-shocked unit (others can choose it). Make a hazard roll for every model in the unit, but its models can move through enemy models. Afterwards, if it wasn't battle-shocked, it takes a battle-shock roll.",
+      "\"Desperate Escape test\" in older rules means these hazard rolls; a penalty to that test is a penalty to the hazard rolls."
+     ]
+    },
+    {
+     "t": "Other move types",
+     "l": [
+      "Disembark move: leaving a TRANSPORT (see Transports).",
+      "Ingress move: arriving from strategic reserves (see Strategic reserves)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shooting",
+   "title": "Shooting phase",
+   "items": [
+    {
+     "t": "Steps",
+     "s": [
+      "Start of the Shooting phase.",
+      "Shoot: pick your units one at a time; each picks one shooting type it is eligible for and attacks. Units don't have to shoot.",
+      "End of the Shooting phase."
+     ],
+     "p": "After shooting with any of these types, the unit can't start an action in this phase. Actions usually start in the Shooting phase, so a unit has to choose between shooting and starting an action."
+    },
+    {
+     "t": "Normal shooting",
+     "p": "For an unengaged unit that didn't advance this turn. All ranged weapons can fire."
+    },
+    {
+     "t": "Assault shooting",
+     "p": "For an unengaged unit that advanced this turn and has [ASSAULT] weapons. Only [ASSAULT] weapons can fire."
+    },
+    {
+     "t": "Close-quarters shooting",
+     "p": "For an engaged unit that didn't advance, if it has [CLOSE-QUARTERS] (pistol) weapons or is a MONSTER or VEHICLE. It can target units it is engaged with.",
+     "l": [
+      "Ordinary models can only fire [CLOSE-QUARTERS] weapons, and only at units engaged with them.",
+      "MONSTERS and VEHICLES can fire all their weapons, with -1 to hit unless it is a [CLOSE-QUARTERS] weapon aimed at a unit they are engaged with. [BLAST] weapons still can't target units they are engaged with."
+     ]
+    },
+    {
+     "t": "Indirect shooting",
+     "p": "For an unengaged unit that didn't advance and has [INDIRECT FIRE] weapons. Those weapons can target units they can't see (other weapons still need to see their target).",
+     "l": [
+      "The target has the benefit of cover.",
+      "Hit rolls can't be re-rolled.",
+      "An unmodified hit roll of 1–5 fails, or only 1–3 if the shooting unit remained stationary this turn and the target is visible to at least one friendly unit."
+     ]
+    },
+    {
+     "t": "Snap shooting",
+     "p": "Used by Fire Overwatch and similar rules: the unit can only pick one visible enemy unit within 24\", every attack hits only on an unmodified 6 whatever the modifiers, and hit rolls can't be re-rolled."
+    },
+    {
+     "t": "Shooting at engaged MONSTERS and VEHICLES",
+     "p": "In your Shooting phase, enemy MONSTERS and VEHICLES that are engaged can still be targeted (but not with [BLAST] weapons), at -1 to hit, unless a [CLOSE-QUARTERS] weapon fires from a unit that is engaged with that target. Your own engaged units still need close-quarters shooting to shoot at all."
+    },
+    {
+     "t": "Pistols and sidearms",
+     "p": "[PISTOL] is the same as [CLOSE-QUARTERS]. When a model (not a MONSTER or VEHICLE) uses any other shooting type, it fires either its [CLOSE-QUARTERS] weapons or its other ranged weapons, not both."
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "title": "Charge phase",
+   "items": [
+    {
+     "t": "Steps",
+     "s": [
+      "Start of the Charge phase.",
+      "Charge: pick your units one at a time. A unit declares a charge, rolls 2D6 (the charge roll) and, if it can and you still want to, makes a charge move.",
+      "End of the Charge phase (Heroic Intervention happens here, in the opponent's turn)."
+     ]
+    },
+    {
+     "t": "Who can declare a charge",
+     "p": "A unit on the battlefield that is within 12\" of an enemy unit, is not engaged, and didn't advance or fall back this turn. A unit that started an action this turn can't charge either."
+    },
+    {
+     "t": "Charge move",
+     "s": [
+      "Pick one or more enemy units within 12\" and within the charge roll distance: these are the charge targets.",
+      "Move each model up to the charge roll. Every model must end closer to a charge target; a model that can end within 1\" of a target must; a model that can end engaged with a target must.",
+      "At the end the unit must be engaged with every charge target and with no other enemy unit. If that is impossible, the charge fails and the unit doesn't move.",
+      "A unit that made a charge move has Fights First until the end of the turn."
+     ],
+     "p": "Without modifiers, a roll of 2 can never succeed, because the unit can't start within 2\" of the enemy."
+    }
+   ]
+  },
+  {
+   "id": "fight",
+   "title": "Fight phase",
+   "items": [
+    {
+     "t": "Steps",
+     "s": [
+      "Start of the Fight phase.",
+      "Pile in: the player whose turn it is makes all their pile-in moves, then the opponent.",
+      "Fight: units fight in the order below.",
+      "Consolidate: the player whose turn it is consolidates first, then the opponent.",
+      "End of the Fight phase."
+     ]
+    },
+    {
+     "t": "Pile-in move",
+     "p": "Up to 3\", for a unit that is engaged, charged this turn, or is making an overrun fight. Each unit can pile in once in the pile-in step.",
+     "l": [
+      "Targets: every enemy unit it is engaged with, or if it isn't engaged, one or more enemy units within 5\".",
+      "Models already in base contact with an enemy model can't move.",
+      "Every moved model must end closer to the closest pile-in target, and engaged with it if possible.",
+      "The unit must end engaged, and every model that started engaged with an enemy unit must still be engaged with it."
+     ]
+    },
+    {
+     "t": "Which units can fight",
+     "p": "A unit that hasn't fought yet this phase and is engaged (or was at the start of the fight step), or that made a charge move this turn. Every eligible unit must fight."
+    },
+    {
+     "t": "Fight order",
+     "s": [
+      "Fights First combats: starting with the player whose turn it is, players take turns picking one of their eligible Fights First units. A player with none passes and the other keeps going.",
+      "When no Fights First units are left, the remaining combats start with the player who moved the sequence on, and players take turns picking any eligible unit.",
+      "If a unit becomes Fights First during the remaining combats, go back to step 1."
+     ]
+    },
+    {
+     "t": "Normal fight",
+     "p": "For an engaged unit: it attacks as described in Making attacks."
+    },
+    {
+     "t": "Overrun fight",
+     "p": "For a unit that is unengaged (or became engaged only during this phase), for example because its target was destroyed. It makes one more pile-in move, then fights. Enemy units it engages this way can then fight too."
+    },
+    {
+     "t": "Consolidation move",
+     "p": [
+      "Up to 3\" for every unit that was eligible to fight. Consolidating is optional; if none of the modes apply, the unit can't consolidate.",
+      "You must use the first of these modes that applies:"
+     ],
+     "l": [
+      "Ongoing consolidation: the unit is still engaged. Models in base contact stay put; others end closer to the closest engaged enemy unit, engaged with it if possible.",
+      "Engaging consolidation: an enemy unit is within 3\". Pick one or more of them; the unit must end engaged with all of them. Any enemy unit it is now engaged with that hasn't fought this phase must fight right away.",
+      "Objective consolidation: an objective is within 3\". Move into range of it (or as close as possible) and end unengaged."
+     ]
+    },
+    {
+     "t": "Counteroffensive",
+     "p": "Stratagem, 2CP: in the opponent's Fight phase, right after an enemy unit has fought, one of your units that can still fight gets Fights First and must be the next unit you pick."
+    }
+   ]
+  },
+  {
+   "id": "terrain",
+   "title": "Terrain",
+   "items": [
+    {
+     "t": "Terrain areas",
+     "p": "Terrain is placed as features inside areas: on a base or mat (its edge is the area's edge), as a single feature, or as a group of features the players agree form one area. Deployment maps can show where each area goes and what kind of terrain it should hold."
+    },
+    {
+     "t": "Terrain categories",
+     "tb": {
+      "h": [
+       "Category",
+       "Examples",
+       "Effect"
+      ],
+      "r": [
+       [
+        "Exposed",
+        "craters, razorwire, rubble",
+        "no effect on movement or sight"
+       ],
+       [
+        "Light",
+        "barricades, low walls, statues",
+        "gives cover and makes its area obscuring"
+       ],
+       [
+        "Dense",
+        "ruins, buildings, containers, woods",
+        "gives cover, blocks movement for big models, obscuring and Solid"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Moving through terrain",
+     "l": [
+      "Exposed and light terrain: every model can move through it, horizontally and vertically.",
+      "Dense terrain: INFANTRY, BEASTS, SWARM and MOBILE models can move through it horizontally; INFANTRY, BEASTS and SWARM can also climb through it.",
+      "Other models can only cross parts of dense terrain that are 2\" tall or less; taller parts must be climbed over, and they can't end the move on an upper level.",
+      "Climbing: stay within ½\" of the feature and count the distance up and down as part of the move.",
+      "Only INFANTRY, BEASTS, SWARM, FLY and MONSTER models can end a move on an upper level, and only if they stand stably without overhanging the edge.",
+      "Models can't end a move poking through an enclosed part of a Solid feature that is 3\" or less above the ground (not even through doors and windows)."
+     ]
+    },
+    {
+     "t": "Benefit of cover",
+     "p": "Against a ranged attack, a unit has the benefit of cover if every model in it is either an INFANTRY, BEASTS or SWARM model inside a terrain area, or not fully visible to the attacker because of terrain features or obscuring areas in between. Cover worsens the attack's BS by 1 (so 3+ becomes 4+). Stealth gives cover too; [IGNORES COVER] cancels it."
+    },
+    {
+     "t": "Hidden",
+     "p": "An INFANTRY, BEASTS or SWARM model inside a terrain area that holds light or dense terrain is hidden if its unit didn't make ranged attacks this turn or last turn. A hidden model can only be seen by enemy models within its detection range, normally 15\". In the first turn, the \"last turn\" part always counts as true."
+    },
+    {
+     "t": "Gone to ground",
+     "p": "A hidden model that is also not fully visible because of dense terrain in between (and whose unit didn't shoot this turn or last turn) has gone to ground: its detection range is 3\" shorter."
+    },
+    {
+     "t": "Obscuring",
+     "p": "An area with light or dense terrain is obscuring: two models can't see each other if every line between them crosses an obscuring area, unless one of them is inside that area."
+    },
+    {
+     "t": "Solid",
+     "p": "Dense terrain is Solid: you can't see through closed-in gaps (doors, windows, holes) that are 3\" or less above the ground. Higher gaps can be seen through normally."
+    },
+    {
+     "t": "Plunging fire",
+     "p": "A ranged attack against a visible unit that has models on the ground gets +1 to its BS if the attacker stands on terrain 3\" or more high, or if the attacker is TOWERING and the target is within 12\". It never applies to or against AIRCRAFT."
+    }
+   ]
+  },
+  {
+   "id": "objectives",
+   "title": "Objectives",
+   "items": [
+    {
+     "t": "Where objectives are",
+     "p": "Each objective point on the deployment map should sit on a terrain area, and that whole area is the objective (a terrain objective). A model is in range of it while inside the area. If the point isn't on a terrain area, use a flat 40 mm round marker: models can stand on it and are in range within 3\" horizontally and 5\" vertically."
+    },
+    {
+     "t": "Controlling objectives",
+     "p": "At the end of every phase and turn, before anything else, add up the OC of each player's models in range of each objective. The higher total controls it; on a tie nobody does (unless it is secured). No one controls anything at the start of the battle. Battle-shocked models have OC \"-\"."
+    },
+    {
+     "t": "Secured objectives",
+     "p": "Some rules let you secure an objective: it stays yours even with nobody nearby, until your opponent has more OC there than you at the end of a phase."
+    }
+   ]
+  },
+  {
+   "id": "stratagems",
+   "title": "Stratagems",
+   "items": [
+    {
+     "t": "Using Stratagems",
+     "l": [
+      "Each Stratagem shows its CP cost, WHEN it can be used, its TARGET, its EFFECT and any RESTRICTIONS.",
+      "You can't use the same Stratagem twice in one phase.",
+      "You can't use more than one Stratagem on the same unit in one phase (unless a rule says so).",
+      "Pick the targets, pay the CP (plus any extra cost for optional parts), then apply the effect.",
+      "Battle-shocked units can't be targeted with your Stratagems."
+     ]
+    },
+    {
+     "t": "Command Re-roll (1CP)",
+     "p": "Either player's turn, right after you roll an advance, charge, damage, hazard, hit, save or wound roll, or a roll for the number of attacks: re-roll it. With several dice, re-roll one of them (a charge roll is always re-rolled in full)."
+    },
+    {
+     "t": "Epic Challenge (1CP)",
+     "p": "Fight phase, when one of your CHARACTER units is picked to fight: one CHARACTER model in it gets [PRECISION] on its melee weapons until the end of the phase."
+    },
+    {
+     "t": "Insane Bravery (1CP)",
+     "p": "Your Command phase, just before a battle-shock roll: that roll automatically passes. Once per battle."
+    },
+    {
+     "t": "Explosives (1CP)",
+     "p": "Your Shooting phase: one unengaged EXPLOSIVES or GRENADES unit that can shoot and didn't advance picks one of those models and one unengaged enemy unit within 8\" that it can see. Roll six D6: each 4+ is a mortal wound. (Not allowed in Combat Patrol.)"
+    },
+    {
+     "t": "Crushing Impact (1CP)",
+     "p": "Your Charge phase, right after one of your MONSTER or VEHICLE units ends a charge move: pick an enemy unit it is engaged with and one of your models engaged with it, and roll as many D6 as that model's Toughness. Each 1 is a mortal wound on your unit, each 5+ a mortal wound on the enemy (up to 6 each). (Not allowed in Combat Patrol.)"
+    },
+    {
+     "t": "Rapid Ingress (1CP)",
+     "p": "End of your opponent's Movement phase: one of your units in strategic reserves (not AIRCRAFT) makes an ingress move. Not in the first battle round. (Not allowed in Combat Patrol.)"
+    },
+    {
+     "t": "Fire Overwatch (1CP)",
+     "p": "End of your opponent's Movement phase: one of your unengaged units (not TITANIC) shoots with snap shooting: one visible target within 24\", hits only on unmodified 6s, no hit re-rolls."
+    },
+    {
+     "t": "Smokescreen (1CP)",
+     "p": "Start of your opponent's Shooting phase: until the end of the phase, your SMOKE unit, and any unit hidden from the attacker by models of that SMOKE unit, has the benefit of cover."
+    },
+    {
+     "t": "Heroic Intervention (1CP, or 2CP)",
+     "p": "End of your opponent's Charge phase: one of your unengaged units within 12\" of an enemy unit (a VEHICLE only if it is a CHARACTER or WALKER) charges. Pick a mode before rolling:",
+     "l": [
+      "Leap to Defend (1CP): it can only target enemy units that made a charge move this phase.",
+      "Into the Fray (+1CP, so 2CP): the charge roll counts as at most 6, and it can target any enemy unit within 6\" of it."
+     ]
+    },
+    {
+     "t": "Counteroffensive (2CP)",
+     "p": "Opponent's Fight phase, right after one of their units has fought: one of your units that can still fight gets Fights First and must be the next unit you pick to fight."
+    }
+   ]
+  },
+  {
+   "id": "actions",
+   "title": "Actions",
+   "items": [
+    {
+     "t": "How actions work",
+     "p": "Missions give actions. Each one says when it STARTS, which UNITS can do it, its USE LIMIT, when it COMPLETES and its EFFECT."
+    },
+    {
+     "t": "Who can start an action",
+     "p": "A unit on the battlefield that is not AIRCRAFT or a FORTIFICATION, not battle-shocked, has OC of 1 or more, isn't engaged (TITANIC units can be), didn't advance or fall back this turn and hasn't started another action this turn."
+    },
+    {
+     "t": "While performing it",
+     "p": "Until the end of the turn the unit can't shoot (TITANIC units can) and can't declare a charge. If it moves (except piling in or consolidating) or leaves the battlefield before the action completes, the action fails."
+    }
+   ]
+  },
+  {
+   "id": "monsters",
+   "title": "Monsters, vehicles and aircraft",
+   "items": [
+    {
+     "t": "Moving MONSTERS and VEHICLES",
+     "p": "In a normal or advance move, MONSTER and VEHICLE models can move through friendly and enemy models, except other MONSTERS and VEHICLES."
+    },
+    {
+     "t": "FRAME models",
+     "p": "Models without a base (and some large models) have the FRAME keyword: measure to and from the closest part of the model itself, and turn it around its middle."
+    },
+    {
+     "t": "Shooting while engaged",
+     "p": "MONSTERS and VEHICLES can always use close-quarters shooting when engaged (with -1 to hit for weapons that aren't [CLOSE-QUARTERS] aimed at the unit they're fighting). Engaged enemy MONSTERS and VEHICLES can be shot at -1 to hit, but not with [BLAST] weapons."
+    },
+    {
+     "t": "AIRCRAFT",
+     "l": [
+      "They always start in strategic reserves and can only make ingress moves.",
+      "At the end of your opponent's turn, all your AIRCRAFT on the battlefield go back into strategic reserves.",
+      "Any unit can move through AIRCRAFT models, and being engaged only with AIRCRAFT doesn't stop a normal or advance move.",
+      "Pile-in, consolidation and surge moves ignore AIRCRAFT unless the moving unit can FLY.",
+      "AIRCRAFT can't charge and can only fight FLYING units; only FLYING units can charge or fight AIRCRAFT.",
+      "Plunging fire doesn't apply to or against them."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transports",
+   "title": "Transports",
+   "items": [
+    {
+     "t": "Transport capacity",
+     "p": "A TRANSPORT's datasheet says how many and which models it can carry; several units can share it if there is room. Units can start the battle inside, chosen when declaring battle formations. Every DEDICATED TRANSPORT must start with a unit inside, or it is removed (it doesn't count as destroyed for other rules)."
+    },
+    {
+     "t": "Embarking",
+     "p": "After a normal, advance or fall-back move, a unit can get in if every model is within 3\" of the TRANSPORT, the unit wasn't set up this turn, it is allowed to ride in it and there is room. Take it off the battlefield: it is inside and no longer on the battlefield."
+    },
+    {
+     "t": "Disembark move",
+     "p": "In your Movement phase, a unit inside a TRANSPORT that is on the battlefield can get out, if it didn't get in this phase and the TRANSPORT didn't advance or fall back this phase. Set each model up wholly within the set-up distance of the TRANSPORT. The mode is fixed by what the TRANSPORT did:",
+     "tb": {
+      "h": [
+       "Mode",
+       "When",
+       "Set-up distance",
+       "Afterwards"
+      ],
+      "r": [
+       [
+        "Rapid disembark",
+        "the TRANSPORT made a normal or ingress move this phase",
+        "3\"",
+        "the unit can't charge this turn (after an ingress move it follows the same placement rules as the TRANSPORT)"
+       ],
+       [
+        "Tactical disembark",
+        "the TRANSPORT stayed still or hasn't moved yet",
+        "3\"",
+        "the unit then makes a normal or advance move"
+       ],
+       [
+        "Combat disembark",
+        "neither of the above (for example the TRANSPORT is engaged)",
+        "6\"",
+        "hazard roll for every model; it can be set up engaged with units the TRANSPORT is engaged with; the unit is battle-shocked and can't charge"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Emergency disembark",
+     "p": "When a TRANSPORT is destroyed, everyone inside must get out before it is removed: make a hazard roll for each model, then set the models up wholly within 6\" and as close as possible to it, unengaged if possible, otherwise engaged. Models that can't be placed are destroyed. The unit is battle-shocked and can't charge this turn."
+    },
+    {
+     "t": "Assault and shock disembark",
+     "p": "Some abilities allow these: an assault disembark sets up within 3\" (the TRANSPORT must not have advanced or fallen back this phase); a shock disembark sets up within 3\", keeps every model that started engaged still engaged, and any enemy engaged unit that hasn't fought this phase must fight right away."
+    },
+    {
+     "t": "Firing Deck",
+     "p": "Firing Deck X: when the TRANSPORT shoots, pick up to X models inside it and one ranged weapon each (not [ONE SHOT]); the TRANSPORT fires those weapons too. Units inside can't shoot themselves that turn."
+    }
+   ]
+  },
+  {
+   "id": "attached",
+   "title": "Leaders and attached units",
+   "items": [
+    {
+     "t": "Forming attached units",
+     "p": "When mustering your army, each unit with the Leader or Support ability can join one bodyguard unit it is allowed to lead (listed on its datasheet). They become one unit for every rule for the whole battle. A bodyguard unit can have one leader unit and one support unit at most. Support units must be attached."
+    },
+    {
+     "t": "Attacking an attached unit",
+     "p": "Use the highest Toughness among the bodyguard models still on the battlefield (only if no bodyguard is left, use the leaders' Toughness). CHARACTER models take attacks last (see allocation), unless [PRECISION] picks them out. \"When destroyed\" rules for the unit trigger only when its last original model dies."
+    },
+    {
+     "t": "Keywords and abilities",
+     "l": [
+      "The attached unit has every keyword of all its parts (so [ANTI-PSYKER] works against the whole unit if the leader is a PSYKER), but each model keeps only its own keywords.",
+      "Abilities on one specific model (an enhancement, an item of wargear) only ever affect that model.",
+      "Abilities from the leader or bodyguard part work on the whole unit until the last model of that part is destroyed. A leader that started attached keeps its own \"while leading a unit\" abilities even after its bodyguard is destroyed.",
+      "If the source model is killed by an attack, its ability still applies until that attacking unit has finished attacking."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reserves",
+   "title": "Strategic reserves",
+   "items": [
+    {
+     "t": "Putting units in reserves",
+     "p": "When declaring battle formations, any units (not FORTIFICATIONS) can be put in strategic reserves instead of deploying. Together they can be worth at most half of your battle size's points (units inside reserve TRANSPORTS count too). AIRCRAFT must go there."
+    },
+    {
+     "t": "Ingress move",
+     "p": "From the second battle round, reserve units arrive in your Movement phase by an ingress move: set the unit up wholly within 6\" of any battlefield edge and more than 8\" horizontally from every enemy unit. Before the third battle round they can't be set up in your opponent's deployment zone. After arriving, the unit can't make any other move until the next Charge phase starts (so it can still charge)."
+    },
+    {
+     "t": "Reserves that never arrive",
+     "p": "At the end of the third battle round, reserve units that haven't arrived are destroyed (except units inside a TRANSPORT that arrived, and units that were put back into reserves during the battle). At the end of the battle, any unit still in reserves counts as destroyed, without triggering \"when destroyed\" rules."
+    },
+    {
+     "t": "Repositioned units",
+     "p": "Units taken off the battlefield during the battle and put back in reserves are repositioned: they can be picked even if they already moved this phase; an advance, fall-back or disembark they made that turn still counts; effects with a duration keep going."
+    },
+    {
+     "t": "Deep Strike",
+     "p": "If every model has it, an ingress move can set the unit up anywhere more than 8\" horizontally from every enemy unit, even in the enemy deployment zone (the second-battle-round rule still applies)."
+    }
+   ]
+  },
+  {
+   "id": "flying",
+   "title": "Flying and surge moves",
+   "items": [
+    {
+     "t": "Taking to the skies",
+     "p": "Before a FLYING unit makes a normal, advance, fall-back or charge move, you can say it takes to the skies: the move is 2\" shorter (not with Hover), but its models ignore vertical distance and can move through every kind of model and terrain."
+    },
+    {
+     "t": "Surge move",
+     "p": "Some rules trigger a surge move of a set distance. The unit must not be battle-shocked or engaged and must not have moved this phase. It moves toward the closest enemy unit: each model ends engaged with it if possible, otherwise as close as possible; it can't end engaged with any other enemy unit, and it can't move again this phase."
+    }
+   ]
+  },
+  {
+   "id": "otherrules",
+   "title": "Other abilities",
+   "items": [
+    {
+     "t": "Aura abilities",
+     "p": "An aura affects units within its range, including the model's own unit. A unit can be under several different auras but the same aura only counts once."
+    },
+    {
+     "t": "Faction abilities (army rules)",
+     "p": "They only work if your army faction matches one of the unit's faction keywords."
+    },
+    {
+     "t": "Psychic abilities",
+     "p": "Abilities tagged Psychic. Wounds they cause count as psychic attacks, which matters for rules like Feel No Pain against psychic attacks."
+    },
+    {
+     "t": "Wargear abilities",
+     "p": "Gained from an item of wargear. If one model carries it, that model is the bearer and the ability lasts until it is destroyed."
+    },
+    {
+     "t": "Same ability twice",
+     "p": "Two copies of the same ability never add up, even with different numbers or keywords: pick which one applies (for weapons, each time the unit attacks). For Scouts, use the lowest distance not shared by every model."
+    }
+   ]
+  },
+  {
+   "id": "abilities",
+   "title": "Core and weapon abilities",
+   "items": [
+    {
+     "t": "[ANTI-X Y+]",
+     "p": "Against a target with keyword X, an unmodified wound roll of Y+ is a critical wound."
+    },
+    {
+     "t": "[ASSAULT]",
+     "p": "The unit can shoot these weapons after advancing (assault shooting)."
+    },
+    {
+     "t": "[BLAST] / [BLAST X]",
+     "p": "Add 1 attack (or X attacks) for every five models in the target unit when targets were picked, rounding down. Can't target a unit engaged with the shooter, or an engaged MONSTER or VEHICLE."
+    },
+    {
+     "t": "[CLEAVE X]",
+     "p": "If all of this melee weapon's attacks go into one unit, add X attacks for every five models in that unit, rounding down."
+    },
+    {
+     "t": "[CLOSE-QUARTERS] / [PISTOL]",
+     "p": "Lets the unit shoot while engaged (close-quarters shooting). With other shooting types, each model (not MONSTERS or VEHICLES) fires either these weapons or its other ranged weapons."
+    },
+    {
+     "t": "Damaged X",
+     "p": "While the model has X wounds or fewer left, its attacks get -1 to hit."
+    },
+    {
+     "t": "Deadly Demise X",
+     "p": "When the model is destroyed (after anyone inside got out), roll a D6: on a 6 every unit within 6\" suffers X mortal wounds (roll separately for each unit if X is random)."
+    },
+    {
+     "t": "Deep Strike",
+     "p": "When arriving from reserves, it can be set up anywhere more than 8\" horizontally from every enemy unit."
+    },
+    {
+     "t": "[DEVASTATING WOUNDS]",
+     "p": "A critical wound ends that attack's sequence and causes mortal wounds equal to the weapon's Damage instead, after normal damage. Those mortal wounds can hit at most one model per critical wound; the rest are lost. With [PRECISION] they go to the picked CHARACTER first."
+    },
+    {
+     "t": "[EXTRA ATTACKS]",
+     "p": "The model fights with this weapon on top of one of its other melee weapons."
+    },
+    {
+     "t": "Feel No Pain X+",
+     "p": "Each time the model would lose a wound, roll a D6: on X+ that wound isn't lost."
+    },
+    {
+     "t": "Fights First",
+     "p": "If every model has it, the unit fights in the Fights First part of the Fight phase. Units that charged have it until the end of the turn."
+    },
+    {
+     "t": "[HAZARDOUS]",
+     "p": "After the unit shoots or fights, make one hazard roll for each [HAZARDOUS] weapon it used."
+    },
+    {
+     "t": "[HEAVY]",
+     "p": "In your Shooting phase, +1 to hit if the unit is unengaged, wasn't set up this turn and no model moved more than 3\" this turn."
+    },
+    {
+     "t": "Hover",
+     "p": "Taking to the skies doesn't shorten its move."
+    },
+    {
+     "t": "[IGNORES COVER]",
+     "p": "The target can't get the benefit of cover against these attacks, from any source (Stealth included)."
+    },
+    {
+     "t": "[INDIRECT FIRE]",
+     "p": "Can shoot at units it can't see, using indirect shooting (cover for the target, no hit re-rolls, hits only on 6, or on 4+ if the shooter stayed still and a friendly unit can see the target)."
+    },
+    {
+     "t": "Infiltrators",
+     "p": "If every model has it, the unit can deploy anywhere more than 8\" horizontally from the enemy deployment zone and all enemy units."
+    },
+    {
+     "t": "[LANCE]",
+     "p": "+1 to wound if the attacking unit made a charge move this turn."
+    },
+    {
+     "t": "Leader / Support",
+     "p": "The unit can join a bodyguard unit named on its datasheet before the battle (see Leaders and attached units)."
+    },
+    {
+     "t": "[LETHAL HITS]",
+     "p": "A critical hit can wound automatically (you can choose to roll instead, for example to try for a critical wound)."
+    },
+    {
+     "t": "Lone Operative / Lone Operative X\"",
+     "p": "Unless it is part of an attached unit, enemy models can only see it, and [INDIRECT FIRE] can only target it, from within 12\" (or X\")."
+    },
+    {
+     "t": "[MELTA X]",
+     "p": "Against a target within half range, add X to the Damage."
+    },
+    {
+     "t": "[ONE SHOT]",
+     "p": "Can only be used once per battle."
+    },
+    {
+     "t": "[PRECISION]",
+     "p": "If the target unit has a CHARACTER that an attacker can see, the attacks can be put on that CHARACTER's group first, until the attacks end or the CHARACTER group is destroyed."
+    },
+    {
+     "t": "[PSYCHIC]",
+     "p": "Can ignore any modifiers to BS/WS and to the hit roll. Attacks with it are psychic attacks."
+    },
+    {
+     "t": "[RAPID FIRE X]",
+     "p": "Add X attacks against a target within half range."
+    },
+    {
+     "t": "Scouts X\"",
+     "p": "Before the battle, if every model has it: a unit wholly in your deployment zone can make a scout move of up to X\", ending more than 8\" from every enemy unit; a unit in reserves can instead deploy in your deployment zone; a DEDICATED TRANSPORT can scout if everyone inside has Scouts."
+    },
+    {
+     "t": "Stealth",
+     "p": "If every model has it, the unit always has the benefit of cover against ranged attacks."
+    },
+    {
+     "t": "Super-heavy Walker",
+     "p": "In normal, advance and fall-back moves it can walk through models (not TITANIC) and terrain up to 4\" tall. It can also become MOBILE for that move; if it does, roll a D6 after the move: on a 1 it is battle-shocked."
+    },
+    {
+     "t": "[SUSTAINED HITS X]",
+     "p": "A critical hit scores X extra hits."
+    },
+    {
+     "t": "[TORRENT]",
+     "p": "Hits automatically. Can't also have [INDIRECT FIRE] or [PRECISION]."
+    },
+    {
+     "t": "[TWIN-LINKED]",
+     "p": "You can re-roll the wound roll."
+    },
+    {
+     "t": "Abilities with keywords",
+     "p": "A weapon ability followed by keywords, such as [LETHAL HITS: VEHICLE], only works against units with one of those keywords."
+    }
+   ]
+  },
+  {
+   "id": "muster",
+   "title": "Mustering an army",
+   "items": [
+    {
+     "t": "Battle sizes",
+     "tb": {
+      "h": [
+       "Battle size",
+       "Points",
+       "Detachment points",
+       "Enhancements",
+       "Copies of a unit*"
+      ],
+      "r": [
+       [
+        "Incursion",
+        "1000",
+        "2 DP",
+        "2",
+        "2"
+       ],
+       [
+        "Strike Force",
+        "2000",
+        "3 DP",
+        "4",
+        "3"
+       ]
+      ]
+     },
+     "p": "* BATTLELINE and DEDICATED TRANSPORT units can be taken twice as often; every EPIC HERO only once. In Incursion you can take one 3 DP detachment as your only detachment."
+    },
+    {
+     "t": "Building the roster",
+     "s": [
+      "Pick one faction keyword as your army faction.",
+      "Agree the battle size with your opponent.",
+      "Spend your detachment points on detachments of your faction (each only once). They give you force dispositions, detachment rules, Enhancements and Stratagems; follow any units they require or forbid.",
+      "Pick your units, their model counts and wargear, and note their points.",
+      "Pick a CHARACTER model of your army faction as your WARLORD. Units that must be your Warlord force the choice; \"can't be your Warlord\" beats \"must be\".",
+      "Attach leaders and support units to bodyguard units.",
+      "Give Enhancements to units and add their points."
+     ],
+     "p": "Show your finished roster to your opponent before the battle."
+    },
+    {
+     "t": "Enhancements",
+     "l": [
+      "Only CHARACTER units can take them (one CHARACTER model carries it), never EPIC HEROES.",
+      "Each Enhancement only once in the army, and no unit (or attached unit) can have more than one.",
+      "Upgrades are Enhancements that can go on non-CHARACTER units; the same Upgrade can be taken up to three times, and only the first copy counts toward your Enhancement limit (you still pay for every copy)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sequence",
+   "title": "Playing a battle (Chapter Approved)",
+   "items": [
+    {
+     "t": "Battle sequence",
+     "s": [
+      "Muster armies.",
+      "Determine missions: each player secretly picks one of their Force Disposition cards and both reveal. Your Primary Mission is the one listed on your card under your opponent's Force Disposition.",
+      "Determine deployment: shuffle the Deployment cards and draw one. Optionally, both players can agree on a Twist card.",
+      "Create the battlefield: 44\" × 60\". Use the suggested layouts from the app, or roll a D6 (1–5: one central objective; 6: two central objectives 6\" either side of the centre on the territory line), take turns placing terrain (roll-off winner first), with a terrain feature on every objective point, then the rest.",
+      "Attacker and defender: agree which edges belong to whom, then roll off; the winner chooses.",
+      "Secondary missions: secretly choose Tactical or Fixed (and which two Fixed cards), then reveal.",
+      "Declare battle formations: which units start inside TRANSPORTS and which start in strategic reserves.",
+      "Deploy: taking turns, starting with the defender, set up one unit at a time wholly within your deployment zone. Setting up a TITANIC unit makes you skip your next set-up turn. When one player is done, the other places the rest.",
+      "Redeploy units that have rules for it, taking turns starting with the attacker (reserves placed here don't count toward the reserves limit).",
+      "Roll off: the winner takes the first turn.",
+      "Pre-battle rules (Scouts …), taking turns starting with the player going first.",
+      "Play five battle rounds, even if a player has no models left.",
+      "The player with the most VP wins; a tie is a draw."
+     ]
+    },
+    {
+     "t": "Secondary missions",
+     "l": [
+      "Fixed: show your two chosen cards; they are active all battle and can't be discarded.",
+      "Tactical: at the start of your Command phase, draw two cards face up. Once per battle, at the end of your Command phase, you can pay 1CP to discard one and draw a new one.",
+      "At the end of each player's turn (the active player first), score any secondaries you achieved; Tactical cards scored are discarded.",
+      "At the end of your own turn, if you use Tactical missions, you can discard any active cards to gain 1CP.",
+      "New players can leave secondaries out for a simpler game."
+     ]
+    },
+    {
+     "t": "Victory points limits",
+     "tb": {
+      "h": [
+       "Source",
+       "Maximum"
+      ],
+      "r": [
+       [
+        "Primary Mission",
+        "45VP (up to 15VP per battle round)"
+       ],
+       [
+        "Secondary Missions",
+        "45VP (up to 15VP per battle round; up to 20VP from each Fixed card)"
+       ],
+       [
+        "Battle Ready (painted army)",
+        "10VP"
+       ]
+      ]
+     },
+     "p": "VP scored \"at the end of the battle\" don't count toward the 15VP per battle round limit."
+    },
+    {
+     "t": "Map terms",
+     "l": [
+      "Deployment zone: where your units must be set up.",
+      "No Man's Land: everywhere outside both deployment zones.",
+      "Territory: your half of the battlefield, the one containing your deployment zone (split by the territory line on the map).",
+      "Home objective: the objective in or nearest your own deployment zone.",
+      "Central objective: the one(s) in the middle. Expansion objectives: the other two.",
+      "Operation markers: tokens some missions place; they are not models."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deploy",
+   "title": "Deployment maps",
+   "items": [
+    {
+     "t": "Dawn of War",
+     "map": {
+      "edge": "long",
+      "att": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        0
+       ],
+       [
+        12,
+        60
+       ],
+       [
+        0,
+        60
+       ]
+      ],
+      "deff": [
+       [
+        32,
+        0
+       ],
+       [
+        44,
+        0
+       ],
+       [
+        44,
+        60
+       ],
+       [
+        32,
+        60
+       ]
+      ],
+      "home": [
+       [
+        10,
+        30
+       ],
+       [
+        34,
+        30
+       ]
+      ],
+      "exp": [
+       [
+        25,
+        10
+       ],
+       [
+        19,
+        50
+       ]
+      ],
+      "cen": [
+       [
+        22,
+        30
+       ]
+      ],
+      "line": [
+       [
+        22,
+        0
+       ],
+       [
+        22,
+        60
+       ]
+      ]
+     },
+     "p": "Both players deploy along a long edge, 12\" deep. Home objectives are 10\" from each edge in the middle; the expansion objectives are 10\" from the short edges and 19\" from the opposite long edges."
+    },
+    {
+     "t": "Hammer and Anvil",
+     "map": {
+      "edge": "short",
+      "att": [
+       [
+        0,
+        0
+       ],
+       [
+        44,
+        0
+       ],
+       [
+        44,
+        18
+       ],
+       [
+        0,
+        18
+       ]
+      ],
+      "deff": [
+       [
+        0,
+        42
+       ],
+       [
+        44,
+        42
+       ],
+       [
+        44,
+        60
+       ],
+       [
+        0,
+        60
+       ]
+      ],
+      "home": [
+       [
+        10,
+        14
+       ],
+       [
+        34,
+        46
+       ]
+      ],
+      "exp": [
+       [
+        36,
+        24
+       ],
+       [
+        8,
+        36
+       ]
+      ],
+      "cen": [
+       [
+        22,
+        30
+       ]
+      ],
+      "line": [
+       [
+        0,
+        30
+       ],
+       [
+        44,
+        30
+       ]
+      ]
+     },
+     "p": "Deployment along the short edges, 18\" deep. Home objectives are 10\" from a long edge and 14\" from your own edge; the expansion objectives are 8\" from a long edge and 24\" from a short edge."
+    },
+    {
+     "t": "Search and Destroy",
+     "map": {
+      "edge": "long",
+      "att": [
+       [
+        0,
+        0
+       ],
+       [
+        22,
+        0
+       ],
+       [
+        22,
+        30
+       ],
+       [
+        0,
+        30
+       ]
+      ],
+      "deff": [
+       [
+        22,
+        30
+       ],
+       [
+        44,
+        30
+       ],
+       [
+        44,
+        60
+       ],
+       [
+        22,
+        60
+       ]
+      ],
+      "circle": 9,
+      "home": [
+       [
+        10,
+        14
+       ],
+       [
+        34,
+        46
+       ]
+      ],
+      "exp": [
+       [
+        34,
+        14
+       ],
+       [
+        10,
+        46
+       ]
+      ],
+      "cen": [
+       [
+        22,
+        30
+       ]
+      ],
+      "line": [
+       [
+        0,
+        60
+       ],
+       [
+        44,
+        0
+       ]
+      ],
+      "quarters": true
+     },
+     "p": "Each player deploys in a table quarter (attacker top left, defender bottom right), except within 9\" of the centre. Home objectives are 10\" from a long edge and 14\" from a short edge; the expansion objectives are in the other two quarters at the same distances. Territories are split diagonally."
+    },
+    {
+     "t": "Tipping Point",
+     "map": {
+      "edge": "short",
+      "att": [
+       [
+        0,
+        0
+       ],
+       [
+        44,
+        0
+       ],
+       [
+        44,
+        12
+       ],
+       [
+        22,
+        12
+       ],
+       [
+        22,
+        20
+       ],
+       [
+        0,
+        20
+       ]
+      ],
+      "deff": [
+       [
+        0,
+        48
+       ],
+       [
+        22,
+        48
+       ],
+       [
+        22,
+        40
+       ],
+       [
+        44,
+        40
+       ],
+       [
+        44,
+        60
+       ],
+       [
+        0,
+        60
+       ]
+      ],
+      "home": [
+       [
+        11,
+        14
+       ],
+       [
+        33,
+        46
+       ]
+      ],
+      "exp": [
+       [
+        38,
+        24
+       ],
+       [
+        6,
+        36
+       ]
+      ],
+      "cen": [
+       [
+        22,
+        30
+       ]
+      ],
+      "line": [
+       [
+        0,
+        34
+       ],
+       [
+        44,
+        26
+       ]
+      ]
+     },
+     "p": "Stepped zones along the short edges: 20\" deep on one half and 12\" deep on the other, mirrored for the opponent. Home objectives are 11\" from a long edge and 14\" from your edge; expansion objectives are 6\" from a long edge and 24\" from a short edge."
+    },
+    {
+     "t": "Sweeping Engagement",
+     "map": {
+      "edge": "long",
+      "att": [
+       [
+        0,
+        0
+       ],
+       [
+        14,
+        0
+       ],
+       [
+        14,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        8,
+        60
+       ],
+       [
+        0,
+        60
+       ]
+      ],
+      "deff": [
+       [
+        36,
+        0
+       ],
+       [
+        44,
+        0
+       ],
+       [
+        44,
+        60
+       ],
+       [
+        30,
+        60
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        36,
+        30
+       ]
+      ],
+      "home": [
+       [
+        10,
+        14
+       ],
+       [
+        34,
+        46
+       ]
+      ],
+      "exp": [
+       [
+        30,
+        10
+       ],
+       [
+        14,
+        50
+       ]
+      ],
+      "cen": [
+       [
+        22,
+        30
+       ]
+      ],
+      "line": [
+       [
+        25,
+        0
+       ],
+       [
+        19,
+        60
+       ]
+      ]
+     },
+     "p": "Stepped zones along the long edges: 14\" deep on one half and 8\" deep on the other, mirrored for the opponent. Home objectives are 10\" from your edge and 14\" from a short edge; expansion objectives are 14\" from a long edge and 10\" from a short edge."
+    },
+    {
+     "t": "Crucible of Battle",
+     "map": {
+      "edge": "short",
+      "att": [
+       [
+        0,
+        0
+       ],
+       [
+        44,
+        0
+       ],
+       [
+        0,
+        30
+       ]
+      ],
+      "deff": [
+       [
+        44,
+        60
+       ],
+       [
+        0,
+        60
+       ],
+       [
+        44,
+        30
+       ]
+      ],
+      "home": [
+       [
+        10,
+        12
+       ],
+       [
+        34,
+        48
+       ]
+      ],
+      "exp": [
+       [
+        34,
+        15
+       ],
+       [
+        10,
+        45
+       ]
+      ],
+      "cen": [
+       [
+        22,
+        30
+       ]
+      ],
+      "line": [
+       [
+        0,
+        45
+       ],
+       [
+        44,
+        15
+       ]
+      ]
+     },
+     "p": "Triangular zones: from your short edge back to the middle of one long edge. Home objectives are 10\" from a long edge and 12\" from your edge; expansion objectives are 10\" from a long edge and 15\" from a short edge."
+    },
+    {
+     "t": "Reading the maps",
+     "p": "Red is the attacker's deployment zone and edge, blue the defender's. The dashed line splits the two territories. Squares are home objectives, diamonds expansion objectives, the circle in the middle the central objective. All maps are drawn on the 44\" × 60\" battlefield."
+    }
+   ]
+  }
+ ],
+ "primary": [
+  {
+   "n": "Battlefield Dominance",
+   "d": "Take and Hold",
+   "g": [
+    [
+     "Battle rounds 1 and 2: end of your turn",
+     [
+      [
+       "You control more objectives than your opponent",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "Each objective you control",
+       "3"
+      ],
+      [
+       "Each of those (not your home objective), if you also control your home objective",
+       "+2"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Immovable Object",
+   "d": "Take and Hold",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "You control one or more central objectives",
+       "3"
+      ]
+     ]
+    ],
+    [
+     "Battle rounds 2 to 4: end of your Command phase",
+     [
+      [
+       "Each objective you control other than your home objective",
+       "5"
+      ]
+     ]
+    ],
+    [
+     "Battle round 5: end of your turn",
+     [
+      [
+       "Each objective you control other than your home objective",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Determined Acquisition",
+   "d": "Take and Hold",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "You control an objective (not your home objective) that you didn't control at the start of the turn",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "Each objective you control other than your home objective",
+       "3"
+      ],
+      [
+       "Each of those that is in your opponent's territory",
+       "+3"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Purge and Secure",
+   "d": "Take and Hold",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "An enemy unit was destroyed this turn by a friendly unit in range of an objective, or an enemy unit that started the turn in range of an objective was destroyed (score once)",
+       "3"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "Each objective you control other than your home objective",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your turn",
+     [
+      [
+       "You control an objective (not your home objective) that you didn't control at the start of the turn",
+       "3"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Inescapable Dominion",
+   "d": "Take and Hold",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "You control three or more objectives",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control two or more objectives",
+       "5"
+      ],
+      [
+       "You control more objectives than your opponent",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "You control your opponent's home objective",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Unstoppable Force",
+   "d": "Purge the Foe",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "One or more enemy units were destroyed this turn",
+       "3"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "Each objective you control other than your home objective",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your turn",
+     [
+      [
+       "You control an objective (not your home objective) that you didn't control at the start of the turn",
+       "3"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "You control one or more central objectives",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Meatgrinder",
+   "d": "Purge the Foe",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "One or more enemy units were destroyed this turn",
+       "3"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your turn",
+     [
+      [
+       "More enemy units were destroyed this turn than friendly units in the previous turn",
+       "5"
+      ],
+      [
+       "You control your opponent's home objective",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Punishment",
+   "d": "Purge the Foe",
+   "pre": "At the start of your turn, condemn one to three enemy units on the battlefield that are in range of objectives and/or destroyed one of your units last turn (if there are none, condemn any one enemy unit on the battlefield). They stay condemned until the start of your next turn.",
+   "g": [
+    [
+     "Every battle round: end of each turn (yours and your opponent's)",
+     [
+      [
+       "A condemned enemy unit left the battlefield this turn",
+       "5"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ],
+      [
+       "You control more objectives than your opponent",
+       "5"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "You control your opponent's home objective",
+       "8"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Consecrate",
+   "d": "Purge the Foe",
+   "pre": "Each friendly unit that destroys a unit becomes a consecration unit. At the end of your turn, each consecration unit can pick one objective it is in range of (not your home objective, and not yet consecrated): place one of your operation markers there; that objective is consecrated and the unit stops being a consecration unit.",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "One or two objectives are consecrated",
+       "3"
+      ],
+      [
+       "Three or more objectives are consecrated (instead)",
+       "6"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ],
+      [
+       "You control more objectives than your opponent",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "Your opponent's home objective is consecrated",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Destroyer's Wrath",
+   "d": "Purge the Foe",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "One or more enemy units were destroyed this turn",
+       "3"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ],
+      [
+       "You control more objectives than your opponent",
+       "6"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your turn",
+     [
+      [
+       "More enemy units were destroyed this turn than friendly units in the previous turn",
+       "4"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Death Trap",
+   "d": "Disruption",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "Each terrain area you trapped this turn",
+       "2"
+      ],
+      [
+       "Each of those that is an objective",
+       "+3"
+      ],
+      [
+       "An enemy unit that started the turn in a trapped terrain area was destroyed",
+       "3"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Booby Trap",
+    "starts": "Your Shooting phase",
+    "units": "One friendly unit in range of an objective (not your home objective), or in a terrain area outside your deployment zone, that you haven't trapped yet",
+    "limit": "Unlimited, but each unit in a different terrain area",
+    "completes": "Immediately",
+    "effect": "That terrain area is trapped: place one of your operation markers in it"
+   }
+  },
+  {
+   "n": "Delaying Action",
+   "d": "Disruption",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "Each enemy unit destroyed this turn",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than home objectives",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your turn",
+     [
+      [
+       "You control a central objective and an expansion objective",
+       "3"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Outmanoeuvre",
+   "d": "Disruption",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "You control your opponent's home objective",
+       "10"
+      ]
+     ]
+    ],
+    [
+     "Battle round 1: end of your turn",
+     [
+      [
+       "Each objective you control other than your home objective",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "Battle rounds 2 and 3: end of your Command phase",
+     [
+      [
+       "Each objective you control other than your home objective",
+       "5"
+      ]
+     ]
+    ],
+    [
+     "From battle round 4: end of your turn",
+     [
+      [
+       "Each objective you control other than your home objective",
+       "6"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Smoke and Mirrors",
+   "d": "Disruption",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "Each decoyed objective",
+       "2"
+      ],
+      [
+       "Each of those in your opponent's territory",
+       "+2"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "Four or more objectives are decoyed",
+       "10"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Decoy",
+    "starts": "Your Shooting phase",
+    "units": "One friendly unit in range of an objective that isn't decoyed (not your home objective)",
+    "limit": "Unlimited, but each unit at a different objective",
+    "completes": "End of your turn, if your unit controls that objective",
+    "effect": "The objective is decoyed: place one of your operation markers in range of it"
+   }
+  },
+  {
+   "n": "Locate and Deny",
+   "d": "Disruption",
+   "pre": "At the start of the battle, place one of your operation markers in each of five terrain areas outside your deployment zone (or in every such area if there are fewer).",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "An enemy unit that started the turn in range of an objective was destroyed",
+       "4"
+      ],
+      [
+       "Only one of your operation markers is left, one of your units is in its terrain area and no enemy unit is",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "Only one of your operation markers is left, one of your units is in its terrain area and no enemy unit is",
+       "5"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Sensor Sweep",
+    "starts": "Your Shooting phase",
+    "units": "One friendly unit in range of a central objective (not while only one operation marker is left)",
+    "limit": "Once per turn",
+    "completes": "End of your turn, if your unit controls that objective",
+    "effect": "Remove one operation marker from the battlefield"
+   }
+  },
+  {
+   "n": "Reconnaissance Sweep",
+   "d": "Reconnaissance",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "Friendly units wholly within three different table quarters, none within 6\" of the centre",
+       "3"
+      ],
+      [
+       "Friendly units wholly within all four table quarters, none within 6\" of the centre (instead)",
+       "6"
+      ],
+      [
+       "Each enemy unit destroyed this turn",
+       "1"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "3"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Triangulation",
+   "d": "Reconnaissance",
+   "g": [
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your turn",
+     [
+      [
+       "One objective is triangulated",
+       "3"
+      ],
+      [
+       "Two objectives are triangulated (instead)",
+       "6"
+      ],
+      [
+       "Three or more are triangulated (instead)",
+       "10"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "You control four or more objectives",
+       "10"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Triangulate",
+    "starts": "Your Shooting phase, from battle round 2",
+    "units": "One friendly unit in range of an objective (not your home objective)",
+    "limit": "Once per turn",
+    "completes": "End of your turn, if your unit controls that objective",
+    "effect": "The objective is triangulated: place one of your operation markers in range of it"
+   }
+  },
+  {
+   "n": "Surveil the Foe",
+   "d": "Reconnaissance",
+   "pre": "When one of your units ends a move in range of an objective that has any of your opponent's operation markers, remove those markers.",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "You surveilled an enemy unit this turn (it doesn't count if every surveilled unit is in range of an objective with an operation marker)",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ],
+      [
+       "You control more objectives than your opponent",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your turn",
+     [
+      [
+       "None of your opponent's operation markers are on the battlefield",
+       "5"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Surveil the Foe",
+    "starts": "Your Shooting phase",
+    "units": "One friendly unit",
+    "limit": "Unlimited",
+    "completes": "Immediately",
+    "effect": "Pick an enemy unit within 18\" that your unit can see and that hasn't been surveilled this turn: it is surveilled until the end of the turn"
+   }
+  },
+  {
+   "n": "Gather Intel",
+   "d": "Reconnaissance",
+   "g": [
+    [
+     "Battle round 1: end of your turn",
+     [
+      [
+       "You control one or more central objectives",
+       "6"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your turn",
+     [
+      [
+       "Each friendly unit that completed Extract Intelligence this turn",
+       "7"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "Three or more of your operation markers are on the battlefield",
+       "5"
+      ],
+      [
+       "One of your operation markers is in range of your opponent's home objective",
+       "5"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Extract Intelligence",
+    "starts": "Your Shooting phase, from battle round 2",
+    "units": "One unit in range of an objective (not your home objective) without one of your operation markers",
+    "limit": "Unlimited, but each unit at a different objective",
+    "completes": "End of your turn, if your unit controls that objective",
+    "effect": "Place one of your operation markers in range of that objective"
+   }
+  },
+  {
+   "n": "Search and Scour",
+   "d": "Reconnaissance",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "You control one or more central objectives",
+       "3"
+      ],
+      [
+       "An enemy unit that started the turn in a terrain area was destroyed",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "Each objective you control other than your home objective",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "No enemy unit is wholly within your territory",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Secure Asset",
+   "d": "Priority Assets",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "A friendly unit secured the asset this turn",
+       "4"
+      ],
+      [
+       "An enemy unit that started the turn in range of a central objective was destroyed",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ],
+      [
+       "You control three or more objectives",
+       "4"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Secure Asset",
+    "starts": "Your Shooting phase",
+    "units": "One friendly unit in range of an objective (not your home objective)",
+    "limit": "Once per turn",
+    "completes": "End of your turn, if your unit controls that objective",
+    "effect": "Your unit secures the asset"
+   }
+  },
+  {
+   "n": "Vital Link",
+   "d": "Priority Assets",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "You control one or more central objectives",
+       "2"
+      ],
+      [
+       "Each of your operation markers in range of one of those objectives",
+       "+1"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ],
+      [
+       "One of those is a central objective",
+       "+4"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "You control your opponent's home objective",
+       "10"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Maintain Control",
+    "starts": "Your Shooting phase",
+    "units": "One friendly unit in range of a central objective",
+    "limit": "Once per turn",
+    "completes": "End of your turn, if your unit controls that objective",
+    "effect": "Place one of your operation markers in range of that objective"
+   }
+  },
+  {
+   "n": "Extract Relic",
+   "d": "Priority Assets",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "A friendly unit made a sensor sweep this turn",
+       "4"
+      ],
+      [
+       "An enemy unit that started the turn in range of an objective was destroyed",
+       "3"
+      ],
+      [
+       "Only one of your opponent's operation markers is left, one of your units is in its terrain area and no enemy unit is",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "Only one of your opponent's operation markers is left, one of your units is in its terrain area and no enemy unit is",
+       "5"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Sensor Sweep",
+    "starts": "Your Shooting phase",
+    "units": "One friendly unit in range of a central objective (not while only one operation marker is left)",
+    "limit": "Once per turn",
+    "completes": "End of your turn, if your unit controls that objective",
+    "effect": "Your unit makes a sensor sweep: remove one operation marker from the battlefield"
+   }
+  },
+  {
+   "n": "Vanguard Operation",
+   "d": "Priority Assets",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "A friendly unit completed a vanguard operation this turn",
+       "4"
+      ],
+      [
+       "One or more enemy units were destroyed this turn",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ]
+     ]
+    ],
+    [
+     "End of the battle",
+     [
+      [
+       "You control your opponent's home objective",
+       "10"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Vanguard Operation",
+    "starts": "Your Shooting phase",
+    "units": "One friendly unit in a terrain area in your opponent's territory",
+    "limit": "Once per turn",
+    "completes": "End of your turn, if no enemy unit is in that terrain area",
+    "effect": "Your unit completes a vanguard operation"
+   }
+  },
+  {
+   "n": "Sabotage",
+   "d": "Priority Assets",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "Each friendly unit that committed sabotage this turn",
+       "3"
+      ],
+      [
+       "Each of those in range of an objective in your opponent's territory",
+       "+2"
+      ]
+     ]
+    ],
+    [
+     "From battle round 2: end of your Command phase (in round 5, end of your turn)",
+     [
+      [
+       "You control one or more objectives other than your home objective",
+       "4"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Sabotage",
+    "starts": "Your Shooting phase",
+    "units": "One unit in range of an objective (not your home objective)",
+    "limit": "Unlimited, but each unit at a different objective",
+    "completes": "End of your turn, if that unit controls that objective",
+    "effect": "Your unit commits sabotage"
+   }
+  }
+ ],
+ "secondary": [
+  {
+   "n": "No Prisoners",
+   "g": [
+    [
+     "Every battle round: end of each turn (yours and your opponent's)",
+     [
+      [
+       "Each enemy unit destroyed this turn (up to 5VP)",
+       "2"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Overwhelming Force",
+   "g": [
+    [
+     "Every battle round: end of each turn (yours and your opponent's)",
+     [
+      [
+       "Each enemy unit destroyed this turn that started the turn in range of an objective (up to 5VP)",
+       "3"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Plunder",
+   "pre": "If you draw it while Cleanse is active, you can shuffle it back and draw another card.",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "A terrain area was plundered this turn",
+       "5"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Plunder",
+    "starts": "Your Shooting phase",
+    "units": "One unit in a terrain area outside your territory",
+    "limit": "Once per turn",
+    "completes": "Immediately",
+    "effect": "That terrain area is plundered"
+   }
+  },
+  {
+   "n": "Display of Might",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "More of your units than enemy units are wholly in No Man's Land (not counting AIRCRAFT or battle-shocked units)",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "Every battle round: end of your opponent's turn",
+     [
+      [
+       "More of your units than enemy units are wholly in No Man's Land (not counting AIRCRAFT or battle-shocked units)",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Outflank",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "A friendly unit (not AIRCRAFT or battle-shocked) is within 6\" of a battlefield edge and outside your territory",
+       "3"
+      ],
+      [
+       "Friendly units are within 6\" of two opposite edges and at least one of them is outside your territory (instead)",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Beacon",
+   "pre": "When drawn, pick one friendly unit on the battlefield (or inside a TRANSPORT on it) as your beacon unit.",
+   "g": [
+    [
+     "End of your opponent's turn (or end of battle round 5)",
+     [
+      [
+       "Your beacon unit is on the battlefield outside your deployment zone",
+       "3"
+      ],
+      [
+       "Your beacon unit is on the battlefield outside your territory (instead)",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Cleanse",
+   "pre": "If you draw it while Plunder is active, you can shuffle it back and draw another card.",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "One objective was cleansed this turn",
+       "2"
+      ],
+      [
+       "Two or more were cleansed (instead)",
+       "5"
+      ]
+     ]
+    ]
+   ],
+   "a": {
+    "name": "Cleanse",
+    "starts": "Your Shooting phase",
+    "units": "One friendly unit in range of an objective (not your home objective)",
+    "limit": "Unlimited, but each unit at a different objective",
+    "completes": "End of your turn, if the unit controls that objective",
+    "effect": "The objective is cleansed"
+   }
+  },
+  {
+   "n": "A Grievous Blow",
+   "pre": "If no enemy unit with a starting strength of 13 or more is on the battlefield, you can discard it and draw another card.",
+   "g": [
+    [
+     "Every battle round: end of each turn (yours and your opponent's)",
+     [
+      [
+       "Each enemy unit with a starting strength of 13+ destroyed this turn: Fixed 4VP each, Tactical 5VP each (up to 5VP)",
+       "4/5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Defend Stronghold",
+   "pre": "If drawn in battle round 1, draw another card and shuffle this one back.",
+   "g": [
+    [
+     "From battle round 2: end of your opponent's turn (or end of battle round 5)",
+     [
+      [
+       "You control your home objective",
+       "3"
+      ],
+      [
+       "No enemy unit is in your deployment zone as well",
+       "+2"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Engage on All Fronts",
+   "pre": "You have a presence in a table quarter if one of your units (not AIRCRAFT or battle-shocked) is wholly within it and not within 6\" of the centre.",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "Presence in three table quarters: Fixed 2VP, Tactical 3VP",
+       "2/3"
+      ],
+      [
+       "Presence in four table quarters (instead): Fixed 4VP, Tactical 5VP",
+       "4/5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Secure No Man's Land",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "You control two or more objectives in No Man's Land (not your home objective)",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Forward Position",
+   "pre": "If drawn in battle round 1, you can draw another card and shuffle this one back.",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "You control your opponent's home objective and/or every expansion objective",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Centre Ground",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "One of your units (not AIRCRAFT or battle-shocked) is within 3\" of the centre and no enemy unit is within 3\"",
+       "3"
+      ],
+      [
+       "…and no enemy unit is within 6\" of the centre (instead)",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Assassination",
+   "g": [
+    [
+     "Every battle round: end of each turn (yours and your opponent's)",
+     [
+      [
+       "Fixed: each enemy CHARACTER model destroyed this turn",
+       "3"
+      ],
+      [
+       "Fixed: each of those with W 4 or more",
+       "+1"
+      ],
+      [
+       "Tactical: an enemy CHARACTER was destroyed this turn, or all of them have been destroyed",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "A Tempting Target",
+   "pre": "When drawn, your opponent picks one objective in No Man's Land (not a home objective) as your tempting target.",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "You control your tempting target",
+       "5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Behind Enemy Lines",
+   "pre": "If drawn in battle round 1, you can draw another card and shuffle this one back.",
+   "g": [
+    [
+     "Every battle round: end of your turn",
+     [
+      [
+       "Each friendly unit (not AIRCRAFT or battle-shocked) wholly within your opponent's deployment zone (up to 5VP)",
+       "3"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Bring It Down",
+   "pre": "If no enemy model with 10 or more W is on the battlefield, you can discard it and draw another card.",
+   "g": [
+    [
+     "Every battle round: end of each turn (yours and your opponent's)",
+     [
+      [
+       "Each enemy model with W 10+ destroyed this turn: Fixed 4VP each, Tactical 5VP each (up to 5VP)",
+       "4/5"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Burden of Trust",
+   "pre": "When drawn and at the start of each of your turns, you can pick one friendly unit per objective to guard it. Until your next turn, the objective is guarded while that unit is in range and you control it.",
+   "g": [
+    [
+     "End of your opponent's turn (or end of battle round 5)",
+     [
+      [
+       "Each objective guarded by your army (up to 5VP)",
+       "2"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "twists": [
+  {
+   "n": "Nowhere to Hide",
+   "t": "Terrain loses the Solid rule, so models can see through every gap. Shooting gets deadlier."
+  },
+  {
+   "n": "Mirrored World",
+   "t": "Both players use the same Primary Mission instead of their own: agree on Battlefield Dominance, Meatgrinder, Outmanoeuvre, Gather Intel or Sabotage, or roll a D6 for them in that order (re-roll a 6). Good for simpler games."
+  },
+  {
+   "n": "Scrambled Communications",
+   "t": "The players swap Primary Mission cards."
+  },
+  {
+   "n": "Martial Pride",
+   "t": "BATTLELINE units can start an action after advancing, and can shoot in a turn they started an action. Good for Incursion games."
+  },
+  {
+   "n": "Ruinscape",
+   "t": "Units making a normal or advance move count as MOBILE until the move ends, so they can walk through dense terrain. Good for tables with lots of terrain or big models."
+  },
+  {
+   "n": "Night Fighting",
+   "t": "Units can only be seen, and targeted by [INDIRECT FIRE], from within 18\". Good if you don't have much terrain."
+  }
+ ],
+ "dispositions": [
+  {
+   "n": "Take and Hold",
+   "t": "Push forward and hold ground."
+  },
+  {
+   "n": "Purge the Foe",
+   "t": "Destroy the enemy."
+  },
+  {
+   "n": "Disruption",
+   "t": "Wreck the enemy's plan."
+  },
+  {
+   "n": "Reconnaissance",
+   "t": "Scout, probe and gather information."
+  },
+  {
+   "n": "Priority Assets",
+   "t": "Recover, guard or destroy key assets."
+  }
+ ],
+ "vs": {
+  "Take and Hold": {
+   "Take and Hold": "Battlefield Dominance",
+   "Purge the Foe": "Immovable Object",
+   "Disruption": "Determined Acquisition",
+   "Reconnaissance": "Purge and Secure",
+   "Priority Assets": "Inescapable Dominion"
+  },
+  "Purge the Foe": {
+   "Take and Hold": "Unstoppable Force",
+   "Purge the Foe": "Meatgrinder",
+   "Disruption": "Punishment",
+   "Reconnaissance": "Consecrate",
+   "Priority Assets": "Destroyer's Wrath"
+  },
+  "Disruption": {
+   "Take and Hold": "Death Trap",
+   "Purge the Foe": "Delaying Action",
+   "Disruption": "Outmanoeuvre",
+   "Reconnaissance": "Smoke and Mirrors",
+   "Priority Assets": "Locate and Deny"
+  },
+  "Reconnaissance": {
+   "Take and Hold": "Reconnaissance Sweep",
+   "Purge the Foe": "Triangulation",
+   "Disruption": "Surveil the Foe",
+   "Reconnaissance": "Gather Intel",
+   "Priority Assets": "Search and Scour"
+  },
+  "Priority Assets": {
+   "Take and Hold": "Secure Asset",
+   "Purge the Foe": "Vital Link",
+   "Disruption": "Extract Relic",
+   "Reconnaissance": "Vanguard Operation",
+   "Priority Assets": "Sabotage"
+  }
+ }
+}
