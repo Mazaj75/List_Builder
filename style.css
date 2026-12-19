@@ -2528,7 +2528,8 @@ body.play-mode .editor-body.has-details, body.play-mode .editor-body.collapsed.h
 .sync-dlg .sync-code { flex: 1; text-transform: uppercase; letter-spacing: 3px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 
 /* ----- Combat Patrol page ----- */
-.cp-main { max-width: 1200px; margin: 0 auto; }
+/* full width so the scrollbar sits at the window edge; the content is centred with padding */
+.cp-main { padding-left: max(var(--gap), calc((100% - 1200px) / 2)); padding-right: max(var(--gap), calc((100% - 1200px) / 2)); }
 .cp-pick { margin: 4px 0 10px; }
 .cp-pick select { width: 100%; max-width: 520px; font-size: 17px; }
 .cp-title h1 { margin: 6px 0 2px; font-size: 26px; }
@@ -2575,3 +2576,81 @@ body.play-mode .editor-body.has-details, body.play-mode .editor-body.collapsed.h
   body.cp-page #CombatPatrolButton { color: #1a73e8; }
 }
 html[data-theme="dark"] body.cp-page #CombatPatrolButton { color: var(--accent-text); }
+.cp-back { margin: 4px 0 2px; padding: 6px 10px; font: inherit; font-size: 16px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; }
+.cp-back:hover { border-color: var(--ring); }
+.cp-ghead { display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none; padding: 6px 0; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.cp-ghead .sim-chev { width: 24px; height: 24px; transition: transform .15s; }
+.cp-group.closed .cp-cards { display: none; }
+.cp-group.closed .cp-ghead .sim-chev { transform: rotate(-90deg); }
+.cp-title { margin-bottom: 10px; }
+.cp-pickable { cursor: pointer; border-radius: 6px; padding: 6px 8px; margin: 0 -8px; border: 1px solid transparent; }
+.cp-pickable:hover { border-color: var(--ring); }
+.cp-pickable.on { border-color: var(--ring); background: var(--hover); }
+.cp-radio { display: inline-block; width: 14px; height: 14px; border: 2px solid var(--muted); border-radius: 50%; margin-right: 8px; vertical-align: -1px; box-sizing: border-box; }
+.cp-pickable.on .cp-radio { border-color: var(--ring); background: radial-gradient(var(--ring) 0 40%, transparent 45%); }
+/* everything a detachment rule or a picked Enhancement changes: one highlight colour */
+.cp-page { --mod: #00838f; }
+html[data-theme="dark"] .cp-page { --mod: var(--ring); }
+.cp-page .stat-table td.cp-mod, .cp-page .rule-title.cp-mod { color: var(--mod); font-weight: 700; }
+.cp-page .kw-chip.cp-mod { color: #fff; background: var(--mod); outline: 0; font-weight: 700; }
+.cp-added { border-left: 3px solid var(--mod); padding-left: 8px; }
+.cp-from { font-weight: normal; font-size: 13px; color: var(--mod); }
+.cp-part { border-top: 1px solid var(--line); margin-top: 6px; }
+.cp-part-head { display: flex; align-items: center; gap: 6px; padding: 6px 0; font-weight: bold; font-size: 16px; cursor: pointer; user-select: none; }
+.cp-part-head .sim-chev { margin-left: auto; width: 20px; height: 20px; transition: transform .15s; }
+.cp-part.closed .cp-part-body { display: none; }
+.cp-part.closed .cp-part-head .sim-chev { transform: rotate(-90deg); }
+.cp-part-body.cp-rules, .cp-part-body.cp-comp { margin-top: 0; padding-bottom: 4px; }
+/* every part that opens and closes shows a border on hover, so it reads as clickable */
+.cp-part-head { padding: 6px 8px; margin: 4px -8px 0; border: 1px solid transparent; border-radius: 6px; background: var(--hover); }
+.cp-part { border-top: 0; }
+.cp-part-head:hover, .cp-part-head:focus-visible { border-color: var(--ring); outline: none; }
+.cp-head, .cp-ghead { border: 1px solid transparent; border-radius: 4px; }
+.cp-head:hover, .cp-head:focus-visible, .cp-ghead:hover, .cp-ghead:focus-visible { border-color: var(--ring); outline: none; }
+.cp-ghead { padding: 6px 8px; margin-left: -8px; margin-right: -8px; }
+/* inside a datasheet: army rules as chips, each ability as its own block with a heading strip */
+.cp-armyline { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0 10px; }
+.cp-armylabel { font-weight: bold; font-size: 15px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-right: 2px; }
+.cp-armychip { font-weight: bold; font-size: 15px; padding: 3px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--hover); }
+.cp-rules .rule-item { border: 1px solid var(--border); border-radius: 6px; padding: 0; margin: 0 0 8px; overflow: hidden; }
+.cp-rules .rule-item:last-child { border-bottom: 1px solid var(--border); }
+.cp-rules .rule-item .rule-title { background: var(--hover); padding: 5px 10px; font-size: 17px; border-bottom: 1px solid var(--border); }
+.cp-rules .rule-item .rule-text { padding: 6px 10px 8px; margin: 0; }
+.cp-rules .rule-item.cp-added { border-left: 3px solid var(--mod); }
+/* primary mission as a scoring table */
+.cp-mname { font-size: 19px; font-weight: bold; margin: 4px 0 6px; }
+.cp-msetup { margin: 0 0 8px; font-size: 15px; line-height: 1.4; }
+.cp-mgroup { border: 1px solid var(--border); border-radius: 6px; margin: 0 0 8px; overflow: hidden; }
+.cp-mwhen { background: var(--hover); padding: 5px 10px; font-weight: bold; font-size: 14px; border-bottom: 1px solid var(--border); }
+.cp-mrow { display: flex; align-items: center; gap: 10px; padding: 6px 10px; font-size: 15px; line-height: 1.35; }
+.cp-mrow + .cp-mrow { border-top: 1px solid var(--line); }
+.cp-mtext { flex: 1; }
+.cp-vp { flex: none; min-width: 52px; text-align: center; font-weight: bold; font-size: 18px; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface); }
+.cp-vp small { font-size: 11px; margin-left: 2px; font-weight: bold; }
+.cp-maction .cp-mline { margin: 0; padding: 4px 10px; font-size: 15px; line-height: 1.35; }
+.cp-maction .cp-mline:last-child { padding-bottom: 8px; }
+/* your choices for a patrol: Enhancement, leaders, Save */
+.cp-choices { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 12px; margin: 0 0 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); }
+.cp-choice { display: flex; align-items: center; gap: 8px; }
+.cp-clabel { font-weight: bold; font-size: 14px; color: var(--muted); }
+.cp-cval { font-weight: bold; font-size: 15px; }
+.cp-cval.none { font-weight: normal; color: var(--muted); font-style: italic; }
+.cp-csel { font-size: 15px; max-width: 380px; }
+.cp-save { margin-left: auto; padding: 6px 18px; font: inherit; font-size: 16px; font-weight: bold; border-radius: 6px; border: 1px solid var(--ring); background: var(--ring); color: #fff; cursor: pointer; }
+.cp-save.done { background: transparent; color: var(--text); border-color: var(--border); }
+.cp-save:hover { filter: brightness(1.1); border-color: var(--ring); }
+.cp-unsaved { flex-basis: 100%; text-align: right; font-size: 13px; color: var(--muted); }
+.cp-attline { margin: 0 0 6px; font-size: 15px; color: var(--muted); }
+.cp-attline b { color: var(--text); }
+@media (max-width: 800px) { .cp-choice { flex-wrap: wrap; } .cp-save { margin-left: 0; width: 100%; } .cp-unsaved { text-align: left; } }
+.cp-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 4px 0 2px; }
+.cp-top .cp-back { margin: 0; }
+.cp-savewrap { display: flex; align-items: center; gap: 10px; }
+.cp-savewrap .cp-save { margin-left: 0; width: auto; }
+.cp-savewrap .cp-unsaved { flex-basis: auto; }
+@media (max-width: 800px) { .cp-savewrap .cp-save { width: auto; } .cp-savewrap .cp-unsaved { display: none; } }
+.cp-sub.cp-picked { color: var(--ring); font-weight: bold; }
+.cp-reset { padding: 6px 14px; font: inherit; font-size: 16px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; }
+.cp-reset:hover:not(:disabled) { border-color: var(--ring); }
+.cp-reset:disabled { opacity: .45; cursor: default; }
+.cp-choices[hidden] { display: none; }
