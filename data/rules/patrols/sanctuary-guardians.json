@@ -1,0 +1,36 @@
+{
+ "about": "Combat Patrol rules for Sanctuary Guardians, in our own words.",
+ "army": {},
+ "abilities": {
+  "Righteous Fervour": "SANCTUARY GUARDIANS CANONESS model only. This model's melee attacks have +1 Damage, and add 1 to the Wound roll of its unit's melee attacks.",
+  "Divine Miracle (Upgrade)": "SANCTUARY GUARDIANS BATTLE SISTERS SQUAD unit only. Once per battle, at the start of any phase, this unit heals D3+2 wounds."
+ },
+ "units": {
+  "sanctuary-canoness-adalya": {
+   "Null Rod": "This unit has Feel No Pain 4+ against mortal wounds and Psychic attacks.",
+   "Divine Guidance": "Once per turn, when a friendly SANCTUARY GUARDIANS unit is picked to attack, its attacks can re-roll the Hit roll."
+  },
+  "sanctuary-guardians-arco-flagellants": {
+   "Extremis Trigger Word": "When this unit is picked to fight, you can trigger it: its arco-flails have 6 Attacks and its melee attacks have [HAZARDOUS]."
+  },
+  "sanctuary-guardians-battle-sisters-squad": {
+   "Defenders of the Faith": "At the end of your Command phase, an objective this unit controls becomes secured.",
+   "Cherub": "Once per battle, after this unit has performed an Act of Faith, gain 1 Miracle dice.",
+   "Simulacrum Imperialis": "At the end of your Command phase, roll a D6 for each objective you control that has a unit with this ability in range: on a 4+, gain 1 Miracle dice showing that roll."
+  },
+  "sanctuary-guardians-celestian-sacresants": {
+   "Sworn Protectors": "While an ADEPTA SORORITAS CHARACTER is leading this unit, subtract 1 from the Wound roll of attacks that target it."
+  }
+ },
+ "detachments": {
+  "sanctuary-guardians.patrol": {
+   "Blessed Believers": "Subtract 1 from the Hit roll of melee attacks that target friendly SANCTUARY GUARDIANS units. In a Combat Patrol battle, you can also discard 1 Miracle dice in your Command phase to gain 1CP."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "take-cover": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly SANCTUARY GUARDIANS unit (not ARCO-FLAGELLANTS) that is within a terrain area. Target: That unit. Effect: Improve its Save by 1.",
+  "fervent-devotion": "Your Movement phase, when a friendly SANCTUARY GUARDIANS unit Advances or Falls Back. Target: That unit. Effect: It can still shoot and declare a charge this turn.",
+  "fires-of-damnation": "Your Shooting phase or the Fight phase, when a friendly SANCTUARY GUARDIANS unit is picked to attack. Target: That unit. Effect: Its [TORRENT] weapons have 6 Attacks, and its attacks get +1 AP."
+ }
+}

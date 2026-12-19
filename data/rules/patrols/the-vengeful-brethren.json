@@ -1,0 +1,37 @@
+{
+ "about": "Combat Patrol rules for The Vengeful Brethren, in our own words.",
+ "army": {
+  "The Unforgiven": "An ADEPTUS ASTARTES unit's second Faction keyword is its Chapter, and an army can only hold units from one Chapter. The rules assume your Dark Angels units come from that Chapter or one of its successors.",
+  "The Ravenwing": "Dark Angels MOUNTED units, and Dark Angels VEHICLE units that can FLY, gain the RAVENWING keyword.",
+  "The Deathwing": "Dark Angels TERMINATOR units, Bladeguard Ancients, Bladeguard, Sternguard and Vanguard Veteran Squads (with Jump Packs), Land Raiders of every pattern, Repulsors and Repulsor Executioners, and DREADNOUGHT units gain the DEATHWING keyword."
+ },
+ "abilities": {
+  "Supreme Combatant": "VENGEFUL BRETHREN GRAVIS CAPTAIN model only. When this unit is picked to attack, its attacks gain your choice of [LETHAL HITS] or [SUSTAINED HITS 1].",
+  "Dutiful Defenders (Upgrade)": "VENGEFUL BRETHREN BLADEGUARD VETERAN SQUAD unit only. Once per battle round, using Heroic Intervention on this unit costs 1CP less."
+ },
+ "units": {
+  "master-zacharial": {
+   "Gravis Protection": "Attacks that target this unit get -1 Damage."
+  },
+  "vengeful-brethren-bladeguard-veteran-squad": {
+   "Bladeguard": "Once per turn, in the Fight phase, when this unit is picked to fight or is targeted by an enemy unit, choose one: add 1 to the Hit roll of its melee attacks, or subtract 1 from the Hit roll of attacks that target it."
+  },
+  "vengeful-brethren-hellblaster-squad": {
+   "Punishing Volley": "In your Shooting phase, after this unit has shot, pick one enemy unit it hit: that unit takes a battle-shock test."
+  },
+  "vengeful-brethren-intercessor-squad": {
+   "Objective Secured": "At the end of your Command phase, an objective this unit controls becomes secured."
+  }
+ },
+ "detachments": {
+  "the-vengeful-brethren.patrol": {
+   "Honoured Knights": "When an enemy unit ends a charge move, friendly VENGEFUL BRETHREN units engaged with it are in defence stance until the end of the turn: subtract 1 from the Wound roll of attacks against them whose Strength is higher than their Toughness."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "for-the-lion": "Command phase. Target: One friendly VENGEFUL BRETHREN unit. Effect: It has +1 OC until the end of the turn.",
+  "mission-focus": "Your Shooting phase or the Fight phase, when a friendly VENGEFUL BRETHREN unit within range of an objective is picked to attack. Target: That unit. Effect: Add 1 to the Hit roll of its attacks.",
+  "determined-to-the-last": "Fight phase, when an enemy unit targets a friendly VENGEFUL BRETHREN BLADEGUARD VETERAN SQUAD unit. Target: That unit. Effect: Each time one of its models is destroyed before the unit has fought this phase, roll a D6: on a 2+ the model stays on the battlefield and is removed after the unit has fought or at the end of the phase, whichever comes first."
+ }
+}

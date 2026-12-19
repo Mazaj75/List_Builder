@@ -1,0 +1,34 @@
+{
+ "about": "Combat Patrol rules for Crowe's Sanctifiers, in our own words.",
+ "army": {},
+ "abilities": {
+  "Purifying Force (Upgrade)": "CROWE'S SANCTIFIERS BROTHERHOOD TERMINATOR SQUAD unit only. Once per battle, when this unit is picked to fight after charging this turn, its melee attacks have [LETHAL HITS].",
+  "Sanctified Auspexes (Upgrade)": "CROWE'S SANCTIFIERS VENERABLE DREADNOUGHT unit only. This unit can re-roll one Hit roll for its ranged attacks."
+ },
+ "units": {
+  "crowes-sanctifiers-venerable-dreadnought": {
+   "Guidance of the Ancients (Psychic)": "In your Shooting phase, after this unit has shot, pick one enemy unit it hit: ranged attacks by friendly GREY KNIGHTS models against that unit get +1 to the Hit roll."
+  },
+  "sanctifiers-castellan-crowe": {
+   "Foesight (Psychic)": "This unit's attacks against CHARACTER units can re-roll the Hit roll."
+  },
+  "crowes-sanctifiers-brotherhood-terminator-squad": {
+   "Force Edge (Psychic)": "This unit's melee attacks get +1 AP, except against MONSTER and VEHICLE units."
+  },
+  "crowes-sanctifiers-strike-squad": {
+   "Sanctifying Ritual (Psychic)": "At the end of your Command phase, an objective this unit controls becomes secured.",
+   "Combat Squad": "At the start of the Declare Battle Formations step, you can split this unit into two units of five models."
+  }
+ },
+ "detachments": {
+  "crowe-s-sanctifiers.patrol": {
+   "Strike from the Warp": "When a friendly CROWE'S SANCTIFIERS unit that made an ingress move this turn ends a charge move, pick one enemy unit engaged with it: that unit takes a battle-shock test."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "refusal-to-yield": "Your opponent's Shooting phase, when an enemy unit targets a friendly CROWE'S SANCTIFIERS STRIKE SQUAD unit. Target: That unit. Effect: Subtract 1 from the Wound roll of ranged attacks against it whose Strength is higher than its Toughness.",
+  "exigent-assignments": "Fight phase, when a friendly CROWE'S SANCTIFIERS unit is picked to Consolidate. Target: That unit. Effect: It can Consolidate up to D3+3\".",
+  "psi-reactive-ammunition": "Your Shooting phase, when a friendly CROWE'S SANCTIFIERS unit is picked to shoot. Target: That unit. Effect: Its storm bolters have [PSYCHIC]."
+ }
+}

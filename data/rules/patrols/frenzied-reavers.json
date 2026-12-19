@@ -1,0 +1,37 @@
+{
+ "about": "Combat Patrol rules for Frenzied Reavers, in our own words.",
+ "army": {},
+ "abilities": {
+  "Fearsome Presence": "FRENZIED REAVERS DAEMON PRINCE model only. This model has OC 5.",
+  "Bane of the Craven": "FRENZIED REAVERS MASTER OF EXECUTIONS model only. When an enemy unit engaged with this unit Falls Back, it must use the desperate escape mode, with -1 to those hazard rolls if it is battle-shocked."
+ },
+ "units": {
+  "frenzied-reavers-master-of-executions": {
+   "A Worthy Skull": "This model's melee attacks against CHARACTER units can re-roll the Hit roll and the Wound roll. When this unit destroys a CHARACTER model, gain 1CP."
+  },
+  "vorrakh-lord-of-the-frenzied-reavers": {
+   "Lord of Murder": "While this model is within 3\" of a friendly FRENZIED REAVERS INFANTRY unit, it has Lone Operative.",
+   "Direct the Slaughter": "Once per battle round, a Stratagem used on a friendly FRENZIED REAVERS unit within 12\" of this model costs 1CP less.",
+   "Devastating Assault": "If this unit charged this turn, its melee attacks have [DEVASTATING WOUNDS]."
+  },
+  "frenzied-reavers-jakhals": {
+   "Icon of Khorne": "When this unit destroys an enemy unit, gain 1 Bloodshed Point. Your next Blessings of Khorne roll uses one extra D6 per Bloodshed Point, then the points are lost.",
+   "Objective Ravaged": "At the end of your Command phase, an objective this unit controls becomes secured."
+  },
+  "frenzied-reavers-khorne-berzerkers": {
+   "Icon of Khorne": "When this unit destroys an enemy unit, gain 1 Bloodshed Point. Your next Blessings of Khorne roll uses one extra D6 per Bloodshed Point, then the points are lost.",
+   "Blood Surge": "Once per turn, in your opponent's Shooting phase, after an enemy unit's attacks destroy a model in this unit, if this unit is not engaged it can make a surge move of up to D6+2\"."
+  }
+ },
+ "detachments": {
+  "frenzied-reavers.patrol": {
+   "Berzerker Charge": "When a friendly FRENZIED REAVERS unit that charged this turn is picked to fight, its melee attacks get +1 Strength."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "berserk-resilience": "Your opponent's Shooting phase, when an enemy unit targets a friendly FRENZIED REAVERS INFANTRY unit. Target: That unit. Effect: Subtract 1 from the Wound roll of ranged attacks against it whose Strength is higher than its Toughness.",
+  "horrifying-butchery": "Start of the Fight phase. Target: One friendly FRENZIED REAVERS KHORNE BERZERKERS unit that is engaged. Effect: Pick one enemy unit engaged with it: that unit takes a battle-shock test with a -1 modifier.",
+  "rabid-response": "Your opponent's Shooting phase, after an enemy unit has shot at a friendly FRENZIED REAVERS JAKHALS unit that is not engaged. Target: That unit. Effect: It can make a Normal move of up to D6\"."
+ }
+}

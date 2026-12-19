@@ -1,0 +1,32 @@
+{
+ "about": "Combat Patrol rules for Assault Brood, in our own words.",
+ "army": {},
+ "abilities": {
+  "Cerebral Parasites": "ASSAULT BROOD PARASITE OF MORTREX model only. This model has Lone Operative 9\" and a 4+ invulnerable save.",
+  "Hive Champions (Upgrade)": "ASSAULT BROOD TYRANT GUARD unit only. This unit has +2\" Move and +2 OC."
+ },
+ "units": {
+  "assault-brood-leader": {
+   "It Itches!": "At the start of the Fight phase, pick one enemy unit engaged with this model: it takes a battle-shock test.",
+   "Whipfast Response": "Once per phase, in your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and this unit is not engaged, it can make a Normal move of up to D6\"."
+  },
+  "assault-brood-biovore": {
+   "Spore Residue": "In your Shooting phase, after this unit has shot, pick one enemy unit it hit: until the start of your next Shooting phase it is impeded, with -1\" Move and -1 Leadership."
+  },
+  "assault-brood-genestealers": {
+   "Vanguard Predator": "When this unit is picked to fight, its melee attacks can re-roll Hit rolls of 1, and Wound rolls of 1 against a unit within range of an objective."
+  },
+  "assault-brood-tyrant-guard": {}
+ },
+ "detachments": {
+  "assault-brood.patrol": {
+   "Chameleonic Biomorphs": "Friendly ASSAULT BROOD units have Stealth, and melee attacks that target a friendly ASSAULT BROOD PARASITE OF MORTREX unit get -1 to the Hit roll."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "shadow-stalkers": "End of your opponent's Fight phase. Target: One friendly ASSAULT BROOD GENESTEALERS or PARASITE OF MORTREX unit that is not engaged. Effect: Put it back into strategic reserves.",
+  "evasion-imperatives": "Your opponent's Shooting phase, after an enemy unit has shot. Target: One friendly ASSAULT BROOD unit that is not engaged and was hit by those attacks. Effect: It can make a Normal move of up to D3+1\".",
+  "hardened-chitin": "Fight phase, when an enemy unit targets a friendly ASSAULT BROOD unit. Target: That unit. Effect: Attacks from that enemy unit get -1 AP."
+ }
+}

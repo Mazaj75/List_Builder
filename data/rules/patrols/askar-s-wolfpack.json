@@ -1,0 +1,38 @@
+{
+ "about": "Combat Patrol rules for Askar's Wolfpack, in our own words.",
+ "army": {
+  "Sagas": "Space Wolves heroes can take on a saga to earn in battle (the patrol's own rules give the details).",
+  "Sons of Russ": "An ADEPTUS ASTARTES unit's second Faction keyword is its Chapter, and an army can only hold units from one Chapter. An army using a Space Wolves Detachment can include SPACE WOLVES units but no ADEPTUS ASTARTES units from any other Chapter."
+ },
+ "abilities": {
+  "Lone Hunter": "ASKAR'S WOLFPACK BATTLE LEADER model only. This model has Lone Operative 9\", Stealth and +1 Toughness.",
+  "Aggressive Response (Upgrade)": "ASKAR'S WOLFPACK WOLF GUARD TERMINATORS unit only. Once per turn, in your opponent's Shooting phase, after an enemy unit's attacks have hit this unit, it can make a surge move of up to D3+1\"."
+ },
+ "units": {
+  "fyrri-askar": {
+   "Storm Shield": "This model has 6 Wounds.",
+   "Heroic Last Stand": "In the Fight phase, if this model is destroyed before its unit has fought, roll a D6: on a 2+ it stays on the battlefield and is removed after its unit has fought or at the end of the phase, whichever comes first."
+  },
+  "askars-wolfpack-blood-claws": {
+   "Berserk Charge": "This unit can declare a charge in a turn in which it Advanced."
+  },
+  "askars-wolfpack-wolf-guard-terminators": {
+   "Rugged Resilience": "Subtract 1 from the Wound roll of attacks against this unit whose Strength is higher than its Toughness."
+  },
+  "askars-wolfpack-wulfen": {
+   "Death Totem": "This model's melee attacks can re-roll Hit rolls of 1.",
+   "Savage Frenzy": "When an enemy unit engaged with this unit (not a MONSTER or VEHICLE) Falls Back, it must use the desperate escape mode, with -1 to those hazard rolls if it is battle-shocked."
+  }
+ },
+ "detachments": {
+  "askar-s-wolfpack.patrol": {
+   "Hidden Hunters": "Friendly ASKAR'S WOLFPACK units have their detection range reduced by 3\"."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "born-hunters": "Your opponent's Movement phase, when an enemy unit that was engaged with a friendly ASKAR'S WOLFPACK unit (not a TERMINATOR unit) ends a Fall Back move and that unit is no longer engaged. Target: That unit. Effect: It can make a Normal move of up to D3+1\".",
+  "bestial-dominance": "Your Shooting phase or the Fight phase, when a friendly ASKAR'S WOLFPACK WULFEN unit destroys an enemy unit. Target: That unit. Effect: It has +1 OC for the rest of the battle.",
+  "bring-it-down": "Fight phase, when a friendly ASKAR'S WOLFPACK unit is picked to fight. Target: That unit. Effect: Its melee attacks have [ANTI-MONSTER 4+] and [ANTI-VEHICLE 4+]."
+ }
+}

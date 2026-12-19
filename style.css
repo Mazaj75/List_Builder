@@ -2526,3 +2526,52 @@ body.play-mode .editor-body.has-details, body.play-mode .editor-body.collapsed.h
 .sync-dlg .sync-msg { min-height: 1.2em; margin: 8px 0 14px; font-size: 14px; }
 .sync-dlg .sync-row { display: flex; gap: 8px; }
 .sync-dlg .sync-code { flex: 1; text-transform: uppercase; letter-spacing: 3px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+/* ----- Combat Patrol page ----- */
+.cp-main { max-width: 1200px; margin: 0 auto; }
+.cp-pick { margin: 4px 0 10px; }
+.cp-pick select { width: 100%; max-width: 520px; font-size: 17px; }
+.cp-title h1 { margin: 6px 0 2px; font-size: 26px; }
+.cp-meta { color: var(--muted); font-size: 15px; }
+.cp-blurb { margin: 6px 0 8px; font-size: 16px; line-height: 1.4; max-width: 80ch; }
+.cp-roster { margin: 0 0 12px; padding-left: 20px; font-size: 16px; columns: 2; column-gap: 24px; }
+.cp-roster a { color: inherit; }
+.cp-roster span { color: var(--muted); }
+.cp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
+.cp-head { display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none; }
+.cp-head .sim-chev { margin-left: auto; width: 22px; height: 22px; flex: none; transition: transform .15s; }
+.cp-sub { color: var(--muted); font-weight: normal; font-size: 14px; }
+.cp-body { padding: 4px 12px 10px; }
+.cp-tag, .cp-cp { display: inline-block; font-size: 12px; font-weight: bold; padding: 1px 6px; border-radius: 10px; background: var(--hover); vertical-align: middle; }
+.cp-strat .rule-text { margin-top: 3px; }
+.cp-h2 { font-size: 21px; margin: 16px 0 8px; }
+.cp-units .cp-unit { margin-bottom: 10px; }
+.cp-stats, .cp-weapons { margin: 6px 0 4px; }
+.cp-stats th, .cp-weapons th { text-align: center; }
+.cp-left { text-align: left !important; }
+.cp-wname { font-weight: bold; }
+.cp-rules { margin-top: 6px; }
+.cp-line { margin: 6px 0; font-size: 15px; }
+.cp-label { font-weight: bold; font-size: 15px; }
+.cp-comp { margin-top: 8px; }
+.cp-list { margin: 4px 0; padding-left: 20px; font-size: 15px; line-height: 1.4; }
+.cp-kws { margin: 8px 0 4px; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.cp-kws .kw-chip { cursor: default; }
+.cp-kws .kw-chip:hover { text-decoration: none; filter: none; }
+.cp-fkw { font-weight: bold; }
+.cp-simbtn { margin-top: 8px; }
+.cp-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+.cp-cardbtn { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; padding: 10px 12px; font: inherit; font-size: 16px;
+  border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.cp-cardbtn span { color: var(--muted); font-size: 14px; }
+.cp-cardbtn:hover { border-color: var(--ring); }
+@media (max-width: 800px) {
+  .cp-grid { grid-template-columns: 1fr; }
+  .cp-roster { columns: 1; }
+  .cp-weapons { font-size: 13px; }
+  .cp-weapons td, .cp-weapons th { padding: 3px 2px; }
+}
+@media (max-width: 800px), (max-width: 1100px) and (orientation: portrait) {
+  body.cp-page #CombatPatrolButton { color: #1a73e8; }
+}
+html[data-theme="dark"] body.cp-page #CombatPatrolButton { color: var(--accent-text); }

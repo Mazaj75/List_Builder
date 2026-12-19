@@ -1,0 +1,36 @@
+{
+ "about": "Combat Patrol rules for Prism of Zadophon, in our own words.",
+ "army": {},
+ "abilities": {
+  "Foresight of the Changer": "PRISM OF ZADOPHON TZAANGOR SHAMAN model only. Once per turn, in your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit and this unit is not engaged, it can make a Normal move of up to D3+1\".",
+  "Warp-tainted Shells": "PRISM OF ZADOPHON DAEMON PRINCE model only. This model's infernal cannon has [PSYCHIC]."
+ },
+ "units": {
+  "kaaskrek": {
+   "Bestial Prophet": "While this model leads a unit, that unit's attacks get +1 to the Hit roll.",
+   "Sacrificial Blessing": "In your Shooting phase or the Fight phase, when this unit is picked to attack and has a Bodyguard model, you can destroy one Bodyguard model: this model's attacks then get +D3 Attacks and +D3 Strength."
+  },
+  "zadophon-the-soul-eater": {
+   "Spirit Snare": "When a friendly THOUSAND SONS PSYKER model with Cabal of Sorcerers is destroyed within 9\" of a model with this ability, pick one such model: it gets +1 to the Psychic test result when it attempts a Ritual (up to +2 in total).",
+   "Glamour of Tzeentch (Aura, Psychic)": "Friendly THOUSAND SONS INFANTRY units within 6\" of this model have Stealth."
+  },
+  "prism-of-zadophon-rubric-marines": {
+   "Icon of Flame": "This unit's ranged attacks have [IGNORES COVER], except attacks by CHARACTER models.",
+   "Bringers of Change": "Choose one for this unit's ranged attacks: they can re-roll Wound rolls of 1, or, against a unit within range of an objective, they can re-roll the Wound roll."
+  },
+  "prism-of-zadophon-tzaangor-enlightened": {
+   "Prophesied Doom": "When this unit ends a charge move, pick one enemy unit engaged with it and roll a D6 for each model in this unit engaged with that unit: each 4+ deals 1 mortal wound to it."
+  }
+ },
+ "detachments": {
+  "prism-of-zadophon.patrol": {
+   "Committed to the Ritual": "Friendly PRISM OF ZADOPHON units have +1 Leadership while within range of an objective. Binding Ritual: once per turn in a Combat Patrol battle, a Ritual of Warp Charge 7+ manifested within range of an objective can bind that objective instead of taking effect (see the mission)."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "twist-of-fate": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly PRISM OF ZADOPHON MUTANT unit. Target: That unit. Effect: It has a 4+ invulnerable save.",
+  "spell-warded-armour": "Your opponent's Shooting phase, when an enemy unit targets a friendly PRISM OF ZADOPHON RUBRIC MARINES unit. Target: That unit. Effect: Subtract 1 from the Wound roll of ranged attacks against it whose Strength is higher than its Toughness.",
+  "embroiling-energies": "Your Shooting phase, when a friendly PRISM OF ZADOPHON RUBRIC MARINES unit is picked to shoot. Target: That unit. Effect: Its malefic curse weapon gains [CLOSE-QUARTERS] and +1 to the Hit roll."
+ }
+}

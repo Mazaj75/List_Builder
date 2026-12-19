@@ -1,0 +1,36 @@
+{
+ "about": "Combat Patrol rules for Vow-Sworn of Vedrenn, in our own words.",
+ "army": {
+  "Templar Vows": "At the start of the first battle round, pick one Vow. It stays active for ADEPTUS ASTARTES units from your army for the whole battle. Abhor the Witch, Destroy the Witch: melee attacks against PSYKER units have [PRECISION]; when the unit declares a charge with an enemy PSYKER unit within 12\", it can re-roll the charge roll but must end the move engaged with one or more of those PSYKER units. Accept Any Challenge, No Matter the Odds: add 1 to the Wound roll of melee attacks whose Strength is not higher than the target's Toughness. Suffer Not the Unclean to Live: the unit can declare a charge after Falling Back, and its Pile-in and Consolidation moves only need to end as close as possible to the closest enemy unit. Uphold the Honour of the Emperor (INFANTRY only): an objective marker you control that the unit is in range of at the end of your Command phase stays yours until your opponent's Level of Control there is higher than yours at the end of a phase; the unit can also start an Action in a turn it Advanced.",
+  "Heirs of Sigismund": "An ADEPTUS ASTARTES unit's second Faction keyword is its Chapter, and an army can only hold units from one Chapter. A Black Templars army swaps Oath of Moment for Templar Vows and cannot include ADEPTUS ASTARTES PSYKER models."
+ },
+ "abilities": {
+  "Divine Endurance": "VOW-SWORN OF VEDRENN EMPEROR'S CHAMPION model only. At the start of your Movement phase, pick one friendly VOW-SWORN OF VEDRENN unit visible to and within 12\" of this model. If that unit Advances or Falls Back this turn, it automatically passes any hazard rolls for a desperate escape, and the move does not stop it from starting an action.",
+  "Divine Protection (Upgrade)": "VOW-SWORN SWORD BRETHREN unit only. Once per battle, when an enemy unit targets this unit, it can have a 4+ invulnerable save."
+ },
+ "units": {
+  "emperors-champion-vedrenn": {
+   "Deft Riposte": "Melee attacks that target this unit have [HAZARDOUS]."
+  },
+  "vow-sworn-bladeguard-veteran-squad": {
+   "Bladeguard": "Once per turn, in the Fight phase, when this unit is picked to fight or is targeted by an enemy unit, choose one: its melee attacks can re-roll Hit rolls of 1, or it can re-roll saving throws of 1."
+  },
+  "vow-sworn-crusader-squad": {
+   "Righteous Zeal": "Once per turn, in your opponent's Shooting phase, after an enemy unit's attacks destroy a model in this unit, if this unit is not engaged it can make a surge move of up to D6+2\"."
+  },
+  "vow-sworn-sword-brethren-squad": {
+   "Exploit Their Cowardice": "When an enemy unit engaged with this unit Falls Back, once that move ends this unit can make a Normal move if it is no longer engaged."
+  }
+ },
+ "detachments": {
+  "vow-sworn-of-vedrenn.patrol": {
+   "Close-range Destruction": "Attacks made by friendly VOW-SWORN OF VEDRENN units against a target within 12\" ignore all modifiers to BS, WS and the Hit roll."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "come-to-their-aid": "Your Charge phase, after a friendly VOW-SWORN OF VEDRENN unit has made its charge roll. Target: That unit. Effect: Add 2 to the charge roll, but the unit can only choose charge targets that are already engaged with friendly VOW-SWORN OF VEDRENN units.",
+  "heavy-strikes": "Fight phase, when a friendly VOW-SWORN SWORD BRETHREN SQUAD or BLADEGUARD VETERAN SQUAD unit is selected to fight. Target: That unit. Effect: Its melee attacks against MONSTER or VEHICLE units have +1 Damage.",
+  "blessed-aura": "Your Command phase, when a friendly VOW-SWORN OF VEDRENN unit passes a battle-shock roll. Target: That unit. Effect: Until the start of your next turn, subtract 1 from the Hit roll of melee attacks that target it."
+ }
+}

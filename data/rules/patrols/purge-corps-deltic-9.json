@@ -1,0 +1,35 @@
+{
+ "about": "Combat Patrol rules for Purge Corps Deltic-9, in our own words.",
+ "army": {},
+ "abilities": {
+  "Miniaturised Autosimulacra": "PURGE CORPS DELTIC-9 TECH-PRIEST MANIPULUS model only. Once per battle, at the start of any phase, pick one friendly PURGE CORPS DELTIC-9 unit: it heals D3+2 wounds.",
+  "Empowered Mechanisms (Upgrade)": "PURGE CORPS SERBERYS SULPHURHOUNDS unit only. This unit's ranged attacks have [ANTI-INFANTRY 4+], and it can re-roll the dice that set a weapon's Attacks."
+ },
+ "units": {
+  "manipulus-skand": {
+   "Defend the Divine Work": "Once per battle, at the start of a phase, this unit gets a 4+ invulnerable save until the end of that phase.",
+   "Mechanical Guidance": "Once per turn, when a friendly PURGE CORPS DELTIC-9 unit visible to or within 12\" of this model is picked to attack, its attacks can re-roll the Wound roll."
+  },
+  "purge-corps-pteraxii-sterylizors": {
+   "Searing Conflagration": "Choose one for this unit's phosphor torch attacks against a unit within range of an objective: they can re-roll Wound rolls of 1, or, if this unit is within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, they can re-roll the Wound roll."
+  },
+  "purge-corps-serberys-sulphurhounds": {
+   "Pinning Fire": "In your Shooting phase, after this unit has shot, pick one enemy unit it hit: until the start of your next turn that unit is pinned, with -2\" Move and -2 to its charge rolls."
+  },
+  "purge-corps-skitarii-vanguard": {
+   "Omnispex": "This unit's ranged attacks have [IGNORES COVER].",
+   "Rad-saturation (Aura)": "Enemy units (not VEHICLES) within 3\" of this unit have -1 OC."
+  }
+ },
+ "detachments": {
+  "purge-corps-deltic-9.patrol": {
+   "Imperative Overload": "At the start of each battle round, you can pick one friendly PURGE CORPS DELTIC-9 unit: it has both Doctrina Imperative abilities until the end of that battle round."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "lockdown-protocols": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly PURGE CORPS DELTIC-9 unit within range of an objective. Target: That unit. Effect: Subtract 1 from the Wound roll of attacks that target it.",
+  "preservation-imperatives": "Your Shooting phase, after a friendly PURGE CORPS DELTIC-9 unit that is not engaged has shot. Target: That unit. Effect: It can make a Normal move of up to D3+1\", but cannot declare a charge this turn.",
+  "optimised-targeting": "Your Shooting phase, when a friendly PURGE CORPS DELTIC-9 unit is picked to shoot. Target: That unit. Effect: Its ranged attacks can re-roll Hit rolls of 1."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "about": "Combat Patrol rules for Bane-slayer's Bulwark, in our own words.",
+ "army": {},
+ "abilities": {
+  "Indomitable Exemplar": "BANE-SLAYER'S BULWARK EINHYR CHAMPION model only. In the Fight phase, if this model is destroyed before its unit has fought, roll a D6: on a 2+ it stays on the battlefield and is removed after its unit has fought or at the end of the phase, whichever comes first.",
+  "Brôkhyr Barrage (Upgrade)": "BANE-SLAYER'S BULWARK BRÔKHYR THUNDERKYN unit only. This unit's ranged attacks have [IGNORES COVER], and after it has shot in your Shooting phase you can pick one enemy unit it hit to take a battle-shock test."
+ },
+ "units": {
+  "vynn-bane-slayer": {
+   "Weavefield Crest": "This model has a 4+ invulnerable save.",
+   "Fast-firing Targeters": "This unit's ranged weapons have [ASSAULT]."
+  },
+  "bane-slayers-bulwark-brokhyr-thunderkyn": {
+   "Breaching Fire": "In your Shooting phase, after this unit has shot, pick one enemy unit it hit: ranged attacks by friendly LEAGUES OF VOTANN units against it have [IGNORES COVER]."
+  },
+  "bane-slayers-bulwark-einhyr-hearthguard": {
+   "Decisive Destruction": "This unit's ranged attacks against the closest eligible target can re-roll Hit rolls of 1.",
+   "Weavefield Crest": "This unit has a 5+ invulnerable save."
+  },
+  "bane-slayers-bulwark-hearthkyn-warriors": {
+   "Weavefield Crest": "This unit has a 5+ invulnerable save.",
+   "Panspectral Scanning": "This unit's ranged attacks can re-roll Hit rolls of 1."
+  }
+ },
+ "detachments": {
+  "bane-slayer-s-bulwark.patrol": {
+   "Secure Resources": "At the end of your Movement phase, an objective controlled by a friendly BANE-SLAYER'S BULWARK unit becomes secured."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "opportune-advance": "Your opponent's Shooting phase, after an enemy unit has shot at a friendly BANE-SLAYER'S BULWARK EINHYR HEARTHGUARD unit that is not engaged. Target: That unit. Effect: It can make a surge move of up to D6+1\".",
+  "point-blank-fusillade": "Your Shooting phase, when a friendly BANE-SLAYER'S BULWARK unit is picked to shoot. Target: That unit. Effect: Its ranged weapons have [CLOSE-QUARTERS].",
+  "claimed-for-the-kindred": "Command phase. Target: One friendly BANE-SLAYER'S BULWARK HEARTHKYN WARRIORS unit. Effect: It has +1 OC until the end of the turn."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "about": "Combat Patrol rules for 'Ardmob, in our own words.",
+ "army": {},
+ "abilities": {
+  "Rallying War Cry": "'ARDMOB WARBOSS model only. Once per battle, in your Command phase, return up to D3+2 destroyed Bodyguard models to this unit.",
+  "Extra Platin' (Upgrade)": "'ARDMOB WARTRAKK unit only. This unit has a 3+ Save and a 4+ invulnerable save."
+ },
+ "units": {
+  "ardmob-weirdboy": {
+   "Totem of Mork (Psychic)": "At the end of your Command phase, an objective this unit controls becomes secured."
+  },
+  "ardmob-warboss": {
+   "Smash 'Em Up": "In the Fight phase, when this unit is picked to fight, its melee attacks gain your choice of [LETHAL HITS] or [SUSTAINED HITS 1]."
+  },
+  "ardmob-boyz-kombi-rokkit-nob": {
+   "Grab Dat Scrap": "While this unit is engaged, it has +1 OC."
+  },
+  "ardmob-boyz-kustom-shoota-nob": {
+   "Grab Dat Scrap": "While this unit is engaged, it has +1 OC."
+  },
+  "ardmob-gretchin": {
+   "Grot Infestation": "Once per battle, when this unit is destroyed, put it back into strategic reserves with all its destroyed models returned; it is no longer destroyed and it has Deep Strike."
+  },
+  "ardmob-wartrakk": {
+   "Indiscriminate Detonations": "In your Shooting phase, after this unit has shot, pick one enemy unit it hit: until the start of your next turn it is suppressed and its attacks get -1 to the Hit roll."
+  }
+ },
+ "detachments": {
+  "ardmob.patrol": {
+   "'Ard As Nails": "While the Waaagh! is active for a friendly 'ARDMOB unit, subtract 1 from the Wound roll of attacks against it whose Strength is higher than its Toughness."
+  }
+ },
+ "modifiers": [],
+ "stratagems": {
+  "krump-em": "Fight phase, when a friendly 'ARDMOB unit is picked to fight. Target: That unit. Effect: Its melee attacks get +1 Strength.",
+  "get-stuck-in": "Your opponent's Shooting phase, after an enemy unit has shot at a friendly 'ARDMOB unit that is not engaged. Target: That unit. Effect: It can make a surge move of up to D6+1\".",
+  "medi-squigs": "Your opponent's Shooting phase, when an enemy unit targets a friendly 'ARDMOB unit. Target: That unit. Effect: It has a 5+ invulnerable save."
+ }
+}
