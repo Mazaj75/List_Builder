@@ -82,10 +82,6 @@ if (document.getElementById('PlayRoot')) {
     let fac = factionId ? all.find((f) => f.id === factionId) : null;
     if (!fac) fac = all.filter((f) => T.includes(importNorm(f.name))).sort((a, b) => b.name.length - a.name.length)[0] || null;
     const out = { faction: fac, detIds: [], dispo: '', units: [], points: null };
-    // the total: "(1995 points)" near the top, otherwise the units' own points added up
-    const head = text.split('\n').slice(0, 4).join(' ');
-    const m = /([\d,.]{3,6})\s*(?:pts|points)\b/i.exec(head) || /(?:points|pts)\s*[:\-]?\s*([\d,.]{3,6})/i.exec(head);
-    if (m) out.points = Number(m[1].replace(/[,.]/g, '')) || null;
     if (!fac) return out;
     const [data, sizes] = await Promise.all([file(fac.file), loadJson('battle-sizes.json').catch(() => ({ sizes: [] }))]);
     out.data = data;
@@ -104,9 +100,18 @@ if (document.getElementById('PlayRoot')) {
       const allowed = typeof allowedDispositions === 'function' && dets.length ? allowedDispositions(data, dets) : [];
       if (allowed.length === 1) out.dispo = allowed[0].name;
     }
+    // the total: the list's own header line ("Name (1995 points)", "Xenos - Necrons - Name - [1995 pts]"),
+    // otherwise the points of the unit lines added up (SHORT has no total, and its first unit line is not one)
+    const unitNames = new Set();
+    data.categories.forEach((c) => c.units.forEach((u) => unitNames.add(importNorm(u.name))));
+    const unitLine = (l) => unitNames.has(importNorm(l.replace(/^\s*(?:[•*\-+]\s*)?(?:Char\d+:\s*)?(?:\d+\s*x\s+)?/i, '').split(/\s*[([]\s*[\d,.]+\s*(?:pts|points)/i)[0].trim()));
+    const ptsIn = (l) => { const q = /[([]\s*([\d,.]+)\s*(?:pts|points)\b/i.exec(l); return q ? Number(q[1].replace(/[,.]/g, '')) || 0 : 0; };
+    const lines = text.split('\n').map((l) => l.trim()).filter(Boolean);
+    const first = lines[0] || '';
+    if (first && !unitLine(first) && !/^(incursion|strike force|onslaught|combat patrol)\b/i.test(first) && ptsIn(first)) out.points = ptsIn(first);
     if (!out.points) {
-      const per = text.split('\n').map((l) => /[([]\s*(\d{2,4})\s*(?:pts|points)\s*[)\]]/i.exec(l)).filter(Boolean).map((x) => +x[1]);
-      if (per.length) out.points = per.reduce((a, b) => a + b, 0);
+      const sum = lines.filter(unitLine).reduce((a, l) => a + ptsIn(l), 0);
+      if (sum) out.points = sum;
     }
     return out;
   }
@@ -446,7 +451,21 @@ if (document.getElementById('PlayRoot')) {
       factionIndex().then((idx) => idx.groups.forEach((gr) => { const og = mk('optgroup'); og.label = gr.name; gr.factions.filter((f) => f.file).forEach((f) => og.appendChild(Object.assign(mk('option'), { value: f.id, textContent: f.name }))); facAll.appendChild(og); })).catch(() => {});
       const detSel = mk('select', 'sim-input');
       const typed = mk('div', 'pl-typed');
-      typed.append(field('List', paste), recog, field('Faction', facAll));
+      // a field for each thing the pasted list doesn't say; what it does say is only shown
+      const facF = field('Faction', facAll);
+      const detF = field('Detachment', detSel);
+      const ptsF = field('Points', pts);
+      const unitsLine = mk('p', 'pl-missline');
+      typed.append(field('List', paste), recog, unitsLine, facF, detF, ptsF);
+      const showMissing = (r) => {
+        const has = !!paste.value.trim();
+        facF.hidden = !has || !!(r && r.faction && !facPicked);
+        detF.hidden = !has || !facData || !!(r && r.detIds && r.detIds.length && !detPicked);
+        ptsF.hidden = !has || !!(r && r.points && !ptsTyped);
+        unitsLine.hidden = !(has && r && r.faction && !r.units.length);
+        unitsLine.innerHTML = '<b>Units:</b> <span class="pl-warn-inline">none of the units were recognised</span>';
+      };
+      let facPicked = false, detPicked = false, ptsTyped = false;
       let pasted = { units: [] }, facData = null;
       const fillDets = (ids) => {
         detSel.innerHTML = '';
@@ -463,7 +482,7 @@ if (document.getElementById('PlayRoot')) {
       let timer = null;
       const readIt = async (factionId) => {
         const text = paste.value;
-        if (!text.trim() && !factionId) { recog.textContent = ''; setDispo(null); return; }
+        if (!text.trim() && !factionId) { recog.textContent = ''; setDispo(null); facPicked = false; ptsTyped = false; showMissing(null); return; }
         const r = await readPasted(text, factionId).catch(() => null);
         if (!r) return;
         pasted = r;
@@ -471,30 +490,37 @@ if (document.getElementById('PlayRoot')) {
         facAll.value = r.faction ? r.faction.id : '';
         fillDets(r.detIds);
         if (r.dispo) setDispo(r.dispo); else if (facData && detSel.value) dispoFromDet(); else setDispo('');
-        if (r.points && !factionId) pts.value = r.points;
-        const det = facData && detSel.value ? facData.detachments.find((d) => d.id === detSel.value) : null;
-        recog.innerHTML = r.faction
-          ? 'Read from the list: <b>' + esc(r.faction.name) + '</b>' + (det ? ' · ' + esc(det.name) : ' · detachment not found') + (r.dispo ? ' · ' + esc(r.dispo) : '') + ' · ' + r.units.length + ' units' + (r.points ? ' · ' + r.points + ' pts' : '')
-          : (text.trim() ? 'The faction wasn\'t found in the list. Pick it below.' : '');
+        if (r.points && !ptsTyped) pts.value = r.points;
+        if (!r.points && !ptsTyped) pts.value = '';
+        detPicked = false;
+        const det = facData && detSel.value && r.detIds.length ? facData.detachments.find((d) => d.id === detSel.value) : null;
+        const got = [];
+        if (r.faction && !facPicked) got.push('<b>' + esc(r.faction.name) + '</b>');
+        if (det) got.push(esc(det.name));
+        if (r.dispo) got.push(esc(r.dispo));
+        if (r.units.length) got.push(r.units.length + ' units');
+        if (r.points && !ptsTyped) got.push(r.points + ' pts');
+        recog.innerHTML = got.length ? 'Read from the list: ' + got.join(' · ') : '';
+        recog.hidden = !got.length;
+        showMissing(r);
         check();
       };
       paste.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => readIt(''), 400); });
-      facAll.addEventListener('change', () => readIt(facAll.value));
-      detSel.addEventListener('change', () => { if (!pasted.dispo) dispoFromDet(); });
+      facAll.addEventListener('change', () => { facPicked = !!facAll.value; readIt(facAll.value); });
+      detSel.addEventListener('change', () => { detPicked = true; if (!pasted.dispo) dispoFromDet(); });
       const summary = mk('div', 'pl-listsum');
       const warn = mk('p', 'pl-warn');
       // the Force Disposition comes from the list; it can only be picked by hand when the list doesn't say
       const dispo = select([['', '— Force Disposition —']].concat(DISPOS.map((d) => [d, d])), '');
       const dispoLine = mk('p', 'pl-dispo');
-      const dispoF = field('Pick the Force Disposition', dispo);
+      const dispoF = field('Force Disposition', dispo);
       const setDispo = (name, allowed) => {
         const opts = (allowed && allowed.length ? allowed.map((a) => a.name || a) : DISPOS);
         dispo.innerHTML = '';
         [['', '— Force Disposition —']].concat(opts.map((d) => [d, d])).forEach(([v, t]) => dispo.appendChild(Object.assign(mk('option'), { value: v, textContent: t })));
         if (name === null || name) { dispo.value = name || ''; dispoLine.hidden = true; dispoF.hidden = true; return; }
         dispo.value = '';
-        dispoLine.hidden = false;
-        dispoLine.innerHTML = '<b>Force Disposition:</b> <span class="pl-warn-inline">not set in this list</span>';
+        dispoLine.hidden = true;
         dispoF.hidden = false;
       };
       setDispo(null);
@@ -505,7 +531,7 @@ if (document.getElementById('PlayRoot')) {
         const p2 = points(), lim = limit();
         warn.textContent = p2 && lim && p2 > lim ? '⚠ ' + p2 + ' pts is ' + (p2 - lim) + ' over the ' + lim + ' point limit.' : '';
       };
-      pts.addEventListener('input', check);
+      pts.addEventListener('input', () => { ptsTyped = !!pts.value; check(); });
       const sync = () => {
         const useList = how.value === 'list';
         fromList.hidden = !useList;
@@ -542,6 +568,8 @@ if (document.getElementById('PlayRoot')) {
       const lim = limit();
       const over = ['me', 'opp'].filter((sd) => sides[sd].points() && lim && sides[sd].points() > lim)
         .map((sd) => (sides[sd].name.value.trim() || (sd === 'me' ? 'Your army' : 'Your opponent\'s army')) + ' is ' + sides[sd].points() + ' pts (' + (sides[sd].points() - lim) + ' over)');
+      const noFac = ['me', 'opp'].filter((sd) => sides[sd].how.value === 'text' && sides[sd].paste.value.trim() && !sides[sd].facAll.value);
+      if (noFac.length) { err.textContent = (noFac.length === 2 ? 'Neither list says' : (noFac[0] === 'me' ? 'Your list doesn\'t say' : 'Your opponent\'s list doesn\'t say')) + ' which faction it is. Pick it in the army section above.'; return; }
       const missing = ['me', 'opp'].filter((sd) => !sides[sd].dispo.value && !sides[sd].dispoF().hidden);
       if (missing.length) { err.textContent = (missing.length === 2 ? 'Neither list says' : (missing[0] === 'me' ? 'Your list doesn\'t say' : 'Your opponent\'s list doesn\'t say')) + ' which Force Disposition it uses. Pick it in the army section above.'; return; }
       if (over.length && !(await ask({ warn: true, title: 'Over the ' + lim + ' point limit', html: '<ul class="pl-pop-list">' + over.map((t) => '<li>' + esc(t) + '</li>').join('') + '</ul><p class="term-pop-text">You can still start the game. The warning is kept in the game log.</p>', ok: 'Start anyway', cancel: 'Go back' }))) return;
@@ -589,7 +617,7 @@ if (document.getElementById('PlayRoot')) {
         err.textContent = 'The game could not be generated. Check your connection and try again.';
       }
     });
-    form.append(mk('p', 'sim-note', 'Faction, detachment, Force Disposition and points are read from the lists.'), go, err);
+    form.append(mk('p', 'sim-note', 'Faction, detachment, Force Disposition and points are read from the lists. Anything a pasted list doesn\'t say gets its own field.'), go, err);
   }
   function baseGame(mode) {
     return {

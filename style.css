@@ -3017,3 +3017,4 @@ html[data-theme="dark"] .pl-filter input[type="date"] { color-scheme: dark; }
   .pl-turns .pl-btn { width: 100%; }
   .pl-turns .pl-endbtn { grid-column: 1 / -1; margin-left: 0; }
 }
+.pl-missline { margin: 8px 0 4px; font-size: 14px; }

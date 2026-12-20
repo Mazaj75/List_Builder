@@ -4229,7 +4229,7 @@ async function initEditor() {
       if (p && loOf(x.info)) {
         // from the Unit Composition: per kind of model, what every model has, and the extras only some have
         const isW = (name) => weapons.some((w) => w.toLowerCase() === name.toLowerCase());
-        const conv = (it) => { const name = nice(it.name); return { n: it.models, per: Math.max(1, Math.round(it.count / it.models)), name, weapon: isW(name), fixed: it.fixed }; };
+        const conv = (it) => { const name = nice(it.name); return { n: it.models, count: it.count, per: Math.max(1, Math.round(it.count / it.models)), name, weapon: isW(name), fixed: it.fixed }; };
         const keepIt = (i) => constant || !i.fixed;
         const sortIt = (a, b) => a.name.localeCompare(b.name);
         const all = loItems(x.inst, x.info);
@@ -4239,8 +4239,11 @@ async function initEditor() {
         const unitItems = unitWide.slice();
         const models = live.map((m) => {
           const its = m.items.map(conv).filter(keepIt);
-          its.filter((i) => i.n < m.n).forEach((i) => unitItems.push(i));
-          return { name: m.name, n: m.n, items: its.filter((i) => i.n >= m.n).sort(sortIt) };
+          // every model of the kind has the same number of it: "1 with 2x Gun Drone"; otherwise it is listed for the
+          // whole unit with its total ("3x T'au flamer" over two models)
+          const even = (i) => i.n >= m.n && i.count % m.n === 0;
+          its.filter((i) => !even(i)).forEach((i) => unitItems.push(Object.assign({}, i, { n: i.count, per: 1 })));
+          return { name: m.name, n: m.n, items: its.filter(even).map((i) => Object.assign({}, i, { n: m.n, per: i.count / m.n })).sort(sortIt) };
         });
         return { single: false, unit: unitItems.sort(sortIt), models };
       }
@@ -4422,7 +4425,7 @@ async function initEditor() {
 
   // GW format (also the old fallback for the others)
   // the gear of a unit per model type: [{ model, n, gear: [[count, name]] }] (model is null for a single model)
-  const unitGear = (x) => {
+  const unitGear = (x, withEmpty) => {
     // per model type: [{ model, n, gear: [[count, name]] }]
     const p = x.info.unit.profile;
     const counts = modelCounts(x.inst, x.info);
@@ -4431,7 +4434,7 @@ async function initEditor() {
     if (p && loOf(x.info)) {
       const wn = p.ranged.concat(p.melee).map((w) => w.name.split(' – ')[0]);
       const niceW = (n) => { const b = n.split(' – ')[0]; return wn.find((y) => y.toLowerCase() === b.toLowerCase()) || b; };
-      const ms = loItems(x.inst, x.info).filter((m) => m.n > 0 && m.items.length);
+      const ms = loItems(x.inst, x.info).filter((m) => m.n > 0 && (m.items.length || (withEmpty && total > 1 && !m.unit)));
       ms.forEach((m) => groups.push({ model: total > 1 && !m.unit ? m.name : null, n: m.unit ? 1 : m.n, gear: m.items.map((it) => [it.count, niceW(it.name)]).sort((a, b) => a[1].localeCompare(b[1])) }));
       return groups;
     }
@@ -4482,7 +4485,7 @@ async function initEditor() {
       if (fmt === 'simple') return out;
       if (role) out.push('• Attached as: ' + role);
       if (x.inst.warlord) out.push('  • Warlord');
-      gearOf(x).forEach((g) => {
+      gearOf(x, true).forEach((g) => {
         if (g.model) {
           out.push('  • ' + g.n + 'x ' + g.model);
           g.gear.forEach((it, i) => out.push((i ? '      ' : '    • ') + it[0] + 'x ' + cap(it[1])));
@@ -5761,7 +5764,117 @@ table{border-collapse:collapse;width:100%}th,td{padding:3px 6px;text-align:left;
 // ---------- Reading a list pasted as text ----------
 // shared by Text Import (home page) and the Play page
 const importNorm = (s) => String(s || '').toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9]/g, '');
+// item names with a comma in them ("Bone cleaver, lash whip and rending claws"), from the faction being read
+let GEAR_COMMA = [];
+// a comma list split into items, keeping those names whole
+function gearSplit(text) {
+  let t = String(text || '');
+  GEAR_COMMA.forEach((nm) => {
+    const re = new RegExp(nm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/,\s*/g, ',\\s*'), 'gi');
+    t = t.replace(re, (m) => m.replace(/,/g, '\u0001'));
+  });
+  return t.split(/,\s*/).map((x) => x.replace(/\u0001/g, ','));
+}
+// one item's key: no "[10 pts]" notes, no trailing "(Aura)" note
+const gk = (name) => importNorm(String(name || '').replace(/\s*\[.*?\]/g, '').replace(/\s*\([^)]*\)\s*$/, ''));
+// a comma list of wargear -> [[name, how many]]
+// Tournament groups: "10 with Close combat weapon, Tesla carbine" gives 10 of each item until the next group;
+// inside a group "2x Item" is per model, so "5 with 2x Claw" is 10 claws
+function gearParts(text) {
+  let carry = 0;
+  const out = [];
+  gearSplit(text).forEach((part) => {
+    let t = part.trim();
+    if (!t) return;
+    const g = /^(\d+)\s+with\s+(.*)$/i.exec(t);
+    if (g) { carry = +g[1]; t = g[2].trim(); }
+    const q = /^(\d+)\s*x\s+(.*)$/i.exec(t);
+    if (q) out.push([q[2].replace(/:.*$/, ''), carry ? carry * +q[1] : +q[1]]);
+    else if (t) out.push([t.replace(/^.*?:\s*/, ''), carry || 1]);
+  });
+  return out;
+}
+// Tournament unit line "10x Squad (160 pts): Plasma gun, 1 with Plasma pistol, 9 with Boltgun" ->
+// items only some models carry, and one group per kind of model ("N with": what each of those N models carries; totals)
+function tourParts(text) {
+  const out = { unit: [], groups: [] };
+  let cur = null;
+  gearSplit(text).forEach((part) => {
+    let t = part.trim();
+    if (!t) return;
+    const g = /^(\d+)\s+with\s+(.*)$/i.exec(t);
+    if (g) { cur = { n: +g[1], items: [] }; out.groups.push(cur); t = g[2].trim(); }
+    const q = /^(\d+)\s*x\s+(.*)$/i.exec(t);
+    const name = q ? q[2].replace(/:.*$/, '') : t.replace(/^.*?:\s*/, '');
+    const k = q ? +q[1] : 1;
+    if (cur) cur.items.push([name, cur.n * k]); else out.unit.push([name, k]);
+  });
+  return out;
+}
+// how many of each kind of model a Tournament line means: every split the datasheet allows that adds up to n,
+// scored by how well the "N with" groups fit the kinds of model in order (size, and items that kind can carry)
+function tourCounts(lo, head, n, guess) {
+  const c = head.indexOf(':', head.search(/[)\]]/));
+  const tp = tourParts(c >= 0 ? head.slice(c + 1) : '');
+  const models = lo.models;
+  const can = models.map((m) => {
+    const set = new Set();
+    (m.groups || []).forEach((g) => g.options.forEach((o) => o.items.forEach(([nm]) => set.add(gk(nm)))));
+    (m.extras || []).forEach((x) => (x.items || []).forEach(([nm]) => set.add(gk(nm))));
+    return set;
+  });
+  const cands = [];
+  loTiers(lo).forEach((tier) => {
+    const rng = models.map((m) => tier[mKey(m)] || [m.min, m.max]);
+    const pick = [];
+    const walk = (i, left) => {
+      if (cands.length > 4000) return;
+      if (i === models.length) { if (!left) cands.push(pick.slice()); return; }
+      const rest = rng.slice(i + 1).reduce((a, r) => [a[0] + r[0], a[1] + r[1]], [0, 0]);
+      for (let v = rng[i][0]; v <= rng[i][1]; v++) {
+        if (left - v < rest[0] || left - v > rest[1]) continue;
+        pick[i] = v; walk(i + 1, left - v);
+      }
+    };
+    walk(0, n);
+  });
+  if (!cands.length) return null;
+  let best = null;
+  cands.forEach((cnt) => {
+    // groups go to kinds of model in order: the next live kind with that many models that can carry the items
+    let at = 0, score = 0;
+    const keys = [];
+    tp.groups.forEach((g) => {
+      let hit = -1;
+      for (let j = at; j < models.length; j++) {
+        if (cnt[j] !== g.n) continue;
+        if (g.items.every(([nm]) => can[j].has(gk(nm)))) { hit = j; break; }
+      }
+      if (hit < 0) { score -= 10; keys.push(null); return; }
+      score += 10 + g.items.length;
+      keys.push(mKey(models[hit])); at = hit + 1;
+    });
+    // items only some models carry belong to a kind with more than one model
+    tp.unit.forEach(([nm]) => { if (models.some((m, j) => cnt[j] > 1 && can[j].has(gk(nm)))) score += 1; });
+    const dist = models.reduce((a, m, j) => a + Math.abs(cnt[j] - (guess[m.name] !== undefined ? guess[m.name] : m.min)), 0);
+    if (!best || score > best.score || (score === best.score && dist < best.dist)) best = { score, dist, cnt, keys };
+  });
+  const counts = {};
+  models.forEach((m, j) => { counts[m.name] = best.cnt[j]; });
+  return { counts, unit: tp.unit, groups: tp.groups.map((g, i) => ({ key: best.keys[i], items: g.items })) };
+}
 function parseList(text, data, retinues, sizes, pts) {
+  {
+    const seen = new Set();
+    (data.categories || []).forEach((c) => (c.units || []).forEach((u) => {
+      const p = u.profile || {};
+      const add = (nm) => { if (!nm) return; nm = String(nm); if (nm.includes(',')) seen.add(nm); const short = nm.replace(/\s*\([^)]*\)\s*$/, ''); if (short.includes(',')) seen.add(short); };
+      [].concat(p.ranged || [], p.melee || []).forEach((w) => add(w.name.split(' – ')[0]));
+      ((p.lo && p.lo.models) || []).concat(p.lo && p.lo.unit ? [p.lo.unit] : []).forEach((m) => (m.groups || []).concat(m.extras || []).forEach((g) => (g.options || [g]).forEach((o) => (o.items || []).forEach(([nm]) => add(nm)))));
+      (p.slots || []).forEach((sl) => sl.choices.forEach((ch) => ch.forEach(add)));
+    }));
+    GEAR_COMMA = [...seen].sort((a, b) => b.length - a.length);
+  }
   const lines = text.replace(/\r/g, '').split('\n');
   const units = [];
   (data.categories || []).forEach((c) => c.units.forEach((u) => units.push(u)));
@@ -5795,13 +5908,13 @@ function parseList(text, data, retinues, sizes, pts) {
       const u = byName.get(importNorm(name)) || byName.get(importNorm(name.replace(/\s*\[.*?\]\s*/g, '')));
       if (u) {
         const inst = { id: 'u' + Date.now().toString(36) + found.length + Math.random().toString(36).slice(2, 5), unit: u.id };
-        cur = { inst, u, n, head: line, block: [], plus: /^\+/.test(line) };
+        cur = { inst, u, n, head: line, block: [], raw: [], plus: /^\+/.test(line) };
         found.push(cur);
         if (gwBlock) gwBlock.push(cur);
         return;
       }
     }
-    if (cur) cur.block.push(line);
+    if (cur) { cur.block.push(line); cur.raw.push(raw.replace(/\t/g, '  ')); }
   });
 
   const insts = [];
@@ -5823,14 +5936,23 @@ function parseList(text, data, retinues, sizes, pts) {
     // model count. Model lines ("• 6x Skorpekh Destroyer", NR's "• 20x Warrior w/ gauss flayer") are told
     // apart from gear lines ("• 2x Plasmacyte") by matching the datasheet's model names.
     const counts = p.counts || [];
-    const bullets = f.block.map((l) => /^[•*\-]\s*(\d+)\s*x\s+(.+?)(?:\s+w\/.*)?(?::.*)?$/i.exec(l)).filter(Boolean)
-      .map((m) => ({ n: +m[1], name: importNorm(m[2]) }));
+    // model lines are the outermost bullets: in GW's "  • 14x Hormagaunt /     • 14x Hormagaunt talons" the second is gear
+    const bl0 = f.block.map((l, li) => ({ m: /^[•*\-]\s*(\d+)\s*x\s+([^:]+?)(?::.*)?$/i.exec(l.trim()), ind: f.raw[li].search(/\S/) })).filter((b) => b.m);
+    const topInd = bl0.length ? Math.min(...bl0.map((b) => b.ind)) : 0;
+    // a top-level line naming a piece of gear ("• 1x Incubi Shrine Token") is not a model
+    const gearNames = new Set();
+    if (p.lo) p.lo.models.concat(p.lo.unit ? [p.lo.unit] : []).forEach((m) => {
+      (m.groups || []).forEach((g) => g.options.forEach((o) => o.items.forEach(([nm]) => gearNames.add(gk(nm)))));
+      (m.extras || []).forEach((x) => (x.items || []).forEach(([nm]) => gearNames.add(gk(nm))));
+    });
+    const bullets = bl0.filter((b) => b.ind === topInd && !(gearNames.has(gk(b.m[2])) && !counts.some((c) => importNorm(c.name) === importNorm(b.m[2])))).map((b) => b.m)
+      .map((m) => ({ n: +m[1], full: importNorm(m[2]), name: importNorm(m[2].replace(/\s+w\/.*$/i, '')) }));
     const isModel = (b, c) => { const cn = importNorm(c.name); return b.name === cn || cn.includes(b.name) || b.name.includes(cn) || cn.replace(/s$/, '') === b.name.replace(/s$/, ''); };
     // each model line counts for one kind of model: the one with exactly that name, else the closest
     const perModel = {};
     const sing = (x) => x.replace(/s$/, '');
     bullets.forEach((bl) => {
-      const c = counts.find((c2) => importNorm(c2.name) === bl.name) || counts.find((c2) => sing(importNorm(c2.name)) === sing(bl.name)) ||
+      const c = counts.find((c2) => importNorm(c2.name) === bl.full) || counts.find((c2) => importNorm(c2.name) === bl.name) || counts.find((c2) => sing(importNorm(c2.name)) === sing(bl.name)) ||
         counts.slice().sort((x, y) => importNorm(y.name).length - importNorm(x.name).length).find((c2) => isModel(bl, c2));
       if (c) perModel[c.name] = (perModel[c.name] || 0) + bl.n;
     });
@@ -5842,27 +5964,26 @@ function parseList(text, data, retinues, sizes, pts) {
       if (Object.keys(perModel).length) {
         counts.forEach((c) => { if (perModel[c.name] !== undefined) inst.counts[c.name] = Math.max(c.min, Math.min(c.max, perModel[c.name])); });
       } else {
-        const fixed = counts.slice(1).reduce((s, c) => s + c.min, 0);
         const main = counts.length === 1 ? counts[0] : counts.slice().sort((a, b) => b.max - a.max)[0];
-        inst.counts[main.name] = Math.max(main.min, Math.min(main.max, n - (counts.length > 1 ? fixed : 0)));
+        const fixed = counts.filter((c) => c !== main).reduce((s, c) => s + c.min, 0);
+        inst.counts[main.name] = Math.max(main.min, Math.min(main.max, n - fixed));
+        if (p.lo && counts.length > 1) {
+          const best = tourCounts(p.lo, f.head, n, inst.counts);
+          if (best) { counts.forEach((c) => { if (best.counts[c.name] !== undefined) inst.counts[c.name] = best.counts[c.name]; }); f.tg = best; }
+        }
       }
       if (counts.every((c) => inst.counts[c.name] === c.min)) delete inst.counts;   // nothing changed
     }
     // wargear: items named in the unit's lines, with how many
     const gear = new Map();
-    const addGear = (name, k) => { const g = importNorm(name.replace(/\s*\[.*?\]/g, '')); if (g) gear.set(g, (gear.get(g) || 0) + k); };
+    const addGear = (name, k) => { const g = gk(name); if (g) gear.set(g, (gear.get(g) || 0) + k); };
     all.forEach((l, i) => {
       let t = l.replace(/^[•*\-+]\s*/, '');
       if (i === 0) { const c = t.indexOf(':', t.search(/[)\]]/)); t = c >= 0 ? t.slice(c + 1) : ''; }
       // NR model line: "6x Canoptek Wraith: Particle caster, Vicious claws" (every model carries them)
       const ml = i > 0 && /^(\d+)\s*x\s+[^:]+:\s*(.*)$/i.exec(t);
-      if (ml) { ml[2].split(/,\s*/).forEach((x) => addGear(x.replace(/^\d+\s*x\s+/i, ''), +ml[1])); return; }
-      t.split(/,\s*/).forEach((part) => {
-        let m = /^\s*(\d+)\s+with\s+(.*)$/i.exec(part);
-        if (m) { m[2].split(/,\s*/).forEach((x) => addGear(x, +m[1])); return; }
-        m = /^\s*(\d+)\s*x\s+(.*)$/i.exec(part);
-        if (m) addGear(m[2].replace(/:.*$/, ''), +m[1]); else addGear(part.replace(/^.*?:\s*/, ''), 1);
-      });
+      if (ml) { gearSplit(ml[2]).forEach((x) => { const q = /^(\d+)\s*x\s+(.*)$/i.exec(x); addGear(q ? q[2] : x, +ml[1] * (q ? +q[1] : 1)); }); return; }
+      gearParts(t).forEach(([x, k]) => addGear(x, k));
     });
     if (p.lo) {
       // Unit Composition: each kind of model takes the options its own lines name ("• 1x Paragon Superior" and the
@@ -5873,54 +5994,112 @@ function parseList(text, data, retinues, sizes, pts) {
       const per = {};   // model key -> Map(item -> count)
       const unitGear = new Map();
       let curM = null, curIndent = -1;
-      const addTo = (map, name, k) => { const g = importNorm(name.replace(/\s*\[.*?\]/g, '')); if (g) map.set(g, (map.get(g) || 0) + k); };
-      f.block.forEach((l) => {
-        const indent = l.search(/\S/);
+      const addTo = (map, name, k) => { const g = gk(name); if (g) map.set(g, (map.get(g) || 0) + k); };
+      f.block.forEach((l, li) => {
+        const indent = f.raw[li].search(/\S/);
         const t = l.replace(/^\s*[•*\-+]\s*/, '');
         const mm = /^(\d+)\s*x\s+([^:]+?)(?:\s+w\/.*)?(?::\s*(.*))?$/i.exec(t);
-        const mk2 = mm && mNames.find((x) => x.nm === importNorm(mm[2])) || (mm && mNames.find((x) => x.nm.replace(/s$/, '') === importNorm(mm[2]).replace(/s$/, '')));
+        const mmFull = /^(\d+)\s*x\s+([^:]+?)(?::\s*(.*))?$/i.exec(t);
+        const pickM = (nm) => { const all = mNames.filter((x) => x.nm === nm); return all.find((x) => !per[x.key]) || all[0]; };
+        const mk2 = mmFull && pickM(importNorm(mmFull[2])) || mm && pickM(importNorm(mm[2])) || (mm && mNames.find((x) => x.nm.replace(/s$/, '') === importNorm(mm[2]).replace(/s$/, '')));
         if (mk2) {
           curM = mk2.key; curIndent = indent; per[curM] = per[curM] || new Map();
-          if (mm[3]) mm[3].split(/,\s*/).forEach((x) => { const q = /^(\d+)\s*x\s+(.*)$/i.exec(x); if (q) addTo(per[curM], q[2], +q[1]); else addTo(per[curM], x, +mm[1]); });
+          const its = (mmFull && mmFull[3]) || mm[3];
+          if (its) gearSplit(its).forEach((x) => { const q = /^(\d+)\s*x\s+(.*)$/i.exec(x); if (q) addTo(per[curM], q[2], +mm[1] * +q[1]); else addTo(per[curM], x, +mm[1]); });
           return;
         }
+        // GW: a line at the same depth as the model lines ("  • 1x Grav-chutes") is for the whole unit
+        if (curM && indent <= curIndent && /^\s*[•*\-+]/.test(l)) curM = null;
         const target = curM ? per[curM] : unitGear;
-        t.split(/,\s*/).forEach((part) => {
-          const q = /^\s*(\d+)\s*x\s+(.*)$/i.exec(part) || /^\s*(\d+)\s+with\s+(.*)$/i.exec(part);
-          if (q) addTo(target, q[2].replace(/:.*$/, ''), +q[1]); else if (part.trim()) addTo(target, part.replace(/^.*?:\s*/, ''), 1);
-        });
+        gearParts(t).forEach(([x, k]) => addTo(target, x, k));
       });
       // the first line ("Unit [95 pts]: 2x Plasma gun, ...") lists what only some models carry
-      { const h = f.head; const c = h.indexOf(':', h.search(/[)\]]/)); if (c >= 0) h.slice(c + 1).split(/,\s*/).forEach((part) => { const q = /^\s*(\d+)\s*x\s+(.*)$/i.exec(part); if (q) addTo(unitGear, q[2], +q[1]); else if (part.trim()) addTo(unitGear, part, 1); }); }
+      if (f.tg && f.tg.groups.length) {
+        // Tournament: "1 with Plasma pistol, 9 with Boltgun": each group is one kind of model, in datasheet order
+        f.tg.unit.forEach(([x, k]) => addTo(unitGear, x, k));
+        f.tg.groups.forEach((g) => { const map = g.key ? (per[g.key] = per[g.key] || new Map()) : unitGear; g.items.forEach(([x, k]) => addTo(map, x, k)); });
+      } else { const h = f.head; const c = h.indexOf(':', h.search(/[)\]]/)); if (c >= 0) gearParts(h.slice(c + 1)).forEach(([x, k]) => addTo(unitGear, x, k)); }
       if (!Object.keys(per).length) gear.forEach((v, k) => unitGear.set(k, v));
       const wg = {};
       const st = loState(inst, info2);
-      st.secs.forEach((sec) => {
+      // each kind of model in turn, kinds with more than one model first (items listed for the whole unit are theirs);
+      // a kind with several choices (a Knight's two arms) tries its choices in every order and keeps the best fit
+      const solveSec = (sec, own, ug, gorder) => {
+        const out = {};
+        let over = 0;
+        const groupsInOrder = gorder.map((gi) => sec.groups[gi]);
         // its own lines first, then what the unit lines list
-        const own = per[sec.key] || new Map();
-        const has = (nm) => (own.get(importNorm(nm)) || 0) + (unitGear.get(importNorm(nm)) || 0);
-        const left = { set: (g, v) => { const o = own.get(g) || 0; const used = has(g) - v; const fromOwn = Math.min(o, used); own.set(g, o - fromOwn); unitGear.set(g, (unitGear.get(g) || 0) - (used - fromOwn)); } };
-        sec.groups.forEach((sg) => {
+        // items listed for the whole unit are what only some models of a kind carry, so a kind with its own lines
+        // takes from them only if there is more than one of it (a lone Sergeant's gear is all on his own line)
+        const pool = !per[sec.key] || sec.n > 1;
+        const has = (nm) => (own.get(gk(nm)) || 0) + (pool ? ug.get(gk(nm)) || 0 : 0);
+        const take = (nm, k) => {   // use up k of an item: its own lines first, then the unit's
+          const g = gk(nm);
+          const o = own.get(g) || 0;
+          const a = Math.min(o, k);
+          if (a) own.set(g, o - a);
+          const b = pool ? Math.min(ug.get(g) || 0, k - a) : 0;
+          if (b) ug.set(g, (ug.get(g) || 0) - b);
+          over += k - a - b;
+        };
+        // what every model of this kind carries anyway comes off first ("Choppa, Rokkit Pistol" of a Nob
+        // whose only choice is Rokkit Pistol or Smash Hammer)
+        sec.groups.forEach((sg) => { if (sg.g.options.length === 1) sg.g.options[0].items.forEach(([nm, k]) => take(nm, sg.T * k)); });
+        groupsInOrder.forEach((sg) => {
           if (sg.g.options.length < 2) return;
-          const arr = sg.g.options.map(() => 0);
-          // options with more items first, so "Heavy bolter" does not take the place of "2x Heavy bolter + Lascannon"
-          const order = sg.g.options.map((o, oi) => oi).filter((oi) => oi !== sg.g.def && sg.g.options[oi].items.length)
-            .sort((x, y) => sg.g.options[y].items.reduce((a2, it) => a2 + it[1], 0) - sg.g.options[x].items.reduce((a2, it) => a2 + it[1], 0));
+          const opts = sg.g.options;
+          const dflt = sg.g.def >= 0 ? opts[sg.g.def] : null;
+          // the split of the models over the options that best fits the items listed: claiming an item that is
+          // not there costs twice as much as leaving one over (another kind of model may carry it)
+          const cands = opts.map((o, oi) => oi).filter((oi) => oi !== sg.g.def && (o => o.items.length ? o.items.every(([nm, k]) => has(nm) >= k) : dflt && dflt.items.length)(opts[oi]))
+            .sort((x, y) => opts[y].items.reduce((a2, it) => a2 + it[1], 0) - opts[x].items.reduce((a2, it) => a2 + it[1], 0));
+          const names = [...new Set(cands.concat(sg.g.def >= 0 ? [sg.g.def] : []).flatMap((oi) => opts[oi].items.map(([nm]) => gk(nm))))];
+          const haveN = Object.fromEntries(names.map((g) => [g, (own.get(g) || 0) + (pool ? ug.get(g) || 0 : 0)]));
+          const cnt = cands.map(() => 0);
+          let best = null, steps = 0;
+          const score = (room) => {
+            const used = {};
+            cands.forEach((oi, ci) => opts[oi].items.forEach(([nm, k]) => { used[gk(nm)] = (used[gk(nm)] || 0) + cnt[ci] * k; }));
+            if (dflt) dflt.items.forEach(([nm, k]) => { used[gk(nm)] = (used[gk(nm)] || 0) + room * k; });
+            return names.reduce((a2, g) => { const d = (used[g] || 0) - haveN[g]; return a2 + (d > 0 ? 2 * d : -d); }, 0);
+          };
+          const walk = (ci, room) => {
+            if (++steps > 20000) return;
+            if (ci === cands.length) { const c2 = score(room); if (!best || c2 < best.c) best = { c: c2, cnt: cnt.slice() }; return; }
+            const o = opts[cands[ci]];
+            let top = Math.min(room, sg.caps[cands[ci]]);
+            o.items.forEach(([nm, k]) => { top = Math.min(top, Math.floor(haveN[gk(nm)] / k)); });
+            for (let v = top; v >= 0; v--) { cnt[ci] = v; walk(ci + 1, room - v); }
+            cnt[ci] = 0;
+          };
+          walk(0, sg.T);
+          const arr = opts.map(() => 0);
           let room = sg.T;
-          for (const oi of order) {
-            if (room <= 0) break;
-            const o = sg.g.options[oi];
-            if (!o.items.every(([nm, k]) => has(nm) >= k)) continue;
-            const n = Math.min(room, ...o.items.map(([nm, k]) => Math.floor(has(nm) / k)));
-            if (n <= 0) continue;
-            arr[oi] = n; room -= n;
-            o.items.forEach(([nm, k]) => left.set(importNorm(nm), has(nm) - n * k));
-          }
-          if (arr.some((v) => v)) wg[sg.k] = arr;
+          if (best) cands.forEach((oi, ci) => { arr[oi] = best.cnt[ci]; room -= best.cnt[ci]; opts[oi].items.forEach(([nm, k]) => take(nm, best.cnt[ci] * k)); });
+          if (dflt && room > 0) dflt.items.forEach(([nm, k]) => take(nm, room * k));
+          if (arr.some((v) => v)) out[sg.k] = arr;
         });
         sec.extras.forEach((sx) => {
-          if (sx.x.items.length && sx.x.items.every(([nm, k]) => has(nm) >= k)) wg[sx.k] = Math.min(sx.cap, ...sx.x.items.map(([nm, k]) => Math.floor(has(nm) / k)));
+          if (sx.x.items.length && sx.x.items.every(([nm, k]) => has(nm) >= k)) out[sx.k] = Math.min(sx.cap, ...sx.x.items.map(([nm, k]) => Math.floor(has(nm) / k)));
         });
+        // what is left of the items this kind could take, and what it claimed that was not there
+        const mine = new Set(sec.groups.flatMap((sg) => sg.g.options.flatMap((o) => o.items.map(([nm]) => gk(nm)))));
+        let left = 0;
+        mine.forEach((g) => { left += (own.get(g) || 0) + ((!per[sec.key] || sec.n > 1) ? ug.get(g) || 0 : 0); });
+        return { out, cost: left + 2 * over };
+      };
+      const perms = (a) => (a.length <= 1 ? [a] : a.flatMap((x, i) => perms(a.slice(0, i).concat(a.slice(i + 1))).map((r) => [x].concat(r))));
+      st.secs.slice().sort((a, b) => (b.n > 1) - (a.n > 1)).forEach((sec) => {
+        const own = per[sec.key] || new Map();
+        const multi = sec.groups.map((sg, gi) => gi).filter((gi) => sec.groups[gi].g.options.length > 1);
+        const rest = sec.groups.map((sg, gi) => gi).filter((gi) => !multi.includes(gi));
+        const orders = multi.length > 1 && multi.length <= 5 ? perms(multi) : [multi];
+        let best = null;
+        orders.forEach((o) => {
+          const r = solveSec(sec, new Map(own), new Map(unitGear), rest.concat(o));
+          if (!best || r.cost < best.cost) best = { cost: r.cost, o };
+        });
+        Object.assign(wg, solveSec(sec, own, unitGear, rest.concat(best.o)).out);
       });
       if (Object.keys(wg).length) inst.wg = wg;
       loSyncGear(inst, info2);
@@ -5934,10 +6113,10 @@ function parseList(text, data, retinues, sizes, pts) {
       if (sl.many) {
         sl.choices.forEach((ch, i) => {
           if (!ch.length || ch.every((x) => defs.has(importNorm(x)))) return;
-          if (ch.every((x) => gear.has(importNorm(x)))) loadout[sl.model + '#' + k + '#' + i] = Math.min(...ch.map((x) => gear.get(importNorm(x))));
+          if (ch.every((x) => gear.has(gk(x)))) loadout[sl.model + '#' + k + '#' + i] = Math.min(...ch.map((x) => gear.get(gk(x))));
         });
       } else {
-        const ch = sl.choices.find((c) => c.length && c.every((x) => gear.has(importNorm(x)))) || sl.choices.find((c) => c.every((x) => defs.has(importNorm(x))));
+        const ch = sl.choices.find((c) => c.length && c.every((x) => gear.has(gk(x)))) || sl.choices.find((c) => c.every((x) => defs.has(importNorm(x))));
         if (ch) chosen.push(...ch);
       }
     });
@@ -6039,7 +6218,8 @@ if (document.getElementById('TextImportButton')) {
       if (hit) { fid = hit.id; sel.value = fid; syncSel(); }
     }
     if (!fid) { say('Select your army first.'); sel.focus(); return; }
-    const err = await importText(text, fid, dlg.querySelector('.ti-name').value.trim() || 'Imported List', +dlg.querySelector('.ti-pts').value || 2000);
+    const typed = dlg.querySelector('.ti-name').value.trim();
+    const err = await importText(text, fid, typed && typed !== 'Imported List' ? typed : '', +dlg.querySelector('.ti-pts').value || 2000);
     if (err) say(err);
   });
 
@@ -6057,7 +6237,7 @@ if (document.getElementById('TextImportButton')) {
       }
       const list = parseList(text, data, rules, sizes, pts);
       if (!list.units.length) return 'No units from ' + fac.name + ' were recognised.';
-      list.name = name;
+      list.name = name || nameFromText(text, data) || 'Imported List';
       list.factionId = fid;
       list.mode = 'Army Roster';
       openNewList(list);
@@ -6065,6 +6245,21 @@ if (document.getElementById('TextImportButton')) {
     } catch (e) {
       return DATA_ERROR;
     }
+  }
+  // the list's own name from the first line: "Name (1995 points)" (GW, Tournament) or "Xenos - Necrons - Name - [1995 pts]" (NR, Simple)
+  // a first line that is a unit or battle size ("Royal Warden (50 points)", "Strike Force (2000 points)") is not a name
+  function nameFromText(text, data) {
+    const first = (String(text).split(/\r?\n/).find((l) => l.trim()) || '').trim();
+    let m = /^(.+?)\s*-\s*\[\s*[\d,.]+\s*pts\s*\]$/i.exec(first);
+    let n = m ? m[1].split(/\s+-\s+/).slice(2).join(' - ') : '';
+    if (!m) { m = /^(.+?)\s*\(\s*[\d,.]+\s*points\s*\)$/i.exec(first); n = m ? m[1] : ''; }
+    n = n.trim();
+    if (!n || /^(char\d+:|\d+\s*x\s)/i.test(n)) return '';
+    const k = importNorm(n);
+    const units = (data.categories || []).flatMap((c) => c.units || []);
+    if (units.some((u) => importNorm(u.name) === k)) return '';
+    if (/^(incursion|strike force|onslaught|combat patrol)$/i.test(n)) return '';
+    return n;
   }
   function openNewList(list) {
     list.id = 'l' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
@@ -6096,10 +6291,21 @@ if (document.getElementById('TextImportButton')) {
     const items = (s) => (s.selections || []).filter((c) => c.type !== 'model').map((c) => (c.number > 1 ? c.number + 'x ' : '') + c.name);
     sels.filter((s) => !isConfig(s)).forEach((s) => {
       out.push(s.name + ' [' + (ptsOf(s) || 0) + ' pts]:' + (items(s).length ? ' ' + items(s).join(', ') : ''));
+      // a model line lists what each of those models carries; the roster's numbers are totals, so an item not
+      // every model has the same number of ("1x Plasmacyte" among 6) goes on the unit's line instead
+      const extra = [];
+      const mls = [];
       (s.selections || []).filter((c) => c.type === 'model').forEach((c) => {
-        const it = (c.selections || []).map((g) => (g.number ? g.number + 'x ' : '') + g.name);
-        out.push('• ' + (c.number || 1) + 'x ' + c.name + (it.length ? ': ' + it.join(', ') : ''));
+        const mn = c.number || 1;
+        const it = [];
+        (c.selections || []).forEach((g) => {
+          const k = g.number || 1;
+          if (k % mn === 0) it.push((k / mn > 1 ? k / mn + 'x ' : '') + g.name); else extra.push((k > 1 ? k + 'x ' : '') + g.name);
+        });
+        mls.push('• ' + mn + 'x ' + c.name + (it.length ? ': ' + it.join(', ') : ''));
       });
+      if (extra.length) out[out.length - 1] += (items(s).length ? ', ' : ' ') + extra.join(', ');
+      mls.forEach((l) => out.push(l));
       out.push('');
     });
     return out.join('\n');
