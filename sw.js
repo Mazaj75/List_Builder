@@ -2,7 +2,7 @@
 // VERSION changes on every deploy (the deploy also changes the ?v= in the pages) so phones pick up the new code.
 // The data files are kept apart from that: each is saved under its own content hash, so an update only
 // downloads the data files that really changed, not all 36 factions again.
-const VERSION = '1797777518';
+const VERSION = '1797777903';
 const SHELL = 'shell-' + VERSION;
 const DATA = 'data';   // never renamed: it lives across updates
 const SHELL_FILES = [
@@ -15,12 +15,12 @@ const SHELL_FILES = [
   "play.html",
   "images/rules-40k-ba.jpg",
   "images/rules-cp-necrons.jpg",
-  "style.css?v=1797777518",
-  "script.js?v=1797777518",
-  "sim.js?v=1797777518",
-  "patrol.js?v=1797777518",
-  "rules.js?v=1797777518",
-  "play.js?v=1797777518",
+  "style.css?v=1797777903",
+  "script.js?v=1797777903",
+  "sim.js?v=1797777903",
+  "patrol.js?v=1797777903",
+  "rules.js?v=1797777903",
+  "play.js?v=1797777903",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/icon-512.png"

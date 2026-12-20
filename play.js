@@ -756,7 +756,7 @@ if (document.getElementById('PlayRoot')) {
       // ----- secondary missions (40K) -----
       if (g.mode === '40k' && rb && g.sec && g.sec.mode !== 'none') {
         const sec = add('sec', 'Secondary missions', true, g.sec.mode === 'fixed' ? 'Fixed' : 'Tactical');
-        const cols = mk('div', 'pl-score');
+        const cols = mk('div', 'pl-score pl-seccols');
         ['me', 'opp'].forEach((side) => {
           const s = g.sec[side];
           const col = mk('div', 'pl-side');

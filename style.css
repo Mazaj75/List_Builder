@@ -3007,3 +3007,13 @@ html[data-theme="dark"] .pl-filter input[type="date"] { color-scheme: dark; }
 .pl-filter .sim-input { height: 36px; padding: 0 10px; box-sizing: border-box; -webkit-appearance: none; appearance: none; font-size: 15px; }
 .pl-filter .pl-calbtn, .pl-filter > .pl-btn { height: 36px; }
 .pl-filter .pl-field > .sim-input { flex: none; }
+/* phones: secondaries one player under the other; tidy roll-off and turn buttons */
+@media (max-width: 700px) {
+  .pl-card .pl-score.pl-seccols { grid-template-columns: 1fr; }
+  .pl-roll { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 8px; }
+  .pl-roll > span { grid-column: 1 / -1; }
+  .pl-roll .sim-input { width: 100%; min-width: 0; }
+  .pl-turns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .pl-turns .pl-btn { width: 100%; }
+  .pl-turns .pl-endbtn { grid-column: 1 / -1; margin-left: 0; }
+}
